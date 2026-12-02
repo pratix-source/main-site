@@ -8,7 +8,7 @@ const distPath = path.join(root, 'dist');
 const source = fs.readFileSync(sourcePath, 'utf8');
 const languages = ['en', 'tr', 'de', 'fr', 'es', 'it', 'nl', 'sv', 'da', 'no', 'fi', 'zh', 'pt'];
 const siteOrigin = 'https://www.pratix.io';
-const newToolIds = ['creator-content-packager', 'ugc-ad-script-studio'];
+const newToolIds = ['creator-content-packager', 'ugc-ad-script-studio', 'creator-media-kit-generator'];
 const { getSeoCopy } = require('./seo-copy');
 const { injectToolActions } = require('./tool-actions');
 

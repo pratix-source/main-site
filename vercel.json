@@ -4,6 +4,110 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
+      "source": "/en/creator-media-kit-generator",
+      "destination": "/tools/creator-media-kit-generator/en.html"
+    },
+    {
+      "source": "/en/creator-media-kit-generator/",
+      "destination": "/tools/creator-media-kit-generator/en.html"
+    },
+    {
+      "source": "/tr/creator-media-kit-generator",
+      "destination": "/tools/creator-media-kit-generator/tr.html"
+    },
+    {
+      "source": "/tr/creator-media-kit-generator/",
+      "destination": "/tools/creator-media-kit-generator/tr.html"
+    },
+    {
+      "source": "/de/creator-media-kit-generator",
+      "destination": "/tools/creator-media-kit-generator/de.html"
+    },
+    {
+      "source": "/de/creator-media-kit-generator/",
+      "destination": "/tools/creator-media-kit-generator/de.html"
+    },
+    {
+      "source": "/fr/creator-media-kit-generator",
+      "destination": "/tools/creator-media-kit-generator/fr.html"
+    },
+    {
+      "source": "/fr/creator-media-kit-generator/",
+      "destination": "/tools/creator-media-kit-generator/fr.html"
+    },
+    {
+      "source": "/es/creator-media-kit-generator",
+      "destination": "/tools/creator-media-kit-generator/es.html"
+    },
+    {
+      "source": "/es/creator-media-kit-generator/",
+      "destination": "/tools/creator-media-kit-generator/es.html"
+    },
+    {
+      "source": "/it/creator-media-kit-generator",
+      "destination": "/tools/creator-media-kit-generator/it.html"
+    },
+    {
+      "source": "/it/creator-media-kit-generator/",
+      "destination": "/tools/creator-media-kit-generator/it.html"
+    },
+    {
+      "source": "/nl/creator-media-kit-generator",
+      "destination": "/tools/creator-media-kit-generator/nl.html"
+    },
+    {
+      "source": "/nl/creator-media-kit-generator/",
+      "destination": "/tools/creator-media-kit-generator/nl.html"
+    },
+    {
+      "source": "/sv/creator-media-kit-generator",
+      "destination": "/tools/creator-media-kit-generator/sv.html"
+    },
+    {
+      "source": "/sv/creator-media-kit-generator/",
+      "destination": "/tools/creator-media-kit-generator/sv.html"
+    },
+    {
+      "source": "/da/creator-media-kit-generator",
+      "destination": "/tools/creator-media-kit-generator/da.html"
+    },
+    {
+      "source": "/da/creator-media-kit-generator/",
+      "destination": "/tools/creator-media-kit-generator/da.html"
+    },
+    {
+      "source": "/no/creator-media-kit-generator",
+      "destination": "/tools/creator-media-kit-generator/no.html"
+    },
+    {
+      "source": "/no/creator-media-kit-generator/",
+      "destination": "/tools/creator-media-kit-generator/no.html"
+    },
+    {
+      "source": "/fi/creator-media-kit-generator",
+      "destination": "/tools/creator-media-kit-generator/fi.html"
+    },
+    {
+      "source": "/fi/creator-media-kit-generator/",
+      "destination": "/tools/creator-media-kit-generator/fi.html"
+    },
+    {
+      "source": "/zh/creator-media-kit-generator",
+      "destination": "/tools/creator-media-kit-generator/zh.html"
+    },
+    {
+      "source": "/zh/creator-media-kit-generator/",
+      "destination": "/tools/creator-media-kit-generator/zh.html"
+    },
+    {
+      "source": "/pt/creator-media-kit-generator",
+      "destination": "/tools/creator-media-kit-generator/pt.html"
+    },
+    {
+      "source": "/pt/creator-media-kit-generator/",
+      "destination": "/tools/creator-media-kit-generator/pt.html"
+    },
+    {
       "source": "/en/creator-content-packager",
       "destination": "/tools/creator-content-packager/en.html"
     },
