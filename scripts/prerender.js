@@ -8,7 +8,7 @@ const distPath = path.join(root, 'dist');
 const source = fs.readFileSync(sourcePath, 'utf8');
 const languages = ['en', 'tr', 'de', 'fr', 'es', 'it', 'nl', 'sv', 'da', 'no', 'fi', 'zh', 'pt'];
 const siteOrigin = 'https://www.pratix.io';
-const newToolIds = ['creator-content-packager'];
+const newToolIds = ['creator-content-packager', 'ugc-ad-script-studio'];
 const { getSeoCopy } = require('./seo-copy');
 const { injectToolActions } = require('./tool-actions');
 
@@ -164,8 +164,11 @@ function buildSitemap() {
   return `<?xml version='1.0' encoding='utf-8'?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urlBlocks.join('\n')}\n</urlset>\n`;
 }
 
-process.env.TOOL_ID = 'creator-content-packager';
-execFileSync(process.execPath, [path.join(root, 'scripts/build-new-tools.js')], { stdio: 'inherit' });
+for (const toolId of newToolIds) {
+  process.env.TOOL_ID = toolId;
+  execFileSync(process.execPath, [path.join(root, 'scripts/build-new-tools.js')], { stdio: 'inherit' });
+}
+delete process.env.TOOL_ID;
 fs.rmSync(distPath, { recursive: true, force: true });
 fs.mkdirSync(distPath, { recursive: true });
 writePage('index.html', 'en');

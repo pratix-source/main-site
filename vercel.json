@@ -108,6 +108,110 @@
       "destination": "/tools/creator-content-packager/pt.html"
     },
     {
+      "source": "/en/ugc-ad-script-studio",
+      "destination": "/tools/ugc-ad-script-studio/en.html"
+    },
+    {
+      "source": "/en/ugc-ad-script-studio/",
+      "destination": "/tools/ugc-ad-script-studio/en.html"
+    },
+    {
+      "source": "/tr/ugc-ad-script-studio",
+      "destination": "/tools/ugc-ad-script-studio/tr.html"
+    },
+    {
+      "source": "/tr/ugc-ad-script-studio/",
+      "destination": "/tools/ugc-ad-script-studio/tr.html"
+    },
+    {
+      "source": "/de/ugc-ad-script-studio",
+      "destination": "/tools/ugc-ad-script-studio/de.html"
+    },
+    {
+      "source": "/de/ugc-ad-script-studio/",
+      "destination": "/tools/ugc-ad-script-studio/de.html"
+    },
+    {
+      "source": "/fr/ugc-ad-script-studio",
+      "destination": "/tools/ugc-ad-script-studio/fr.html"
+    },
+    {
+      "source": "/fr/ugc-ad-script-studio/",
+      "destination": "/tools/ugc-ad-script-studio/fr.html"
+    },
+    {
+      "source": "/es/ugc-ad-script-studio",
+      "destination": "/tools/ugc-ad-script-studio/es.html"
+    },
+    {
+      "source": "/es/ugc-ad-script-studio/",
+      "destination": "/tools/ugc-ad-script-studio/es.html"
+    },
+    {
+      "source": "/it/ugc-ad-script-studio",
+      "destination": "/tools/ugc-ad-script-studio/it.html"
+    },
+    {
+      "source": "/it/ugc-ad-script-studio/",
+      "destination": "/tools/ugc-ad-script-studio/it.html"
+    },
+    {
+      "source": "/nl/ugc-ad-script-studio",
+      "destination": "/tools/ugc-ad-script-studio/nl.html"
+    },
+    {
+      "source": "/nl/ugc-ad-script-studio/",
+      "destination": "/tools/ugc-ad-script-studio/nl.html"
+    },
+    {
+      "source": "/sv/ugc-ad-script-studio",
+      "destination": "/tools/ugc-ad-script-studio/sv.html"
+    },
+    {
+      "source": "/sv/ugc-ad-script-studio/",
+      "destination": "/tools/ugc-ad-script-studio/sv.html"
+    },
+    {
+      "source": "/da/ugc-ad-script-studio",
+      "destination": "/tools/ugc-ad-script-studio/da.html"
+    },
+    {
+      "source": "/da/ugc-ad-script-studio/",
+      "destination": "/tools/ugc-ad-script-studio/da.html"
+    },
+    {
+      "source": "/no/ugc-ad-script-studio",
+      "destination": "/tools/ugc-ad-script-studio/no.html"
+    },
+    {
+      "source": "/no/ugc-ad-script-studio/",
+      "destination": "/tools/ugc-ad-script-studio/no.html"
+    },
+    {
+      "source": "/fi/ugc-ad-script-studio",
+      "destination": "/tools/ugc-ad-script-studio/fi.html"
+    },
+    {
+      "source": "/fi/ugc-ad-script-studio/",
+      "destination": "/tools/ugc-ad-script-studio/fi.html"
+    },
+    {
+      "source": "/zh/ugc-ad-script-studio",
+      "destination": "/tools/ugc-ad-script-studio/zh.html"
+    },
+    {
+      "source": "/zh/ugc-ad-script-studio/",
+      "destination": "/tools/ugc-ad-script-studio/zh.html"
+    },
+    {
+      "source": "/pt/ugc-ad-script-studio",
+      "destination": "/tools/ugc-ad-script-studio/pt.html"
+    },
+    {
+      "source": "/pt/ugc-ad-script-studio/",
+      "destination": "/tools/ugc-ad-script-studio/pt.html"
+    },
+    {
       "source": "/en/hreflang-sitemap-auditor",
       "destination": "/tools/hreflang-sitemap-auditor/en.html"
     },
