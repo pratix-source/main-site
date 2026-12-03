@@ -9,6 +9,7 @@ const source = fs.readFileSync(sourcePath, 'utf8');
 const languages = ['en', 'tr', 'de', 'fr', 'es', 'it', 'nl', 'sv', 'da', 'no', 'fi', 'zh', 'pt'];
 const siteOrigin = 'https://www.pratix.io';
 const newToolIds = ['creator-content-packager', 'ugc-ad-script-studio', 'creator-media-kit-generator'];
+const localToolIds = ["csv-privacy-cleaner", "image-metadata-cleaner", "quote-pdf-builder", "gps-area-measurer", "file-duplicate-renamer", "microphone-check", "text-diff-checker", "arduino-pin-checker", "hardware-input-test", "territory-csv-auditor"];
 const { getSeoCopy } = require('./seo-copy');
 const { injectToolActions } = require('./tool-actions');
 const { getRouteMeta, applyRouteMeta } = require('../api/seo-route-meta');
@@ -247,6 +248,23 @@ for (const toolId of newToolIds) {
     fs.writeFileSync(dest, fs.readFileSync(src, 'utf8'));
   }
 }
+
+// Prerender the ten newly integrated browser-only tools under their localized public routes.
+for (const toolId of localToolIds) {
+  for (const language of languages) {
+    const slug = slugMap[toolId]?.[language];
+    if (!slug) throw new Error(`Missing localized slug: ${toolId}:${language}`);
+    const sourceToolPage = path.join(root, 'tools', 'local-tools', toolId, `${language}.html`);
+    if (!fs.existsSync(sourceToolPage)) throw new Error(`Missing localized tool page: ${sourceToolPage}`);
+    const route = `/${language}/${slug}`;
+    const page = fs.readFileSync(sourceToolPage, 'utf8');
+    const output = injectToolActions(applyRouteMeta(page, getRouteMeta(route)), language);
+    const destination = path.join(distPath, language, slug, 'index.html');
+    fs.mkdirSync(path.dirname(destination), { recursive: true });
+    fs.writeFileSync(destination, output);
+  }
+}
+
 require('./build-organization-schema-pages').build(distPath);
 fs.writeFileSync(path.join(distPath, 'sitemap.xml'), buildSitemap());
 

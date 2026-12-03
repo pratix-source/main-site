@@ -3506,6 +3506,1046 @@
     {
       "source": "/ko/ilyeogseo-jagseonggi/",
       "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dko&route=%2Fko%2Filyeogseo-jagseonggi%2F"
+    },
+    {
+      "source": "/en/csv-privacy-cleaner",
+      "destination": "/en/csv-privacy-cleaner/index.html"
+    },
+    {
+      "source": "/en/csv-privacy-cleaner/",
+      "destination": "/en/csv-privacy-cleaner/index.html"
+    },
+    {
+      "source": "/tr/csv-gizlilik-temizleme",
+      "destination": "/tr/csv-gizlilik-temizleme/index.html"
+    },
+    {
+      "source": "/tr/csv-gizlilik-temizleme/",
+      "destination": "/tr/csv-gizlilik-temizleme/index.html"
+    },
+    {
+      "source": "/de/csv-datenschutz-bereinigen",
+      "destination": "/de/csv-datenschutz-bereinigen/index.html"
+    },
+    {
+      "source": "/de/csv-datenschutz-bereinigen/",
+      "destination": "/de/csv-datenschutz-bereinigen/index.html"
+    },
+    {
+      "source": "/fr/nettoyage-csv-confidentialite",
+      "destination": "/fr/nettoyage-csv-confidentialite/index.html"
+    },
+    {
+      "source": "/fr/nettoyage-csv-confidentialite/",
+      "destination": "/fr/nettoyage-csv-confidentialite/index.html"
+    },
+    {
+      "source": "/es/limpieza-csv-privacidad",
+      "destination": "/es/limpieza-csv-privacidad/index.html"
+    },
+    {
+      "source": "/es/limpieza-csv-privacidad/",
+      "destination": "/es/limpieza-csv-privacidad/index.html"
+    },
+    {
+      "source": "/it/pulizia-csv-privacy",
+      "destination": "/it/pulizia-csv-privacy/index.html"
+    },
+    {
+      "source": "/it/pulizia-csv-privacy/",
+      "destination": "/it/pulizia-csv-privacy/index.html"
+    },
+    {
+      "source": "/nl/csv-privacy-opschonen",
+      "destination": "/nl/csv-privacy-opschonen/index.html"
+    },
+    {
+      "source": "/nl/csv-privacy-opschonen/",
+      "destination": "/nl/csv-privacy-opschonen/index.html"
+    },
+    {
+      "source": "/sv/csv-integritet-rensning",
+      "destination": "/sv/csv-integritet-rensning/index.html"
+    },
+    {
+      "source": "/sv/csv-integritet-rensning/",
+      "destination": "/sv/csv-integritet-rensning/index.html"
+    },
+    {
+      "source": "/da/csv-privatliv-oprydning",
+      "destination": "/da/csv-privatliv-oprydning/index.html"
+    },
+    {
+      "source": "/da/csv-privatliv-oprydning/",
+      "destination": "/da/csv-privatliv-oprydning/index.html"
+    },
+    {
+      "source": "/no/csv-personvern-opprydding",
+      "destination": "/no/csv-personvern-opprydding/index.html"
+    },
+    {
+      "source": "/no/csv-personvern-opprydding/",
+      "destination": "/no/csv-personvern-opprydding/index.html"
+    },
+    {
+      "source": "/fi/csv-yksityisyys-siivous",
+      "destination": "/fi/csv-yksityisyys-siivous/index.html"
+    },
+    {
+      "source": "/fi/csv-yksityisyys-siivous/",
+      "destination": "/fi/csv-yksityisyys-siivous/index.html"
+    },
+    {
+      "source": "/zh/csv-yinsi-qingli",
+      "destination": "/zh/csv-yinsi-qingli/index.html"
+    },
+    {
+      "source": "/zh/csv-yinsi-qingli/",
+      "destination": "/zh/csv-yinsi-qingli/index.html"
+    },
+    {
+      "source": "/pt/limpeza-csv-privacidade",
+      "destination": "/pt/limpeza-csv-privacidade/index.html"
+    },
+    {
+      "source": "/pt/limpeza-csv-privacidade/",
+      "destination": "/pt/limpeza-csv-privacidade/index.html"
+    },
+    {
+      "source": "/en/image-exif-cleaner",
+      "destination": "/en/image-exif-cleaner/index.html"
+    },
+    {
+      "source": "/en/image-exif-cleaner/",
+      "destination": "/en/image-exif-cleaner/index.html"
+    },
+    {
+      "source": "/tr/gorsel-exif-temizleyici",
+      "destination": "/tr/gorsel-exif-temizleyici/index.html"
+    },
+    {
+      "source": "/tr/gorsel-exif-temizleyici/",
+      "destination": "/tr/gorsel-exif-temizleyici/index.html"
+    },
+    {
+      "source": "/de/bild-exif-reiniger",
+      "destination": "/de/bild-exif-reiniger/index.html"
+    },
+    {
+      "source": "/de/bild-exif-reiniger/",
+      "destination": "/de/bild-exif-reiniger/index.html"
+    },
+    {
+      "source": "/fr/nettoyeur-exif-image",
+      "destination": "/fr/nettoyeur-exif-image/index.html"
+    },
+    {
+      "source": "/fr/nettoyeur-exif-image/",
+      "destination": "/fr/nettoyeur-exif-image/index.html"
+    },
+    {
+      "source": "/es/limpiador-exif-imagenes",
+      "destination": "/es/limpiador-exif-imagenes/index.html"
+    },
+    {
+      "source": "/es/limpiador-exif-imagenes/",
+      "destination": "/es/limpiador-exif-imagenes/index.html"
+    },
+    {
+      "source": "/it/pulitore-exif-immagini",
+      "destination": "/it/pulitore-exif-immagini/index.html"
+    },
+    {
+      "source": "/it/pulitore-exif-immagini/",
+      "destination": "/it/pulitore-exif-immagini/index.html"
+    },
+    {
+      "source": "/nl/exif-verwijderaar-afbeelding",
+      "destination": "/nl/exif-verwijderaar-afbeelding/index.html"
+    },
+    {
+      "source": "/nl/exif-verwijderaar-afbeelding/",
+      "destination": "/nl/exif-verwijderaar-afbeelding/index.html"
+    },
+    {
+      "source": "/sv/exif-rensare-bilder",
+      "destination": "/sv/exif-rensare-bilder/index.html"
+    },
+    {
+      "source": "/sv/exif-rensare-bilder/",
+      "destination": "/sv/exif-rensare-bilder/index.html"
+    },
+    {
+      "source": "/da/exif-renser-billeder",
+      "destination": "/da/exif-renser-billeder/index.html"
+    },
+    {
+      "source": "/da/exif-renser-billeder/",
+      "destination": "/da/exif-renser-billeder/index.html"
+    },
+    {
+      "source": "/no/exif-renser-bilder",
+      "destination": "/no/exif-renser-bilder/index.html"
+    },
+    {
+      "source": "/no/exif-renser-bilder/",
+      "destination": "/no/exif-renser-bilder/index.html"
+    },
+    {
+      "source": "/fi/kuvan-exif-puhdistin",
+      "destination": "/fi/kuvan-exif-puhdistin/index.html"
+    },
+    {
+      "source": "/fi/kuvan-exif-puhdistin/",
+      "destination": "/fi/kuvan-exif-puhdistin/index.html"
+    },
+    {
+      "source": "/zh/tupian-exif-qingliqi",
+      "destination": "/zh/tupian-exif-qingliqi/index.html"
+    },
+    {
+      "source": "/zh/tupian-exif-qingliqi/",
+      "destination": "/zh/tupian-exif-qingliqi/index.html"
+    },
+    {
+      "source": "/pt/removedor-exif-imagens",
+      "destination": "/pt/removedor-exif-imagens/index.html"
+    },
+    {
+      "source": "/pt/removedor-exif-imagens/",
+      "destination": "/pt/removedor-exif-imagens/index.html"
+    },
+    {
+      "source": "/en/quote-and-estimate-pdf-builder",
+      "destination": "/en/quote-and-estimate-pdf-builder/index.html"
+    },
+    {
+      "source": "/en/quote-and-estimate-pdf-builder/",
+      "destination": "/en/quote-and-estimate-pdf-builder/index.html"
+    },
+    {
+      "source": "/tr/teklif-ve-fiyat-teklifi-pdf-olusturucu",
+      "destination": "/tr/teklif-ve-fiyat-teklifi-pdf-olusturucu/index.html"
+    },
+    {
+      "source": "/tr/teklif-ve-fiyat-teklifi-pdf-olusturucu/",
+      "destination": "/tr/teklif-ve-fiyat-teklifi-pdf-olusturucu/index.html"
+    },
+    {
+      "source": "/de/angebot-und-kostenvoranschlag-pdf-erstellen",
+      "destination": "/de/angebot-und-kostenvoranschlag-pdf-erstellen/index.html"
+    },
+    {
+      "source": "/de/angebot-und-kostenvoranschlag-pdf-erstellen/",
+      "destination": "/de/angebot-und-kostenvoranschlag-pdf-erstellen/index.html"
+    },
+    {
+      "source": "/fr/createur-de-devis-pdf",
+      "destination": "/fr/createur-de-devis-pdf/index.html"
+    },
+    {
+      "source": "/fr/createur-de-devis-pdf/",
+      "destination": "/fr/createur-de-devis-pdf/index.html"
+    },
+    {
+      "source": "/es/creador-de-presupuestos-pdf",
+      "destination": "/es/creador-de-presupuestos-pdf/index.html"
+    },
+    {
+      "source": "/es/creador-de-presupuestos-pdf/",
+      "destination": "/es/creador-de-presupuestos-pdf/index.html"
+    },
+    {
+      "source": "/it/creatore-di-preventivi-pdf",
+      "destination": "/it/creatore-di-preventivi-pdf/index.html"
+    },
+    {
+      "source": "/it/creatore-di-preventivi-pdf/",
+      "destination": "/it/creatore-di-preventivi-pdf/index.html"
+    },
+    {
+      "source": "/nl/offerte-en-prijsopgave-pdf-maker",
+      "destination": "/nl/offerte-en-prijsopgave-pdf-maker/index.html"
+    },
+    {
+      "source": "/nl/offerte-en-prijsopgave-pdf-maker/",
+      "destination": "/nl/offerte-en-prijsopgave-pdf-maker/index.html"
+    },
+    {
+      "source": "/sv/offert-och-kostnadsforslag-pdf",
+      "destination": "/sv/offert-och-kostnadsforslag-pdf/index.html"
+    },
+    {
+      "source": "/sv/offert-och-kostnadsforslag-pdf/",
+      "destination": "/sv/offert-och-kostnadsforslag-pdf/index.html"
+    },
+    {
+      "source": "/da/tilbud-og-prisoverslag-pdf",
+      "destination": "/da/tilbud-og-prisoverslag-pdf/index.html"
+    },
+    {
+      "source": "/da/tilbud-og-prisoverslag-pdf/",
+      "destination": "/da/tilbud-og-prisoverslag-pdf/index.html"
+    },
+    {
+      "source": "/no/tilbud-og-prisoverslag-pdf",
+      "destination": "/no/tilbud-og-prisoverslag-pdf/index.html"
+    },
+    {
+      "source": "/no/tilbud-og-prisoverslag-pdf/",
+      "destination": "/no/tilbud-og-prisoverslag-pdf/index.html"
+    },
+    {
+      "source": "/fi/tarjous-ja-kustannusarvio-pdf",
+      "destination": "/fi/tarjous-ja-kustannusarvio-pdf/index.html"
+    },
+    {
+      "source": "/fi/tarjous-ja-kustannusarvio-pdf/",
+      "destination": "/fi/tarjous-ja-kustannusarvio-pdf/index.html"
+    },
+    {
+      "source": "/zh/baojia-yusuan-pdf-gongju",
+      "destination": "/zh/baojia-yusuan-pdf-gongju/index.html"
+    },
+    {
+      "source": "/zh/baojia-yusuan-pdf-gongju/",
+      "destination": "/zh/baojia-yusuan-pdf-gongju/index.html"
+    },
+    {
+      "source": "/pt/criador-de-orcamentos-pdf",
+      "destination": "/pt/criador-de-orcamentos-pdf/index.html"
+    },
+    {
+      "source": "/pt/criador-de-orcamentos-pdf/",
+      "destination": "/pt/criador-de-orcamentos-pdf/index.html"
+    },
+    {
+      "source": "/en/gps-area-measurer",
+      "destination": "/en/gps-area-measurer/index.html"
+    },
+    {
+      "source": "/en/gps-area-measurer/",
+      "destination": "/en/gps-area-measurer/index.html"
+    },
+    {
+      "source": "/tr/gps-alan-ve-rota-olcer",
+      "destination": "/tr/gps-alan-ve-rota-olcer/index.html"
+    },
+    {
+      "source": "/tr/gps-alan-ve-rota-olcer/",
+      "destination": "/tr/gps-alan-ve-rota-olcer/index.html"
+    },
+    {
+      "source": "/de/gps-flaechen-routenmesser",
+      "destination": "/de/gps-flaechen-routenmesser/index.html"
+    },
+    {
+      "source": "/de/gps-flaechen-routenmesser/",
+      "destination": "/de/gps-flaechen-routenmesser/index.html"
+    },
+    {
+      "source": "/fr/mesureur-surface-itineraire-gps",
+      "destination": "/fr/mesureur-surface-itineraire-gps/index.html"
+    },
+    {
+      "source": "/fr/mesureur-surface-itineraire-gps/",
+      "destination": "/fr/mesureur-surface-itineraire-gps/index.html"
+    },
+    {
+      "source": "/es/medidor-gps-areas-rutas",
+      "destination": "/es/medidor-gps-areas-rutas/index.html"
+    },
+    {
+      "source": "/es/medidor-gps-areas-rutas/",
+      "destination": "/es/medidor-gps-areas-rutas/index.html"
+    },
+    {
+      "source": "/it/misuratore-gps-aree-percorsi",
+      "destination": "/it/misuratore-gps-aree-percorsi/index.html"
+    },
+    {
+      "source": "/it/misuratore-gps-aree-percorsi/",
+      "destination": "/it/misuratore-gps-aree-percorsi/index.html"
+    },
+    {
+      "source": "/nl/gps-oppervlakte-route-meter",
+      "destination": "/nl/gps-oppervlakte-route-meter/index.html"
+    },
+    {
+      "source": "/nl/gps-oppervlakte-route-meter/",
+      "destination": "/nl/gps-oppervlakte-route-meter/index.html"
+    },
+    {
+      "source": "/sv/gpsmatare-yta-rutt",
+      "destination": "/sv/gpsmatare-yta-rutt/index.html"
+    },
+    {
+      "source": "/sv/gpsmatare-yta-rutt/",
+      "destination": "/sv/gpsmatare-yta-rutt/index.html"
+    },
+    {
+      "source": "/da/gpsmaler-areal-rute",
+      "destination": "/da/gpsmaler-areal-rute/index.html"
+    },
+    {
+      "source": "/da/gpsmaler-areal-rute/",
+      "destination": "/da/gpsmaler-areal-rute/index.html"
+    },
+    {
+      "source": "/no/gpsmaler-areal-rute",
+      "destination": "/no/gpsmaler-areal-rute/index.html"
+    },
+    {
+      "source": "/no/gpsmaler-areal-rute/",
+      "destination": "/no/gpsmaler-areal-rute/index.html"
+    },
+    {
+      "source": "/fi/gps-pinta-reittimittari",
+      "destination": "/fi/gps-pinta-reittimittari/index.html"
+    },
+    {
+      "source": "/fi/gps-pinta-reittimittari/",
+      "destination": "/fi/gps-pinta-reittimittari/index.html"
+    },
+    {
+      "source": "/zh/gps-mianji-luxian-celiang",
+      "destination": "/zh/gps-mianji-luxian-celiang/index.html"
+    },
+    {
+      "source": "/zh/gps-mianji-luxian-celiang/",
+      "destination": "/zh/gps-mianji-luxian-celiang/index.html"
+    },
+    {
+      "source": "/pt/medidor-gps-areas-rotas",
+      "destination": "/pt/medidor-gps-areas-rotas/index.html"
+    },
+    {
+      "source": "/pt/medidor-gps-areas-rotas/",
+      "destination": "/pt/medidor-gps-areas-rotas/index.html"
+    },
+    {
+      "source": "/en/file-duplicate-renamer",
+      "destination": "/en/file-duplicate-renamer/index.html"
+    },
+    {
+      "source": "/en/file-duplicate-renamer/",
+      "destination": "/en/file-duplicate-renamer/index.html"
+    },
+    {
+      "source": "/tr/yinelenen-dosya-bulucu",
+      "destination": "/tr/yinelenen-dosya-bulucu/index.html"
+    },
+    {
+      "source": "/tr/yinelenen-dosya-bulucu/",
+      "destination": "/tr/yinelenen-dosya-bulucu/index.html"
+    },
+    {
+      "source": "/de/datei-duplikate-finder",
+      "destination": "/de/datei-duplikate-finder/index.html"
+    },
+    {
+      "source": "/de/datei-duplikate-finder/",
+      "destination": "/de/datei-duplikate-finder/index.html"
+    },
+    {
+      "source": "/fr/detecteur-fichiers-doublons",
+      "destination": "/fr/detecteur-fichiers-doublons/index.html"
+    },
+    {
+      "source": "/fr/detecteur-fichiers-doublons/",
+      "destination": "/fr/detecteur-fichiers-doublons/index.html"
+    },
+    {
+      "source": "/es/buscador-archivos-duplicados",
+      "destination": "/es/buscador-archivos-duplicados/index.html"
+    },
+    {
+      "source": "/es/buscador-archivos-duplicados/",
+      "destination": "/es/buscador-archivos-duplicados/index.html"
+    },
+    {
+      "source": "/it/trova-file-duplicati",
+      "destination": "/it/trova-file-duplicati/index.html"
+    },
+    {
+      "source": "/it/trova-file-duplicati/",
+      "destination": "/it/trova-file-duplicati/index.html"
+    },
+    {
+      "source": "/nl/dubbele-bestanden-zoeker",
+      "destination": "/nl/dubbele-bestanden-zoeker/index.html"
+    },
+    {
+      "source": "/nl/dubbele-bestanden-zoeker/",
+      "destination": "/nl/dubbele-bestanden-zoeker/index.html"
+    },
+    {
+      "source": "/sv/dubblettfiler-sokare",
+      "destination": "/sv/dubblettfiler-sokare/index.html"
+    },
+    {
+      "source": "/sv/dubblettfiler-sokare/",
+      "destination": "/sv/dubblettfiler-sokare/index.html"
+    },
+    {
+      "source": "/da/dubletfiler-finder",
+      "destination": "/da/dubletfiler-finder/index.html"
+    },
+    {
+      "source": "/da/dubletfiler-finder/",
+      "destination": "/da/dubletfiler-finder/index.html"
+    },
+    {
+      "source": "/no/duplikatfiler-finner",
+      "destination": "/no/duplikatfiler-finner/index.html"
+    },
+    {
+      "source": "/no/duplikatfiler-finner/",
+      "destination": "/no/duplikatfiler-finner/index.html"
+    },
+    {
+      "source": "/fi/kaksoistiedostojen-etsija",
+      "destination": "/fi/kaksoistiedostojen-etsija/index.html"
+    },
+    {
+      "source": "/fi/kaksoistiedostojen-etsija/",
+      "destination": "/fi/kaksoistiedostojen-etsija/index.html"
+    },
+    {
+      "source": "/zh/chongfu-wenjian-chazhao",
+      "destination": "/zh/chongfu-wenjian-chazhao/index.html"
+    },
+    {
+      "source": "/zh/chongfu-wenjian-chazhao/",
+      "destination": "/zh/chongfu-wenjian-chazhao/index.html"
+    },
+    {
+      "source": "/pt/localizador-ficheiros-duplicados",
+      "destination": "/pt/localizador-ficheiros-duplicados/index.html"
+    },
+    {
+      "source": "/pt/localizador-ficheiros-duplicados/",
+      "destination": "/pt/localizador-ficheiros-duplicados/index.html"
+    },
+    {
+      "source": "/en/microphone-readiness-check",
+      "destination": "/en/microphone-readiness-check/index.html"
+    },
+    {
+      "source": "/en/microphone-readiness-check/",
+      "destination": "/en/microphone-readiness-check/index.html"
+    },
+    {
+      "source": "/tr/mikrofon-hazirlik-kontrolu",
+      "destination": "/tr/mikrofon-hazirlik-kontrolu/index.html"
+    },
+    {
+      "source": "/tr/mikrofon-hazirlik-kontrolu/",
+      "destination": "/tr/mikrofon-hazirlik-kontrolu/index.html"
+    },
+    {
+      "source": "/de/mikrofon-bereitschaftstest",
+      "destination": "/de/mikrofon-bereitschaftstest/index.html"
+    },
+    {
+      "source": "/de/mikrofon-bereitschaftstest/",
+      "destination": "/de/mikrofon-bereitschaftstest/index.html"
+    },
+    {
+      "source": "/fr/test-microphone",
+      "destination": "/fr/test-microphone/index.html"
+    },
+    {
+      "source": "/fr/test-microphone/",
+      "destination": "/fr/test-microphone/index.html"
+    },
+    {
+      "source": "/es/prueba-de-microfono",
+      "destination": "/es/prueba-de-microfono/index.html"
+    },
+    {
+      "source": "/es/prueba-de-microfono/",
+      "destination": "/es/prueba-de-microfono/index.html"
+    },
+    {
+      "source": "/it/test-microfono",
+      "destination": "/it/test-microfono/index.html"
+    },
+    {
+      "source": "/it/test-microfono/",
+      "destination": "/it/test-microfono/index.html"
+    },
+    {
+      "source": "/nl/microfoon-test",
+      "destination": "/nl/microfoon-test/index.html"
+    },
+    {
+      "source": "/nl/microfoon-test/",
+      "destination": "/nl/microfoon-test/index.html"
+    },
+    {
+      "source": "/sv/mikrofontest",
+      "destination": "/sv/mikrofontest/index.html"
+    },
+    {
+      "source": "/sv/mikrofontest/",
+      "destination": "/sv/mikrofontest/index.html"
+    },
+    {
+      "source": "/da/mikrofontest",
+      "destination": "/da/mikrofontest/index.html"
+    },
+    {
+      "source": "/da/mikrofontest/",
+      "destination": "/da/mikrofontest/index.html"
+    },
+    {
+      "source": "/no/mikrofontest",
+      "destination": "/no/mikrofontest/index.html"
+    },
+    {
+      "source": "/no/mikrofontest/",
+      "destination": "/no/mikrofontest/index.html"
+    },
+    {
+      "source": "/fi/mikrofonitesti",
+      "destination": "/fi/mikrofonitesti/index.html"
+    },
+    {
+      "source": "/fi/mikrofonitesti/",
+      "destination": "/fi/mikrofonitesti/index.html"
+    },
+    {
+      "source": "/zh/maikefeng-jiance",
+      "destination": "/zh/maikefeng-jiance/index.html"
+    },
+    {
+      "source": "/zh/maikefeng-jiance/",
+      "destination": "/zh/maikefeng-jiance/index.html"
+    },
+    {
+      "source": "/pt/teste-de-microfone",
+      "destination": "/pt/teste-de-microfone/index.html"
+    },
+    {
+      "source": "/pt/teste-de-microfone/",
+      "destination": "/pt/teste-de-microfone/index.html"
+    },
+    {
+      "source": "/en/text-code-diff-checker",
+      "destination": "/en/text-code-diff-checker/index.html"
+    },
+    {
+      "source": "/en/text-code-diff-checker/",
+      "destination": "/en/text-code-diff-checker/index.html"
+    },
+    {
+      "source": "/tr/metin-kod-farki-karsilastirici",
+      "destination": "/tr/metin-kod-farki-karsilastirici/index.html"
+    },
+    {
+      "source": "/tr/metin-kod-farki-karsilastirici/",
+      "destination": "/tr/metin-kod-farki-karsilastirici/index.html"
+    },
+    {
+      "source": "/de/text-code-diff-pruefer",
+      "destination": "/de/text-code-diff-pruefer/index.html"
+    },
+    {
+      "source": "/de/text-code-diff-pruefer/",
+      "destination": "/de/text-code-diff-pruefer/index.html"
+    },
+    {
+      "source": "/fr/comparateur-differences-texte-code",
+      "destination": "/fr/comparateur-differences-texte-code/index.html"
+    },
+    {
+      "source": "/fr/comparateur-differences-texte-code/",
+      "destination": "/fr/comparateur-differences-texte-code/index.html"
+    },
+    {
+      "source": "/es/comparador-diferencias-texto-codigo",
+      "destination": "/es/comparador-diferencias-texto-codigo/index.html"
+    },
+    {
+      "source": "/es/comparador-diferencias-texto-codigo/",
+      "destination": "/es/comparador-diferencias-texto-codigo/index.html"
+    },
+    {
+      "source": "/it/confronto-differenze-testo-codice",
+      "destination": "/it/confronto-differenze-testo-codice/index.html"
+    },
+    {
+      "source": "/it/confronto-differenze-testo-codice/",
+      "destination": "/it/confronto-differenze-testo-codice/index.html"
+    },
+    {
+      "source": "/nl/tekst-codeverschillen-vergelijken",
+      "destination": "/nl/tekst-codeverschillen-vergelijken/index.html"
+    },
+    {
+      "source": "/nl/tekst-codeverschillen-vergelijken/",
+      "destination": "/nl/tekst-codeverschillen-vergelijken/index.html"
+    },
+    {
+      "source": "/sv/jamfor-text-och-kodskillnader",
+      "destination": "/sv/jamfor-text-och-kodskillnader/index.html"
+    },
+    {
+      "source": "/sv/jamfor-text-och-kodskillnader/",
+      "destination": "/sv/jamfor-text-och-kodskillnader/index.html"
+    },
+    {
+      "source": "/da/sammenlign-tekst-kodeforskelle",
+      "destination": "/da/sammenlign-tekst-kodeforskelle/index.html"
+    },
+    {
+      "source": "/da/sammenlign-tekst-kodeforskelle/",
+      "destination": "/da/sammenlign-tekst-kodeforskelle/index.html"
+    },
+    {
+      "source": "/no/sammenlign-tekst-kodeforskjeller",
+      "destination": "/no/sammenlign-tekst-kodeforskjeller/index.html"
+    },
+    {
+      "source": "/no/sammenlign-tekst-kodeforskjeller/",
+      "destination": "/no/sammenlign-tekst-kodeforskjeller/index.html"
+    },
+    {
+      "source": "/fi/tekstin-koodin-erojen-vertailu",
+      "destination": "/fi/tekstin-koodin-erojen-vertailu/index.html"
+    },
+    {
+      "source": "/fi/tekstin-koodin-erojen-vertailu/",
+      "destination": "/fi/tekstin-koodin-erojen-vertailu/index.html"
+    },
+    {
+      "source": "/zh/文本代码差异比较器",
+      "destination": "/zh/文本代码差异比较器/index.html"
+    },
+    {
+      "source": "/zh/文本代码差异比较器/",
+      "destination": "/zh/文本代码差异比较器/index.html"
+    },
+    {
+      "source": "/pt/comparador-diferencas-texto-codigo",
+      "destination": "/pt/comparador-diferencas-texto-codigo/index.html"
+    },
+    {
+      "source": "/pt/comparador-diferencas-texto-codigo/",
+      "destination": "/pt/comparador-diferencas-texto-codigo/index.html"
+    },
+    {
+      "source": "/en/arduino-pin-checker",
+      "destination": "/en/arduino-pin-checker/index.html"
+    },
+    {
+      "source": "/en/arduino-pin-checker/",
+      "destination": "/en/arduino-pin-checker/index.html"
+    },
+    {
+      "source": "/tr/arduino-pin-denetleyici",
+      "destination": "/tr/arduino-pin-denetleyici/index.html"
+    },
+    {
+      "source": "/tr/arduino-pin-denetleyici/",
+      "destination": "/tr/arduino-pin-denetleyici/index.html"
+    },
+    {
+      "source": "/de/arduino-pin-pruefer",
+      "destination": "/de/arduino-pin-pruefer/index.html"
+    },
+    {
+      "source": "/de/arduino-pin-pruefer/",
+      "destination": "/de/arduino-pin-pruefer/index.html"
+    },
+    {
+      "source": "/fr/verificateur-broches-arduino",
+      "destination": "/fr/verificateur-broches-arduino/index.html"
+    },
+    {
+      "source": "/fr/verificateur-broches-arduino/",
+      "destination": "/fr/verificateur-broches-arduino/index.html"
+    },
+    {
+      "source": "/es/comprobador-pines-arduino",
+      "destination": "/es/comprobador-pines-arduino/index.html"
+    },
+    {
+      "source": "/es/comprobador-pines-arduino/",
+      "destination": "/es/comprobador-pines-arduino/index.html"
+    },
+    {
+      "source": "/it/controllo-pin-arduino",
+      "destination": "/it/controllo-pin-arduino/index.html"
+    },
+    {
+      "source": "/it/controllo-pin-arduino/",
+      "destination": "/it/controllo-pin-arduino/index.html"
+    },
+    {
+      "source": "/nl/arduino-pincontrole",
+      "destination": "/nl/arduino-pincontrole/index.html"
+    },
+    {
+      "source": "/nl/arduino-pincontrole/",
+      "destination": "/nl/arduino-pincontrole/index.html"
+    },
+    {
+      "source": "/sv/arduino-pinprovare",
+      "destination": "/sv/arduino-pinprovare/index.html"
+    },
+    {
+      "source": "/sv/arduino-pinprovare/",
+      "destination": "/sv/arduino-pinprovare/index.html"
+    },
+    {
+      "source": "/da/arduino-pinchecker",
+      "destination": "/da/arduino-pinchecker/index.html"
+    },
+    {
+      "source": "/da/arduino-pinchecker/",
+      "destination": "/da/arduino-pinchecker/index.html"
+    },
+    {
+      "source": "/no/arduino-pinsjekker",
+      "destination": "/no/arduino-pinsjekker/index.html"
+    },
+    {
+      "source": "/no/arduino-pinsjekker/",
+      "destination": "/no/arduino-pinsjekker/index.html"
+    },
+    {
+      "source": "/fi/arduino-nastatarkistin",
+      "destination": "/fi/arduino-nastatarkistin/index.html"
+    },
+    {
+      "source": "/fi/arduino-nastatarkistin/",
+      "destination": "/fi/arduino-nastatarkistin/index.html"
+    },
+    {
+      "source": "/zh/arduino-yinjian-jiancha",
+      "destination": "/zh/arduino-yinjian-jiancha/index.html"
+    },
+    {
+      "source": "/zh/arduino-yinjian-jiancha/",
+      "destination": "/zh/arduino-yinjian-jiancha/index.html"
+    },
+    {
+      "source": "/pt/verificador-pinos-arduino",
+      "destination": "/pt/verificador-pinos-arduino/index.html"
+    },
+    {
+      "source": "/pt/verificador-pinos-arduino/",
+      "destination": "/pt/verificador-pinos-arduino/index.html"
+    },
+    {
+      "source": "/en/keyboard-mouse-gamepad-tester",
+      "destination": "/en/keyboard-mouse-gamepad-tester/index.html"
+    },
+    {
+      "source": "/en/keyboard-mouse-gamepad-tester/",
+      "destination": "/en/keyboard-mouse-gamepad-tester/index.html"
+    },
+    {
+      "source": "/tr/klavye-fare-oyun-kolu-testi",
+      "destination": "/tr/klavye-fare-oyun-kolu-testi/index.html"
+    },
+    {
+      "source": "/tr/klavye-fare-oyun-kolu-testi/",
+      "destination": "/tr/klavye-fare-oyun-kolu-testi/index.html"
+    },
+    {
+      "source": "/de/tastatur-maus-gamepad-tester",
+      "destination": "/de/tastatur-maus-gamepad-tester/index.html"
+    },
+    {
+      "source": "/de/tastatur-maus-gamepad-tester/",
+      "destination": "/de/tastatur-maus-gamepad-tester/index.html"
+    },
+    {
+      "source": "/fr/test-clavier-souris-manette",
+      "destination": "/fr/test-clavier-souris-manette/index.html"
+    },
+    {
+      "source": "/fr/test-clavier-souris-manette/",
+      "destination": "/fr/test-clavier-souris-manette/index.html"
+    },
+    {
+      "source": "/es/probador-teclado-raton-mando",
+      "destination": "/es/probador-teclado-raton-mando/index.html"
+    },
+    {
+      "source": "/es/probador-teclado-raton-mando/",
+      "destination": "/es/probador-teclado-raton-mando/index.html"
+    },
+    {
+      "source": "/it/test-tastiera-mouse-gamepad",
+      "destination": "/it/test-tastiera-mouse-gamepad/index.html"
+    },
+    {
+      "source": "/it/test-tastiera-mouse-gamepad/",
+      "destination": "/it/test-tastiera-mouse-gamepad/index.html"
+    },
+    {
+      "source": "/nl/toetsenbord-muis-gamepad-tester",
+      "destination": "/nl/toetsenbord-muis-gamepad-tester/index.html"
+    },
+    {
+      "source": "/nl/toetsenbord-muis-gamepad-tester/",
+      "destination": "/nl/toetsenbord-muis-gamepad-tester/index.html"
+    },
+    {
+      "source": "/sv/tangentbord-mus-handkontroll-test",
+      "destination": "/sv/tangentbord-mus-handkontroll-test/index.html"
+    },
+    {
+      "source": "/sv/tangentbord-mus-handkontroll-test/",
+      "destination": "/sv/tangentbord-mus-handkontroll-test/index.html"
+    },
+    {
+      "source": "/da/tastatur-mus-gamepad-tester",
+      "destination": "/da/tastatur-mus-gamepad-tester/index.html"
+    },
+    {
+      "source": "/da/tastatur-mus-gamepad-tester/",
+      "destination": "/da/tastatur-mus-gamepad-tester/index.html"
+    },
+    {
+      "source": "/no/tastatur-mus-gamepad-tester",
+      "destination": "/no/tastatur-mus-gamepad-tester/index.html"
+    },
+    {
+      "source": "/no/tastatur-mus-gamepad-tester/",
+      "destination": "/no/tastatur-mus-gamepad-tester/index.html"
+    },
+    {
+      "source": "/fi/nappaimisto-hiiri-peliohjain-testi",
+      "destination": "/fi/nappaimisto-hiiri-peliohjain-testi/index.html"
+    },
+    {
+      "source": "/fi/nappaimisto-hiiri-peliohjain-testi/",
+      "destination": "/fi/nappaimisto-hiiri-peliohjain-testi/index.html"
+    },
+    {
+      "source": "/zh/jianpan-shubiao-shoubing-ceshi",
+      "destination": "/zh/jianpan-shubiao-shoubing-ceshi/index.html"
+    },
+    {
+      "source": "/zh/jianpan-shubiao-shoubing-ceshi/",
+      "destination": "/zh/jianpan-shubiao-shoubing-ceshi/index.html"
+    },
+    {
+      "source": "/pt/teste-teclado-rato-comando",
+      "destination": "/pt/teste-teclado-rato-comando/index.html"
+    },
+    {
+      "source": "/pt/teste-teclado-rato-comando/",
+      "destination": "/pt/teste-teclado-rato-comando/index.html"
+    },
+    {
+      "source": "/en/territory-csv-auditor",
+      "destination": "/en/territory-csv-auditor/index.html"
+    },
+    {
+      "source": "/en/territory-csv-auditor/",
+      "destination": "/en/territory-csv-auditor/index.html"
+    },
+    {
+      "source": "/tr/bolge-koordinat-csv-denetleyici",
+      "destination": "/tr/bolge-koordinat-csv-denetleyici/index.html"
+    },
+    {
+      "source": "/tr/bolge-koordinat-csv-denetleyici/",
+      "destination": "/tr/bolge-koordinat-csv-denetleyici/index.html"
+    },
+    {
+      "source": "/de/gebiets-csv-koordinatenpruefer",
+      "destination": "/de/gebiets-csv-koordinatenpruefer/index.html"
+    },
+    {
+      "source": "/de/gebiets-csv-koordinatenpruefer/",
+      "destination": "/de/gebiets-csv-koordinatenpruefer/index.html"
+    },
+    {
+      "source": "/fr/controleur-csv-coordonnees-territoire",
+      "destination": "/fr/controleur-csv-coordonnees-territoire/index.html"
+    },
+    {
+      "source": "/fr/controleur-csv-coordonnees-territoire/",
+      "destination": "/fr/controleur-csv-coordonnees-territoire/index.html"
+    },
+    {
+      "source": "/es/auditor-csv-coordenadas-territoriales",
+      "destination": "/es/auditor-csv-coordenadas-territoriales/index.html"
+    },
+    {
+      "source": "/es/auditor-csv-coordenadas-territoriales/",
+      "destination": "/es/auditor-csv-coordenadas-territoriales/index.html"
+    },
+    {
+      "source": "/it/verificatore-csv-coordinate-territoriali",
+      "destination": "/it/verificatore-csv-coordinate-territoriali/index.html"
+    },
+    {
+      "source": "/it/verificatore-csv-coordinate-territoriali/",
+      "destination": "/it/verificatore-csv-coordinate-territoriali/index.html"
+    },
+    {
+      "source": "/nl/territorium-csv-coordinaatcontrole",
+      "destination": "/nl/territorium-csv-coordinaatcontrole/index.html"
+    },
+    {
+      "source": "/nl/territorium-csv-coordinaatcontrole/",
+      "destination": "/nl/territorium-csv-coordinaatcontrole/index.html"
+    },
+    {
+      "source": "/sv/territoriekoordinat-csv-granskare",
+      "destination": "/sv/territoriekoordinat-csv-granskare/index.html"
+    },
+    {
+      "source": "/sv/territoriekoordinat-csv-granskare/",
+      "destination": "/sv/territoriekoordinat-csv-granskare/index.html"
+    },
+    {
+      "source": "/da/territoriekoordinat-csv-kontrol",
+      "destination": "/da/territoriekoordinat-csv-kontrol/index.html"
+    },
+    {
+      "source": "/da/territoriekoordinat-csv-kontrol/",
+      "destination": "/da/territoriekoordinat-csv-kontrol/index.html"
+    },
+    {
+      "source": "/no/territoriekoordinat-csv-kontroll",
+      "destination": "/no/territoriekoordinat-csv-kontroll/index.html"
+    },
+    {
+      "source": "/no/territoriekoordinat-csv-kontroll/",
+      "destination": "/no/territoriekoordinat-csv-kontroll/index.html"
+    },
+    {
+      "source": "/fi/aluekoordinaattien-csv-tarkistin",
+      "destination": "/fi/aluekoordinaattien-csv-tarkistin/index.html"
+    },
+    {
+      "source": "/fi/aluekoordinaattien-csv-tarkistin/",
+      "destination": "/fi/aluekoordinaattien-csv-tarkistin/index.html"
+    },
+    {
+      "source": "/zh/lingdi-zuobiao-csv-shenheqi",
+      "destination": "/zh/lingdi-zuobiao-csv-shenheqi/index.html"
+    },
+    {
+      "source": "/zh/lingdi-zuobiao-csv-shenheqi/",
+      "destination": "/zh/lingdi-zuobiao-csv-shenheqi/index.html"
+    },
+    {
+      "source": "/pt/auditor-csv-coordenadas-territoriais",
+      "destination": "/pt/auditor-csv-coordenadas-territoriais/index.html"
+    },
+    {
+      "source": "/pt/auditor-csv-coordenadas-territoriais/",
+      "destination": "/pt/auditor-csv-coordenadas-territoriais/index.html"
     }
   ],
   "redirects": [
