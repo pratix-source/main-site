@@ -235,3 +235,44 @@ body:has(nav.nav):not(.light) footer {
   main { width: min(100% - 24px, 1180px); }
   .hero-grid { gap: 24px !important; }
 }
+
+
+/* Consistent, understated application chrome across all Pratix tool experiences. */
+:where(body:not([data-pratix-hub])) {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+:where(body:not([data-pratix-hub])) header a:first-child { text-decoration: none !important; }
+:where(body:not([data-pratix-hub])) header nav a,
+:where(body:not([data-pratix-hub])) header nav button,
+:where(body:not([data-pratix-hub])) header .navlinks a {
+  border-radius: 9px;
+  transition: color .16s ease, background-color .16s ease, border-color .16s ease;
+}
+:where(body:not([data-pratix-hub])) header nav a:hover,
+:where(body:not([data-pratix-hub])) header .navlinks a:hover { color: var(--pratix-blue-dark); }
+:where(body:not([data-pratix-hub])) main { min-width: 0; }
+:where(body:not([data-pratix-hub])) button,
+:where(body:not([data-pratix-hub])) a.btn,
+:where(body:not([data-pratix-hub])) .btn {
+  transition: background-color .16s ease, border-color .16s ease, color .16s ease, box-shadow .16s ease, transform .16s ease;
+}
+:where(body:not([data-pratix-hub])) button:focus-visible,
+:where(body:not([data-pratix-hub])) a:focus-visible,
+:where(body:not([data-pratix-hub])) input:focus-visible,
+:where(body:not([data-pratix-hub])) select:focus-visible,
+:where(body:not([data-pratix-hub])) textarea:focus-visible {
+  outline: 3px solid rgba(37,99,235,.23) !important;
+  outline-offset: 2px;
+}
+:where(body:not([data-pratix-hub])) ::selection { color: #123b82; background: #dbeafe; }
+@media (prefers-reduced-motion: reduce) {
+  :where(body:not([data-pratix-hub])) *,
+  :where(body:not([data-pratix-hub])) *::before,
+  :where(body:not([data-pratix-hub])) *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

@@ -14702,6 +14702,23 @@ body:has(nav.nav):not(.light) footer {
 
 </style>
   <meta name="p:domain_verify" content="1405d1321e87bf557d120c75125a1fa2"/>
+
+<style id="pratix-home-polish">
+  .tool-search-panel{position:relative;display:flex;align-items:center;gap:12px;width:min(100%,760px);margin:0 auto 26px;padding:6px 12px 6px 18px;border:1px solid #dbe3ef;border-radius:16px;background:rgba(255,255,255,.96);box-shadow:0 8px 24px rgba(15,23,42,.055);transition:border-color .18s ease,box-shadow .18s ease}
+  .tool-search-panel:focus-within{border-color:#93b4f8;box-shadow:0 0 0 4px rgba(37,99,235,.10),0 10px 28px rgba(15,23,42,.07)}
+  .tool-search-icon{display:flex;flex:0 0 auto;color:#64748b}
+  #toolSearch{width:100%;min-width:0;min-height:48px;border:0!important;outline:none!important;background:transparent!important;box-shadow:none!important;color:#111827;font-size:15px}
+  #toolSearch::placeholder{color:#98a2b3}
+  #toolSearch::-webkit-search-cancel-button{cursor:pointer}
+  .tool-search-hint{display:none;flex:0 0 auto;padding:2px 8px;border:1px solid #e5e7eb;border-radius:7px;background:#f8fafc;color:#98a2b3;font:600 12px/20px ui-monospace,monospace}
+  .tool-search-empty{padding:52px 20px;text-align:center;color:#667085;border:1px dashed #d7deea;border-radius:16px;background:rgba(255,255,255,.7)}
+  #toolsGrid .tool-card{border-color:#e1e7f0;box-shadow:0 2px 8px rgba(15,23,42,.025);transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+  #toolsGrid .tool-card:hover{transform:translateY(-2px);border-color:#c7d7f5;box-shadow:0 12px 28px rgba(15,23,42,.075)}
+  @media(min-width:768px){.tool-search-hint{display:block}}
+  @media(max-width:640px){.tool-search-panel{margin-bottom:20px;padding-left:14px;border-radius:14px}#toolSearch{font-size:14px}}
+  @media(prefers-reduced-motion:reduce){#toolsGrid .tool-card,.tool-search-panel{transition:none!important}}
+</style>
+
 </head>
 <body class="bg-zinc-50 text-zinc-900 font-sans min-h-screen flex flex-col selection:bg-blue-500/30 selection:text-blue-800 transition-colors duration-300">
 
@@ -14755,6 +14772,12 @@ body:has(nav.nav):not(.light) footer {
   </div>
 
   <main class="max-w-6xl w-full mx-auto px-4 sm:px-8 flex-grow mb-20">
+    <section class="tool-search-panel" aria-label="Tool search">
+      <label class="sr-only" for="toolSearch">Search tools</label>
+      <span class="tool-search-icon" aria-hidden="true"><i data-lucide="search" class="w-5 h-5"></i></span>
+      <input id="toolSearch" type="search" autocomplete="off" spellcheck="false" aria-controls="toolsGrid" aria-label="Search by tool name or purpose" placeholder="Search by tool name or what it does…" />
+      <kbd class="tool-search-hint" aria-hidden="true">⌕</kbd>
+    </section>
     <div class="flex flex-wrap gap-2 mb-8 border-b border-zinc-200 pb-5 justify-center sm:justify-start" id="filterContainer"><button class="category-btn px-4 py-2 text-sm font-medium rounded-xl transition duration-200 flex items-center gap-2 cursor-pointer shadow-xs bg-blue-600 text-white" data-category="all"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="layers" aria-hidden="true" class="lucide lucide-layers w-4 h-4"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg><span>All Tools</span></button><button class="category-btn px-4 py-2 text-sm font-medium rounded-xl transition duration-200 flex items-center gap-2 cursor-pointer shadow-xs bg-white text-zinc-500 border border-zinc-200 hover:text-zinc-900" data-category="marketing"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="megaphone" aria-hidden="true" class="lucide lucide-megaphone w-4 h-4"><path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"></path><path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14"></path><path d="M8 6v8"></path></svg><span>Marketing</span></button><button class="category-btn px-4 py-2 text-sm font-medium rounded-xl transition duration-200 flex items-center gap-2 cursor-pointer shadow-xs bg-white text-zinc-500 border border-zinc-200 hover:text-zinc-900" data-category="finance"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="landmark" aria-hidden="true" class="lucide lucide-landmark w-4 h-4"><path d="M10 18v-7"></path><path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z"></path><path d="M14 18v-7"></path><path d="M18 18v-7"></path><path d="M3 22h18"></path><path d="M6 18v-7"></path></svg><span>Finance</span></button><button class="category-btn px-4 py-2 text-sm font-medium rounded-xl transition duration-200 flex items-center gap-2 cursor-pointer shadow-xs bg-white text-zinc-500 border border-zinc-200 hover:text-zinc-900" data-category="seo"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="line-chart" aria-hidden="true" class="lucide lucide-line-chart w-4 h-4"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="m19 9-5 5-4-4-3 3"></path></svg><span>SEO</span></button><button class="category-btn px-4 py-2 text-sm font-medium rounded-xl transition duration-200 flex items-center gap-2 cursor-pointer shadow-xs bg-white text-zinc-500 border border-zinc-200 hover:text-zinc-900" data-category="ai-tools"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="bot" aria-hidden="true" class="lucide lucide-bot w-4 h-4"><path d="M12 8V4H8"></path><rect width="16" height="12" x="4" y="8" rx="2"></rect><path d="M2 14h2"></path><path d="M20 14h2"></path><path d="M15 13v2"></path><path d="M9 13v2"></path></svg><span>Ai Tools</span></button><button class="category-btn px-4 py-2 text-sm font-medium rounded-xl transition duration-200 flex items-center gap-2 cursor-pointer shadow-xs bg-white text-zinc-500 border border-zinc-200 hover:text-zinc-900" data-category="data---asset-optimization"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="Cpu" aria-hidden="true" class="lucide lucide-Cpu w-4 h-4"><path d="M12 20v2"></path><path d="M12 2v2"></path><path d="M17 20v2"></path><path d="M17 2v2"></path><path d="M2 12h2"></path><path d="M2 17h2"></path><path d="M2 7h2"></path><path d="M20 12h2"></path><path d="M20 17h2"></path><path d="M20 7h2"></path><path d="M7 20v2"></path><path d="M7 2v2"></path><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="8" y="8" width="8" height="8" rx="1"></rect></svg><span>Data &amp; Asset Optimization</span></button></div>
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="toolsGrid"><div class="tool-card card-animate bg-white border border-zinc-200 rounded-2xl p-6 shadow-xs flex flex-col justify-between transition-colors duration-300">
           <div>
@@ -16876,19 +16899,19 @@ planning and are not financial advice.</p>
       // [CONFIG_END]
 
     const TRANSLATIONS = {
-      en: { heroTitle: 'Practical Web Tools Built for Everyday Work', heroDesc: 'Fast, secure, and database-free utilities for developers, creators, and digital marketers. Everything runs safely directly in your browser.', badge1: '100% Client-Side Processing', badge2: 'No Data Collection', badge3: 'Always Free & Fast', allTools: 'All Tools', openTool: 'Open Tool', footerText: '© 2026 Pratix.io. All tools run client-side securely.' },
-      tr: { heroTitle: 'Ücretsiz Premium Web Araçları', heroDesc: 'Excel ve CSV dosyalarınızı %100 tarayıcınızda işleyin. Yükleme yok, sunucu yok, veri toplama yok. Tamamen GDPR ve KVKK uyumlu.', badge1: '%100 İstemci Tarafı İşleme', badge2: 'Veri Toplama Yok', badge3: 'Her Zaman Ücretsiz ve Hızlı', allTools: 'Tüm Araçlar', openTool: 'Aracı Aç', footerText: '© 2026 Pratix.io. Tüm araçlar istemci tarafında güvenle çalışır.' },
-      de: { heroTitle: 'Kostenlose Premium-Web-Tools', heroDesc: 'Verarbeiten Sie Ihre Excel- und CSV-Dateien zu 100% in Ihrem Browser. Keine Uploads, keine Server, keine Datenerfassung. Vollständig GDPR & KVKK konform.', badge1: '100% Client-seitige Verarbeitung', badge2: 'Keine Datenerfassung', badge3: 'Immer kostenlos & schnell', allTools: 'Alle Tools', openTool: 'Tool öffnen', footerText: '© 2026 Pratix.io. Alle Tools laufen sicher clientseitig.' },
-      fr: { heroTitle: 'Outils Web Premium Gratuits', heroDesc: 'Traitez vos fichiers Excel et CSV à 100% dans votre navigateur. Pas de téléchargements, pas de serveurs, pas de collecte de données. Entièrement conforme RGPD & KVKK.', badge1: 'Traitement 100% Côté Client', badge2: 'Pas de Collecte de Données', badge3: 'Toujours Gratuit & Rapide', allTools: 'Tous les Outils', openTool: 'Ouvrir l\'Outil', footerText: '© 2026 Pratix.io. Tous les outils s\'exécutent côté client en toute sécurité.' },
-      es: { heroTitle: 'Herramientas Web Premium Gratuitas', heroDesc: 'Procese sus archivos Excel y CSV 100% en su navegador. Sin cargas, sin servidores, sin recopilación de datos. Completamente conforme con GDPR & KVKK.', badge1: 'Procesamiento 100% del Cliente', badge2: 'Sin Recopilación de datos', badge3: 'Siempre Gratis y Rápido', allTools: 'Todas las Herramientas', openTool: 'Abrir Herramienta', footerText: '© 2026 Pratix.io. Todas las herramientas funcionan del lado del cliente de forma segura.' },
-      it: { heroTitle: 'Strumenti Web Premium Gratuiti', heroDesc: 'Elabora i tuoi file Excel e CSV al 100% nel tuo browser. Nessun caricamento, nessun server, nessuna raccolta dati. Completamente conforme a GDPR & KVKK.', badge1: 'Elaborazione 100% Lato Client', badge2: 'Nessuna Raccolta Dati', badge3: 'Sempre Gratuito e Veloce', allTools: 'Tutti gli Strumenti', openTool: 'Apri Strumento', footerText: '© 2026 Pratix.io. Tutti gli strumenti funzionano in modo sicuro lato client.' },
-      nl: { heroTitle: 'Gratis Premium Webtools', heroDesc: 'Verwerk uw Excel- en CSV-bestanden 100% in uw browser. Geen uploads, geen servers, geen gegevensverzameling. Volledig GDPR & KVKK compliant.', badge1: '100% Verwerking aan Clientzijde', badge2: 'Geen Gegevensverzameling', badge3: 'Altijd Gratis & Snel', allTools: 'Alle Tools', openTool: 'Tool Openen', footerText: '© 2026 Pratix.io. Alle tools draaien veilig aan de clientzijde.' },
-      sv: { heroTitle: 'Gratis Premium Webverktyg', heroDesc: 'Bearbeta dina Excel- och CSV-filer 100% i din webbläsare. Ingen uppladdning, ingen server, ingen datainsamling. Helt GDPR & KVKK-kompatibel.', badge1: '100% Klientbearbetning', badge2: 'Ingen Datainsamling', badge3: 'Alltid Gratis & Snabb', allTools: 'Alla Verktyg', openTool: 'Öppna Verktyg', footerText: '© 2026 Pratix.io. Alla verktyg körs säkert på klientsidan.' },
-      da: { heroTitle: 'Gratis Premium Webværktøjer', heroDesc: 'Behandl dine Excel- og CSV-filer 100% i din browser. Ingen uploads, ingen servere, ingen dataindsamling. Fuldstændig GDPR & KVKK kompatibel.', badge1: '100% Behandling på Klientsiden', badge2: 'Ingen Dataindsamling', badge3: 'Altid Gratis & Hurtig', allTools: 'Alle Værktøjer', openTool: 'Åbn Værktøj', footerText: '© 2026 Pratix.io. Alle værktøjer kører sikkert på klientsiden.' },
-      no: { heroTitle: 'Gratis Premium Webverktøy', heroDesc: 'Behandle Excel- og CSV-filene dine 100% i nettleseren din. Ingen opplastinger, ingen servere, ingen datainsamling. Helt GDPR & KVKK kompatibel.', badge1: '100% Klientsidebehandling', badge2: 'Ingen Dataindsamling', badge3: 'Altid Gratis & Rask', allTools: 'Alle Verktøy', openTool: 'Åpne Verktøy', footerText: '© 2026 Pratix.io. Alle verktøy körer trygt på klientsidan.' },
-      fi: { heroTitle: 'Ilmaiset Premium-verkkotyökalut', heroDesc: 'Käsittele Excel- ja CSV-tiedostoja 100% selaimessasi. Ei latauksia, ei palvelimia, ei tiedonkeruuta. Täysin GDPR & KVKK -yhteensopiva.', badge1: '100% Asiakaspuolen Käsittely', badge2: 'Ei Tiedonkeruuta', badge3: 'Aina Ilmainen & Nopea', allTools: 'Kaikki Työkalut', openTool: 'Avaa Työkalu', footerText: '© 2026 Pratix.io. Kaikki työkalut toimivat turvallisesti asiakaspuolella.' },
-      pt: { heroTitle: 'Ferramentas Web Premium Gratuitas', heroDesc: 'Processe dados, SEO, ficheiros e conteúdos diretamente no seu navegador. Sem uploads, sem servidores e sem recolha de dados.', badge1: 'Processamento 100% no navegador', badge2: 'Sem recolha de dados', badge3: 'Sempre gratuito e rápido', allTools: 'Todas as ferramentas', openTool: 'Abrir ferramenta', footerText: '© 2026 Pratix.io. Todas as ferramentas funcionam localmente no navegador.' },
-      zh: { heroTitle: '免费高级网络工具', heroDesc: '在您的浏览器中 100% 处理您的 Excel 和 CSV 文件。无上传、无服务器、无数据收集。完全符合 GDPR 和 KVKK。', badge1: '100% 客户端纯本地处理', badge2: '不收集任何用户数据', badge3: '永远免费与极速体验', allTools: '所有工具', openTool: '打开工具', footerText: '© 2026 Pratix.io。所有工具均在本地浏览器安全运行。' }
+      en: { heroTitle: 'Practical Web Tools Built for Everyday Work', heroDesc: 'Fast, secure, and database-free utilities for developers, creators, and digital marketers. Everything runs safely directly in your browser.', badge1: '100% Client-Side Processing', badge2: 'No Data Collection', badge3: 'Always Free & Fast', allTools: 'All Tools', searchPlaceholder: 'Search by tool name or what it does…', noResults: 'No tools match your search. Try another term.', openTool: 'Open Tool', footerText: '© 2026 Pratix.io. All tools run client-side securely.' },
+      tr: { heroTitle: 'Ücretsiz Premium Web Araçları', heroDesc: 'Excel ve CSV dosyalarınızı %100 tarayıcınızda işleyin. Yükleme yok, sunucu yok, veri toplama yok. Tamamen GDPR ve KVKK uyumlu.', badge1: '%100 İstemci Tarafı İşleme', badge2: 'Veri Toplama Yok', badge3: 'Her Zaman Ücretsiz ve Hızlı', allTools: 'Tüm Araçlar', searchPlaceholder: 'Araç adında veya kullanım amacında ara…', noResults: 'Aramanızla eşleşen araç bulunamadı. Başka bir kelime deneyin.', openTool: 'Aracı Aç', footerText: '© 2026 Pratix.io. Tüm araçlar istemci tarafında güvenle çalışır.' },
+      de: { heroTitle: 'Kostenlose Premium-Web-Tools', heroDesc: 'Verarbeiten Sie Ihre Excel- und CSV-Dateien zu 100% in Ihrem Browser. Keine Uploads, keine Server, keine Datenerfassung. Vollständig GDPR & KVKK konform.', badge1: '100% Client-seitige Verarbeitung', badge2: 'Keine Datenerfassung', badge3: 'Immer kostenlos & schnell', allTools: 'Alle Tools', searchPlaceholder: 'Nach Name oder Funktion suchen…', noResults: 'Keine passenden Tools gefunden. Versuchen Sie einen anderen Begriff.', openTool: 'Tool öffnen', footerText: '© 2026 Pratix.io. Alle Tools laufen sicher clientseitig.' },
+      fr: { heroTitle: 'Outils Web Premium Gratuits', heroDesc: 'Traitez vos fichiers Excel et CSV à 100% dans votre navigateur. Pas de téléchargements, pas de serveurs, pas de collecte de données. Entièrement conforme RGPD & KVKK.', badge1: 'Traitement 100% Côté Client', badge2: 'Pas de Collecte de Données', badge3: 'Toujours Gratuit & Rapide', allTools: 'Tous les Outils', searchPlaceholder: 'Rechercher par nom ou fonction…', noResults: 'Aucun outil trouvé. Essayez un autre terme.', openTool: 'Ouvrir l\'Outil', footerText: '© 2026 Pratix.io. Tous les outils s\'exécutent côté client en toute sécurité.' },
+      es: { heroTitle: 'Herramientas Web Premium Gratuitas', heroDesc: 'Procese sus archivos Excel y CSV 100% en su navegador. Sin cargas, sin servidores, sin recopilación de datos. Completamente conforme con GDPR & KVKK.', badge1: 'Procesamiento 100% del Cliente', badge2: 'Sin Recopilación de datos', badge3: 'Siempre Gratis y Rápido', allTools: 'Todas las Herramientas', searchPlaceholder: 'Buscar por nombre o función…', noResults: 'No se encontraron herramientas. Prueba otro término.', openTool: 'Abrir Herramienta', footerText: '© 2026 Pratix.io. Todas las herramientas funcionan del lado del cliente de forma segura.' },
+      it: { heroTitle: 'Strumenti Web Premium Gratuiti', heroDesc: 'Elabora i tuoi file Excel e CSV al 100% nel tuo browser. Nessun caricamento, nessun server, nessuna raccolta dati. Completamente conforme a GDPR & KVKK.', badge1: 'Elaborazione 100% Lato Client', badge2: 'Nessuna Raccolta Dati', badge3: 'Sempre Gratuito e Veloce', allTools: 'Tutti gli Strumenti', searchPlaceholder: 'Cerca per nome o funzione…', noResults: 'Nessuno strumento trovato. Prova un altro termine.', openTool: 'Apri Strumento', footerText: '© 2026 Pratix.io. Tutti gli strumenti funzionano in modo sicuro lato client.' },
+      nl: { heroTitle: 'Gratis Premium Webtools', heroDesc: 'Verwerk uw Excel- en CSV-bestanden 100% in uw browser. Geen uploads, geen servers, geen gegevensverzameling. Volledig GDPR & KVKK compliant.', badge1: '100% Verwerking aan Clientzijde', badge2: 'Geen Gegevensverzameling', badge3: 'Altijd Gratis & Snel', allTools: 'Alle Tools', searchPlaceholder: 'Zoek op naam of functie…', noResults: 'Geen tools gevonden. Probeer een andere zoekterm.', openTool: 'Tool Openen', footerText: '© 2026 Pratix.io. Alle tools draaien veilig aan de clientzijde.' },
+      sv: { heroTitle: 'Gratis Premium Webverktyg', heroDesc: 'Bearbeta dina Excel- och CSV-filer 100% i din webbläsare. Ingen uppladdning, ingen server, ingen datainsamling. Helt GDPR & KVKK-kompatibel.', badge1: '100% Klientbearbetning', badge2: 'Ingen Datainsamling', badge3: 'Alltid Gratis & Snabb', allTools: 'Alla Verktyg', searchPlaceholder: 'Sök efter namn eller funktion…', noResults: 'Inga verktyg hittades. Prova en annan sökning.', openTool: 'Öppna Verktyg', footerText: '© 2026 Pratix.io. Alla verktyg körs säkert på klientsidan.' },
+      da: { heroTitle: 'Gratis Premium Webværktøjer', heroDesc: 'Behandl dine Excel- og CSV-filer 100% i din browser. Ingen uploads, ingen servere, ingen dataindsamling. Fuldstændig GDPR & KVKK kompatibel.', badge1: '100% Behandling på Klientsiden', badge2: 'Ingen Dataindsamling', badge3: 'Altid Gratis & Hurtig', allTools: 'Alle Værktøjer', searchPlaceholder: 'Søg efter navn eller funktion…', noResults: 'Ingen værktøjer fundet. Prøv et andet søgeord.', openTool: 'Åbn Værktøj', footerText: '© 2026 Pratix.io. Alle værktøjer kører sikkert på klientsiden.' },
+      no: { heroTitle: 'Gratis Premium Webverktøy', heroDesc: 'Behandle Excel- og CSV-filene dine 100% i nettleseren din. Ingen opplastinger, ingen servere, ingen datainsamling. Helt GDPR & KVKK kompatibel.', badge1: '100% Klientsidebehandling', badge2: 'Ingen Dataindsamling', badge3: 'Altid Gratis & Rask', allTools: 'Alle Verktøy', searchPlaceholder: 'Søk etter navn eller funksjon…', noResults: 'Ingen verktøy funnet. Prøv et annet søkeord.', openTool: 'Åpne Verktøy', footerText: '© 2026 Pratix.io. Alle verktøy körer trygt på klientsidan.' },
+      fi: { heroTitle: 'Ilmaiset Premium-verkkotyökalut', heroDesc: 'Käsittele Excel- ja CSV-tiedostoja 100% selaimessasi. Ei latauksia, ei palvelimia, ei tiedonkeruuta. Täysin GDPR & KVKK -yhteensopiva.', badge1: '100% Asiakaspuolen Käsittely', badge2: 'Ei Tiedonkeruuta', badge3: 'Aina Ilmainen & Nopea', allTools: 'Kaikki Työkalut', searchPlaceholder: 'Hae nimen tai toiminnon perusteella…', noResults: 'Työkaluja ei löytynyt. Kokeile toista hakua.', openTool: 'Avaa Työkalu', footerText: '© 2026 Pratix.io. Kaikki työkalut toimivat turvallisesti asiakaspuolella.' },
+      pt: { heroTitle: 'Ferramentas Web Premium Gratuitas', heroDesc: 'Processe dados, SEO, ficheiros e conteúdos diretamente no seu navegador. Sem uploads, sem servidores e sem recolha de dados.', badge1: 'Processamento 100% no navegador', badge2: 'Sem recolha de dados', badge3: 'Sempre gratuito e rápido', allTools: 'Todas as ferramentas', searchPlaceholder: 'Pesquisar por nome ou função…', noResults: 'Nenhuma ferramenta encontrada. Tente outra pesquisa.', openTool: 'Abrir ferramenta', footerText: '© 2026 Pratix.io. Todas as ferramentas funcionam localmente no navegador.' },
+      zh: { heroTitle: '免费高级网络工具', heroDesc: '在您的浏览器中 100% 处理您的 Excel 和 CSV 文件。无上传、无服务器、无数据收集。完全符合 GDPR 和 KVKK。', badge1: '100% 客户端纯本地处理', badge2: '不收集任何用户数据', badge3: '永远免费与极速体验', allTools: '所有工具', searchPlaceholder: '按工具名称或功能搜索…', noResults: '未找到匹配的工具，请尝试其他关键词。', openTool: '打开工具', footerText: '© 2026 Pratix.io。所有工具均在本地浏览器安全运行。' }
     };
 
     // URL is the source of truth for language selection. Every supported language uses a prefix.
@@ -17177,22 +17200,29 @@ planning and are not financial advice.</p>
       renderTools();
     }
 
+    function normalizeSearchText(value) {
+      return String(value).toLocaleLowerCase(currentLanguage === 'tr' ? 'tr' : undefined)
+        .normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+    }
+
     // CARDS COMPILER ENGINE
     function renderTools() {
       const grid = document.getElementById('toolsGrid');
       if (!grid) return;
       grid.innerHTML = '';
 
-      const filtered = activeCategory === 'all' 
-        ? PRATIX_TOOLS 
-        : PRATIX_TOOLS.filter(t => String(t.category || '').trim() === activeCategory);
+      const t = TRANSLATIONS[currentLanguage] || TRANSLATIONS['en'];
+      const query = normalizeSearchText(document.getElementById('toolSearch')?.value || '');
+      const filtered = PRATIX_TOOLS.filter(tool => {
+        const matchesCategory = activeCategory === 'all' || String(tool.category || '').trim() === activeCategory;
+        const searchableText = normalizeSearchText(`${tool.name?.[currentLanguage] || tool.name?.en || ''} ${tool.desc?.[currentLanguage] || tool.desc?.en || ''}`);
+        return matchesCategory && (!query || searchableText.includes(query));
+      });
 
       if (filtered.length === 0) {
-        grid.innerHTML = '<div class="col-span-full text-center text-zinc-400 py-12">No micro-saas assets found here.</div>';
+        grid.innerHTML = `<div class="col-span-full tool-search-empty" role="status">${t.noResults}</div>`;
         return;
       }
-
-      const t = TRANSLATIONS[currentLanguage] || TRANSLATIONS['en'];
 
       filtered.forEach(tool => {
         const title = tool.name[currentLanguage] || tool.name['en'];
@@ -17272,6 +17302,13 @@ planning and are not financial advice.</p>
           event.preventDefault();
           selectCategoryFilter(button, button.dataset.category);
         });
+      }
+      const searchInput = document.getElementById('toolSearch');
+      if (searchInput) {
+        const ui = TRANSLATIONS[currentLanguage] || TRANSLATIONS.en;
+        searchInput.placeholder = ui.searchPlaceholder;
+        searchInput.setAttribute('aria-label', ui.searchPlaceholder);
+        searchInput.addEventListener('input', renderTools);
       }
       renderTools();
       updateSEOMeta();

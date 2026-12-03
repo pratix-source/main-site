@@ -1,6 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { getRouteMeta, applyRouteMeta } = require('../api/seo-route-meta');
+const { applyPratixDesignLayer } = require('../api/pratix-design-layer');
 const root = path.resolve(__dirname, '..');
 const config = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8'));
 const failures = [];
@@ -13,6 +14,11 @@ for (const rule of proxied) {
 const sample = getRouteMeta('/en/loan-calculator');
 const page = applyRouteMeta('<html lang="en"><head><title>Old</title><meta name="description" content="old"><link rel="canonical" href="https://example.test/"></head><body></body></html>', sample);
 if (!page.includes('<link rel="canonical" href="https://www.pratix.io/en/loan-calculator">')) failures.push('proxy canonical not replaced');
+const brandedProxyPage = applyPratixDesignLayer('<html><head></head><body></body></html>');
+if (!brandedProxyPage.includes('href="/pratix-standard.css"')) failures.push('shared Pratix visual layer missing from proxy page');
+if ((applyPratixDesignLayer(brandedProxyPage).match(/pratix-standard\.css/g) || []).length !== 1) failures.push('shared Pratix visual layer was duplicated');
+const malformedHeadPage = applyPratixDesignLayer('<html><head><title>Tool</title><body class="app">');
+if (!malformedHeadPage.includes('pratix-standard.css') || malformedHeadPage.indexOf('pratix-standard.css') > malformedHeadPage.indexOf('<body')) failures.push('shared visual layer not injected into page with implicit head close');
 if ((page.match(/hreflang=/g) || []).length !== 14) failures.push('proxy hreflang set incomplete');
 if (!page.includes('Free Loan Calculator')) failures.push('localized title override missing');
 if ((page.match(/<h1\b/gi) || []).length !== 1) failures.push('missing proxy H1 was not added');

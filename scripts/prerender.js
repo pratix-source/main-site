@@ -13,6 +13,7 @@ const localToolIds = ["csv-privacy-cleaner", "image-metadata-cleaner", "quote-pd
 const { getSeoCopy } = require('./seo-copy');
 const { injectToolActions } = require('./tool-actions');
 const { getRouteMeta, applyRouteMeta } = require('../api/seo-route-meta');
+const { applyPratixDesignLayer } = require('../api/pratix-design-layer');
 
 function escapeHtml(value) {
   return String(value).replaceAll('\\n', ' ').replace(/\s+/g, ' ').trim()
@@ -329,6 +330,28 @@ for (const toolId of localToolIds) {
 
 require('./build-organization-schema-pages').build(distPath);
 fs.writeFileSync(path.join(distPath, 'sitemap.xml'), buildSitemap());
+// Keep every tool page on the same Pratix surface, regardless of which legacy tool template it uses.
+function installPratixDesignLayer(directory) {
+  let count = 0;
+  for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+    const file = path.join(directory, entry.name);
+    if (entry.isDirectory()) { count += installPratixDesignLayer(file); continue; }
+    if (!entry.isFile() || !entry.name.endsWith('.html')) continue;
+    const relative = path.relative(distPath, file).split(path.sep).join('/');
+    // Hub pages have their own design system; the shared layer is for tool experiences.
+    if (relative === 'index.html' || /^[a-z]{2}\/index\.html$/.test(relative)) continue;
+    let html = fs.readFileSync(file, 'utf8');
+    const updatedHtml = applyPratixDesignLayer(html);
+    if (updatedHtml !== html) {
+      fs.writeFileSync(file, updatedHtml);
+      count++;
+    }
+  }
+  return count;
+}
+const brandedToolPageCount = installPratixDesignLayer(distPath);
+console.log(`Applied the shared Pratix visual system to ${brandedToolPageCount} tool pages.`);
+
 const analyticsPageCount = installAnalyticsAcrossOutput(distPath);
 
 console.log(`Prerendered ${1 + languages.length} hub pages into ${path.relative(root, distPath)}/`);

@@ -1,4 +1,5 @@
 const { getRouteMeta, applyRouteMeta } = require('./seo-route-meta');
+const { applyPratixDesignLayer } = require('./pratix-design-layer');
 module.exports = async (req, res) => {
   const target = typeof req.query.target === 'string' ? req.query.target : '';
   const route = typeof req.query.route === 'string' ? req.query.route : '';
@@ -13,6 +14,7 @@ module.exports = async (req, res) => {
     let body = await upstream.text();
     if (type.includes('text/html') && upstream.ok) {
       body = applyRouteMeta(body, getRouteMeta(route));
+      body = applyPratixDesignLayer(body);
       if (!body.includes('/tool-actions.js')) {
         const injection = '<script defer src="/tool-actions.js"></script>';
         body = body.includes('</head>') ? body.replace('</head>', `${injection}</head>`) : `${injection}${body}`;
