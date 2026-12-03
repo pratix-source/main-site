@@ -28,6 +28,10 @@ for (const page of toolPages) {
   const links = page.html.match(/<link\b[^>]*href=["'][^"']*pratix-standard\.css(?:[?#][^"']*)?["'][^>]*>/gi) || [];
   if (links.length !== 1) failures.push(`${page.relative}: expected exactly one shared Pratix stylesheet link, found ${links.length}`);
   if (!/<h1\b/i.test(page.html)) failures.push(`${page.relative}: tool page has no H1 title`);
+  const bootstraps = page.html.match(/data-pratix-theme-bootstrap=["']true["']/gi) || [];
+  if (bootstraps.length !== 1) failures.push(`${page.relative}: expected one early theme bootstrap, found ${bootstraps.length}`);
+  const themeScripts = page.html.match(/<script\b[^>]*src=["']\/pratix-theme\.js["'][^>]*>/gi) || [];
+  if (themeScripts.length !== 1) failures.push(`${page.relative}: expected one shared theme script, found ${themeScripts.length}`);
 }
 
 const requiredRules = [
@@ -35,6 +39,8 @@ const requiredRules = [
   'body:not([data-pratix-hub]) h1',
   'select[id*="lang" i]',
   'header a[hreflang]',
+  'html[data-pratix-theme="dark"]',
+  '.pratix-theme-toggle',
 ];
 for (const rule of requiredRules) {
   if (!stylesheet.includes(rule)) failures.push(`Shared design system is missing required rule: ${rule}`);
@@ -42,6 +48,7 @@ for (const rule of requiredRules) {
 if (/body:has\(nav\.nav\):not\(\.light\)/.test(stylesheet)) {
   failures.push('A navigation class must not be treated as a dark-mode setting.');
 }
+if (!fs.existsSync(path.join(dist, 'pratix-theme.js'))) failures.push('Shared theme script missing from build output.');
 
 if (failures.length) throw new Error(failures.slice(0, 40).join('\n'));
-console.log(`Pratix visual-system checks passed: ${toolPages.length} built tool pages each load one shared stylesheet with common title, header and language-control rules.`);
+console.log(`Pratix visual-system checks passed: ${toolPages.length} tool pages each load one shared stylesheet and persistent theme script with common title, header, language-control and dark-mode rules.`);

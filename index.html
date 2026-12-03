@@ -14689,8 +14689,7 @@ body:has(nav.nav):not(.light) textarea {
   color: #e2e8f0;
 }
 
-body.dark footer,
-body:has(nav.nav):not(.light) footer {
+body.dark footer {
   background: rgba(15, 23, 42, 0.86) !important;
   color: var(--pratix-muted) !important;
 }
@@ -14724,8 +14723,34 @@ body:has(nav.nav):not(.light) footer {
   #langDropdown .lang-option{min-height:36px;border-radius:8px;color:#344054;font-weight:550}
   #langDropdown .lang-option:hover{background:#eff6ff;color:#1d4ed8}
   @media(max-width:640px){#langDropdown{width:min(208px,calc(100vw - 28px))}}
+  .pratix-theme-toggle{box-sizing:border-box;display:inline-flex;flex:0 0 40px;width:40px;min-width:40px;min-height:40px;align-items:center;justify-content:center;padding:0!important;border:1px solid #d6dfeb!important;border-radius:10px!important;background:#fff!important;color:#475569!important;box-shadow:0 1px 2px rgba(16,24,40,.04)!important;cursor:pointer;transition:color .16s ease,background-color .16s ease,border-color .16s ease}
+  .pratix-theme-toggle:hover{border-color:#bfdbfe!important;background:#eff6ff!important;color:#1d4ed8!important}
+  .pratix-theme-toggle:focus-visible{outline:3px solid rgba(37,99,235,.24)!important;outline-offset:2px}
+  html[data-pratix-theme="dark"]{color-scheme:dark;--pratix-bg:#0b1220;--pratix-surface:#111827;--pratix-border:#334155;--pratix-ink:#e5e7eb;--pratix-muted:#9ca3af;background:#0b1220}
+  html[data-pratix-theme="dark"] body{background:#0b1220!important;background-color:#0b1220!important;color:#e5e7eb!important;color-scheme:dark}
+  html[data-pratix-theme="dark"] body nav.sticky{background:rgba(15,23,42,.96)!important;border-color:#273449!important}
+  html[data-pratix-theme="dark"] body nav.sticky .bg-clip-text{background:none!important;background-image:none!important;color:#e5e7eb!important;-webkit-text-fill-color:#e5e7eb!important}
+  html[data-pratix-theme="dark"] body #langToggle,html[data-pratix-theme="dark"] body .pratix-theme-toggle{background:#1e293b!important;border-color:#475569!important;color:#e2e8f0!important}
+  html[data-pratix-theme="dark"] body #langDropdown{background:#111827!important;border-color:#334155!important;color:#e5e7eb!important}
+  html[data-pratix-theme="dark"] body #langDropdown .lang-option{color:#d1d5db!important}
+  html[data-pratix-theme="dark"] body #langDropdown .lang-option:hover{background:#1e293b!important;color:#bfdbfe!important}
+  html[data-pratix-theme="dark"] body #heroTitle{background:none!important;color:#e5e7eb!important;-webkit-text-fill-color:#e5e7eb!important}
+  html[data-pratix-theme="dark"] body #heroDesc{color:#cbd5e1!important}
+  html[data-pratix-theme="dark"] body header .bg-white,html[data-pratix-theme="dark"] body #toolsGrid .tool-card,html[data-pratix-theme="dark"] body #toolsGrid .tool-card [class~="bg-white"]{background:#111827!important;border-color:#334155!important;color:#e5e7eb!important}
+  html[data-pratix-theme="dark"] body #toolsGrid .tool-card h3,html[data-pratix-theme="dark"] body #toolsGrid .tool-card p,html[data-pratix-theme="dark"] body #toolsGrid .tool-card span{color:#d1d5db!important;opacity:1!important}
+  html[data-pratix-theme="dark"] body [class~="bg-white"]:not(.tool-card){background:#111827!important;border-color:#334155!important}
+  html[data-pratix-theme="dark"] body #filterContainer .category-btn:not(.bg-blue-600){background:#111827!important;border-color:#334155!important;color:#cbd5e1!important}
+  html[data-pratix-theme="dark"] body .tool-search-panel{background:#111827!important;border-color:#334155!important}
+  html[data-pratix-theme="dark"] body #toolSearch{color:#e5e7eb!important}
+  html[data-pratix-theme="dark"] body #toolSearch::placeholder{color:#94a3b8!important}
+  html[data-pratix-theme="dark"] body .tool-search-hint,html[data-pratix-theme="dark"] body .tool-search-empty{background:#111827!important;border-color:#334155!important;color:#9ca3af!important}
+  html[data-pratix-theme="dark"] body #toolsGrid .tool-card [class*="bg-zinc-"]{background:#1e293b!important;color:#cbd5e1!important}
+  html[data-pratix-theme="dark"] body footer{background:#0f172a!important;border-color:#334155!important;color:#9ca3af!important}
+  html[data-pratix-theme="dark"] body .ad,html[data-pratix-theme="dark"] body .ad-slot,html[data-pratix-theme="dark"] body .advertisement{background:#111827!important;border-color:#334155!important;color:#9ca3af!important}
 </style>
 
+<script data-pratix-theme-bootstrap="true">(()=>{try{document.documentElement.dataset.pratixTheme=localStorage.getItem("pratix-theme")==="dark"?"dark":"light"}catch{document.documentElement.dataset.pratixTheme="light"}})();</script>
+<script defer src="/pratix-theme.js" data-pratix-theme-script="true"></script>
 </head>
 <body class="bg-zinc-50 text-zinc-900 font-sans min-h-screen flex flex-col selection:bg-blue-500/30 selection:text-blue-800 transition-colors duration-300">
 

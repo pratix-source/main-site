@@ -17,6 +17,13 @@ if (!page.includes('<link rel="canonical" href="https://www.pratix.io/en/loan-ca
 const brandedProxyPage = applyPratixDesignLayer('<html><head></head><body></body></html>');
 if (!brandedProxyPage.includes('href="/pratix-standard.css"')) failures.push('shared Pratix visual layer missing from proxy page');
 if ((applyPratixDesignLayer(brandedProxyPage).match(/pratix-standard\.css/g) || []).length !== 1) failures.push('shared Pratix visual layer was duplicated');
+if ((brandedProxyPage.match(/data-pratix-theme-bootstrap=["']true["']/g) || []).length !== 1) failures.push('proxy page must receive exactly one theme bootstrap');
+if ((brandedProxyPage.match(/src=["']\/pratix-theme\.js["']/g) || []).length !== 1) failures.push('proxy page must receive exactly one shared theme script');
+if (brandedProxyPage.indexOf('data-pratix-theme-bootstrap') > brandedProxyPage.indexOf('</head>')) failures.push('theme bootstrap must be placed in the head before first paint');
+if (!/<script defer src="\/pratix-theme\.js" data-pratix-theme-script="true"><\/script>/.test(brandedProxyPage)) failures.push('shared theme script should be deferred and carry its idempotency marker');
+const rebrandedProxyPage = applyPratixDesignLayer(brandedProxyPage);
+if ((rebrandedProxyPage.match(/data-pratix-theme-bootstrap=["']true["']/g) || []).length !== 1) failures.push('reapplying proxy visual layer duplicated the theme bootstrap');
+if ((rebrandedProxyPage.match(/src=["']\/pratix-theme\.js["']/g) || []).length !== 1) failures.push('reapplying proxy visual layer duplicated the shared theme script');
 const malformedHeadPage = applyPratixDesignLayer('<html><head><title>Tool</title><body class="app">');
 if (!malformedHeadPage.includes('pratix-standard.css') || malformedHeadPage.indexOf('pratix-standard.css') > malformedHeadPage.indexOf('<body')) failures.push('shared visual layer not injected into page with implicit head close');
 if ((page.match(/hreflang=/g) || []).length !== 14) failures.push('proxy hreflang set incomplete');

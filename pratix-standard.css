@@ -296,7 +296,7 @@ body:not([data-pratix-hub]) header {
   padding: 10px max(16px, calc((100vw - 1200px) / 2)) !important;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   gap: 16px;
   background: rgba(255, 255, 255, .97) !important;
   color: #0f172a !important;
@@ -319,7 +319,7 @@ body:not([data-pratix-hub]) header .navlinks,
 body:not([data-pratix-hub]) header .links {
   display: flex;
   align-items: center;
-  justify-content: flex-end;
+  justify-content: center;
   flex-wrap: wrap;
   gap: 8px;
 }
@@ -347,6 +347,29 @@ body:not([data-pratix-hub]) h4 {
   font-family: inherit !important;
   font-weight: 700 !important;
   letter-spacing: -.02em !important;
+}
+
+/* UTM Builder reference: centered title panel followed by a focused work area. */
+body:not([data-pratix-hub]) main {
+  width: min(90%, 1200px);
+  margin-inline: auto;
+}
+body:not([data-pratix-hub]) :is(.hero, .tool-hero, .page-hero) {
+  box-sizing: border-box;
+  width: min(100%, 1200px);
+  margin: 28px auto 20px;
+  padding: clamp(28px, 4vw, 48px) clamp(20px, 5vw, 56px) !important;
+  border-radius: 4px !important;
+  text-align: center;
+}
+body:not([data-pratix-hub]) :is(.hero, .tool-hero, .page-hero) :is(h1, h2, h3, p) {
+  margin-inline: auto;
+}
+body:not([data-pratix-hub]) :is(.hero, .tool-hero, .page-hero) :is(.pill, .badge, .trust-badge) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
 }
 
 /* Locale dropdowns share one compact control style, distinct from tool inputs. */
@@ -412,9 +435,159 @@ body:not([data-pratix-hub]) header a[hreflang]:hover {
 }
 
 @media (max-width: 720px) {
-  body:not([data-pratix-hub]) header { padding: 9px 14px !important; gap: 10px; }
+  body:not([data-pratix-hub]) header { padding: 9px 14px !important; gap: 10px; flex-wrap: wrap; }
+  body:not([data-pratix-hub]) main { width: calc(100% - 24px); }
+  body:not([data-pratix-hub]) :is(.hero, .tool-hero, .page-hero) { margin-top: 16px; padding: 26px 18px !important; }
   body:not([data-pratix-hub]) header nav,
   body:not([data-pratix-hub]) header .navlinks,
   body:not([data-pratix-hub]) header .links { gap: 5px; }
   body:not([data-pratix-hub]) header a[hreflang] { min-width: 30px; min-height: 30px; padding: 4px 6px; }
+}
+
+/* Shared dark theme, activated by the persistent header toggle on every tool route. */
+html[data-pratix-theme="dark"] {
+  color-scheme: dark;
+  --pratix-bg: #0b1220;
+  --pratix-surface: #111827;
+  --pratix-border: #334155;
+  --pratix-ink: #e5e7eb;
+  --pratix-muted: #9ca3af;
+  --pratix-soft: #172554;
+  background: #0b1220;
+}
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) {
+  background: #0b1220 !important;
+  background-color: #0b1220 !important;
+  color: #e5e7eb !important;
+  color-scheme: dark;
+}
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) header {
+  background: rgba(15, 23, 42, .96) !important;
+  color: #e5e7eb !important;
+  border-color: #273449 !important;
+  box-shadow: 0 1px 0 rgba(148, 163, 184, .08) !important;
+}
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(
+  .card, .panel, .workspace, .tool-shell, .tool-panel, .editor-card, .result-card,
+  .results-card, .form-card, .formCard, .metric, .feature-card, .tool-card,
+  #dropzone, .dropzone, section[class*="rounded-[2rem]"], section[class*="rounded-3xl"],
+  main > section.card
+) {
+  background-color: #111827 !important;
+  background-image: none !important;
+  color: #e5e7eb !important;
+  border-color: #334155 !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .18) !important;
+}
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(
+  h1, h2, h3, h4, p, li, label, small, summary, .description, .muted, .hint, .brand, .logo
+) {
+  color: #e5e7eb !important;
+}
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(
+  [class~="text-zinc-900"], [class~="text-gray-900"], [class~="text-slate-900"],
+  [class~="text-neutral-900"], [class~="text-zinc-800"], [class~="text-gray-800"], [class~="text-slate-800"],
+  [class~="text-neutral-800"], [class~="text-black"], [class*="bg-white/"], [class~="bg-white"],
+  [class~="bg-zinc-50"], [class~="bg-gray-50"], [class~="bg-slate-50"], [class~="bg-neutral-50"],
+  [class~="bg-zinc-100"], [class~="bg-gray-100"], [class~="bg-slate-100"], [class~="bg-neutral-100"]
+) {
+  color: #e5e7eb !important;
+  background-color: #111827 !important;
+  border-color: #334155 !important;
+}
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]):not([type="color"]),
+  select, textarea
+) {
+  background-color: #1e293b !important;
+  border-color: #475569 !important;
+  color: #e5e7eb !important;
+  color-scheme: dark;
+}
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(
+  button:not(.primary):not(.btn-primary):not(.button-primary):not([class*="bg-blue-600"]):not([class*="bg-gradient-to-r"]):not([type="submit"]),
+  .btn-secondary, .btn-ghost
+) {
+  background-color: #1e293b;
+  border-color: #475569;
+  color: #e5e7eb;
+}
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) a:not(.btn):not(.button-primary) {
+  color: #93c5fd;
+}
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) footer,
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) .ad,
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) .ad-slot,
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) .ad-placeholder,
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) [class*="ad-placeholder"] {
+  background: #111827 !important;
+  color: #9ca3af !important;
+  border-color: #334155 !important;
+}
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) table,
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) th,
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) td,
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) tr {
+  border-color: #334155 !important;
+  color: #d1d5db;
+}
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) pre,
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) code {
+  background: #0f172a !important;
+  color: #dbeafe !important;
+  border-color: #334155 !important;
+}
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) .hero,
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) .tool-hero,
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) .page-hero {
+  background: linear-gradient(135deg, #111827 0%, #172033 72%, #172554 100%) !important;
+  border-color: #334155 !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .22) !important;
+}
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(.hero, .tool-hero, .page-hero) :is(.pill, .badge, .trust-badge) {
+  background: #1e293b !important;
+  border-color: #334155 !important;
+  color: #bfdbfe !important;
+}
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) header a[hreflang],
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) header nav[aria-label*="language" i] a,
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) header nav[aria-label*="dil" i] a,
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) header nav[aria-label*="idioma" i] a,
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) header nav[aria-label*="sprache" i] a {
+  background: #1e293b !important;
+  border-color: #334155 !important;
+  color: #cbd5e1 !important;
+}
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) .pratix-theme-toggle {
+  background: #1e293b !important;
+  border-color: #475569 !important;
+  color: #e2e8f0 !important;
+}
+
+.pratix-theme-toggle {
+  box-sizing: border-box;
+  display: inline-flex;
+  flex: 0 0 40px;
+  width: 40px;
+  min-width: 40px;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 !important;
+  border: 1px solid #d6dfeb !important;
+  border-radius: 10px !important;
+  background: #fff !important;
+  color: #475569 !important;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, .04) !important;
+  cursor: pointer;
+  transition: color .16s ease, background-color .16s ease, border-color .16s ease;
+}
+.pratix-theme-toggle:hover {
+  border-color: #bfdbfe !important;
+  background: #eff6ff !important;
+  color: #1d4ed8 !important;
+}
+.pratix-theme-toggle:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, .24) !important;
+  outline-offset: 2px;
 }
