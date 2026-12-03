@@ -15,6 +15,11 @@ const page = applyRouteMeta('<html lang="en"><head><title>Old</title><meta name=
 if (!page.includes('<link rel="canonical" href="https://www.pratix.io/en/loan-calculator">')) failures.push('proxy canonical not replaced');
 if ((page.match(/hreflang=/g) || []).length !== 14) failures.push('proxy hreflang set incomplete');
 if (!page.includes('Free Loan Calculator')) failures.push('localized title override missing');
+if ((page.match(/<h1\b/gi) || []).length !== 1) failures.push('missing proxy H1 was not added');
+const duplicateH1Page = applyRouteMeta('<html><head></head><body><h1>First</h1><h1>Second</h1></body></html>', sample);
+if ((duplicateH1Page.match(/<h1\b/gi) || []).length !== 1 || !duplicateH1Page.includes('<h2>Second</h2>')) failures.push('duplicate proxy H1 was not demoted');
+if (getRouteMeta('/pt/plan-measurement')) failures.push('unsupported Portuguese mobile route should not resolve to English metadata');
+if (getRouteMeta('/pt/medicao-de-planta')) failures.push('nonexistent Portuguese mobile route should not resolve');
 const sitemap = fs.readFileSync(path.join(root, 'dist', 'sitemap.xml'), 'utf8');
 for (const loc of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) {
   const route = new URL(loc[1]).pathname;

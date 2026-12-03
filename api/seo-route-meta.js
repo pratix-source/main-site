@@ -7,6 +7,7 @@ const LANGUAGES = ['en', 'tr', 'de', 'fr', 'es', 'it', 'nl', 'sv', 'da', 'no', '
 const CV_LANGUAGES = ['en', 'tr', 'de', 'fr', 'es', 'it', 'nl', 'pt', 'pl', 'ru', 'ar', 'ja', 'ko'];
 const ROUTE_LANGUAGES = [...new Set([...LANGUAGES, 'pl', 'ru', 'ar', 'ja', 'ko'])];
 const siteOrigin = 'https://www.pratix.io';
+const unavailableLocalizedRoutes = new Set(['plan-measurement:pt', 'pocket-whiteboard:pt', 'smart-level:pt']);
 const slugBlock = source.match(/const LOCALIZED_SLUGS = \{([\s\S]*?)\n    \};/)?.[1] || '';
 const slugs = {};
 for (const entry of slugBlock.matchAll(/'([^']+)': \{([^}]+)\}/g)) {
@@ -23,7 +24,10 @@ function getRouteMeta(route) {
   if (typeof route !== 'string' || route.length > 240 || !(new RegExp(`^/(?:${ROUTE_LANGUAGES.join('|')})/[a-z0-9-]+/?$`)).test(route)) return null;
   const parts = route.split('/').filter(Boolean);
   const [language, slug] = parts;
-  const match = Object.entries(slugs).find(([, localized]) => (localized[language] || localized.en) === slug);
+  const match = Object.entries(slugs).find(([toolId, localized]) =>
+    !unavailableLocalizedRoutes.has(`${toolId}:${language}`)
+    && (localized[language] === slug || (!localized[language] && localized.en === slug))
+  );
   if (!match) return null;
   const [toolId] = match;
   const tool = toolById[toolId];
@@ -33,7 +37,7 @@ function getRouteMeta(route) {
   const copy = getSeoCopy({ language, toolId, name, description });
   const canonical = `${siteOrigin}/${language}/${slug}`;
   const alternates = (toolId === 'cv-builder' ? CV_LANGUAGES : LANGUAGES).map(lang => {
-    const alternateSlug = slugs[toolId]?.[lang] || slugs[toolId]?.en;
+    const alternateSlug = slugs[toolId]?.[lang];
     return alternateSlug ? { lang, href: `${siteOrigin}/${lang}/${alternateSlug}` } : null;
   }).filter(Boolean);
   return { language, toolId, canonical, title: copy.title, description: copy.description, alternates };
@@ -48,6 +52,18 @@ function replaceOrInsert(html, matcher, replacement) {
 }
 function metaTag(attribute, value, content) {
   return `<meta ${attribute}="${escapeHtml(value)}" content="${escapeHtml(content)}">`;
+}
+function normalizeH1(html, meta) {
+  let count = 0;
+  html = html.replace(/<h1\b([^>]*)>([\s\S]*?)<\/h1\s*>/gi, (tag, attrs, content) => {
+    count += 1;
+    return count === 1 ? tag : `<h2${attrs}>${content}</h2>`;
+  });
+  if (count === 0) {
+    const section = `<section class="pratix-route-heading"><h1>${escapeHtml(meta.title)}</h1><p>${escapeHtml(meta.description)}</p></section>`;
+    html = html.replace(/<body\b[^>]*>/i, match => `${match}${section}`);
+  }
+  return html;
 }
 function applyRouteMeta(html, meta) {
   if (!meta || !/<head\b/i.test(html)) return html;
@@ -69,6 +85,7 @@ function applyRouteMeta(html, meta) {
   html = replaceOrInsert(html, /<meta\b(?=[^>]*\bname=["']twitter:card["'])[^>]*>/i, metaTag('name', 'twitter:card', 'summary'));
   html = html.replace(/<link\b(?=[^>]*\brel=["']alternate["'])(?=[^>]*\bhreflang=["'][^"']+["'])[^>]*>\s*/gi, '');
   const links = [...meta.alternates.map(x => `<link rel="alternate" hreflang="${x.lang}" href="${escapeHtml(x.href)}">`), `<link rel="alternate" hreflang="x-default" href="${escapeHtml(meta.alternates.find(x => x.lang === 'en')?.href || meta.canonical)}">`].join('\n');
-  return html.replace(/<\/head>/i, `${links}\n</head>`);
+  html = html.replace(/<\/head>/i, `${links}\n</head>`);
+  return normalizeH1(html, meta);
 }
 module.exports = { getRouteMeta, applyRouteMeta };

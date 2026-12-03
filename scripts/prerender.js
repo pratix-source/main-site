@@ -11,6 +11,7 @@ const siteOrigin = 'https://www.pratix.io';
 const newToolIds = ['creator-content-packager', 'ugc-ad-script-studio', 'creator-media-kit-generator'];
 const { getSeoCopy } = require('./seo-copy');
 const { injectToolActions } = require('./tool-actions');
+const { getRouteMeta, applyRouteMeta } = require('../api/seo-route-meta');
 
 function escapeHtml(value) {
   return String(value).replaceAll('\\n', ' ').replace(/\s+/g, ' ').trim()
@@ -185,6 +186,25 @@ for (const staticFile of ['robots.txt', 'google6ddf2b84ffac0dd8.html', 'pratix-s
     fs.writeFileSync(path.join(distPath, staticFile), output);
   }
 }
+// Emit one SEO-correct static page for every localized route of the standalone generators.
+const standaloneToolFiles = {
+  'qr-code-generator': 'tools/qr-code-generator.html',
+  'llms-txt-generator': 'tools/llms-txt-generator.html',
+  'robots-txt-generator': 'tools/robots-txt-generator.html',
+};
+for (const [toolId, sourceFile] of Object.entries(standaloneToolFiles)) {
+  const baseHtml = fs.readFileSync(path.join(root, sourceFile), 'utf8');
+  for (const language of languages) {
+    const slug = slugMap[toolId]?.[language];
+    if (!slug) continue;
+    const route = `/${language}/${slug}`;
+    const routeHtml = applyRouteMeta(baseHtml, getRouteMeta(route));
+    const output = injectToolActions(routeHtml, language);
+    const destination = path.join(distPath, language, slug, 'index.html');
+    fs.mkdirSync(path.dirname(destination), { recursive: true });
+    fs.writeFileSync(destination, output);
+  }
+}
 // Bundle the three mobile utilities into the main deployment so their localized routes never depend on an undeployed external project.
 const mobileSlugs = {
   'plan-measurement': { en: 'plan-measurement', tr: 'plan-olcum', de: 'planmessung', fr: 'mesure-de-plans', es: 'medicion-de-planos', it: 'misurazione-planimetria', nl: 'plattegrondmeting', sv: 'planmatning', da: 'planmaling', no: 'planmaling', fi: 'pohjapiirroksen-mittaus', zh: 'pingmiantu-ce-liang', pt: 'medicao-de-planta' },
@@ -200,7 +220,9 @@ for (const [toolId, slugs] of Object.entries(mobileSlugs)) {
     if (!fs.existsSync(sourceToolPage)) continue;
     const destination = path.join(distPath, language, slugs[language], 'index.html');
     fs.mkdirSync(path.dirname(destination), { recursive: true });
-    fs.writeFileSync(destination, injectToolActions(fs.readFileSync(sourceToolPage, 'utf8'), language));
+    const route = `/${language}/${slugs[language]}`;
+    const page = fs.readFileSync(sourceToolPage, 'utf8');
+    fs.writeFileSync(destination, injectToolActions(applyRouteMeta(page, getRouteMeta(route)), language));
   }
 }
 
@@ -212,7 +234,9 @@ for (const language of languages) {
   if (!fs.existsSync(sourceToolPage)) continue;
   const destination = path.join(distPath, 'tools', 'hreflang-sitemap-auditor', `${language}.html`);
   fs.mkdirSync(path.dirname(destination), { recursive: true });
-  fs.writeFileSync(destination, injectToolActions(fs.readFileSync(sourceToolPage, 'utf8'), language));
+  const route = `/${language}/${slugMap['hreflang-sitemap-auditor'][language]}`;
+  const page = fs.readFileSync(sourceToolPage, 'utf8');
+  fs.writeFileSync(destination, injectToolActions(applyRouteMeta(page, getRouteMeta(route)), language));
 }
 
 for (const toolId of newToolIds) {
