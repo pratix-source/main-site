@@ -61,7 +61,8 @@ function normalizeH1(html, meta) {
   });
   if (count === 0) {
     const section = `<section class="pratix-route-heading"><h1>${escapeHtml(meta.title)}</h1><p>${escapeHtml(meta.description)}</p></section>`;
-    html = html.replace(/<body\b[^>]*>/i, match => `${match}${section}`);
+    if (/<\/(?:nav|header)\s*>/i.test(html)) html = html.replace(/<\/(?:nav|header)\s*>/i, match => `${match}${section}`);
+    else html = html.replace(/<body\b[^>]*>/i, match => `${match}${section}`);
   }
   return html;
 }

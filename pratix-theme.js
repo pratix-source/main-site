@@ -18,6 +18,12 @@
     zh: ['切换到深色模式', '切换到浅色模式'],
     pt: ['Ativar modo escuro', 'Ativar modo claro'],
   };
+  const allToolsWords = {
+    en: 'All tools', tr: 'Tüm araçlar', de: 'Alle Tools', fr: 'Tous les outils',
+    es: 'Todas las herramientas', it: 'Tutti gli strumenti', nl: 'Alle tools',
+    sv: 'Alla verktyg', da: 'Alle værktøjer', no: 'Alle verktøy', fi: 'Kaikki työkalut',
+    zh: '全部工具', pt: 'Todas as ferramentas',
+  };
 
   function currentTheme() {
     return root.dataset.pratixTheme === 'dark' ? 'dark' : 'light';
@@ -34,6 +40,57 @@
     updateButton();
   }
 
+  function normalizePratixHeading() {
+    const seoSection = document.querySelector('#prerendered-seo-content, .pratix-route-heading');
+    const seoHeading = seoSection?.querySelector('h1');
+    if (!seoSection || !seoHeading) return true;
+
+    const existingH1 = [...document.querySelectorAll('h1')].find(heading => !seoSection.contains(heading));
+    if (existingH1) {
+      seoSection.remove();
+      return true;
+    }
+
+    const hero = document.querySelector('.hero, .tool-hero, .page-hero');
+    const heroHeading = hero?.querySelector('h1, h2');
+    if (heroHeading) {
+      if (heroHeading.tagName !== 'H1') {
+        const heading = document.createElement('h1');
+        for (const attribute of heroHeading.attributes) heading.setAttribute(attribute.name, attribute.value);
+        heading.innerHTML = heroHeading.innerHTML;
+        heroHeading.replaceWith(heading);
+      }
+      seoSection.remove();
+      return true;
+    }
+
+    const header = document.querySelector('nav.sticky, header.nav, header.top, header, nav');
+    if (header && (seoSection.compareDocumentPosition(header) & Node.DOCUMENT_POSITION_FOLLOWING)) header.after(seoSection);
+    seoSection.classList.add('pratix-route-heading');
+    return false;
+  }
+
+  function watchHeadingNormalization() {
+    removeExtraAdPlaceholders();
+    const observer = new MutationObserver(() => {
+      normalizePratixHeading();
+      removeExtraAdPlaceholders();
+    });
+    observer.observe(document.documentElement, { childList: true, subtree: true });
+    window.setTimeout(() => observer.disconnect(), 8000);
+  }
+
+  function removeExtraAdPlaceholders() {
+    if (document.body?.hasAttribute('data-pratix-hub')) return;
+    const candidates = [...document.querySelectorAll('.ad, .ad-slot, .ad-placeholder, [class*="ad-placeholder"], [class*="advertisement" i], [aria-label*="advertisement" i]')]
+      .filter(element => {
+        const label = (element.innerText || element.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ');
+        return label.length <= 120 && /^(?:advertisement|advertisement space|ad space|advertisement slot|ad placeholder)(?:\s*[:—-].*)?$/i.test(label);
+      })
+      .filter((element, index, all) => !all.some((other, otherIndex) => otherIndex !== index && other.contains(element)));
+    for (const element of candidates.slice(1)) element.remove();
+  }
+
   function updateButton() {
     const button = document.querySelector('[data-pratix-theme-toggle]');
     if (!button) return;
@@ -48,13 +105,12 @@
   }
 
   function createToggle() {
-    if (document.querySelector('[data-pratix-theme-toggle]')) return;
-
     const header = document.querySelector('#langDropdownContainer')?.parentElement
       || document.querySelector('nav.sticky')
       || document.querySelector('body[data-pratix-tool] header')
       || document.querySelector('header');
     if (!header) return;
+    header.classList.add('pratix-masthead');
 
     const localeControl = header.querySelector(
       'select[id*="lang" i], select[aria-label*="language" i], select[aria-label*="idioma" i], select[aria-label*="dil" i], nav[aria-label*="language" i] a[hreflang], nav[aria-label*="dil" i] a[hreflang], nav[aria-label*="idioma" i] a[hreflang], a[hreflang]'
@@ -65,16 +121,50 @@
       || header.querySelector('nav')
       || header;
 
+    const language = (root.lang || location.pathname.match(/^\/([a-z]{2})(?:\/|$)/)?.[1] || 'en').slice(0, 2);
+    const localizedAllTools = allToolsWords[language] || allToolsWords.en;
+    if (!document.body?.hasAttribute('data-pratix-hub')) {
+      const existingAllToolsLink = [...header.querySelectorAll('a')].find(anchor => {
+        const label = anchor.textContent.trim().toLocaleLowerCase(language);
+        try {
+          const target = new URL(anchor.href, location.href);
+          return label === localizedAllTools.toLocaleLowerCase(language)
+            || (target.pathname.replace(/\/$/, '') === `/${language}` && target.hash === '#tools');
+        } catch { return label === localizedAllTools.toLocaleLowerCase(language); }
+      });
+      if (existingAllToolsLink) {
+        existingAllToolsLink.classList.add('pratix-all-tools-link');
+        existingAllToolsLink.href = `/${language}/`;
+      } else {
+        const allToolsLink = document.createElement('a');
+        allToolsLink.className = 'pratix-all-tools-link';
+        allToolsLink.href = `/${language}/`;
+        allToolsLink.textContent = localizedAllTools;
+        if (localeControl && host.contains(localeControl)) host.insertBefore(allToolsLink, localeControl);
+        else host.append(allToolsLink);
+      }
+    }
+
+    if (document.querySelector('[data-pratix-theme-toggle]')) return;
+
+    const nativeToggle = [...header.querySelectorAll('button')].find(candidate => {
+      const label = [candidate.id, candidate.getAttribute('aria-label'), candidate.title, candidate.textContent].filter(Boolean).join(' ');
+      return candidate.id === 'theme' || /switch to (?:dark|light) (?:mode|theme)|(?:dark|light) (?:mode|theme)/i.test(label);
+    });
     const button = document.createElement('button');
     button.type = 'button';
-    button.className = 'pratix-theme-toggle';
+    button.className = `${nativeToggle?.className || ''} pratix-theme-toggle`.trim();
+    if (nativeToggle?.id) button.id = nativeToggle.id;
     button.setAttribute('data-pratix-theme-toggle', 'true');
     button.setAttribute('aria-label', 'Switch to dark mode');
     button.setAttribute('aria-pressed', 'false');
     button.addEventListener('click', () => applyTheme(currentTheme() === 'dark' ? 'light' : 'dark', true));
-    host.append(button);
+    if (nativeToggle) nativeToggle.replaceWith(button);
+    else host.append(button);
     updateButton();
   }
+
+  watchHeadingNormalization();
 
   let initial = 'light';
   try {
