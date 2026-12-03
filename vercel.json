@@ -4,6 +4,310 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
+      "source": "/en/organization-schema-generator",
+      "destination": "/tools/organization-schema-generator/en.html"
+    },
+    {
+      "source": "/en/organization-schema-generator/",
+      "destination": "/tools/organization-schema-generator/en.html"
+    },
+    {
+      "source": "/tr/organizasyon-semasi-olusturucu",
+      "destination": "/tools/organization-schema-generator/tr.html"
+    },
+    {
+      "source": "/tr/organizasyon-semasi-olusturucu/",
+      "destination": "/tools/organization-schema-generator/tr.html"
+    },
+    {
+      "source": "/de/organization-schema-generator",
+      "destination": "/tools/organization-schema-generator/de.html"
+    },
+    {
+      "source": "/de/organization-schema-generator/",
+      "destination": "/tools/organization-schema-generator/de.html"
+    },
+    {
+      "source": "/fr/generateur-schema-organisation",
+      "destination": "/tools/organization-schema-generator/fr.html"
+    },
+    {
+      "source": "/fr/generateur-schema-organisation/",
+      "destination": "/tools/organization-schema-generator/fr.html"
+    },
+    {
+      "source": "/es/generador-schema-organizacion",
+      "destination": "/tools/organization-schema-generator/es.html"
+    },
+    {
+      "source": "/es/generador-schema-organizacion/",
+      "destination": "/tools/organization-schema-generator/es.html"
+    },
+    {
+      "source": "/it/generatore-schema-organizzazione",
+      "destination": "/tools/organization-schema-generator/it.html"
+    },
+    {
+      "source": "/it/generatore-schema-organizzazione/",
+      "destination": "/tools/organization-schema-generator/it.html"
+    },
+    {
+      "source": "/nl/organization-schema-generator",
+      "destination": "/tools/organization-schema-generator/nl.html"
+    },
+    {
+      "source": "/nl/organization-schema-generator/",
+      "destination": "/tools/organization-schema-generator/nl.html"
+    },
+    {
+      "source": "/sv/organization-schema-generator",
+      "destination": "/tools/organization-schema-generator/sv.html"
+    },
+    {
+      "source": "/sv/organization-schema-generator/",
+      "destination": "/tools/organization-schema-generator/sv.html"
+    },
+    {
+      "source": "/da/organization-schema-generator",
+      "destination": "/tools/organization-schema-generator/da.html"
+    },
+    {
+      "source": "/da/organization-schema-generator/",
+      "destination": "/tools/organization-schema-generator/da.html"
+    },
+    {
+      "source": "/no/organization-schema-generator",
+      "destination": "/tools/organization-schema-generator/no.html"
+    },
+    {
+      "source": "/no/organization-schema-generator/",
+      "destination": "/tools/organization-schema-generator/no.html"
+    },
+    {
+      "source": "/fi/organization-skeemageneraattori",
+      "destination": "/tools/organization-schema-generator/fi.html"
+    },
+    {
+      "source": "/fi/organization-skeemageneraattori/",
+      "destination": "/tools/organization-schema-generator/fi.html"
+    },
+    {
+      "source": "/zh/organization-schema-generator",
+      "destination": "/tools/organization-schema-generator/zh.html"
+    },
+    {
+      "source": "/zh/organization-schema-generator/",
+      "destination": "/tools/organization-schema-generator/zh.html"
+    },
+    {
+      "source": "/pt/gerador-schema-organizacao",
+      "destination": "/tools/organization-schema-generator/pt.html"
+    },
+    {
+      "source": "/pt/gerador-schema-organizacao/",
+      "destination": "/tools/organization-schema-generator/pt.html"
+    },
+    {
+      "source": "/sv/seo-metadata-generator",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dsv&route=%2Fsv%2Fseo-metadata-generator"
+    },
+    {
+      "source": "/sv/seo-metadata-generator/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dsv&route=%2Fsv%2Fseo-metadata-generator%2F"
+    },
+    {
+      "source": "/da/seo-metadata-generator",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dda&route=%2Fda%2Fseo-metadata-generator"
+    },
+    {
+      "source": "/da/seo-metadata-generator/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dda&route=%2Fda%2Fseo-metadata-generator%2F"
+    },
+    {
+      "source": "/no/seo-metadata-generator",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dno&route=%2Fno%2Fseo-metadata-generator"
+    },
+    {
+      "source": "/no/seo-metadata-generator/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dno&route=%2Fno%2Fseo-metadata-generator%2F"
+    },
+    {
+      "source": "/fi/seo-metadata-generator",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dfi&route=%2Ffi%2Fseo-metadata-generator"
+    },
+    {
+      "source": "/fi/seo-metadata-generator/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dfi&route=%2Ffi%2Fseo-metadata-generator%2F"
+    },
+    {
+      "source": "/zh/seo-metadata-generator",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dzh&route=%2Fzh%2Fseo-metadata-generator"
+    },
+    {
+      "source": "/zh/seo-metadata-generator/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dzh&route=%2Fzh%2Fseo-metadata-generator%2F"
+    },
+    {
+      "source": "/pt/excel-data-cleaner",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fpt%2Fexcel-data-cleaner"
+    },
+    {
+      "source": "/pt/excel-data-cleaner/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fpt%2Fexcel-data-cleaner%2F"
+    },
+    {
+      "source": "/pt/schema-generator",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fpt%2Fschema-generator"
+    },
+    {
+      "source": "/pt/schema-generator/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fpt%2Fschema-generator%2F"
+    },
+    {
+      "source": "/pt/revenue-calculator",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Fpt%2Frevenue-calculator"
+    },
+    {
+      "source": "/pt/revenue-calculator/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Fpt%2Frevenue-calculator%2F"
+    },
+    {
+      "source": "/pt/ad-layout-generator",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fpt%2Fad-layout-generator"
+    },
+    {
+      "source": "/pt/ad-layout-generator/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fpt%2Fad-layout-generator%2F"
+    },
+    {
+      "source": "/pt/ai-prompt-generator",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fpt%2Fai-prompt-generator"
+    },
+    {
+      "source": "/pt/ai-prompt-generator/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fpt%2Fai-prompt-generator%2F"
+    },
+    {
+      "source": "/pt/file-compressor",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fpt%2Ffile-compressor"
+    },
+    {
+      "source": "/pt/file-compressor/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fpt%2Ffile-compressor%2F"
+    },
+    {
+      "source": "/pt/commerce-studio",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fpt%2Fcommerce-studio"
+    },
+    {
+      "source": "/pt/commerce-studio/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fpt%2Fcommerce-studio%2F"
+    },
+    {
+      "source": "/pt/pdf-editor",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fpt%2Fpdf-editor"
+    },
+    {
+      "source": "/pt/pdf-editor/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fpt%2Fpdf-editor%2F"
+    },
+    {
+      "source": "/pt/loan-calculator",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Fpt%2Floan-calculator"
+    },
+    {
+      "source": "/pt/loan-calculator/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Fpt%2Floan-calculator%2F"
+    },
+    {
+      "source": "/pt/debt-payoff-calculator",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fpt%2Fdebt-payoff-calculator"
+    },
+    {
+      "source": "/pt/debt-payoff-calculator/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fpt%2Fdebt-payoff-calculator%2F"
+    },
+    {
+      "source": "/pt/net-worth-calculator",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fpt%2Fnet-worth-calculator"
+    },
+    {
+      "source": "/pt/net-worth-calculator/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fpt%2Fnet-worth-calculator%2F"
+    },
+    {
+      "source": "/pt/file-bridge",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fpt%2Ffile-bridge"
+    },
+    {
+      "source": "/pt/file-bridge/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fpt%2Ffile-bridge%2F"
+    },
+    {
+      "source": "/pt/content-repurposer",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Den&route=%2Fpt%2Fcontent-repurposer"
+    },
+    {
+      "source": "/pt/content-repurposer/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Den&route=%2Fpt%2Fcontent-repurposer%2F"
+    },
+    {
+      "source": "/pt/content-creator-studio",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fpt%2Fcontent-creator-studio"
+    },
+    {
+      "source": "/pt/content-creator-studio/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fpt%2Fcontent-creator-studio%2F"
+    },
+    {
+      "source": "/pt/privacy-file-inspector",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Fpt%2Fprivacy-file-inspector"
+    },
+    {
+      "source": "/pt/privacy-file-inspector/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Fpt%2Fprivacy-file-inspector%2F"
+    },
+    {
+      "source": "/pt/secure-note",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Fpt%2Fsecure-note"
+    },
+    {
+      "source": "/pt/secure-note/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Fpt%2Fsecure-note%2F"
+    },
+    {
+      "source": "/pt/qr-code-generator",
+      "destination": "/tools/qr-code-generator.html"
+    },
+    {
+      "source": "/pt/qr-code-generator/",
+      "destination": "/tools/qr-code-generator.html"
+    },
+    {
+      "source": "/pt/llms-txt-generator",
+      "destination": "/tools/llms-txt-generator.html"
+    },
+    {
+      "source": "/pt/llms-txt-generator/",
+      "destination": "/tools/llms-txt-generator.html"
+    },
+    {
+      "source": "/pt/robots-txt-generator",
+      "destination": "/tools/robots-txt-generator.html"
+    },
+    {
+      "source": "/pt/robots-txt-generator/",
+      "destination": "/tools/robots-txt-generator.html"
+    },
+    {
+      "source": "/pt/utm-builder",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fen%2Futm-builder&route=%2Fpt%2Futm-builder"
+    },
+    {
+      "source": "/pt/utm-builder/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fen%2Futm-builder&route=%2Fpt%2Futm-builder%2F"
+    },
+    {
       "source": "/en/creator-media-kit-generator",
       "destination": "/tools/creator-media-kit-generator/en.html"
     },
@@ -421,507 +725,507 @@
     },
     {
       "source": "/en/content-repurposer",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Den"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Den&route=%2Fen%2Fcontent-repurposer"
     },
     {
       "source": "/en/content-repurposer/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Den"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Den&route=%2Fen%2Fcontent-repurposer%2F"
     },
     {
       "source": "/tr/icerik-donusturucu",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dtr"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dtr&route=%2Ftr%2Ficerik-donusturucu"
     },
     {
       "source": "/tr/icerik-donusturucu/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dtr"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dtr&route=%2Ftr%2Ficerik-donusturucu%2F"
     },
     {
       "source": "/de/content-repurposer",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dde"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dde&route=%2Fde%2Fcontent-repurposer"
     },
     {
       "source": "/de/content-repurposer/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dde"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dde&route=%2Fde%2Fcontent-repurposer%2F"
     },
     {
       "source": "/fr/reutilisateur-de-contenu",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dfr"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dfr&route=%2Ffr%2Freutilisateur-de-contenu"
     },
     {
       "source": "/fr/reutilisateur-de-contenu/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dfr"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dfr&route=%2Ffr%2Freutilisateur-de-contenu%2F"
     },
     {
       "source": "/es/reutilizador-de-contenido",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Des"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Des&route=%2Fes%2Freutilizador-de-contenido"
     },
     {
       "source": "/es/reutilizador-de-contenido/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Des"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Des&route=%2Fes%2Freutilizador-de-contenido%2F"
     },
     {
       "source": "/it/riutilizzatore-contenuti",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dit"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dit&route=%2Fit%2Friutilizzatore-contenuti"
     },
     {
       "source": "/it/riutilizzatore-contenuti/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dit"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dit&route=%2Fit%2Friutilizzatore-contenuti%2F"
     },
     {
       "source": "/nl/content-repurposer",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dnl"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dnl&route=%2Fnl%2Fcontent-repurposer"
     },
     {
       "source": "/nl/content-repurposer/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dnl"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dnl&route=%2Fnl%2Fcontent-repurposer%2F"
     },
     {
       "source": "/sv/innehallsanpassare",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dpl"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dpl&route=%2Fsv%2Finnehallsanpassare"
     },
     {
       "source": "/sv/innehallsanpassare/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dpl"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dpl&route=%2Fsv%2Finnehallsanpassare%2F"
     },
     {
       "source": "/da/indholdsgenbruger",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dru"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dru&route=%2Fda%2Findholdsgenbruger"
     },
     {
       "source": "/da/indholdsgenbruger/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dru"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dru&route=%2Fda%2Findholdsgenbruger%2F"
     },
     {
       "source": "/no/innholdsfornyer",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dar"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dar&route=%2Fno%2Finnholdsfornyer"
     },
     {
       "source": "/no/innholdsfornyer/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dar"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dar&route=%2Fno%2Finnholdsfornyer%2F"
     },
     {
       "source": "/fi/sisallon-uudelleenkayttaja",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dja"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dja&route=%2Ffi%2Fsisallon-uudelleenkayttaja"
     },
     {
       "source": "/fi/sisallon-uudelleenkayttaja/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dja"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dja&route=%2Ffi%2Fsisallon-uudelleenkayttaja%2F"
     },
     {
       "source": "/zh/neirong-chongzuo-gongju",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dko"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dko&route=%2Fzh%2Fneirong-chongzuo-gongju"
     },
     {
       "source": "/zh/neirong-chongzuo-gongju/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dko"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcontent-repurposer-pratix-s-projects.vercel.app%2F%3Flang%3Dko&route=%2Fzh%2Fneirong-chongzuo-gongju%2F"
     },
     {
       "source": "/en/utm-builder",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fen%2Futm-builder"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fen%2Futm-builder&route=%2Fen%2Futm-builder"
     },
     {
       "source": "/en/utm-builder/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fen%2Futm-builder"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fen%2Futm-builder&route=%2Fen%2Futm-builder%2F"
     },
     {
       "source": "/tr/utm-olusturucu",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Ftr%2Futm-olusturucu"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Ftr%2Futm-olusturucu&route=%2Ftr%2Futm-olusturucu"
     },
     {
       "source": "/tr/utm-olusturucu/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Ftr%2Futm-olusturucu"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Ftr%2Futm-olusturucu&route=%2Ftr%2Futm-olusturucu%2F"
     },
     {
       "source": "/de/utm-builder",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fde%2Futm-builder"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fde%2Futm-builder&route=%2Fde%2Futm-builder"
     },
     {
       "source": "/de/utm-builder/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fde%2Futm-builder"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fde%2Futm-builder&route=%2Fde%2Futm-builder%2F"
     },
     {
       "source": "/fr/generateur-utm",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Ffr%2Fgenerateur-utm"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Ffr%2Fgenerateur-utm&route=%2Ffr%2Fgenerateur-utm"
     },
     {
       "source": "/fr/generateur-utm/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Ffr%2Fgenerateur-utm"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Ffr%2Fgenerateur-utm&route=%2Ffr%2Fgenerateur-utm%2F"
     },
     {
       "source": "/es/generador-utm",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fes%2Fgenerador-utm"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fes%2Fgenerador-utm&route=%2Fes%2Fgenerador-utm"
     },
     {
       "source": "/es/generador-utm/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fes%2Fgenerador-utm"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fes%2Fgenerador-utm&route=%2Fes%2Fgenerador-utm%2F"
     },
     {
       "source": "/it/generatore-utm",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fit%2Fgeneratore-utm"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fit%2Fgeneratore-utm&route=%2Fit%2Fgeneratore-utm"
     },
     {
       "source": "/it/generatore-utm/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fit%2Fgeneratore-utm"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fit%2Fgeneratore-utm&route=%2Fit%2Fgeneratore-utm%2F"
     },
     {
       "source": "/nl/utm-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fnl%2Futm-generator"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fnl%2Futm-generator&route=%2Fnl%2Futm-generator"
     },
     {
       "source": "/nl/utm-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fnl%2Futm-generator"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fnl%2Futm-generator&route=%2Fnl%2Futm-generator%2F"
     },
     {
       "source": "/sv/utm-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fsv%2Futm-generator"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fsv%2Futm-generator&route=%2Fsv%2Futm-generator"
     },
     {
       "source": "/sv/utm-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fsv%2Futm-generator"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fsv%2Futm-generator&route=%2Fsv%2Futm-generator%2F"
     },
     {
       "source": "/da/utm-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fda%2Futm-generator"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fda%2Futm-generator&route=%2Fda%2Futm-generator"
     },
     {
       "source": "/da/utm-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fda%2Futm-generator"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fda%2Futm-generator&route=%2Fda%2Futm-generator%2F"
     },
     {
       "source": "/no/utm-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fno%2Futm-generator"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fno%2Futm-generator&route=%2Fno%2Futm-generator"
     },
     {
       "source": "/no/utm-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fno%2Futm-generator"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fno%2Futm-generator&route=%2Fno%2Futm-generator%2F"
     },
     {
       "source": "/fi/utm-generaattori",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Ffi%2Futm-generaattori"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Ffi%2Futm-generaattori&route=%2Ffi%2Futm-generaattori"
     },
     {
       "source": "/fi/utm-generaattori/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Ffi%2Futm-generaattori"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Ffi%2Futm-generaattori&route=%2Ffi%2Futm-generaattori%2F"
     },
     {
       "source": "/zh/utm-jingzhui-shengchengqi",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fzh%2Futm-jingzhui-shengchengqi"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fzh%2Futm-jingzhui-shengchengqi&route=%2Fzh%2Futm-jingzhui-shengchengqi"
     },
     {
       "source": "/zh/utm-jingzhui-shengchengqi/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fzh%2Futm-jingzhui-shengchengqi"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-utm-campaign-builder.vercel.app%2Fzh%2Futm-jingzhui-shengchengqi&route=%2Fzh%2Futm-jingzhui-shengchengqi%2F"
     },
     {
       "source": "/en/delivery-zone-map",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fen%2Fdelivery-zone-map"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fen%2Fdelivery-zone-map&route=%2Fen%2Fdelivery-zone-map"
     },
     {
       "source": "/en/delivery-zone-map/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fen%2Fdelivery-zone-map%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fen%2Fdelivery-zone-map%2F&route=%2Fen%2Fdelivery-zone-map%2F"
     },
     {
       "source": "/tr/teslimat-bolgesi-haritasi",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Ftr%2Fteslimat-bolgesi-haritasi"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Ftr%2Fteslimat-bolgesi-haritasi&route=%2Ftr%2Fteslimat-bolgesi-haritasi"
     },
     {
       "source": "/tr/teslimat-bolgesi-haritasi/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Ftr%2Fteslimat-bolgesi-haritasi%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Ftr%2Fteslimat-bolgesi-haritasi%2F&route=%2Ftr%2Fteslimat-bolgesi-haritasi%2F"
     },
     {
       "source": "/de/liefergebiet-karte",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fde%2Fliefergebiet-karte"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fde%2Fliefergebiet-karte&route=%2Fde%2Fliefergebiet-karte"
     },
     {
       "source": "/de/liefergebiet-karte/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fde%2Fliefergebiet-karte%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fde%2Fliefergebiet-karte%2F&route=%2Fde%2Fliefergebiet-karte%2F"
     },
     {
       "source": "/fr/carte-zone-livraison",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Ffr%2Fcarte-zone-livraison"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Ffr%2Fcarte-zone-livraison&route=%2Ffr%2Fcarte-zone-livraison"
     },
     {
       "source": "/fr/carte-zone-livraison/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Ffr%2Fcarte-zone-livraison%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Ffr%2Fcarte-zone-livraison%2F&route=%2Ffr%2Fcarte-zone-livraison%2F"
     },
     {
       "source": "/es/mapa-zona-entrega",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fes%2Fmapa-zona-entrega"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fes%2Fmapa-zona-entrega&route=%2Fes%2Fmapa-zona-entrega"
     },
     {
       "source": "/es/mapa-zona-entrega/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fes%2Fmapa-zona-entrega%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fes%2Fmapa-zona-entrega%2F&route=%2Fes%2Fmapa-zona-entrega%2F"
     },
     {
       "source": "/it/mappa-zona-consegna",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fit%2Fmappa-zona-consegna"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fit%2Fmappa-zona-consegna&route=%2Fit%2Fmappa-zona-consegna"
     },
     {
       "source": "/it/mappa-zona-consegna/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fit%2Fmappa-zona-consegna%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fit%2Fmappa-zona-consegna%2F&route=%2Fit%2Fmappa-zona-consegna%2F"
     },
     {
       "source": "/nl/bezorggebied-kaart",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fnl%2Fbezorggebied-kaart"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fnl%2Fbezorggebied-kaart&route=%2Fnl%2Fbezorggebied-kaart"
     },
     {
       "source": "/nl/bezorggebied-kaart/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fnl%2Fbezorggebied-kaart%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fnl%2Fbezorggebied-kaart%2F&route=%2Fnl%2Fbezorggebied-kaart%2F"
     },
     {
       "source": "/sv/leveransomradeskarta",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fsv%2Fleveransomradeskarta"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fsv%2Fleveransomradeskarta&route=%2Fsv%2Fleveransomradeskarta"
     },
     {
       "source": "/sv/leveransomradeskarta/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fsv%2Fleveransomradeskarta%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fsv%2Fleveransomradeskarta%2F&route=%2Fsv%2Fleveransomradeskarta%2F"
     },
     {
       "source": "/da/leveringsomradekort",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fda%2Fleveringsomradekort"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fda%2Fleveringsomradekort&route=%2Fda%2Fleveringsomradekort"
     },
     {
       "source": "/da/leveringsomradekort/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fda%2Fleveringsomradekort%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fda%2Fleveringsomradekort%2F&route=%2Fda%2Fleveringsomradekort%2F"
     },
     {
       "source": "/no/leveringsomradekart",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fno%2Fleveringsomradekart"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fno%2Fleveringsomradekart&route=%2Fno%2Fleveringsomradekart"
     },
     {
       "source": "/no/leveringsomradekart/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fno%2Fleveringsomradekart%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fno%2Fleveringsomradekart%2F&route=%2Fno%2Fleveringsomradekart%2F"
     },
     {
       "source": "/fi/toimitusaluekartta",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Ffi%2Ftoimitusaluekartta"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Ffi%2Ftoimitusaluekartta&route=%2Ffi%2Ftoimitusaluekartta"
     },
     {
       "source": "/fi/toimitusaluekartta/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Ffi%2Ftoimitusaluekartta%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Ffi%2Ftoimitusaluekartta%2F&route=%2Ffi%2Ftoimitusaluekartta%2F"
     },
     {
       "source": "/zh/peisong-fanwei-ditu",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fzh%2Fpeisong-fanwei-ditu"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fzh%2Fpeisong-fanwei-ditu&route=%2Fzh%2Fpeisong-fanwei-ditu"
     },
     {
       "source": "/zh/peisong-fanwei-ditu/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fzh%2Fpeisong-fanwei-ditu%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fzh%2Fpeisong-fanwei-ditu%2F&route=%2Fzh%2Fpeisong-fanwei-ditu%2F"
     },
     {
       "source": "/pt/mapa-area-entrega",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fpt%2Fmapa-area-entrega"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fpt%2Fmapa-area-entrega&route=%2Fpt%2Fmapa-area-entrega"
     },
     {
       "source": "/pt/mapa-area-entrega/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fpt%2Fmapa-area-entrega%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-delivery-zone-map-pratix-s-projects.vercel.app%2Fpt%2Fmapa-area-entrega%2F&route=%2Fpt%2Fmapa-area-entrega%2F"
     },
     {
       "source": "/en/field-visit-map",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fen%2Ffield-visit-map"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fen%2Ffield-visit-map&route=%2Fen%2Ffield-visit-map"
     },
     {
       "source": "/en/field-visit-map/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fen%2Ffield-visit-map%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fen%2Ffield-visit-map%2F&route=%2Fen%2Ffield-visit-map%2F"
     },
     {
       "source": "/tr/saha-ziyaret-haritasi",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Ftr%2Fsaha-ziyaret-haritasi"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Ftr%2Fsaha-ziyaret-haritasi&route=%2Ftr%2Fsaha-ziyaret-haritasi"
     },
     {
       "source": "/tr/saha-ziyaret-haritasi/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Ftr%2Fsaha-ziyaret-haritasi%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Ftr%2Fsaha-ziyaret-haritasi%2F&route=%2Ftr%2Fsaha-ziyaret-haritasi%2F"
     },
     {
       "source": "/de/feldbesuchs-karte",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fde%2Ffeldbesuchs-karte"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fde%2Ffeldbesuchs-karte&route=%2Fde%2Ffeldbesuchs-karte"
     },
     {
       "source": "/de/feldbesuchs-karte/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fde%2Ffeldbesuchs-karte%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fde%2Ffeldbesuchs-karte%2F&route=%2Fde%2Ffeldbesuchs-karte%2F"
     },
     {
       "source": "/fr/carte-visites-terrain",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Ffr%2Fcarte-visites-terrain"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Ffr%2Fcarte-visites-terrain&route=%2Ffr%2Fcarte-visites-terrain"
     },
     {
       "source": "/fr/carte-visites-terrain/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Ffr%2Fcarte-visites-terrain%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Ffr%2Fcarte-visites-terrain%2F&route=%2Ffr%2Fcarte-visites-terrain%2F"
     },
     {
       "source": "/es/mapa-visitas-campo",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fes%2Fmapa-visitas-campo"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fes%2Fmapa-visitas-campo&route=%2Fes%2Fmapa-visitas-campo"
     },
     {
       "source": "/es/mapa-visitas-campo/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fes%2Fmapa-visitas-campo%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fes%2Fmapa-visitas-campo%2F&route=%2Fes%2Fmapa-visitas-campo%2F"
     },
     {
       "source": "/it/mappa-visite-territorio",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fit%2Fmappa-visite-territorio"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fit%2Fmappa-visite-territorio&route=%2Fit%2Fmappa-visite-territorio"
     },
     {
       "source": "/it/mappa-visite-territorio/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fit%2Fmappa-visite-territorio%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fit%2Fmappa-visite-territorio%2F&route=%2Fit%2Fmappa-visite-territorio%2F"
     },
     {
       "source": "/nl/veldbezoek-kaart",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fnl%2Fveldbezoek-kaart"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fnl%2Fveldbezoek-kaart&route=%2Fnl%2Fveldbezoek-kaart"
     },
     {
       "source": "/nl/veldbezoek-kaart/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fnl%2Fveldbezoek-kaart%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fnl%2Fveldbezoek-kaart%2F&route=%2Fnl%2Fveldbezoek-kaart%2F"
     },
     {
       "source": "/sv/faltbesokskarta",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fsv%2Ffaltbesokskarta"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fsv%2Ffaltbesokskarta&route=%2Fsv%2Ffaltbesokskarta"
     },
     {
       "source": "/sv/faltbesokskarta/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fsv%2Ffaltbesokskarta%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fsv%2Ffaltbesokskarta%2F&route=%2Fsv%2Ffaltbesokskarta%2F"
     },
     {
       "source": "/da/markbesogskort",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fda%2Fmarkbesogskort"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fda%2Fmarkbesogskort&route=%2Fda%2Fmarkbesogskort"
     },
     {
       "source": "/da/markbesogskort/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fda%2Fmarkbesogskort%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fda%2Fmarkbesogskort%2F&route=%2Fda%2Fmarkbesogskort%2F"
     },
     {
       "source": "/no/feltbesokskart",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fno%2Ffeltbesokskart"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fno%2Ffeltbesokskart&route=%2Fno%2Ffeltbesokskart"
     },
     {
       "source": "/no/feltbesokskart/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fno%2Ffeltbesokskart%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fno%2Ffeltbesokskart%2F&route=%2Fno%2Ffeltbesokskart%2F"
     },
     {
       "source": "/fi/kenttakayntikartta",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Ffi%2Fkenttakayntikartta"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Ffi%2Fkenttakayntikartta&route=%2Ffi%2Fkenttakayntikartta"
     },
     {
       "source": "/fi/kenttakayntikartta/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Ffi%2Fkenttakayntikartta%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Ffi%2Fkenttakayntikartta%2F&route=%2Ffi%2Fkenttakayntikartta%2F"
     },
     {
       "source": "/zh/waichu-fangwen-ditu",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fzh%2Fwaichu-fangwen-ditu"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fzh%2Fwaichu-fangwen-ditu&route=%2Fzh%2Fwaichu-fangwen-ditu"
     },
     {
       "source": "/zh/waichu-fangwen-ditu/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fzh%2Fwaichu-fangwen-ditu%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fzh%2Fwaichu-fangwen-ditu%2F&route=%2Fzh%2Fwaichu-fangwen-ditu%2F"
     },
     {
       "source": "/pt/mapa-visitas-campo",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fpt%2Fmapa-visitas-campo"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fpt%2Fmapa-visitas-campo&route=%2Fpt%2Fmapa-visitas-campo"
     },
     {
       "source": "/pt/mapa-visitas-campo/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fpt%2Fmapa-visitas-campo%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-field-visit-map-pratix-s-projects.vercel.app%2Fpt%2Fmapa-visitas-campo%2F&route=%2Fpt%2Fmapa-visitas-campo%2F"
     },
     {
       "source": "/en/event-parking-map",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fen%2Fevent-parking-map"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fen%2Fevent-parking-map&route=%2Fen%2Fevent-parking-map"
     },
     {
       "source": "/en/event-parking-map/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fen%2Fevent-parking-map%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fen%2Fevent-parking-map%2F&route=%2Fen%2Fevent-parking-map%2F"
     },
     {
       "source": "/tr/etkinlik-otopark-haritasi",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Ftr%2Fetkinlik-otopark-haritasi"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Ftr%2Fetkinlik-otopark-haritasi&route=%2Ftr%2Fetkinlik-otopark-haritasi"
     },
     {
       "source": "/tr/etkinlik-otopark-haritasi/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Ftr%2Fetkinlik-otopark-haritasi%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Ftr%2Fetkinlik-otopark-haritasi%2F&route=%2Ftr%2Fetkinlik-otopark-haritasi%2F"
     },
     {
       "source": "/de/event-parkplatz-karte",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fde%2Fevent-parkplatz-karte"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fde%2Fevent-parkplatz-karte&route=%2Fde%2Fevent-parkplatz-karte"
     },
     {
       "source": "/de/event-parkplatz-karte/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fde%2Fevent-parkplatz-karte%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fde%2Fevent-parkplatz-karte%2F&route=%2Fde%2Fevent-parkplatz-karte%2F"
     },
     {
       "source": "/fr/carte-evenement-parking",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Ffr%2Fcarte-evenement-parking"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Ffr%2Fcarte-evenement-parking&route=%2Ffr%2Fcarte-evenement-parking"
     },
     {
       "source": "/fr/carte-evenement-parking/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Ffr%2Fcarte-evenement-parking%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Ffr%2Fcarte-evenement-parking%2F&route=%2Ffr%2Fcarte-evenement-parking%2F"
     },
     {
       "source": "/es/mapa-evento-aparcamiento",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fes%2Fmapa-evento-aparcamiento"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fes%2Fmapa-evento-aparcamiento&route=%2Fes%2Fmapa-evento-aparcamiento"
     },
     {
       "source": "/es/mapa-evento-aparcamiento/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fes%2Fmapa-evento-aparcamiento%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fes%2Fmapa-evento-aparcamiento%2F&route=%2Fes%2Fmapa-evento-aparcamiento%2F"
     },
     {
       "source": "/it/mappa-evento-parcheggio",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fit%2Fmappa-evento-parcheggio"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fit%2Fmappa-evento-parcheggio&route=%2Fit%2Fmappa-evento-parcheggio"
     },
     {
       "source": "/it/mappa-evento-parcheggio/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fit%2Fmappa-evento-parcheggio%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fit%2Fmappa-evento-parcheggio%2F&route=%2Fit%2Fmappa-evento-parcheggio%2F"
     },
     {
       "source": "/nl/evenement-parkeerkaart",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fnl%2Fevenement-parkeerkaart"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fnl%2Fevenement-parkeerkaart&route=%2Fnl%2Fevenement-parkeerkaart"
     },
     {
       "source": "/nl/evenement-parkeerkaart/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fnl%2Fevenement-parkeerkaart%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fnl%2Fevenement-parkeerkaart%2F&route=%2Fnl%2Fevenement-parkeerkaart%2F"
     },
     {
       "source": "/sv/evenemangsparkering-karta",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fsv%2Fevenemangsparkering-karta"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fsv%2Fevenemangsparkering-karta&route=%2Fsv%2Fevenemangsparkering-karta"
     },
     {
       "source": "/sv/evenemangsparkering-karta/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fsv%2Fevenemangsparkering-karta%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fsv%2Fevenemangsparkering-karta%2F&route=%2Fsv%2Fevenemangsparkering-karta%2F"
     },
     {
       "source": "/da/event-parkeringskort",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fda%2Fevent-parkeringskort"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fda%2Fevent-parkeringskort&route=%2Fda%2Fevent-parkeringskort"
     },
     {
       "source": "/da/event-parkeringskort/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fda%2Fevent-parkeringskort%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fda%2Fevent-parkeringskort%2F&route=%2Fda%2Fevent-parkeringskort%2F"
     },
     {
       "source": "/no/event-parkeringskart",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fno%2Fevent-parkeringskart"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fno%2Fevent-parkeringskart&route=%2Fno%2Fevent-parkeringskart"
     },
     {
       "source": "/no/event-parkeringskart/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fno%2Fevent-parkeringskart%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fno%2Fevent-parkeringskart%2F&route=%2Fno%2Fevent-parkeringskart%2F"
     },
     {
       "source": "/fi/tapahtuma-pysakointikartta",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Ffi%2Ftapahtuma-pysakointikartta"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Ffi%2Ftapahtuma-pysakointikartta&route=%2Ffi%2Ftapahtuma-pysakointikartta"
     },
     {
       "source": "/fi/tapahtuma-pysakointikartta/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Ffi%2Ftapahtuma-pysakointikartta%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Ffi%2Ftapahtuma-pysakointikartta%2F&route=%2Ffi%2Ftapahtuma-pysakointikartta%2F"
     },
     {
       "source": "/zh/huodong-tingche-ditu",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fzh%2Fhuodong-tingche-ditu"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fzh%2Fhuodong-tingche-ditu&route=%2Fzh%2Fhuodong-tingche-ditu"
     },
     {
       "source": "/zh/huodong-tingche-ditu/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fzh%2Fhuodong-tingche-ditu%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fzh%2Fhuodong-tingche-ditu%2F&route=%2Fzh%2Fhuodong-tingche-ditu%2F"
     },
     {
       "source": "/pt/mapa-evento-estacionamento",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fpt%2Fmapa-evento-estacionamento"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fpt%2Fmapa-evento-estacionamento&route=%2Fpt%2Fmapa-evento-estacionamento"
     },
     {
       "source": "/pt/mapa-evento-estacionamento/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fpt%2Fmapa-evento-estacionamento%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-event-parking-map-pratix-s-projects.vercel.app%2Fpt%2Fmapa-evento-estacionamento%2F&route=%2Fpt%2Fmapa-evento-estacionamento%2F"
     },
     {
       "source": "/en/",
@@ -933,299 +1237,299 @@
     },
     {
       "source": "/en/secure-note",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Fen%2Fsecure-note"
     },
     {
       "source": "/en/secure-note/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Fen%2Fsecure-note%2F"
     },
     {
       "source": "/tr/sifreli-not",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Ftr%2Fsifreli-not"
     },
     {
       "source": "/tr/sifreli-not/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Ftr%2Fsifreli-not%2F"
     },
     {
       "source": "/de/sichere-notiz",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Fde%2Fsichere-notiz"
     },
     {
       "source": "/de/sichere-notiz/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Fde%2Fsichere-notiz%2F"
     },
     {
       "source": "/fr/note-securisee",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Ffr%2Fnote-securisee"
     },
     {
       "source": "/fr/note-securisee/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Ffr%2Fnote-securisee%2F"
     },
     {
       "source": "/es/nota-segura",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Fes%2Fnota-segura"
     },
     {
       "source": "/es/nota-segura/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Fes%2Fnota-segura%2F"
     },
     {
       "source": "/it/nota-sicura",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Fit%2Fnota-sicura"
     },
     {
       "source": "/it/nota-sicura/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Fit%2Fnota-sicura%2F"
     },
     {
       "source": "/nl/veilige-notitie",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Fnl%2Fveilige-notitie"
     },
     {
       "source": "/nl/veilige-notitie/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Fnl%2Fveilige-notitie%2F"
     },
     {
       "source": "/sv/saker-anteckning",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Fsv%2Fsaker-anteckning"
     },
     {
       "source": "/sv/saker-anteckning/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Fsv%2Fsaker-anteckning%2F"
     },
     {
       "source": "/da/sikker-note",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Fda%2Fsikker-note"
     },
     {
       "source": "/da/sikker-note/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Fda%2Fsikker-note%2F"
     },
     {
       "source": "/no/sikkert-notat",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Fno%2Fsikkert-notat"
     },
     {
       "source": "/no/sikkert-notat/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Fno%2Fsikkert-notat%2F"
     },
     {
       "source": "/fi/suojattu-muistiinpano",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Ffi%2Fsuojattu-muistiinpano"
     },
     {
       "source": "/fi/suojattu-muistiinpano/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Ffi%2Fsuojattu-muistiinpano%2F"
     },
     {
       "source": "/zh/anquan-bianjian",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Fzh%2Fanquan-bianjian"
     },
     {
       "source": "/zh/anquan-bianjian/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-secure-note.vercel.app%2F&route=%2Fzh%2Fanquan-bianjian%2F"
     },
     {
       "source": "/en/privacy-file-inspector",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Fen%2Fprivacy-file-inspector"
     },
     {
       "source": "/en/privacy-file-inspector/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Fen%2Fprivacy-file-inspector%2F"
     },
     {
       "source": "/tr/dosya-gizlilik-kontrolu",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Ftr%2Fdosya-gizlilik-kontrolu"
     },
     {
       "source": "/tr/dosya-gizlilik-kontrolu/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Ftr%2Fdosya-gizlilik-kontrolu%2F"
     },
     {
       "source": "/de/datei-datenschutzpruefer",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Fde%2Fdatei-datenschutzpruefer"
     },
     {
       "source": "/de/datei-datenschutzpruefer/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Fde%2Fdatei-datenschutzpruefer%2F"
     },
     {
       "source": "/fr/inspecteur-confidentialite-fichiers",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Ffr%2Finspecteur-confidentialite-fichiers"
     },
     {
       "source": "/fr/inspecteur-confidentialite-fichiers/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Ffr%2Finspecteur-confidentialite-fichiers%2F"
     },
     {
       "source": "/es/inspector-privacidad-archivos",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Fes%2Finspector-privacidad-archivos"
     },
     {
       "source": "/es/inspector-privacidad-archivos/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Fes%2Finspector-privacidad-archivos%2F"
     },
     {
       "source": "/it/ispettore-privacy-file",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Fit%2Fispettore-privacy-file"
     },
     {
       "source": "/it/ispettore-privacy-file/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Fit%2Fispettore-privacy-file%2F"
     },
     {
       "source": "/nl/bestandsprivacy-controle",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Fnl%2Fbestandsprivacy-controle"
     },
     {
       "source": "/nl/bestandsprivacy-controle/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Fnl%2Fbestandsprivacy-controle%2F"
     },
     {
       "source": "/sv/filintegritetskontroll",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Fsv%2Ffilintegritetskontroll"
     },
     {
       "source": "/sv/filintegritetskontroll/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Fsv%2Ffilintegritetskontroll%2F"
     },
     {
       "source": "/da/fil-privatlivstjek",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Fda%2Ffil-privatlivstjek"
     },
     {
       "source": "/da/fil-privatlivstjek/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Fda%2Ffil-privatlivstjek%2F"
     },
     {
       "source": "/no/filpersonvernkontroll",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Fno%2Ffilpersonvernkontroll"
     },
     {
       "source": "/no/filpersonvernkontroll/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Fno%2Ffilpersonvernkontroll%2F"
     },
     {
       "source": "/fi/tiedoston-yksityisyystarkistus",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Ffi%2Ftiedoston-yksityisyystarkistus"
     },
     {
       "source": "/fi/tiedoston-yksityisyystarkistus/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Ffi%2Ftiedoston-yksityisyystarkistus%2F"
     },
     {
       "source": "/zh/wenjian-yinsi-jiancha",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Fzh%2Fwenjian-yinsi-jiancha"
     },
     {
       "source": "/zh/wenjian-yinsi-jiancha/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-privacy-file-inspector.vercel.app%2F&route=%2Fzh%2Fwenjian-yinsi-jiancha%2F"
     },
     {
       "source": "/en/excel-data-cleaner",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fen%2Fexcel-data-cleaner"
     },
     {
       "source": "/en/excel-data-cleaner/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fen%2Fexcel-data-cleaner%2F"
     },
     {
       "source": "/en/schema-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fen%2Fschema-generator"
     },
     {
       "source": "/en/schema-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fen%2Fschema-generator%2F"
     },
     {
       "source": "/en/revenue-calculator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Fen%2Frevenue-calculator"
     },
     {
       "source": "/en/revenue-calculator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Fen%2Frevenue-calculator%2F"
     },
     {
       "source": "/en/ad-layout-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fen%2Fad-layout-generator"
     },
     {
       "source": "/en/ad-layout-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fen%2Fad-layout-generator%2F"
     },
     {
       "source": "/en/ai-prompt-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fen%2Fai-prompt-generator"
     },
     {
       "source": "/en/ai-prompt-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fen%2Fai-prompt-generator%2F"
     },
     {
       "source": "/en/file-compressor",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fen%2Ffile-compressor"
     },
     {
       "source": "/en/file-compressor/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fen%2Ffile-compressor%2F"
     },
     {
       "source": "/en/commerce-studio",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fen%2Fcommerce-studio"
     },
     {
       "source": "/en/commerce-studio/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fen%2Fcommerce-studio%2F"
     },
     {
       "source": "/en/pdf-editor",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fen%2Fpdf-editor"
     },
     {
       "source": "/en/pdf-editor/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fen%2Fpdf-editor%2F"
     },
     {
       "source": "/en/loan-calculator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Fen%2Floan-calculator"
     },
     {
       "source": "/en/loan-calculator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Fen%2Floan-calculator%2F"
     },
     {
       "source": "/en/debt-payoff-calculator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fen%2Fdebt-payoff-calculator"
     },
     {
       "source": "/en/debt-payoff-calculator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fen%2Fdebt-payoff-calculator%2F"
     },
     {
       "source": "/en/net-worth-calculator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fen%2Fnet-worth-calculator"
     },
     {
       "source": "/en/net-worth-calculator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fen%2Fnet-worth-calculator%2F"
     },
     {
       "source": "/en/file-bridge",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fen%2Ffile-bridge"
     },
     {
       "source": "/en/file-bridge/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fen%2Ffile-bridge%2F"
     },
     {
       "source": "/en/content-creator-studio",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fen%2Fcontent-creator-studio"
     },
     {
       "source": "/en/content-creator-studio/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fen%2Fcontent-creator-studio%2F"
     },
     {
       "source": "/tr/",
@@ -1237,107 +1541,107 @@
     },
     {
       "source": "/tr/excel-veri-temizleyici",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Ftr%2Fexcel-veri-temizleyici"
     },
     {
       "source": "/tr/excel-veri-temizleyici/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Ftr%2Fexcel-veri-temizleyici%2F"
     },
     {
       "source": "/tr/schema-olusturucu",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Ftr%2Fschema-olusturucu"
     },
     {
       "source": "/tr/schema-olusturucu/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Ftr%2Fschema-olusturucu%2F"
     },
     {
       "source": "/tr/gelir-hesaplayici",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Ftr%2Fgelir-hesaplayici"
     },
     {
       "source": "/tr/gelir-hesaplayici/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Ftr%2Fgelir-hesaplayici%2F"
     },
     {
       "source": "/tr/reklam-yerlesim-olusturucu",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Ftr%2Freklam-yerlesim-olusturucu"
     },
     {
       "source": "/tr/reklam-yerlesim-olusturucu/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Ftr%2Freklam-yerlesim-olusturucu%2F"
     },
     {
       "source": "/tr/yapay-zeka-prompt-olusturucu",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Ftr%2Fyapay-zeka-prompt-olusturucu"
     },
     {
       "source": "/tr/yapay-zeka-prompt-olusturucu/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Ftr%2Fyapay-zeka-prompt-olusturucu%2F"
     },
     {
       "source": "/tr/dosya-sikistirici",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Ftr%2Fdosya-sikistirici"
     },
     {
       "source": "/tr/dosya-sikistirici/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Ftr%2Fdosya-sikistirici%2F"
     },
     {
       "source": "/tr/ticaret-studyosu",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Ftr%2Fticaret-studyosu"
     },
     {
       "source": "/tr/ticaret-studyosu/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Ftr%2Fticaret-studyosu%2F"
     },
     {
       "source": "/tr/pdf-duzenleyici",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Ftr%2Fpdf-duzenleyici"
     },
     {
       "source": "/tr/pdf-duzenleyici/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Ftr%2Fpdf-duzenleyici%2F"
     },
     {
       "source": "/tr/kredi-hesaplayici",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Ftr%2Fkredi-hesaplayici"
     },
     {
       "source": "/tr/kredi-hesaplayici/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Ftr%2Fkredi-hesaplayici%2F"
     },
     {
       "source": "/tr/borc-kapatma-hesaplayici",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Ftr%2Fborc-kapatma-hesaplayici"
     },
     {
       "source": "/tr/borc-kapatma-hesaplayici/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Ftr%2Fborc-kapatma-hesaplayici%2F"
     },
     {
       "source": "/tr/net-deger-hesaplayici",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Ftr%2Fnet-deger-hesaplayici"
     },
     {
       "source": "/tr/net-deger-hesaplayici/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Ftr%2Fnet-deger-hesaplayici%2F"
     },
     {
       "source": "/tr/dosya-koprusu",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Ftr%2Fdosya-koprusu"
     },
     {
       "source": "/tr/dosya-koprusu/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Ftr%2Fdosya-koprusu%2F"
     },
     {
       "source": "/tr/icerik-uretici-studyosu",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Ftr%2Ficerik-uretici-studyosu"
     },
     {
       "source": "/tr/icerik-uretici-studyosu/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Ftr%2Ficerik-uretici-studyosu%2F"
     },
     {
       "source": "/de/",
@@ -1349,107 +1653,107 @@
     },
     {
       "source": "/de/excel-datenbereinigung",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fde%2Fexcel-datenbereinigung"
     },
     {
       "source": "/de/excel-datenbereinigung/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fde%2Fexcel-datenbereinigung%2F"
     },
     {
       "source": "/de/schema-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fde%2Fschema-generator"
     },
     {
       "source": "/de/schema-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fde%2Fschema-generator%2F"
     },
     {
       "source": "/de/umsatzrechner",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Fde%2Fumsatzrechner"
     },
     {
       "source": "/de/umsatzrechner/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Fde%2Fumsatzrechner%2F"
     },
     {
       "source": "/de/werbelayout-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fde%2Fwerbelayout-generator"
     },
     {
       "source": "/de/werbelayout-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fde%2Fwerbelayout-generator%2F"
     },
     {
       "source": "/de/ki-prompt-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fde%2Fki-prompt-generator"
     },
     {
       "source": "/de/ki-prompt-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fde%2Fki-prompt-generator%2F"
     },
     {
       "source": "/de/dateikomprimierer",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fde%2Fdateikomprimierer"
     },
     {
       "source": "/de/dateikomprimierer/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fde%2Fdateikomprimierer%2F"
     },
     {
       "source": "/de/commerce-studio",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fde%2Fcommerce-studio"
     },
     {
       "source": "/de/commerce-studio/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fde%2Fcommerce-studio%2F"
     },
     {
       "source": "/de/pdf-editor",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fde%2Fpdf-editor"
     },
     {
       "source": "/de/pdf-editor/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fde%2Fpdf-editor%2F"
     },
     {
       "source": "/de/kreditrechner",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Fde%2Fkreditrechner"
     },
     {
       "source": "/de/kreditrechner/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Fde%2Fkreditrechner%2F"
     },
     {
       "source": "/de/schuldentilgungsrechner",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fde%2Fschuldentilgungsrechner"
     },
     {
       "source": "/de/schuldentilgungsrechner/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fde%2Fschuldentilgungsrechner%2F"
     },
     {
       "source": "/de/nettovermoegensrechner",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fde%2Fnettovermoegensrechner"
     },
     {
       "source": "/de/nettovermoegensrechner/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fde%2Fnettovermoegensrechner%2F"
     },
     {
       "source": "/de/dateibruecke",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fde%2Fdateibruecke"
     },
     {
       "source": "/de/dateibruecke/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fde%2Fdateibruecke%2F"
     },
     {
       "source": "/de/content-creator-studio",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fde%2Fcontent-creator-studio"
     },
     {
       "source": "/de/content-creator-studio/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fde%2Fcontent-creator-studio%2F"
     },
     {
       "source": "/fr/",
@@ -1461,107 +1765,107 @@
     },
     {
       "source": "/fr/nettoyeur-de-donnees-excel",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Ffr%2Fnettoyeur-de-donnees-excel"
     },
     {
       "source": "/fr/nettoyeur-de-donnees-excel/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Ffr%2Fnettoyeur-de-donnees-excel%2F"
     },
     {
       "source": "/fr/generateur-de-schema",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Ffr%2Fgenerateur-de-schema"
     },
     {
       "source": "/fr/generateur-de-schema/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Ffr%2Fgenerateur-de-schema%2F"
     },
     {
       "source": "/fr/calculateur-de-revenus",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Ffr%2Fcalculateur-de-revenus"
     },
     {
       "source": "/fr/calculateur-de-revenus/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Ffr%2Fcalculateur-de-revenus%2F"
     },
     {
       "source": "/fr/generateur-de-mise-en-page-publicitaire",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Ffr%2Fgenerateur-de-mise-en-page-publicitaire"
     },
     {
       "source": "/fr/generateur-de-mise-en-page-publicitaire/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Ffr%2Fgenerateur-de-mise-en-page-publicitaire%2F"
     },
     {
       "source": "/fr/generateur-de-prompts-ia",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Ffr%2Fgenerateur-de-prompts-ia"
     },
     {
       "source": "/fr/generateur-de-prompts-ia/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Ffr%2Fgenerateur-de-prompts-ia%2F"
     },
     {
       "source": "/fr/compresseur-de-fichiers",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Ffr%2Fcompresseur-de-fichiers"
     },
     {
       "source": "/fr/compresseur-de-fichiers/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Ffr%2Fcompresseur-de-fichiers%2F"
     },
     {
       "source": "/fr/studio-commerce",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Ffr%2Fstudio-commerce"
     },
     {
       "source": "/fr/studio-commerce/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Ffr%2Fstudio-commerce%2F"
     },
     {
       "source": "/fr/editeur-pdf",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Ffr%2Fediteur-pdf"
     },
     {
       "source": "/fr/editeur-pdf/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Ffr%2Fediteur-pdf%2F"
     },
     {
       "source": "/fr/calculateur-de-pret",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Ffr%2Fcalculateur-de-pret"
     },
     {
       "source": "/fr/calculateur-de-pret/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Ffr%2Fcalculateur-de-pret%2F"
     },
     {
       "source": "/fr/calculateur-de-remboursement-de-dettes",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Ffr%2Fcalculateur-de-remboursement-de-dettes"
     },
     {
       "source": "/fr/calculateur-de-remboursement-de-dettes/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Ffr%2Fcalculateur-de-remboursement-de-dettes%2F"
     },
     {
       "source": "/fr/calculateur-de-patrimoine-net",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Ffr%2Fcalculateur-de-patrimoine-net"
     },
     {
       "source": "/fr/calculateur-de-patrimoine-net/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Ffr%2Fcalculateur-de-patrimoine-net%2F"
     },
     {
       "source": "/fr/pont-de-fichiers",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Ffr%2Fpont-de-fichiers"
     },
     {
       "source": "/fr/pont-de-fichiers/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Ffr%2Fpont-de-fichiers%2F"
     },
     {
       "source": "/fr/studio-de-creation-de-contenu",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Ffr%2Fstudio-de-creation-de-contenu"
     },
     {
       "source": "/fr/studio-de-creation-de-contenu/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Ffr%2Fstudio-de-creation-de-contenu%2F"
     },
     {
       "source": "/es/",
@@ -1573,107 +1877,107 @@
     },
     {
       "source": "/es/limpiador-de-datos-excel",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fes%2Flimpiador-de-datos-excel"
     },
     {
       "source": "/es/limpiador-de-datos-excel/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fes%2Flimpiador-de-datos-excel%2F"
     },
     {
       "source": "/es/generador-de-schema",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fes%2Fgenerador-de-schema"
     },
     {
       "source": "/es/generador-de-schema/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fes%2Fgenerador-de-schema%2F"
     },
     {
       "source": "/es/calculadora-de-ingresos",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Fes%2Fcalculadora-de-ingresos"
     },
     {
       "source": "/es/calculadora-de-ingresos/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Fes%2Fcalculadora-de-ingresos%2F"
     },
     {
       "source": "/es/generador-de-diseno-publicitario",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fes%2Fgenerador-de-diseno-publicitario"
     },
     {
       "source": "/es/generador-de-diseno-publicitario/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fes%2Fgenerador-de-diseno-publicitario%2F"
     },
     {
       "source": "/es/generador-de-prompts-ia",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fes%2Fgenerador-de-prompts-ia"
     },
     {
       "source": "/es/generador-de-prompts-ia/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fes%2Fgenerador-de-prompts-ia%2F"
     },
     {
       "source": "/es/compresor-de-archivos",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fes%2Fcompresor-de-archivos"
     },
     {
       "source": "/es/compresor-de-archivos/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fes%2Fcompresor-de-archivos%2F"
     },
     {
       "source": "/es/estudio-de-comercio",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fes%2Festudio-de-comercio"
     },
     {
       "source": "/es/estudio-de-comercio/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fes%2Festudio-de-comercio%2F"
     },
     {
       "source": "/es/editor-pdf",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fes%2Feditor-pdf"
     },
     {
       "source": "/es/editor-pdf/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fes%2Feditor-pdf%2F"
     },
     {
       "source": "/es/calculadora-de-prestamos",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Fes%2Fcalculadora-de-prestamos"
     },
     {
       "source": "/es/calculadora-de-prestamos/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Fes%2Fcalculadora-de-prestamos%2F"
     },
     {
       "source": "/es/calculadora-de-pago-de-deudas",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fes%2Fcalculadora-de-pago-de-deudas"
     },
     {
       "source": "/es/calculadora-de-pago-de-deudas/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fes%2Fcalculadora-de-pago-de-deudas%2F"
     },
     {
       "source": "/es/calculadora-de-patrimonio-neto",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fes%2Fcalculadora-de-patrimonio-neto"
     },
     {
       "source": "/es/calculadora-de-patrimonio-neto/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fes%2Fcalculadora-de-patrimonio-neto%2F"
     },
     {
       "source": "/es/puente-de-archivos",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fes%2Fpuente-de-archivos"
     },
     {
       "source": "/es/puente-de-archivos/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fes%2Fpuente-de-archivos%2F"
     },
     {
       "source": "/es/estudio-de-creacion-de-contenido",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fes%2Festudio-de-creacion-de-contenido"
     },
     {
       "source": "/es/estudio-de-creacion-de-contenido/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fes%2Festudio-de-creacion-de-contenido%2F"
     },
     {
       "source": "/it/",
@@ -1685,107 +1989,107 @@
     },
     {
       "source": "/it/pulizia-dati-excel",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fit%2Fpulizia-dati-excel"
     },
     {
       "source": "/it/pulizia-dati-excel/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fit%2Fpulizia-dati-excel%2F"
     },
     {
       "source": "/it/generatore-di-schema",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fit%2Fgeneratore-di-schema"
     },
     {
       "source": "/it/generatore-di-schema/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fit%2Fgeneratore-di-schema%2F"
     },
     {
       "source": "/it/calcolatore-entrate",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Fit%2Fcalcolatore-entrate"
     },
     {
       "source": "/it/calcolatore-entrate/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Fit%2Fcalcolatore-entrate%2F"
     },
     {
       "source": "/it/generatore-layout-pubblicitario",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fit%2Fgeneratore-layout-pubblicitario"
     },
     {
       "source": "/it/generatore-layout-pubblicitario/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fit%2Fgeneratore-layout-pubblicitario%2F"
     },
     {
       "source": "/it/generatore-di-prompt-ia",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fit%2Fgeneratore-di-prompt-ia"
     },
     {
       "source": "/it/generatore-di-prompt-ia/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fit%2Fgeneratore-di-prompt-ia%2F"
     },
     {
       "source": "/it/compressore-di-file",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fit%2Fcompressore-di-file"
     },
     {
       "source": "/it/compressore-di-file/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fit%2Fcompressore-di-file%2F"
     },
     {
       "source": "/it/studio-commerce",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fit%2Fstudio-commerce"
     },
     {
       "source": "/it/studio-commerce/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fit%2Fstudio-commerce%2F"
     },
     {
       "source": "/it/editor-pdf",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fit%2Feditor-pdf"
     },
     {
       "source": "/it/editor-pdf/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fit%2Feditor-pdf%2F"
     },
     {
       "source": "/it/calcolatore-di-prestiti",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Fit%2Fcalcolatore-di-prestiti"
     },
     {
       "source": "/it/calcolatore-di-prestiti/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Fit%2Fcalcolatore-di-prestiti%2F"
     },
     {
       "source": "/it/calcolatore-estinzione-debiti",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fit%2Fcalcolatore-estinzione-debiti"
     },
     {
       "source": "/it/calcolatore-estinzione-debiti/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fit%2Fcalcolatore-estinzione-debiti%2F"
     },
     {
       "source": "/it/calcolatore-del-patrimonio-netto",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fit%2Fcalcolatore-del-patrimonio-netto"
     },
     {
       "source": "/it/calcolatore-del-patrimonio-netto/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fit%2Fcalcolatore-del-patrimonio-netto%2F"
     },
     {
       "source": "/it/ponte-file",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fit%2Fponte-file"
     },
     {
       "source": "/it/ponte-file/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fit%2Fponte-file%2F"
     },
     {
       "source": "/it/studio-creazione-contenuti",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fit%2Fstudio-creazione-contenuti"
     },
     {
       "source": "/it/studio-creazione-contenuti/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fit%2Fstudio-creazione-contenuti%2F"
     },
     {
       "source": "/nl/",
@@ -1797,107 +2101,107 @@
     },
     {
       "source": "/nl/excel-gegevensreiniger",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fnl%2Fexcel-gegevensreiniger"
     },
     {
       "source": "/nl/excel-gegevensreiniger/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fnl%2Fexcel-gegevensreiniger%2F"
     },
     {
       "source": "/nl/schema-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fnl%2Fschema-generator"
     },
     {
       "source": "/nl/schema-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fnl%2Fschema-generator%2F"
     },
     {
       "source": "/nl/inkomsten-calculator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Fnl%2Finkomsten-calculator"
     },
     {
       "source": "/nl/inkomsten-calculator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Fnl%2Finkomsten-calculator%2F"
     },
     {
       "source": "/nl/advertentie-layout-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fnl%2Fadvertentie-layout-generator"
     },
     {
       "source": "/nl/advertentie-layout-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fnl%2Fadvertentie-layout-generator%2F"
     },
     {
       "source": "/nl/ai-promptgenerator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fnl%2Fai-promptgenerator"
     },
     {
       "source": "/nl/ai-promptgenerator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fnl%2Fai-promptgenerator%2F"
     },
     {
       "source": "/nl/bestandscompressor",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fnl%2Fbestandscompressor"
     },
     {
       "source": "/nl/bestandscompressor/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fnl%2Fbestandscompressor%2F"
     },
     {
       "source": "/nl/commerce-studio",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fnl%2Fcommerce-studio"
     },
     {
       "source": "/nl/commerce-studio/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fnl%2Fcommerce-studio%2F"
     },
     {
       "source": "/nl/pdf-editor",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fnl%2Fpdf-editor"
     },
     {
       "source": "/nl/pdf-editor/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fnl%2Fpdf-editor%2F"
     },
     {
       "source": "/nl/leningcalculator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Fnl%2Fleningcalculator"
     },
     {
       "source": "/nl/leningcalculator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Fnl%2Fleningcalculator%2F"
     },
     {
       "source": "/nl/schuldaflossingscalculator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fnl%2Fschuldaflossingscalculator"
     },
     {
       "source": "/nl/schuldaflossingscalculator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fnl%2Fschuldaflossingscalculator%2F"
     },
     {
       "source": "/nl/nettovermogen-calculator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fnl%2Fnettovermogen-calculator"
     },
     {
       "source": "/nl/nettovermogen-calculator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fnl%2Fnettovermogen-calculator%2F"
     },
     {
       "source": "/nl/bestandsbrug",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fnl%2Fbestandsbrug"
     },
     {
       "source": "/nl/bestandsbrug/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fnl%2Fbestandsbrug%2F"
     },
     {
       "source": "/nl/contentcreator-studio",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fnl%2Fcontentcreator-studio"
     },
     {
       "source": "/nl/contentcreator-studio/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fnl%2Fcontentcreator-studio%2F"
     },
     {
       "source": "/sv/",
@@ -1909,107 +2213,107 @@
     },
     {
       "source": "/sv/excel-datarensare",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fsv%2Fexcel-datarensare"
     },
     {
       "source": "/sv/excel-datarensare/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fsv%2Fexcel-datarensare%2F"
     },
     {
       "source": "/sv/schema-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fsv%2Fschema-generator"
     },
     {
       "source": "/sv/schema-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fsv%2Fschema-generator%2F"
     },
     {
       "source": "/sv/intaktskalkylator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Fsv%2Fintaktskalkylator"
     },
     {
       "source": "/sv/intaktskalkylator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Fsv%2Fintaktskalkylator%2F"
     },
     {
       "source": "/sv/annonslayout-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fsv%2Fannonslayout-generator"
     },
     {
       "source": "/sv/annonslayout-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fsv%2Fannonslayout-generator%2F"
     },
     {
       "source": "/sv/ai-promptgenerator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fsv%2Fai-promptgenerator"
     },
     {
       "source": "/sv/ai-promptgenerator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fsv%2Fai-promptgenerator%2F"
     },
     {
       "source": "/sv/filkompressor",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fsv%2Ffilkompressor"
     },
     {
       "source": "/sv/filkompressor/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fsv%2Ffilkompressor%2F"
     },
     {
       "source": "/sv/handelsstudio",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fsv%2Fhandelsstudio"
     },
     {
       "source": "/sv/handelsstudio/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fsv%2Fhandelsstudio%2F"
     },
     {
       "source": "/sv/pdf-redigerare",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fsv%2Fpdf-redigerare"
     },
     {
       "source": "/sv/pdf-redigerare/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fsv%2Fpdf-redigerare%2F"
     },
     {
       "source": "/sv/lanekalkylator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Fsv%2Flanekalkylator"
     },
     {
       "source": "/sv/lanekalkylator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Fsv%2Flanekalkylator%2F"
     },
     {
       "source": "/sv/skuldavbetalningskalkylator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fsv%2Fskuldavbetalningskalkylator"
     },
     {
       "source": "/sv/skuldavbetalningskalkylator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fsv%2Fskuldavbetalningskalkylator%2F"
     },
     {
       "source": "/sv/nettofoermoegenhetskalkylator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fsv%2Fnettofoermoegenhetskalkylator"
     },
     {
       "source": "/sv/nettofoermoegenhetskalkylator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fsv%2Fnettofoermoegenhetskalkylator%2F"
     },
     {
       "source": "/sv/filbrygga",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fsv%2Ffilbrygga"
     },
     {
       "source": "/sv/filbrygga/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fsv%2Ffilbrygga%2F"
     },
     {
       "source": "/sv/innehallsskaparstudio",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fsv%2Finnehallsskaparstudio"
     },
     {
       "source": "/sv/innehallsskaparstudio/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fsv%2Finnehallsskaparstudio%2F"
     },
     {
       "source": "/da/",
@@ -2021,107 +2325,107 @@
     },
     {
       "source": "/da/excel-datarenser",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fda%2Fexcel-datarenser"
     },
     {
       "source": "/da/excel-datarenser/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fda%2Fexcel-datarenser%2F"
     },
     {
       "source": "/da/schema-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fda%2Fschema-generator"
     },
     {
       "source": "/da/schema-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fda%2Fschema-generator%2F"
     },
     {
       "source": "/da/indtaegtsberegner",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Fda%2Findtaegtsberegner"
     },
     {
       "source": "/da/indtaegtsberegner/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Fda%2Findtaegtsberegner%2F"
     },
     {
       "source": "/da/annonce-layout-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fda%2Fannonce-layout-generator"
     },
     {
       "source": "/da/annonce-layout-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fda%2Fannonce-layout-generator%2F"
     },
     {
       "source": "/da/ai-promptgenerator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fda%2Fai-promptgenerator"
     },
     {
       "source": "/da/ai-promptgenerator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fda%2Fai-promptgenerator%2F"
     },
     {
       "source": "/da/filkompressor",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fda%2Ffilkompressor"
     },
     {
       "source": "/da/filkompressor/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fda%2Ffilkompressor%2F"
     },
     {
       "source": "/da/handelsstudio",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fda%2Fhandelsstudio"
     },
     {
       "source": "/da/handelsstudio/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fda%2Fhandelsstudio%2F"
     },
     {
       "source": "/da/pdf-editor",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fda%2Fpdf-editor"
     },
     {
       "source": "/da/pdf-editor/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fda%2Fpdf-editor%2F"
     },
     {
       "source": "/da/laaneberegner",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Fda%2Flaaneberegner"
     },
     {
       "source": "/da/laaneberegner/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Fda%2Flaaneberegner%2F"
     },
     {
       "source": "/da/gaeldsafviklingsberegner",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fda%2Fgaeldsafviklingsberegner"
     },
     {
       "source": "/da/gaeldsafviklingsberegner/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fda%2Fgaeldsafviklingsberegner%2F"
     },
     {
       "source": "/da/nettoformueberegner",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fda%2Fnettoformueberegner"
     },
     {
       "source": "/da/nettoformueberegner/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fda%2Fnettoformueberegner%2F"
     },
     {
       "source": "/da/filbro",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fda%2Ffilbro"
     },
     {
       "source": "/da/filbro/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fda%2Ffilbro%2F"
     },
     {
       "source": "/da/indholdsskaber-studie",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fda%2Findholdsskaber-studie"
     },
     {
       "source": "/da/indholdsskaber-studie/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fda%2Findholdsskaber-studie%2F"
     },
     {
       "source": "/no/",
@@ -2133,107 +2437,107 @@
     },
     {
       "source": "/no/excel-datarenser",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fno%2Fexcel-datarenser"
     },
     {
       "source": "/no/excel-datarenser/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fno%2Fexcel-datarenser%2F"
     },
     {
       "source": "/no/skjemagenerator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fno%2Fskjemagenerator"
     },
     {
       "source": "/no/skjemagenerator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fno%2Fskjemagenerator%2F"
     },
     {
       "source": "/no/inntektskalkulator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Fno%2Finntektskalkulator"
     },
     {
       "source": "/no/inntektskalkulator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Fno%2Finntektskalkulator%2F"
     },
     {
       "source": "/no/annonselayout-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fno%2Fannonselayout-generator"
     },
     {
       "source": "/no/annonselayout-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fno%2Fannonselayout-generator%2F"
     },
     {
       "source": "/no/ai-promptgenerator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fno%2Fai-promptgenerator"
     },
     {
       "source": "/no/ai-promptgenerator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fno%2Fai-promptgenerator%2F"
     },
     {
       "source": "/no/filkompressor",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fno%2Ffilkompressor"
     },
     {
       "source": "/no/filkompressor/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fno%2Ffilkompressor%2F"
     },
     {
       "source": "/no/handelsstudio",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fno%2Fhandelsstudio"
     },
     {
       "source": "/no/handelsstudio/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fno%2Fhandelsstudio%2F"
     },
     {
       "source": "/no/pdf-redigerer",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fno%2Fpdf-redigerer"
     },
     {
       "source": "/no/pdf-redigerer/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fno%2Fpdf-redigerer%2F"
     },
     {
       "source": "/no/lanekalkulator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Fno%2Flanekalkulator"
     },
     {
       "source": "/no/lanekalkulator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Fno%2Flanekalkulator%2F"
     },
     {
       "source": "/no/gjeldsnedbetalingskalkulator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fno%2Fgjeldsnedbetalingskalkulator"
     },
     {
       "source": "/no/gjeldsnedbetalingskalkulator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fno%2Fgjeldsnedbetalingskalkulator%2F"
     },
     {
       "source": "/no/nettoformuekalkulator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fno%2Fnettoformuekalkulator"
     },
     {
       "source": "/no/nettoformuekalkulator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fno%2Fnettoformuekalkulator%2F"
     },
     {
       "source": "/no/filbro",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fno%2Ffilbro"
     },
     {
       "source": "/no/filbro/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fno%2Ffilbro%2F"
     },
     {
       "source": "/no/innholdsskaperstudio",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fno%2Finnholdsskaperstudio"
     },
     {
       "source": "/no/innholdsskaperstudio/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fno%2Finnholdsskaperstudio%2F"
     },
     {
       "source": "/fi/",
@@ -2245,107 +2549,107 @@
     },
     {
       "source": "/fi/excel-datan-puhdistaja",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Ffi%2Fexcel-datan-puhdistaja"
     },
     {
       "source": "/fi/excel-datan-puhdistaja/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Ffi%2Fexcel-datan-puhdistaja%2F"
     },
     {
       "source": "/fi/skeemageneraattori",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Ffi%2Fskeemageneraattori"
     },
     {
       "source": "/fi/skeemageneraattori/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Ffi%2Fskeemageneraattori%2F"
     },
     {
       "source": "/fi/tulolaskuri",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Ffi%2Ftulolaskuri"
     },
     {
       "source": "/fi/tulolaskuri/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Ffi%2Ftulolaskuri%2F"
     },
     {
       "source": "/fi/mainosasettelun-generaattori",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Ffi%2Fmainosasettelun-generaattori"
     },
     {
       "source": "/fi/mainosasettelun-generaattori/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Ffi%2Fmainosasettelun-generaattori%2F"
     },
     {
       "source": "/fi/tekoaly-kehotegeneraattori",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Ffi%2Ftekoaly-kehotegeneraattori"
     },
     {
       "source": "/fi/tekoaly-kehotegeneraattori/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Ffi%2Ftekoaly-kehotegeneraattori%2F"
     },
     {
       "source": "/fi/tiedostopakkaaja",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Ffi%2Ftiedostopakkaaja"
     },
     {
       "source": "/fi/tiedostopakkaaja/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Ffi%2Ftiedostopakkaaja%2F"
     },
     {
       "source": "/fi/kaupankayntistudio",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Ffi%2Fkaupankayntistudio"
     },
     {
       "source": "/fi/kaupankayntistudio/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Ffi%2Fkaupankayntistudio%2F"
     },
     {
       "source": "/fi/pdf-editori",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Ffi%2Fpdf-editori"
     },
     {
       "source": "/fi/pdf-editori/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Ffi%2Fpdf-editori%2F"
     },
     {
       "source": "/fi/lainalaskuri",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Ffi%2Flainalaskuri"
     },
     {
       "source": "/fi/lainalaskuri/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Ffi%2Flainalaskuri%2F"
     },
     {
       "source": "/fi/velanmaksulaskuri",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Ffi%2Fvelanmaksulaskuri"
     },
     {
       "source": "/fi/velanmaksulaskuri/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Ffi%2Fvelanmaksulaskuri%2F"
     },
     {
       "source": "/fi/nettovarallisuuslaskuri",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Ffi%2Fnettovarallisuuslaskuri"
     },
     {
       "source": "/fi/nettovarallisuuslaskuri/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Ffi%2Fnettovarallisuuslaskuri%2F"
     },
     {
       "source": "/fi/tiedostosilta",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Ffi%2Ftiedostosilta"
     },
     {
       "source": "/fi/tiedostosilta/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Ffi%2Ftiedostosilta%2F"
     },
     {
       "source": "/fi/sisallontuottajan-studio",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Ffi%2Fsisallontuottajan-studio"
     },
     {
       "source": "/fi/sisallontuottajan-studio/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Ffi%2Fsisallontuottajan-studio%2F"
     },
     {
       "source": "/zh/",
@@ -2357,107 +2661,107 @@
     },
     {
       "source": "/zh/excel-shuju-qingliqi",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fzh%2Fexcel-shuju-qingliqi"
     },
     {
       "source": "/zh/excel-shuju-qingliqi/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fzh%2Fexcel-shuju-qingliqi%2F"
     },
     {
       "source": "/zh/jiegouhua-shuju-shengchengqi",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fzh%2Fjiegouhua-shuju-shengchengqi"
     },
     {
       "source": "/zh/jiegouhua-shuju-shengchengqi/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fzh%2Fjiegouhua-shuju-shengchengqi%2F"
     },
     {
       "source": "/zh/shouru-jisuanqi",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Fzh%2Fshouru-jisuanqi"
     },
     {
       "source": "/zh/shouru-jisuanqi/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Fzh%2Fshouru-jisuanqi%2F"
     },
     {
       "source": "/zh/guanggao-buju-shengchengqi",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fzh%2Fguanggao-buju-shengchengqi"
     },
     {
       "source": "/zh/guanggao-buju-shengchengqi/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fzh%2Fguanggao-buju-shengchengqi%2F"
     },
     {
       "source": "/zh/rengong-zhineng-tishi-ci-shengchengqi",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fzh%2Frengong-zhineng-tishi-ci-shengchengqi"
     },
     {
       "source": "/zh/rengong-zhineng-tishi-ci-shengchengqi/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fzh%2Frengong-zhineng-tishi-ci-shengchengqi%2F"
     },
     {
       "source": "/zh/wenjian-yasuoqi",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fzh%2Fwenjian-yasuoqi"
     },
     {
       "source": "/zh/wenjian-yasuoqi/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fzh%2Fwenjian-yasuoqi%2F"
     },
     {
       "source": "/zh/dian-shang-gongzuoshi",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fzh%2Fdian-shang-gongzuoshi"
     },
     {
       "source": "/zh/dian-shang-gongzuoshi/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fzh%2Fdian-shang-gongzuoshi%2F"
     },
     {
       "source": "/zh/pdf-bianjiqi",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fzh%2Fpdf-bianjiqi"
     },
     {
       "source": "/zh/pdf-bianjiqi/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fzh%2Fpdf-bianjiqi%2F"
     },
     {
       "source": "/zh/daikuan-jisuanqi",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Fzh%2Fdaikuan-jisuanqi"
     },
     {
       "source": "/zh/daikuan-jisuanqi/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Fzh%2Fdaikuan-jisuanqi%2F"
     },
     {
       "source": "/zh/zhaiwu-huankuan-jisuanqi",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fzh%2Fzhaiwu-huankuan-jisuanqi"
     },
     {
       "source": "/zh/zhaiwu-huankuan-jisuanqi/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fzh%2Fzhaiwu-huankuan-jisuanqi%2F"
     },
     {
       "source": "/zh/jing-zichan-jisuanqi",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fzh%2Fjing-zichan-jisuanqi"
     },
     {
       "source": "/zh/jing-zichan-jisuanqi/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fzh%2Fjing-zichan-jisuanqi%2F"
     },
     {
       "source": "/zh/wenjian-qiaojie",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fzh%2Fwenjian-qiaojie"
     },
     {
       "source": "/zh/wenjian-qiaojie/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fzh%2Fwenjian-qiaojie%2F"
     },
     {
       "source": "/zh/neirong-chuangzuozhe-gongzuoshi",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fzh%2Fneirong-chuangzuozhe-gongzuoshi"
     },
     {
       "source": "/zh/neirong-chuangzuozhe-gongzuoshi/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fzh%2Fneirong-chuangzuozhe-gongzuoshi%2F"
     },
     {
       "source": "/bridge/:path*",
@@ -2465,15 +2769,15 @@
     },
     {
       "source": "/bridge",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fbridge"
     },
     {
       "source": "/bridge/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2F&route=%2Fbridge%2F"
     },
     {
       "source": "/manifest.webmanifest",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2Fmanifest.webmanifest"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2Fmanifest.webmanifest&route=%2Fmanifest.webmanifest"
     },
     {
       "source": "/assets/:path*",
@@ -2481,11 +2785,11 @@
     },
     {
       "source": "/favicon.ico",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2Ffavicon.ico"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2Ffavicon.ico&route=%2Ffavicon.ico"
     },
     {
       "source": "/sw.js",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2Fsw.js"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-bridge.vercel.app%2Fsw.js&route=%2Fsw.js"
     },
     {
       "source": "/compressor/:path*",
@@ -2493,11 +2797,11 @@
     },
     {
       "source": "/compressor",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fcompressor"
     },
     {
       "source": "/compressor/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcompressor-murex.vercel.app%2F&route=%2Fcompressor%2F"
     },
     {
       "source": "/prompter/:path*",
@@ -2505,11 +2809,11 @@
     },
     {
       "source": "/prompter",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fprompter"
     },
     {
       "source": "/prompter/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fprompter-wine-three.vercel.app%2F&route=%2Fprompter%2F"
     },
     {
       "source": "/revenue/:path*",
@@ -2517,11 +2821,11 @@
     },
     {
       "source": "/revenue",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Frevenue"
     },
     {
       "source": "/revenue/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Frevenue-khaki-seven.vercel.app%2F&route=%2Frevenue%2F"
     },
     {
       "source": "/ads/:path*",
@@ -2529,11 +2833,11 @@
     },
     {
       "source": "/ads",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fads"
     },
     {
       "source": "/ads/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fbanner-placeholder-generator.vercel.app%2F&route=%2Fads%2F"
     },
     {
       "source": "/cleaner/:path*",
@@ -2541,11 +2845,11 @@
     },
     {
       "source": "/cleaner",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fcleaner"
     },
     {
       "source": "/cleaner/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fexcel-data-cleaner-iota.vercel.app%2F&route=%2Fcleaner%2F"
     },
     {
       "source": "/schema/:path*",
@@ -2553,23 +2857,23 @@
     },
     {
       "source": "/schema",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fschema"
     },
     {
       "source": "/schema/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fschema-generator-one.vercel.app%2F&route=%2Fschema%2F"
     },
     {
       "source": "/commerce-studio/:path*",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F%3Apath%2A"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F%3Apath%2A&route=%2Fcommerce-studio%2F%3Apath%2A"
     },
     {
       "source": "/commerce-studio",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fcommerce-studio"
     },
     {
       "source": "/commerce-studio/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-commerce-studio.vercel.app%2F&route=%2Fcommerce-studio%2F"
     },
     {
       "source": "/pdfeditor/:path*",
@@ -2577,31 +2881,31 @@
     },
     {
       "source": "/pdfeditor",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fpdfeditor"
     },
     {
       "source": "/pdfeditor/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpdfeditor-psi.vercel.app%2F&route=%2Fpdfeditor%2F"
     },
     {
       "source": "/creator-studio/:path*",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F%3Apath%2A"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F%3Apath%2A&route=%2Fcreator-studio%2F%3Apath%2A"
     },
     {
       "source": "/creator-studio",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fcreator-studio"
     },
     {
       "source": "/creator-studio/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fcreator-studio%2F"
     },
     {
       "source": "/loancalculator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Floancalculator"
     },
     {
       "source": "/loancalculator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Floancalculator%2F"
     },
     {
       "source": "/loancalculator/:path*",
@@ -2609,11 +2913,11 @@
     },
     {
       "source": "/autoloancalculator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fauto-loan-calculator-flame.vercel.app%2Ftools%2Fauto-loan-calculator.html"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fauto-loan-calculator-flame.vercel.app%2Ftools%2Fauto-loan-calculator.html&route=%2Fautoloancalculator"
     },
     {
       "source": "/autoloancalculator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fauto-loan-calculator-flame.vercel.app%2Ftools%2Fauto-loan-calculator.html"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fauto-loan-calculator-flame.vercel.app%2Ftools%2Fauto-loan-calculator.html&route=%2Fautoloancalculator%2F"
     },
     {
       "source": "/autoloancalculator/:path*",
@@ -2621,11 +2925,11 @@
     },
     {
       "source": "/deptpayoffcalculator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fdeptpayoffcalculator"
     },
     {
       "source": "/deptpayoffcalculator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fdeptpayoffcalculator%2F"
     },
     {
       "source": "/deptpayoffcalculator/:path*",
@@ -2633,11 +2937,11 @@
     },
     {
       "source": "/networthcalculator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fnetworthcalculator"
     },
     {
       "source": "/networthcalculator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fnet-worth-calculator-one.vercel.app%2F&route=%2Fnetworthcalculator%2F"
     },
     {
       "source": "/networthcalculator/:path*",
@@ -2645,11 +2949,11 @@
     },
     {
       "source": "/vatcalculator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fvat-calculator-seven.vercel.app%2Ftools%2Fvat-calculator"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fvat-calculator-seven.vercel.app%2Ftools%2Fvat-calculator&route=%2Fvatcalculator"
     },
     {
       "source": "/vatcalculator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fvat-calculator-seven.vercel.app%2Ftools%2Fvat-calculator"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fvat-calculator-seven.vercel.app%2Ftools%2Fvat-calculator&route=%2Fvatcalculator%2F"
     },
     {
       "source": "/vatcalculator/:path*",
@@ -2657,11 +2961,11 @@
     },
     {
       "source": "/retirementsavingscalculator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fretirement-savings-calculator-cyan.vercel.app%2Ftools%2Fretirement-savings-calculator"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fretirement-savings-calculator-cyan.vercel.app%2Ftools%2Fretirement-savings-calculator&route=%2Fretirementsavingscalculator"
     },
     {
       "source": "/retirementsavingscalculator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fretirement-savings-calculator-cyan.vercel.app%2Ftools%2Fretirement-savings-calculator"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fretirement-savings-calculator-cyan.vercel.app%2Ftools%2Fretirement-savings-calculator&route=%2Fretirementsavingscalculator%2F"
     },
     {
       "source": "/retirementsavingscalculator/:path*",
@@ -2957,251 +3261,251 @@
     },
     {
       "source": "/en/seo-metadata-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Den"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Den&route=%2Fen%2Fseo-metadata-generator"
     },
     {
       "source": "/en/seo-metadata-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Den"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Den&route=%2Fen%2Fseo-metadata-generator%2F"
     },
     {
       "source": "/tr/seo-metadata-olusturucu",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dtr"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dtr&route=%2Ftr%2Fseo-metadata-olusturucu"
     },
     {
       "source": "/tr/seo-metadata-olusturucu/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dtr"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dtr&route=%2Ftr%2Fseo-metadata-olusturucu%2F"
     },
     {
       "source": "/de/seo-metadaten-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dde"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dde&route=%2Fde%2Fseo-metadaten-generator"
     },
     {
       "source": "/de/seo-metadaten-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dde"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dde&route=%2Fde%2Fseo-metadaten-generator%2F"
     },
     {
       "source": "/fr/generateur-de-metadonnees-seo",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dfr"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dfr&route=%2Ffr%2Fgenerateur-de-metadonnees-seo"
     },
     {
       "source": "/fr/generateur-de-metadonnees-seo/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dfr"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dfr&route=%2Ffr%2Fgenerateur-de-metadonnees-seo%2F"
     },
     {
       "source": "/es/generador-de-metadatos-seo",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Des"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Des&route=%2Fes%2Fgenerador-de-metadatos-seo"
     },
     {
       "source": "/es/generador-de-metadatos-seo/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Des"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Des&route=%2Fes%2Fgenerador-de-metadatos-seo%2F"
     },
     {
       "source": "/it/generatore-metadati-seo",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dit"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dit&route=%2Fit%2Fgeneratore-metadati-seo"
     },
     {
       "source": "/it/generatore-metadati-seo/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dit"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dit&route=%2Fit%2Fgeneratore-metadati-seo%2F"
     },
     {
       "source": "/nl/seo-metadata-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dnl"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dnl&route=%2Fnl%2Fseo-metadata-generator"
     },
     {
       "source": "/nl/seo-metadata-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dnl"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dnl&route=%2Fnl%2Fseo-metadata-generator%2F"
     },
     {
       "source": "/pl/seo-metadata-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dpl"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dpl&route=%2Fpl%2Fseo-metadata-generator"
     },
     {
       "source": "/pl/seo-metadata-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dpl"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dpl&route=%2Fpl%2Fseo-metadata-generator%2F"
     },
     {
       "source": "/ru/seo-metadata-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dru"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dru&route=%2Fru%2Fseo-metadata-generator"
     },
     {
       "source": "/ru/seo-metadata-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dru"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dru&route=%2Fru%2Fseo-metadata-generator%2F"
     },
     {
       "source": "/ar/seo-metadata-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dar"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dar&route=%2Far%2Fseo-metadata-generator"
     },
     {
       "source": "/ar/seo-metadata-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dar"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dar&route=%2Far%2Fseo-metadata-generator%2F"
     },
     {
       "source": "/ja/seo-metadata-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dja"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dja&route=%2Fja%2Fseo-metadata-generator"
     },
     {
       "source": "/ja/seo-metadata-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dja"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dja&route=%2Fja%2Fseo-metadata-generator%2F"
     },
     {
       "source": "/ko/seo-metadata-generator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dko"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dko&route=%2Fko%2Fseo-metadata-generator"
     },
     {
       "source": "/ko/seo-metadata-generator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dko"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dko&route=%2Fko%2Fseo-metadata-generator%2F"
     },
     {
       "source": "/pt/gerador-de-metadados-seo",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dpt"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dpt&route=%2Fpt%2Fgerador-de-metadados-seo"
     },
     {
       "source": "/pt/gerador-de-metadados-seo/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dpt"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-seo-metadata.vercel.app%2F%3Flang%3Dpt&route=%2Fpt%2Fgerador-de-metadados-seo%2F"
     },
     {
       "source": "/en/cv-builder",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Den"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Den&route=%2Fen%2Fcv-builder"
     },
     {
       "source": "/en/cv-builder/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Den"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Den&route=%2Fen%2Fcv-builder%2F"
     },
     {
       "source": "/tr/cv-olusturucu",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dtr"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dtr&route=%2Ftr%2Fcv-olusturucu"
     },
     {
       "source": "/tr/cv-olusturucu/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dtr"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dtr&route=%2Ftr%2Fcv-olusturucu%2F"
     },
     {
       "source": "/de/lebenslauf-builder",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dde"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dde&route=%2Fde%2Flebenslauf-builder"
     },
     {
       "source": "/de/lebenslauf-builder/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dde"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dde&route=%2Fde%2Flebenslauf-builder%2F"
     },
     {
       "source": "/fr/createur-de-cv",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dfr"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dfr&route=%2Ffr%2Fcreateur-de-cv"
     },
     {
       "source": "/fr/createur-de-cv/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dfr"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dfr&route=%2Ffr%2Fcreateur-de-cv%2F"
     },
     {
       "source": "/es/creador-de-cv",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Des"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Des&route=%2Fes%2Fcreador-de-cv"
     },
     {
       "source": "/es/creador-de-cv/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Des"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Des&route=%2Fes%2Fcreador-de-cv%2F"
     },
     {
       "source": "/it/creatore-di-cv",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dit"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dit&route=%2Fit%2Fcreatore-di-cv"
     },
     {
       "source": "/it/creatore-di-cv/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dit"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dit&route=%2Fit%2Fcreatore-di-cv%2F"
     },
     {
       "source": "/nl/cv-maker",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dnl"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dnl&route=%2Fnl%2Fcv-maker"
     },
     {
       "source": "/nl/cv-maker/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dnl"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dnl&route=%2Fnl%2Fcv-maker%2F"
     },
     {
       "source": "/sv/cv-byggare",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dsv"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dsv&route=%2Fsv%2Fcv-byggare"
     },
     {
       "source": "/sv/cv-byggare/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dsv"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dsv&route=%2Fsv%2Fcv-byggare%2F"
     },
     {
       "source": "/da/cv-bygger",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dda"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dda&route=%2Fda%2Fcv-bygger"
     },
     {
       "source": "/da/cv-bygger/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dda"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dda&route=%2Fda%2Fcv-bygger%2F"
     },
     {
       "source": "/no/cv-bygger",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dno"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dno&route=%2Fno%2Fcv-bygger"
     },
     {
       "source": "/no/cv-bygger/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dno"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dno&route=%2Fno%2Fcv-bygger%2F"
     },
     {
       "source": "/fi/cv-tyokalu",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dfi"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dfi&route=%2Ffi%2Fcv-tyokalu"
     },
     {
       "source": "/fi/cv-tyokalu/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dfi"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dfi&route=%2Ffi%2Fcv-tyokalu%2F"
     },
     {
       "source": "/zh/cv-jianli-shengchengqi",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dzh"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dzh&route=%2Fzh%2Fcv-jianli-shengchengqi"
     },
     {
       "source": "/zh/cv-jianli-shengchengqi/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dzh"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dzh&route=%2Fzh%2Fcv-jianli-shengchengqi%2F"
     },
     {
       "source": "/pt/criador-de-cv",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dpt"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dpt&route=%2Fpt%2Fcriador-de-cv"
     },
     {
       "source": "/pt/criador-de-cv/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dpt"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dpt&route=%2Fpt%2Fcriador-de-cv%2F"
     },
     {
       "source": "/pl/kreator-cv",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dpl"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dpl&route=%2Fpl%2Fkreator-cv"
     },
     {
       "source": "/pl/kreator-cv/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dpl"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dpl&route=%2Fpl%2Fkreator-cv%2F"
     },
     {
       "source": "/ru/sozdat-rezyume",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dru"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dru&route=%2Fru%2Fsozdat-rezyume"
     },
     {
       "source": "/ru/sozdat-rezyume/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dru"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dru&route=%2Fru%2Fsozdat-rezyume%2F"
     },
     {
       "source": "/ar/munshi-sira-dhatiya",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dar"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dar&route=%2Far%2Fmunshi-sira-dhatiya"
     },
     {
       "source": "/ar/munshi-sira-dhatiya/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dar"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dar&route=%2Far%2Fmunshi-sira-dhatiya%2F"
     },
     {
       "source": "/ja/rirekisho-maker",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dja"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dja&route=%2Fja%2Frirekisho-maker"
     },
     {
       "source": "/ja/rirekisho-maker/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dja"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dja&route=%2Fja%2Frirekisho-maker%2F"
     },
     {
       "source": "/ko/ilyeogseo-jagseonggi",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dko"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dko&route=%2Fko%2Filyeogseo-jagseonggi"
     },
     {
       "source": "/ko/ilyeogseo-jagseonggi/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dko"
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-cv-builder.vercel.app%2F%3Flang%3Dko&route=%2Fko%2Filyeogseo-jagseonggi%2F"
     }
   ],
   "redirects": [

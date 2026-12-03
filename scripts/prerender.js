@@ -132,7 +132,6 @@ function writePage(relativePath, language, toolId = null) {
 }
 
 function buildSitemap() {
-  const lastmod = new Date().toISOString().slice(0, 10);
   const cvLanguages = ['en', 'tr', 'de', 'fr', 'es', 'it', 'nl', 'pt', 'pl', 'ru', 'ar', 'ja', 'ko'];
   const groups = [{ toolId: null, languages, urls: languages.map(language => absoluteUrl(language)) }];
   for (const toolId of localizedToolIds) {
@@ -152,7 +151,6 @@ function buildSitemap() {
       urlBlocks.push([
         '  <url>',
         `    <loc>${url}</loc>`,
-        `    <lastmod>${lastmod}</lastmod>`,
         '    <changefreq>weekly</changefreq>',
         `    <priority>${priority}</priority>`,
         alternates,
@@ -224,6 +222,7 @@ for (const toolId of newToolIds) {
     fs.writeFileSync(dest, fs.readFileSync(src, 'utf8'));
   }
 }
+require('./build-organization-schema-pages').build(distPath);
 fs.writeFileSync(path.join(distPath, 'sitemap.xml'), buildSitemap());
 
 console.log(`Prerendered ${1 + languages.length} hub pages into ${path.relative(root, distPath)}/`);

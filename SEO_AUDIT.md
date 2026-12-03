@@ -5,6 +5,8 @@
 **İncelenen commit:** Audit çalışması sırasında `main` dalındaki mevcut HEAD  
 **Tarih:** 2026-08-31
 
+> **Arşiv notu (2026-12-03):** Bu belge, Faz 1 öncesi depo durumunun tarihsel denetimidir; güncel kodu veya güncel route/dil sayısını yansıtmaz. Sonraki uygulama; prerender, 13 birincil locale, sitemap doğrulaması ve proxy SEO katmanı eklemiştir. Güncel sonuçlar için `pratix_gsc_sitemap_analizi.md` ve proje testleri esas alınmalıdır.
+
 ## Yönetici özeti
 
 `main-site` deposu, framework veya paket yöneticisi kullanılmayan, tek bir `index.html` içinde HTML, Tailwind CDN çıktısı ve gömülü JavaScript barındıran statik bir hub sayfasıdır. Araçların kendisi bu depoda hesaplanmıyor; kartlar, `PRATIX_TOOLS` içindeki sabit URL’lere yeni sekmede açılan bağlantılar olarak üretiliyor. Araç URL’lerinin önemli bölümü `vercel.json` içindeki rewrite kurallarıyla ayrı Vercel uygulamalarına yönlendiriliyor.

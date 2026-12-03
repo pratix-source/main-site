@@ -32,12 +32,14 @@ for (const file of hubFiles) {
   if (hreflangCount !== 14) failures.push(`${file}: hreflang count ${hreflangCount}`);
   if (jsonLdCount !== 1) failures.push(`${file}: JSON-LD count ${jsonLdCount}`);
 }
-for (const file of ['sitemap.xml', 'robots.txt', 'google6ddf2b84ffac0dd8.html', 'tools/qr-code-generator.html', 'tools/llms-txt-generator.html', 'tools/robots-txt-generator.html']) {
+for (const file of ['sitemap.xml', 'robots.txt', 'google6ddf2b84ffac0dd8.html', 'tools/qr-code-generator.html', 'tools/llms-txt-generator.html', 'tools/robots-txt-generator.html', 'tools/organization-schema-generator/en.html']) {
   if (!fs.existsSync(path.join(dist, file))) failures.push(`dist/${file}: missing`);
 }
 const sitemap = fs.readFileSync(path.join(dist, 'sitemap.xml'), 'utf8');
 const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
-const expectedUrlCount = 13 + 13 * 33 + 13 + 13;
+const slugSource = fs.readFileSync(path.join(root, 'index.html'), 'utf8').match(/const LOCALIZED_SLUGS = \{([\s\S]*?)\n    \};/)?.[1] || '';
+const localizedToolCount = [...slugSource.matchAll(/^\s*'[^']+': \{/gm)].length;
+const expectedUrlCount = 13 + 13 * localizedToolCount;
 if (sitemapUrls.length !== expectedUrlCount) failures.push(`sitemap.xml: ${sitemapUrls.length} URLs, expected ${expectedUrlCount}`);
 for (const url of sitemapUrls) {
   if (!url.startsWith('https://www.pratix.io/')) failures.push(`sitemap.xml: non-www URL ${url}`);

@@ -27,6 +27,8 @@ const TITLE_OVERRIDES = {
     sv: 'Annons- och bannergenerator',
     fi: 'Mainos- ja bannertyökalu',
   },
+  'loan-calculator': { en: 'Free Loan Calculator — Monthly Payments', tr: 'Ücretsiz Kredi Hesaplama — Aylık Taksit', de: 'Kreditrechner — Monatliche Rate berechnen', fr: 'Calculateur de prêt — Mensualités', es: 'Calculadora de préstamos — Cuota mensual', it: 'Calcolatore prestiti — Rata mensile', nl: 'Leningcalculator — Maandlasten', sv: 'Lånekalkylator — Månadskostnad', da: 'Låneberegner — Månedlig ydelse', no: 'Lånekalkulator — Månedlig betaling', fi: 'Lainalaskuri — Kuukausierä', zh: '贷款计算器 — 每月还款额', pt: 'Calculadora de empréstimo — Prestação mensal' },
+  'compressor': { en: 'Free File Compressor — Reduce File Size', tr: 'Ücretsiz Dosya Sıkıştırıcı — Dosya Boyutunu Küçült', de: 'Dateikompressor — Dateigröße verkleinern', fr: 'Compresseur de fichiers — Réduire la taille', es: 'Compresor de archivos — Reduce el tamaño', it: 'Compressore file — Riduci le dimensioni', nl: 'Bestandscompressor — Verklein bestanden', sv: 'Filkompressor — Minska filstorleken', da: 'Filkomprimering — Reducér filstørrelse', no: 'Filkomprimering — Reduser filstørrelse', fi: 'Tiedostopakkaaja — Pienennä kokoa', zh: '文件压缩器 — 减小文件体积', pt: 'Compressor de ficheiros — Reduzir tamanho' },
   'schema-generator': {
     en: 'Free Schema Generator — JSON-LD Structured Data',
     tr: 'Ücretsiz Schema Oluşturucu — JSON-LD Veri',
@@ -157,6 +159,8 @@ const DESCRIPTION_OVERRIDES = {
     fi: 'Salaa yksityiset muistiinpanot ilmaiseksi AES-256-GCM:llä selaimessa. Ei latauksia, tilejä tai seurantaa.',
     zh: '在浏览器中使用 AES-256-GCM 免费加密私人便笺。无需上传、账号或追踪，创建加密数据包。',
   },
+  'loan-calculator': { en: 'Estimate monthly loan payments, total interest and repayment cost. Adjust principal, rate and term in this free browser-based loan calculator.', tr: 'Kredi tutarı, faiz ve vadeyi değiştirerek aylık taksiti, toplam faizi ve geri ödeme maliyetini hesaplayın. Ücretsiz ve tarayıcı tabanlı.', de: 'Berechnen Sie Monatsrate, Gesamtzinsen und Rückzahlungskosten. Passen Sie Betrag, Zinssatz und Laufzeit im kostenlosen Rechner an.', fr: 'Estimez les mensualités, les intérêts totaux et le coût du remboursement. Ajustez le montant, le taux et la durée gratuitement.', es: 'Calcula cuotas mensuales, intereses totales y coste de devolución. Ajusta importe, tasa y plazo con esta herramienta gratuita.', it: 'Stima rate mensili, interessi totali e costo del rimborso. Modifica importo, tasso e durata con questo strumento gratuito.', nl: 'Bereken maandlasten, totale rente en aflossingskosten. Pas bedrag, rente en looptijd aan in deze gratis calculator.', sv: 'Beräkna månadsbetalning, total ränta och återbetalningskostnad. Justera belopp, ränta och löptid kostnadsfritt.', da: 'Beregn månedlig ydelse, samlet rente og tilbagebetaling. Tilpas beløb, rente og løbetid gratis.', no: 'Beregn månedsbeløp, samlet rente og tilbakebetaling. Juster lånebeløp, rente og løpetid gratis.', fi: 'Arvioi kuukausierä, kokonaiskorot ja takaisinmaksu. Muuta lainasummaa, korkoa ja laina-aikaa maksutta.', zh: '估算每月还款、总利息和还款成本。可调整本金、利率与期限，免费在线使用。', pt: 'Estime prestações mensais, juros totais e custo do empréstimo. Ajuste o capital, a taxa e o prazo nesta calculadora gratuita.' },
+  'compressor': { en: 'Compress images, documents and supported files to reduce file size before sharing or storing. Compare output locally; no account required.', tr: 'Paylaşmadan veya saklamadan önce görsel, belge ve desteklenen dosyaları sıkıştırın. Çıktıyı tarayıcıda karşılaştırın.', de: 'Komprimieren Sie Bilder, Dokumente und unterstützte Dateien vor dem Teilen. Vergleichen Sie das Ergebnis lokal.', fr: 'Compressez images, documents et fichiers pris en charge avant partage. Comparez le résultat localement, sans compte.', es: 'Comprime imágenes, documentos y archivos compatibles antes de compartirlos. Compara el resultado localmente.', it: 'Comprimi immagini, documenti e file supportati prima di condividerli. Confronta il risultato in locale.', nl: 'Comprimeer afbeeldingen, documenten en ondersteunde bestanden voor delen. Vergelijk het resultaat lokaal.', sv: 'Komprimera bilder, dokument och filer som stöds före delning. Jämför resultatet lokalt.', da: 'Komprimér billeder, dokumenter og understøttede filer før deling. Sammenlign resultatet lokalt.', no: 'Komprimer bilder, dokumenter og støttede filer før deling. Sammenlign resultatet lokalt.', fi: 'Pakkaa kuvia, asiakirjoja ja tuettuja tiedostoja ennen jakamista. Vertaa tulosta paikallisesti.', zh: '分享或存储前压缩图片、文档及受支持的文件。可在本地比较结果，无需注册。', pt: 'Comprima imagens, documentos e ficheiros suportados antes de partilhar ou guardar. Compare o resultado no navegador, sem conta.' },
   'schema-generator': {
     en: 'Free JSON-LD schema generator for structured data: create valid markup for rich results in your browser. No signup, no uploads, unlimited use.',
     tr: 'JSON-LD şema oluşturucu ile yapılandırılmış verinizi saniyeler içinde üretin. Zengin sonuçlar için ücretsiz schema generator; tarayıcınızda çalışır.',
@@ -225,8 +229,15 @@ function normalizeDescription(value, language, toolId) {
 
 function normalizeTitle(value, language, toolId) {
   const override = TITLE_OVERRIDES[toolId]?.[language];
-  const base = clean(override || value);
-  return `${base} | Pratix.io`;
+  const suffix = ' | Pratix.io';
+  const limit = 60 - suffix.length;
+  let base = clean(override || value);
+  if (base.length > limit) {
+    const clipped = base.slice(0, limit);
+    const boundary = clipped.lastIndexOf(' ');
+    base = clipped.slice(0, boundary >= limit - 10 ? boundary : limit).replace(/[,:;–—-]+$/, '').trim();
+  }
+  return `${base}${suffix}`;
 }
 
 function getSeoCopy({ language, toolId = null, name, description }) {
