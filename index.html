@@ -14717,6 +14717,13 @@ body:has(nav.nav):not(.light) footer {
   @media(min-width:768px){.tool-search-hint{display:block}}
   @media(max-width:640px){.tool-search-panel{margin-bottom:20px;padding-left:14px;border-radius:14px}#toolSearch{font-size:14px}}
   @media(prefers-reduced-motion:reduce){#toolsGrid .tool-card,.tool-search-panel{transition:none!important}}
+  nav.sticky{min-height:64px;padding-top:12px!important;padding-bottom:12px!important;background:rgba(255,255,255,.97)!important;border-color:#e2e8f0!important;box-shadow:0 1px 2px rgba(15,23,42,.035)}
+  #langToggle{min-height:40px;padding:8px 12px!important;border:1px solid #d6dfeb!important;border-radius:10px!important;background:#fff!important;color:#344054!important;font-weight:600!important;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+  #langToggle:hover{border-color:#bfdbfe!important;background:#eff6ff!important;color:#1d4ed8!important}
+  #langDropdown{width:208px;max-height:min(70vh,520px);overflow:auto;border-color:#dbe3ef;border-radius:12px;padding:6px;box-shadow:0 16px 36px rgba(15,23,42,.13)}
+  #langDropdown .lang-option{min-height:36px;border-radius:8px;color:#344054;font-weight:550}
+  #langDropdown .lang-option:hover{background:#eff6ff;color:#1d4ed8}
+  @media(max-width:640px){#langDropdown{width:min(208px,calc(100vw - 28px))}}
 </style>
 
 </head>
