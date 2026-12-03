@@ -47,6 +47,7 @@ const requiredRules = [
   'header a[hreflang]',
   'html[data-pratix-theme="dark"]',
   'html[data-pratix-theme="dark"] body:not([data-pratix-hub]) #builder',
+  '#builder :is(.badge, .history-item, .preview)',
   '.pratix-theme-toggle',
 ];
 for (const rule of requiredRules) {
