@@ -540,6 +540,18 @@ html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(
   border-color: #334155 !important;
   box-shadow: 0 8px 24px rgba(0, 0, 0, .18) !important;
 }
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) #builder {
+  background-color: #111827 !important;
+  background-image: none !important;
+  color: #e5e7eb !important;
+  border-color: #334155 !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .18) !important;
+}
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) #builder :is(.badge, .history-item) {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+  color: #cbd5e1 !important;
+}
 html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(
   h1, h2, h3, h4, p, li, label, small, summary, .description, .muted, .hint, .brand, .logo
 ) {

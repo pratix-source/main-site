@@ -46,6 +46,7 @@ const requiredRules = [
   'select[id*="lang" i]',
   'header a[hreflang]',
   'html[data-pratix-theme="dark"]',
+  'html[data-pratix-theme="dark"] body:not([data-pratix-hub]) #builder',
   '.pratix-theme-toggle',
 ];
 for (const rule of requiredRules) {
