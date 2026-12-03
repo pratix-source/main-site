@@ -276,3 +276,25 @@ body:has(nav.nav):not(.light) footer {
     animation-iteration-count: 1 !important;
   }
 }
+
+/* Calm legacy full-bleed tool heroes to match Pratix's main-site visual language. */
+:where(body:not([data-pratix-hub])) .hero,
+:where(body:not([data-pratix-hub])) .tool-hero,
+:where(body:not([data-pratix-hub])) .page-hero {
+  color: var(--pratix-ink) !important;
+  background: linear-gradient(135deg, #ffffff 0%, #f7faff 72%, #eff6ff 100%) !important;
+  border: 1px solid #dbe7f7 !important;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, .055) !important;
+}
+:where(body:not([data-pratix-hub])) .hero p,
+:where(body:not([data-pratix-hub])) .tool-hero p,
+:where(body:not([data-pratix-hub])) .page-hero p {
+  color: #52627a !important;
+}
+:where(body:not([data-pratix-hub])) .hero .pill,
+:where(body:not([data-pratix-hub])) .tool-hero .pill,
+:where(body:not([data-pratix-hub])) .page-hero .pill {
+  color: #1d4ed8 !important;
+  background: #eff6ff !important;
+  border-color: #dbeafe !important;
+}
