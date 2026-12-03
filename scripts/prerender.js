@@ -130,6 +130,21 @@ function setStaticMetadata(html, language, toolId = null) {
 function normalizeLocalToolPage(html, language, toolId) {
   const stylesheet = '<link rel="stylesheet" href="/tools/local-tools/pratix-tool-theme.css">';
   if (!html.includes('pratix-tool-theme.css')) html = html.replace('</head>', `${stylesheet}\n</head>`);
+  const brandPattern = /(<header\b[^>]*>\s*<a\b[^>]*)(>)[\s\S]*?(<\/a>)/i;
+  html = html.replace(brandPattern, (_match, opening, anchorEnd, closing) => {
+    let brandOpening = opening;
+    if (/\sclass=/i.test(brandOpening)) {
+      brandOpening = brandOpening.replace(/\sclass=(["'])(.*?)\1/i, (_classMatch, quote, classes) => ` class=${quote}${classes.split(/\s+/).includes('pratix-brand') ? classes : `${classes} pratix-brand`}${quote}`);
+    } else {
+      brandOpening += ' class="pratix-brand"';
+    }
+    if (!/\baria-label=/i.test(brandOpening)) brandOpening += ' aria-label="Pratix.io"';
+    return `${brandOpening}${anchorEnd}<span class="pratix-brand-mark" aria-hidden="true">P</span><span class="pratix-brand-wordmark">Pratix.io</span>${closing}`;
+  });
+  html = html.replace(/<body\b([^>]*)>/i, (_match, attributes) => {
+    const cleanAttributes = attributes.replace(/\sdata-pratix-tool=(['"]).*?\1/i, '');
+    return `<body${cleanAttributes} data-pratix-tool="${toolId}">`;
+  });
   const routes = JSON.stringify(slugMap[toolId]);
   const languageRouter = `<script data-pratix-locale-router="true">(()=>{const routes=${routes};const supported=${JSON.stringify(languages)};document.addEventListener('change',event=>{const select=event.target;if(!(select instanceof HTMLSelectElement))return;const label=[select.id,select.getAttribute('aria-label'),select.closest('label')?.textContent].filter(Boolean).join(' ');const codes=Array.from(select.options,option=>String(option.value).split(/[/:.]/).filter(Boolean)[0]);const isLanguage=/language|lang|dil|idioma|sprache|lingua|语言/i.test(label)||supported.filter(code=>codes.includes(code)).length>=8;if(!isLanguage)return;const code=String(select.value).split(/[/:.]/).filter(Boolean)[0];if(!supported.includes(code)||!routes[code])return;event.stopImmediatePropagation();location.href='/'+code+'/'+encodeURIComponent(routes[code])},true);document.querySelectorAll('header a[href="/"],footer a[href="/"]').forEach(link=>link.href='/${language}/')})();</script>`;
   if (!html.includes('data-pratix-locale-router')) html = html.replace('</body>', `${languageRouter}\n</body>`);
@@ -172,6 +187,43 @@ function buildSitemap() {
   }
 
   return `<?xml version='1.0' encoding='utf-8'?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urlBlocks.join('\n')}\n</urlset>\n`;
+}
+
+const analyticsId = 'G-25RGRD522S';
+const analyticsMarkup = `<!-- Pratix.io Google Analytics -->\n<script async src="https://www.googletagmanager.com/gtm.js?id=${analyticsId}"></script>\n<script data-pratix-analytics="true">\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n</script>`;
+const plainHeadTerms = {
+  en: 'HTML metadata section', tr: 'HTML meta', de: 'HTML-Kopfbereich', fr: 'bloc de métadonnées',
+  es: 'bloque de metadatos', it: 'contenitore dei metadati', nl: 'metadatasectie', sv: 'metadataavsnitt',
+  da: 'metadataafsnit', no: 'metadataområde', fi: 'metatieto-osio', zh: 'HTML 元数据区域', pt: 'espaço de metadados',
+};
+
+function normalizePublishedHtml(html, filePath) {
+  const language = html.match(/<html\b[^>]*\blang=["']([a-z]{2})["']/i)?.[1] || 'en';
+  html = html.replace(/&lt;\s*head\s*&gt;/gi, plainHeadTerms[language] || plainHeadTerms.en);
+  const oldGoogleTag = /(?:\s*<!--\s*Google tag(?:\s*\([^)]*\))?\s*-->\s*)?<script\s+async\s+src=["']https:\/\/www\.googletagmanager\.com\/(?:gtag\/js|gtm\.js)\?id=G-[^"']+["']\s*>\s*<\/script>\s*<script(?:\s+[^>]*)?>[\s\S]*?function\s+gtag\s*\(\s*\)\s*\{[\s\S]*?<\/script>/gi;
+  html = html.replace(oldGoogleTag, '');
+  const headTag = /<head\b[^>]*>/i;
+  if (!headTag.test(html)) {
+    if (html.includes('G-C3351LV3ZF')) throw new Error(`Legacy Google Analytics ID remains in ${filePath}`);
+    return html;
+  }
+  html = html.replace(headTag, match => `${match}\n${analyticsMarkup}`);
+  if (html.includes('G-C3351LV3ZF')) throw new Error(`Legacy Google Analytics ID remains in ${filePath}`);
+  return html;
+}
+
+function installAnalyticsAcrossOutput(directory) {
+  let pageCount = 0;
+  for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+    const target = path.join(directory, entry.name);
+    if (entry.isDirectory()) pageCount += installAnalyticsAcrossOutput(target);
+    else if (entry.isFile() && entry.name.toLowerCase().endsWith('.html')) {
+      const html = fs.readFileSync(target, 'utf8');
+      fs.writeFileSync(target, normalizePublishedHtml(html, path.relative(distPath, target)));
+      pageCount += 1;
+    }
+  }
+  return pageCount;
 }
 
 for (const toolId of newToolIds) {
@@ -277,6 +329,8 @@ for (const toolId of localToolIds) {
 
 require('./build-organization-schema-pages').build(distPath);
 fs.writeFileSync(path.join(distPath, 'sitemap.xml'), buildSitemap());
+const analyticsPageCount = installAnalyticsAcrossOutput(distPath);
 
 console.log(`Prerendered ${1 + languages.length} hub pages into ${path.relative(root, distPath)}/`);
 console.log(`Localized tools: ${localizedToolIds.length}; languages: ${languages.length}`);
+console.log(`Installed one Google Analytics tag on ${analyticsPageCount} HTML pages.`);
