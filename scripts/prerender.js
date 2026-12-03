@@ -127,6 +127,15 @@ function setStaticMetadata(html, language, toolId = null) {
   return injectToolActions(html, language);
 }
 
+function normalizeLocalToolPage(html, language, toolId) {
+  const stylesheet = '<link rel="stylesheet" href="/tools/local-tools/pratix-tool-theme.css">';
+  if (!html.includes('pratix-tool-theme.css')) html = html.replace('</head>', `${stylesheet}\n</head>`);
+  const routes = JSON.stringify(slugMap[toolId]);
+  const languageRouter = `<script data-pratix-locale-router="true">(()=>{const routes=${routes};const supported=${JSON.stringify(languages)};document.addEventListener('change',event=>{const select=event.target;if(!(select instanceof HTMLSelectElement))return;const label=[select.id,select.getAttribute('aria-label'),select.closest('label')?.textContent].filter(Boolean).join(' ');const codes=Array.from(select.options,option=>String(option.value).split(/[/:.]/).filter(Boolean)[0]);const isLanguage=/language|lang|dil|idioma|sprache|lingua|语言/i.test(label)||supported.filter(code=>codes.includes(code)).length>=8;if(!isLanguage)return;const code=String(select.value).split(/[/:.]/).filter(Boolean)[0];if(!supported.includes(code)||!routes[code])return;event.stopImmediatePropagation();location.href='/'+code+'/'+encodeURIComponent(routes[code])},true);document.querySelectorAll('header a[href="/"],footer a[href="/"]').forEach(link=>link.href='/${language}/')})();</script>`;
+  if (!html.includes('data-pratix-locale-router')) html = html.replace('</body>', `${languageRouter}\n</body>`);
+  return html;
+}
+
 function writePage(relativePath, language, toolId = null) {
   const outputPath = path.join(distPath, relativePath);
   fs.mkdirSync(path.dirname(outputPath), { recursive: true });
@@ -176,7 +185,7 @@ writePage('index.html', 'en');
 for (const language of languages) writePage(`${language}/index.html`, language);
 // Tool routes belong to the external tool deployments. Do not emit local tool-path
 // index files here, or Vercel's filesystem can shadow the external rewrites.
-for (const staticFile of ['robots.txt', 'google6ddf2b84ffac0dd8.html', 'pratix-standard.css', 'manifest.webmanifest', 'sw.js', 'favicon.svg', 'tool-actions.js', 'tools/qr-code-generator.html', 'tools/llms-txt-generator.html', 'tools/robots-txt-generator.html']) {
+for (const staticFile of ['robots.txt', 'google6ddf2b84ffac0dd8.html', 'pratix-standard.css', 'manifest.webmanifest', 'sw.js', 'favicon.svg', 'tool-actions.js', 'tools/local-tools/pratix-tool-theme.css', 'tools/qr-code-generator.html', 'tools/llms-txt-generator.html', 'tools/robots-txt-generator.html']) {
   const staticSource = path.join(root, staticFile);
   if (fs.existsSync(staticSource)) {
     fs.mkdirSync(path.dirname(path.join(distPath, staticFile)), { recursive: true });
@@ -258,7 +267,8 @@ for (const toolId of localToolIds) {
     if (!fs.existsSync(sourceToolPage)) throw new Error(`Missing localized tool page: ${sourceToolPage}`);
     const route = `/${language}/${slug}`;
     const page = fs.readFileSync(sourceToolPage, 'utf8');
-    const output = injectToolActions(applyRouteMeta(page, getRouteMeta(route)), language);
+    const normalized = normalizeLocalToolPage(applyRouteMeta(page, getRouteMeta(route)), language, toolId);
+    const output = injectToolActions(normalized, language);
     const destination = path.join(distPath, language, slug, 'index.html');
     fs.mkdirSync(path.dirname(destination), { recursive: true });
     fs.writeFileSync(destination, output);
