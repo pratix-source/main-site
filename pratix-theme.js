@@ -82,7 +82,7 @@
 
   function removeExtraAdPlaceholders() {
     if (document.body?.hasAttribute('data-pratix-hub')) return;
-    const candidates = [...document.querySelectorAll('.ad, .ad-slot, .ad-placeholder, [class*="ad-placeholder"], [class*="advertisement" i], [aria-label*="advertisement" i]')]
+    const candidates = [...document.querySelectorAll('aside, .ad, .ad-slot, .ad-placeholder, [class*="ad-placeholder"], [class*="advertisement" i], [aria-label*="advertisement" i]')]
       .filter(element => {
         const label = (element.innerText || element.getAttribute('aria-label') || '').trim().replace(/\s+/g, ' ');
         return label.length <= 120 && /^(?:advertisement|advertisement space|ad space|advertisement slot|ad placeholder)(?:\s*[:—-].*)?$/i.test(label);
