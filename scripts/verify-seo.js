@@ -2,6 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const root = path.resolve(__dirname, '..');
+const sourceText = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const dist = path.join(root, 'dist');
 const htmlFiles = [];
 function walk(directory) {
@@ -37,10 +38,16 @@ for (const file of ['sitemap.xml', 'robots.txt', 'google6ddf2b84ffac0dd8.html', 
 }
 const sitemap = fs.readFileSync(path.join(dist, 'sitemap.xml'), 'utf8');
 const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
-const slugSource = fs.readFileSync(path.join(root, 'index.html'), 'utf8').match(/const LOCALIZED_SLUGS = \{([\s\S]*?)\n    \};/)?.[1] || '';
+const slugSource = sourceText.match(/const LOCALIZED_SLUGS = \{([\s\S]*?)\n    \};/)?.[1] || '';
 const localizedToolCount = [...slugSource.matchAll(/^\s*'[^']+': \{/gm)].length;
-const expectedUrlCount = 13 + 13 * localizedToolCount;
+const unsupportedPortugueseMobileTools = ['plan-measurement', 'pocket-whiteboard', 'smart-level'];
+const expectedUrlCount = 13 + 13 * localizedToolCount - unsupportedPortugueseMobileTools.length;
 if (sitemapUrls.length !== expectedUrlCount) failures.push(`sitemap.xml: ${sitemapUrls.length} URLs, expected ${expectedUrlCount}`);
+for (const toolId of unsupportedPortugueseMobileTools) {
+  if (sitemapUrls.includes(`https://www.pratix.io/pt/${toolId}`)) failures.push(`sitemap.xml: untranslated Portuguese route must be excluded (${toolId})`);
+  if (!sitemapUrls.includes(`https://www.pratix.io/en/${toolId}`)) failures.push(`sitemap.xml: English fallback route missing (${toolId})`);
+}
+if (!sourceText.includes("const routeLanguage = slugs[language] ? language : 'en';")) failures.push('catalog locale fallback to English missing for untranslated tool routes');
 for (const url of sitemapUrls) {
   if (!url.startsWith('https://www.pratix.io/')) failures.push(`sitemap.xml: non-www URL ${url}`);
 }

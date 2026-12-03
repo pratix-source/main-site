@@ -16167,9 +16167,9 @@ planning and are not financial advice.</p>
       'llms-txt-generator': { en: 'llms-txt-generator', tr: 'llms-txt-olusturucu', de: 'llms-txt-generator', fr: 'generateur-llms-txt', es: 'generador-llms-txt', it: 'generatore-llms-txt', nl: 'llms-txt-generator', sv: 'llms-txt-generator', da: 'llms-txt-generator', no: 'llms-txt-generator', fi: 'llms-txt-generaattori', zh: 'llms-wenjian-shengchengqi' , pt: 'llms-txt-generator' },
       'robots-txt-generator': { en: 'robots-txt-generator', tr: 'robots-txt-olusturucu', de: 'robots-txt-generator', fr: 'generateur-robots-txt', es: 'generador-robots-txt', it: 'generatore-robots-txt', nl: 'robots-txt-generator', sv: 'robots-txt-generator', da: 'robots-txt-generator', no: 'robots-txt-generator', fi: 'robots-txt-generaattori', zh: 'robots-wenjian-shengchengqi' , pt: 'robots-txt-generator' },
       'utm-campaign-builder': { en: 'utm-builder', tr: 'utm-olusturucu', de: 'utm-builder', fr: 'generateur-utm', es: 'generador-utm', it: 'generatore-utm', nl: 'utm-generator', sv: 'utm-generator', da: 'utm-generator', no: 'utm-generator', fi: 'utm-generaattori', zh: 'utm-jingzhui-shengchengqi' , pt: 'utm-builder' },
-      'plan-measurement': {en: 'plan-measurement', tr: 'plan-olcum', de: 'planmessung', fr: 'mesure-de-plans', es: 'medicion-de-planos', it: 'misurazione-planimetria', nl: 'plattegrondmeting', sv: 'planmatning', da: 'planmaling', no: 'planmaling', fi: 'pohjapiirroksen-mittaus', zh: 'pingmiantu-ce-liang', pt: 'plan-measurement' },
-      'pocket-whiteboard': {en: 'pocket-whiteboard', tr: 'cep-beyaz-tahta', de: 'pocket-whiteboard', fr: 'tableau-blanc-de-poche', es: 'pizarra-de-bolsillo', it: 'lavagna-tascabile', nl: 'zakelijk-whiteboard', sv: 'fickwhiteboard', da: 'lomme-whiteboard', no: 'lomme-whiteboard', fi: 'taskuvalkotaulu', zh: 'kou-dai-bai-ban', pt: 'pocket-whiteboard' },
-      'smart-level': {en: 'smart-level', tr: 'akilli-su-terazisi', de: 'wasserwaage-winkelmesser', fr: 'niveau-et-angle', es: 'nivel-y-angulo', it: 'livella-e-angolo', nl: 'waterpas-en-hoek', sv: 'vattenpass-vinkel', da: 'vaterpas-vinkel', no: 'vater-vinkel', fi: 'vesivaaka-ja-kulma', zh: 'zhineng-shuipingyi', pt: 'smart-level' },
+      'plan-measurement': {en: 'plan-measurement', tr: 'plan-olcum', de: 'planmessung', fr: 'mesure-de-plans', es: 'medicion-de-planos', it: 'misurazione-planimetria', nl: 'plattegrondmeting', sv: 'planmatning', da: 'planmaling', no: 'planmaling', fi: 'pohjapiirroksen-mittaus', zh: 'pingmiantu-ce-liang' },
+      'pocket-whiteboard': {en: 'pocket-whiteboard', tr: 'cep-beyaz-tahta', de: 'pocket-whiteboard', fr: 'tableau-blanc-de-poche', es: 'pizarra-de-bolsillo', it: 'lavagna-tascabile', nl: 'zakelijk-whiteboard', sv: 'fickwhiteboard', da: 'lomme-whiteboard', no: 'lomme-whiteboard', fi: 'taskuvalkotaulu', zh: 'kou-dai-bai-ban' },
+      'smart-level': {en: 'smart-level', tr: 'akilli-su-terazisi', de: 'wasserwaage-winkelmesser', fr: 'niveau-et-angle', es: 'nivel-y-angulo', it: 'livella-e-angolo', nl: 'waterpas-en-hoek', sv: 'vattenpass-vinkel', da: 'vaterpas-vinkel', no: 'vater-vinkel', fi: 'vesivaaka-ja-kulma', zh: 'zhineng-shuipingyi' },
       'agent-readiness': {en: 'ai-agent-readiness-auditor', tr: 'ai-agent-hazirlik-denetleyicisi', de: 'ai-agent-bereitschaft', fr: 'audit-preparation-agent-ia', es: 'auditor-preparacion-agente-ia', it: 'audit-prontezza-agente-ia', nl: 'ai-agent-gereedheidsaudit', sv: 'ai-agent-beredskapsaudit', da: 'ai-agent-parathedsaudit', no: 'ai-agent-beredskapsaudit', fi: 'tekoaly-agentin-valmiusauditointi', zh: 'ai-agent-zbeil-shenji', pt: 'auditor-preparacao-agente-ia' },
       'c2pa-inspector': {en: 'c2pa-content-credentials-inspector', tr: 'c2pa-icerik-kimlik-denetleyicisi', de: 'c2pa-content-credentials-pruefer', fr: 'inspecteur-content-credentials-c2pa', es: 'inspector-content-credentials-c2pa', it: 'ispettore-content-credentials-c2pa', nl: 'c2pa-content-credentials-inspecteur', sv: 'c2pa-content-credentials-inspektor', da: 'c2pa-content-credentials-inspektor', no: 'c2pa-content-credentials-inspektor', fi: 'c2pa-content-credentials-tarkistin', zh: 'c2pa-content-credentials-jiancha', pt: 'inspetor-content-credentials-c2pa' },
       'passkey-checker': {en: 'passkey-readiness-checker', tr: 'passkey-hazirlik-kontrolu', de: 'passkey-bereitschaftstest', fr: 'test-de-preparation-passkey', es: 'comprobador-preparacion-passkey', it: 'verifica-prontezza-passkey', nl: 'passkey-gereedheidschecker', sv: 'passkey-beredskapstest', da: 'passkey-parathedstest', no: 'passkey-beredskapstest', fi: 'passkey-valmiustarkistus', zh: 'passkey-zbeil-jiancha', pt: 'verificador-prontidao-passkey' },
@@ -16190,7 +16190,8 @@ planning and are not financial advice.</p>
     function getToolPath(tool, language = getRouteLanguage()) {
       const slugs = LOCALIZED_SLUGS[tool.id];
       if (!slugs) return tool.url.replace(/^https?:\/\/[^/]+/, '') || '/';
-      return `/${language}/${slugs[language] || slugs.en}`;
+      const routeLanguage = slugs[language] ? language : 'en';
+      return `/${routeLanguage}/${slugs[routeLanguage] || slugs.en}`;
     }
 
     function getLanguagePath(language) {
@@ -16249,7 +16250,9 @@ planning and are not financial advice.</p>
 
     function getSeoUrl(language, tool = null) {
       if (!tool || !LOCALIZED_SLUGS[tool.id]) return `https://pratix.io/${language}/`;
-      return `https://pratix.io/${language}/${encodeURIComponent(LOCALIZED_SLUGS[tool.id][language] || LOCALIZED_SLUGS[tool.id].en)}`;
+      const slugs = LOCALIZED_SLUGS[tool.id];
+      const routeLanguage = slugs[language] ? language : 'en';
+      return `https://www.pratix.io/${routeLanguage}/${encodeURIComponent(slugs[routeLanguage] || slugs.en)}`;
     }
 
     function setMeta(selector, attribute, value) {
@@ -16261,6 +16264,7 @@ planning and are not financial advice.</p>
       document.querySelectorAll('link[data-seo-hreflang]').forEach(link => link.remove());
       const fragment = document.createDocumentFragment();
       SUPPORTED_LANGUAGES.forEach(language => {
+        if (tool && LOCALIZED_SLUGS[tool.id] && !LOCALIZED_SLUGS[tool.id][language]) return;
         const link = document.createElement('link');
         link.rel = 'alternate';
         link.hreflang = language;

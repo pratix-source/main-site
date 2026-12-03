@@ -133,9 +133,10 @@ function writePage(relativePath, language, toolId = null) {
 
 function buildSitemap() {
   const cvLanguages = ['en', 'tr', 'de', 'fr', 'es', 'it', 'nl', 'pt', 'pl', 'ru', 'ar', 'ja', 'ko'];
+  const portugueseMobileRoutesUnavailable = new Set(['plan-measurement', 'pocket-whiteboard', 'smart-level']);
   const groups = [{ toolId: null, languages, urls: languages.map(language => absoluteUrl(language)) }];
   for (const toolId of localizedToolIds) {
-    const groupLanguages = toolId === 'cv-builder' ? cvLanguages : languages;
+    const groupLanguages = toolId === 'cv-builder' ? cvLanguages : languages.filter(language => !(language === 'pt' && portugueseMobileRoutesUnavailable.has(toolId)));
     groups.push({ toolId, languages: groupLanguages, urls: groupLanguages.map(language => absoluteUrl(language, toolId)) });
   }
 
