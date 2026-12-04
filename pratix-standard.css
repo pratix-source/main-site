@@ -295,6 +295,8 @@ body:not([data-pratix-hub]) .pratix-masthead {
   height: auto !important;
   max-height: none !important;
   width: 100%;
+  max-width: none !important;
+  margin-inline: 0 !important;
   padding: 10px max(16px, calc((100vw - 1200px) / 2)) !important;
   display: flex;
   align-items: center;
