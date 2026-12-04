@@ -54,6 +54,8 @@ const requiredRules = [
   'main h1',
   '.pratix-masthead label:has(select',
   '.privacy, .legal-notice, .disclaimer',
+  'body:not([data-pratix-hub])[data-pratix-tool] main > :is(section, div)',
+  '.stats > div, .result, main > article, main > aside',
   'html[data-pratix-theme="dark"] body:not([data-pratix-hub]) .pratix-masthead a:first-child',
   ':is(.notice, .limit, .warning, .alert, .info, .privacy',
 ];
@@ -66,6 +68,8 @@ for (const locale of ['da', 'de', 'en', 'es', 'fi', 'fr', 'it', 'nl', 'no', 'pt'
   const hreflangTemplate = fs.readFileSync(path.join(root, `tools/hreflang-sitemap-auditor/${locale}.html`), 'utf8');
   const hreflangHeader = hreflangTemplate.match(/<header\b[\s\S]*?<\/header>/i)?.[0] || '';
   if (!hreflangHeader.includes('<header class="tool-controls">') || /<nav><a href=[^>]*>Pratix\.io<\/a>/.test(hreflangHeader)) failures.push(`Hreflang header (${locale}) must have one brand and a single shared controls row.`);
+  const territoryTemplate = fs.readFileSync(path.join(root, `tools/local-tools/territory-csv-auditor/${locale}.html`), 'utf8');
+  if (!territoryTemplate.includes('<header class="tool-controls">')) failures.push(`Territory CSV Auditor (${locale}) brand and controls must share one toolbar host.`);
 }
 if (/body:has\(nav\.nav\):not\(\.light\)/.test(stylesheet)) {
   failures.push('A navigation class must not be treated as a dark-mode setting.');

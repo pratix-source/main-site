@@ -586,6 +586,7 @@ html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(.pratix-route-hea
 html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(
   .card, .panel, .workspace, .tool-shell, .tool-panel, .editor-card, .result-card,
   .results-card, .form-card, .formCard, .metric, .feature-card, .tool-card,
+  .stats > div, .result, main > article, main > aside,
   #dropzone, .dropzone, section[class*="rounded-[2rem]"], section[class*="rounded-3xl"],
   main > section.card
 ) {
@@ -610,6 +611,9 @@ html[data-pratix-theme="dark"] body:not([data-pratix-hub]) #builder :is(.badge, 
 html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(
   h1, h2, h3, h4, p, li, label, small, summary, .description, .muted, .hint, .brand, .logo
 ) {
+  color: #e5e7eb !important;
+}
+html[data-pratix-theme="dark"] body:not([data-pratix-hub])[data-pratix-tool] main > :is(section, div) :is(h1, h2, h3, h4) {
   color: #e5e7eb !important;
 }
 html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(
