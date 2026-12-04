@@ -643,6 +643,18 @@ html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(
   color: #e5e7eb !important;
   color-scheme: dark;
 }
+html[data-pratix-theme="dark"] body:not([data-pratix-hub])[data-pratix-tool="territory-csv-auditor"] main :is(.grid, #status) {
+  background-color: #1e293b !important;
+  background-image: none !important;
+  border-color: #475569 !important;
+  color: #e5e7eb !important;
+}
+html[data-pratix-theme="dark"] body:not([data-pratix-hub])[data-pratix-tool="territory-csv-auditor"] main :is(input[type="file"], textarea) {
+  background-color: #111827 !important;
+  border-color: #475569 !important;
+  color: #e5e7eb !important;
+  color-scheme: dark;
+}
 html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(
   button:not(.primary):not(.btn-primary):not(.button-primary):not([class*="bg-blue-600"]):not([class*="bg-gradient-to-r"]):not([type="submit"]),
   .btn-secondary, .btn-ghost
