@@ -47,9 +47,11 @@
 
     const existingH1 = [...document.querySelectorAll('h1')].find(heading => !seoSection.contains(heading));
     const seoText = seoHeading.textContent.trim().replace(/\s+/g, ' ').toLocaleLowerCase();
+    const seoLabel = seoText.replace(/\s*[|·•—-]\s*pratix(?:\.io)?\s*$/i, '').trim();
     const matchingAppHeading = [...document.querySelectorAll('h2')].find(heading => {
       if (seoSection.contains(heading)) return false;
-      return heading.textContent.trim().replace(/\s+/g, ' ').toLocaleLowerCase() === seoText;
+      const text = heading.textContent.trim().replace(/\s+/g, ' ').toLocaleLowerCase();
+      return text === seoText || text === seoLabel;
     });
     if (existingH1 || matchingAppHeading) {
       seoSection.remove();

@@ -31,6 +31,7 @@ if (!themeScript.includes("document.querySelectorAll('#themeBtn, #theme')")) fai
 if (!themeScript.includes('existingToggles.slice(1)')) failures.push('repeated theme-script execution must remove duplicate toggles');
 if (!themeScript.includes('host.insertBefore(allToolsLink, directChild)')) failures.push('All tools insertion must target a direct child of the selected navigation host');
 if (!themeScript.includes('else window.setTimeout(() => observer.disconnect(), 30000)')) failures.push('SEO fallback heading observer must outlive delayed tool rendering');
+if (!themeScript.includes('const seoLabel = seoText.replace')) failures.push('SEO heading comparison must normalize the Pratix.io title suffix before deduplicating app H2 titles');
 if (!standardCss.includes('max-height: 40px !important;')) failures.push('shared theme control must have a fixed compact height');
 const rebrandedProxyPage = applyPratixDesignLayer(brandedProxyPage);
 if ((rebrandedProxyPage.match(/data-pratix-theme-bootstrap=["']true["']/g) || []).length !== 1) failures.push('reapplying proxy visual layer duplicated the theme bootstrap');
