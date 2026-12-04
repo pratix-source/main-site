@@ -54,6 +54,12 @@
       return text === seoText || text === seoLabel;
     });
     if (existingH1 || matchingAppHeading) {
+      if (!existingH1 && matchingAppHeading) {
+        const heading = document.createElement('h1');
+        for (const attribute of matchingAppHeading.attributes) heading.setAttribute(attribute.name, attribute.value);
+        heading.innerHTML = matchingAppHeading.innerHTML;
+        matchingAppHeading.replaceWith(heading);
+      }
       seoSection.remove();
       return true;
     }
