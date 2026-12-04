@@ -38,6 +38,9 @@ if (!standardCss.includes('flex-direction: row !important;')) failures.push('sha
 if (!standardCss.includes('text-align: center !important;')) failures.push('shared tool hero headings must remain centered across source layout variants');
 if (!standardCss.includes('height: 19px !important;') || !standardCss.includes('.pratix-theme-toggle svg')) failures.push('theme icon SVG must remain compact despite app-level chart SVG rules');
 if (!standardCss.includes(':has(> :only-child)')) failures.push('single-child tool hero panels must center their constrained content block');
+if (!standardCss.includes('main h1') || !standardCss.includes('text-align: center !important;')) failures.push('tool titles inside main content must use the shared centered alignment');
+if (!standardCss.includes('.pratix-masthead label:has(select') || !standardCss.includes('flex-direction: row !important;')) failures.push('language labels must stay inline within a compact masthead');
+if (!standardCss.includes('.privacy, .legal-notice, .disclaimer')) failures.push('dark-mode privacy notices must use readable foreground and background colors');
 const rebrandedProxyPage = applyPratixDesignLayer(brandedProxyPage);
 if ((rebrandedProxyPage.match(/data-pratix-theme-bootstrap=["']true["']/g) || []).length !== 1) failures.push('reapplying proxy visual layer duplicated the theme bootstrap');
 if ((rebrandedProxyPage.match(/src=["']\/pratix-theme\.js["']/g) || []).length !== 1) failures.push('reapplying proxy visual layer duplicated the shared theme script');

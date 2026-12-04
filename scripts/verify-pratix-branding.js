@@ -51,11 +51,21 @@ const requiredRules = [
   '.pratix-theme-toggle',
   '.pratix-theme-toggle svg',
   ':has(> :only-child)',
+  'main h1',
+  '.pratix-masthead label:has(select',
+  '.privacy, .legal-notice, .disclaimer',
   'html[data-pratix-theme="dark"] body:not([data-pratix-hub]) .pratix-masthead a:first-child',
-  ':is(.notice, .limit, .warning, .alert, .info, [role="alert"])',
+  ':is(.notice, .limit, .warning, .alert, .info, .privacy',
 ];
 for (const rule of requiredRules) {
   if (!stylesheet.includes(rule)) failures.push(`Shared design system is missing required rule: ${rule}`);
+}
+for (const locale of ['da', 'de', 'en', 'es', 'fi', 'fr', 'it', 'nl', 'no', 'pt', 'sv', 'tr', 'zh']) {
+  const quoteTemplate = fs.readFileSync(path.join(root, `tools/local-tools/quote-pdf-builder/${locale}.html`), 'utf8');
+  if (!quoteTemplate.includes('class="wrap nav tool-controls"')) failures.push(`Quote PDF builder (${locale}) brand and locale controls must share one toolbar host.`);
+  const hreflangTemplate = fs.readFileSync(path.join(root, `tools/hreflang-sitemap-auditor/${locale}.html`), 'utf8');
+  const hreflangHeader = hreflangTemplate.match(/<header\b[\s\S]*?<\/header>/i)?.[0] || '';
+  if (!hreflangHeader.includes('<header class="tool-controls">') || /<nav><a href=[^>]*>Pratix\.io<\/a>/.test(hreflangHeader)) failures.push(`Hreflang header (${locale}) must have one brand and a single shared controls row.`);
 }
 if (/body:has\(nav\.nav\):not\(\.light\)/.test(stylesheet)) {
   failures.push('A navigation class must not be treated as a dark-mode setting.');
