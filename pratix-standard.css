@@ -299,6 +299,8 @@ body:not([data-pratix-hub]) .pratix-masthead {
   margin-inline: 0 !important;
   padding: 10px max(16px, calc((100vw - 1200px) / 2)) !important;
   display: flex;
+  flex-direction: row !important;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
   gap: 16px;
@@ -422,6 +424,7 @@ body:not([data-pratix-hub]) :is(.hero, .tool-hero, .page-hero) {
 }
 body:not([data-pratix-hub]) :is(.hero, .tool-hero, .page-hero) :is(h1, h2, h3, p) {
   margin-inline: auto;
+  text-align: center !important;
 }
 body:not([data-pratix-hub]) :is(.hero, .tool-hero, .page-hero) :is(.pill, .badge, .trust-badge) {
   display: inline-flex;
@@ -526,6 +529,11 @@ html[data-pratix-theme="dark"] body:not([data-pratix-hub]) .pratix-masthead {
   color: #e5e7eb !important;
   border-color: #273449 !important;
   box-shadow: 0 1px 0 rgba(148, 163, 184, .08) !important;
+}
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) .pratix-masthead a:first-child,
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) .pratix-masthead .brand,
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) .pratix-masthead .logo {
+  color: #e5e7eb !important;
 }
 html[data-pratix-theme="dark"] body:not([data-pratix-hub]) .pratix-masthead .pratix-all-tools-link {
   background: #1e293b;
