@@ -582,6 +582,13 @@ html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(
   background-color: #111827 !important;
   border-color: #334155 !important;
 }
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(.notice, .limit, .warning, .alert, .info, [role="alert"]),
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(.notice, .limit, .warning, .alert, .info, [role="alert"]) :is(p, span, strong, em) {
+  background-color: #1e293b !important;
+  background-image: none !important;
+  border-color: #475569 !important;
+  color: #e2e8f0 !important;
+}
 html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(
   input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]):not([type="color"]),
   select, textarea

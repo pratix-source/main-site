@@ -49,6 +49,7 @@ const requiredRules = [
   'html[data-pratix-theme="dark"] body:not([data-pratix-hub]) #builder',
   '#builder :is(.badge, .history-item, .preview)',
   '.pratix-theme-toggle',
+  ':is(.notice, .limit, .warning, .alert, .info, [role="alert"])',
 ];
 for (const rule of requiredRules) {
   if (!stylesheet.includes(rule)) failures.push(`Shared design system is missing required rule: ${rule}`);
