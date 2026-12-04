@@ -292,6 +292,8 @@ body.dark footer {
 body:not([data-pratix-hub]) .pratix-masthead {
   box-sizing: border-box !important;
   min-height: 64px;
+  height: auto !important;
+  max-height: none !important;
   width: 100%;
   padding: 10px max(16px, calc((100vw - 1200px) / 2)) !important;
   display: flex;
@@ -337,6 +339,16 @@ body:not([data-pratix-hub]) .pratix-masthead .pratix-all-tools-link {
   line-height: 1.2;
   text-decoration: none !important;
   white-space: nowrap;
+}
+body:not([data-pratix-hub]) .pratix-masthead .pratix-theme-toggle {
+  box-sizing: border-box !important;
+  flex: 0 0 40px !important;
+  width: 40px !important;
+  min-width: 40px !important;
+  height: 40px !important;
+  min-height: 40px !important;
+  max-height: 40px !important;
+  padding: 0 !important;
 }
 
 /* Tool names and section titles keep the same ink, weight and scale across legacy tools. */

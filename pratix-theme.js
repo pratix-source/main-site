@@ -46,7 +46,12 @@
     if (!seoSection || !seoHeading) return true;
 
     const existingH1 = [...document.querySelectorAll('h1')].find(heading => !seoSection.contains(heading));
-    if (existingH1) {
+    const seoText = seoHeading.textContent.trim().replace(/\s+/g, ' ').toLocaleLowerCase();
+    const matchingAppHeading = [...document.querySelectorAll('h2')].find(heading => {
+      if (seoSection.contains(heading)) return false;
+      return heading.textContent.trim().replace(/\s+/g, ' ').toLocaleLowerCase() === seoText;
+    });
+    if (existingH1 || matchingAppHeading) {
       seoSection.remove();
       return true;
     }
@@ -73,11 +78,12 @@
   function watchHeadingNormalization() {
     removeExtraAdPlaceholders();
     const observer = new MutationObserver(() => {
-      normalizePratixHeading();
+      if (normalizePratixHeading()) observer.disconnect();
       removeExtraAdPlaceholders();
     });
     observer.observe(document.documentElement, { childList: true, subtree: true });
-    window.setTimeout(() => observer.disconnect(), 8000);
+    if (normalizePratixHeading()) observer.disconnect();
+    else window.setTimeout(() => observer.disconnect(), 30000);
   }
 
   function removeExtraAdPlaceholders() {
@@ -105,26 +111,33 @@
   }
 
   function createToggle() {
-    const header = document.querySelector('#langDropdownContainer')?.parentElement
-      || document.querySelector('nav.sticky')
-      || document.querySelector('body[data-pratix-tool] header')
-      || document.querySelector('header');
-    if (!header) return;
-    header.classList.add('pratix-masthead');
-
-    const localeControl = header.querySelector(
-      'select[id*="lang" i], select[aria-label*="language" i], select[aria-label*="idioma" i], select[aria-label*="dil" i], nav[aria-label*="language" i] a[hreflang], nav[aria-label*="dil" i] a[hreflang], nav[aria-label*="idioma" i] a[hreflang], a[hreflang]'
+    const localeControl = document.querySelector(
+      '#lang, select[id*="lang" i], select[aria-label*="language" i], select[aria-label*="idioma" i], select[aria-label*="dil" i], #langDropdownContainer, nav[aria-label*="language" i] a[hreflang], nav[aria-label*="dil" i] a[hreflang], nav[aria-label*="idioma" i] a[hreflang], a[hreflang]'
     );
-    const host = document.querySelector('#langDropdownContainer')?.parentElement
-      || localeControl?.closest('nav, .navlinks, .links')
+    let host = document.querySelector('#langDropdownContainer')?.parentElement
+      || localeControl?.closest('.tool-controls, .nav-actions, .header-actions, .navlinks, .links, .actions')
+      || localeControl?.closest('nav')
       || localeControl?.parentElement
-      || header.querySelector('nav')
-      || header;
+      || document.querySelector('nav.sticky, nav.nav, nav');
+
+    // A few standalone tools put their brand and locale controls inside the title hero.
+    // Detach only that controls row and move it above the content panel.
+    const containingHero = host?.closest('.hero, .tool-hero, .page-hero');
+    if (host && containingHero && host !== containingHero) {
+      document.body.insertBefore(host, document.body.firstElementChild);
+    }
+
+    if (!host) {
+      host = document.createElement('nav');
+      host.setAttribute('aria-label', 'Pratix tools');
+      document.body.insertBefore(host, document.body.firstElementChild);
+    }
+    host.classList.add('pratix-masthead');
 
     const language = (root.lang || location.pathname.match(/^\/([a-z]{2})(?:\/|$)/)?.[1] || 'en').slice(0, 2);
     const localizedAllTools = allToolsWords[language] || allToolsWords.en;
     if (!document.body?.hasAttribute('data-pratix-hub')) {
-      const existingAllToolsLink = [...header.querySelectorAll('a')].find(anchor => {
+      const existingAllToolsLink = [...host.querySelectorAll('a')].find(anchor => {
         const label = anchor.textContent.trim().toLocaleLowerCase(language);
         try {
           const target = new URL(anchor.href, location.href);
@@ -140,21 +153,35 @@
         allToolsLink.className = 'pratix-all-tools-link';
         allToolsLink.href = `/${language}/`;
         allToolsLink.textContent = localizedAllTools;
-        if (localeControl && host.contains(localeControl)) host.insertBefore(allToolsLink, localeControl);
+        const anchor = [...host.querySelectorAll('button, select, a[hreflang]')].find(control => {
+          if (control.classList.contains('pratix-all-tools-link')) return false;
+          return control !== allToolsLink;
+        });
+        if (anchor) {
+          let directChild = anchor;
+          while (directChild.parentElement && directChild.parentElement !== host) directChild = directChild.parentElement;
+          host.insertBefore(allToolsLink, directChild);
+        }
         else host.append(allToolsLink);
       }
     }
 
-    if (document.querySelector('[data-pratix-theme-toggle]')) return;
+    const existingToggles = [...document.querySelectorAll('[data-pratix-theme-toggle]')];
+    for (const duplicate of existingToggles.slice(1)) duplicate.remove();
+    if (existingToggles[0]) {
+      updateButton();
+      return;
+    }
 
-    const nativeToggle = [...header.querySelectorAll('button')].find(candidate => {
+    const nativeToggle = [...host.querySelectorAll('button'), ...document.querySelectorAll('#themeBtn, #theme')].find(candidate => {
       const label = [candidate.id, candidate.getAttribute('aria-label'), candidate.title, candidate.textContent].filter(Boolean).join(' ');
-      return candidate.id === 'theme' || /switch to (?:dark|light) (?:mode|theme)|(?:dark|light) (?:mode|theme)/i.test(label);
+      return /^(?:theme|themebtn)$/i.test(candidate.id)
+        || /(?:switch to )?(?:dark|light) (?:mode|theme)|theme|tema/i.test(label);
     });
     const button = document.createElement('button');
     button.type = 'button';
-    button.className = `${nativeToggle?.className || ''} pratix-theme-toggle`.trim();
-    if (nativeToggle?.id) button.id = nativeToggle.id;
+    button.className = 'pratix-theme-toggle';
+    button.id = nativeToggle?.id || 'pratix-theme-toggle';
     button.setAttribute('data-pratix-theme-toggle', 'true');
     button.setAttribute('aria-label', 'Switch to dark mode');
     button.setAttribute('aria-pressed', 'false');

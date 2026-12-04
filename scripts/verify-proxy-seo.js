@@ -4,6 +4,8 @@ const { getRouteMeta, applyRouteMeta } = require('../api/seo-route-meta');
 const { applyPratixDesignLayer } = require('../api/pratix-design-layer');
 const root = path.resolve(__dirname, '..');
 const config = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8'));
+const themeScript = fs.readFileSync(path.join(root, 'pratix-theme.js'), 'utf8');
+const standardCss = fs.readFileSync(path.join(root, 'pratix-standard.css'), 'utf8');
 const failures = [];
 const proxied = config.rewrites.filter(x => x.destination.startsWith('/api/tool-proxy?target='));
 for (const rule of proxied) {
@@ -21,6 +23,14 @@ if ((brandedProxyPage.match(/data-pratix-theme-bootstrap=["']true["']/g) || []).
 if ((brandedProxyPage.match(/src=["']\/pratix-theme\.js["']/g) || []).length !== 1) failures.push('proxy page must receive exactly one shared theme script');
 if (brandedProxyPage.indexOf('data-pratix-theme-bootstrap') > brandedProxyPage.indexOf('</head>')) failures.push('theme bootstrap must be placed in the head before first paint');
 if (!/<script defer src="\/pratix-theme\.js" data-pratix-theme-script="true"><\/script>/.test(brandedProxyPage)) failures.push('shared theme script should be deferred and carry its idempotency marker');
+if (!themeScript.includes("'#lang, select[id*=\"lang\" i]")) failures.push('theme script must discover native language controls such as #lang before choosing the masthead');
+if (!themeScript.includes("localeControl?.closest('nav')")) failures.push('theme controls must be anchored to the navigation containing the locale selector');
+if (themeScript.includes("document.querySelector('body[data-pratix-tool] header')")) failures.push('content headers must not be selected as navigation by the old fallback');
+if (!themeScript.includes("document.querySelectorAll('#themeBtn, #theme')")) failures.push('native #themeBtn controls must be reused instead of duplicated');
+if (!themeScript.includes('existingToggles.slice(1)')) failures.push('repeated theme-script execution must remove duplicate toggles');
+if (!themeScript.includes('host.insertBefore(allToolsLink, directChild)')) failures.push('All tools insertion must target a direct child of the selected navigation host');
+if (!themeScript.includes('else window.setTimeout(() => observer.disconnect(), 30000)')) failures.push('SEO fallback heading observer must outlive delayed tool rendering');
+if (!standardCss.includes('max-height: 40px !important;')) failures.push('shared theme control must have a fixed compact height');
 const rebrandedProxyPage = applyPratixDesignLayer(brandedProxyPage);
 if ((rebrandedProxyPage.match(/data-pratix-theme-bootstrap=["']true["']/g) || []).length !== 1) failures.push('reapplying proxy visual layer duplicated the theme bootstrap');
 if ((rebrandedProxyPage.match(/src=["']\/pratix-theme\.js["']/g) || []).length !== 1) failures.push('reapplying proxy visual layer duplicated the shared theme script');

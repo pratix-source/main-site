@@ -57,7 +57,7 @@ if (/body:has\(nav\.nav\):not\(\.light\)/.test(stylesheet)) {
   failures.push('A navigation class must not be treated as a dark-mode setting.');
 }
 if (/body:not\(\[data-pratix-hub\]\)\s+header\s*\{/.test(stylesheet)) failures.push('Shared masthead rules must not style every semantic content header.');
-if (!themeScript.includes("header.classList.add('pratix-masthead')") || !themeScript.includes('nativeToggle.replaceWith(button)')) failures.push('Theme script must mark the actual masthead and reuse native theme controls.');
+if (!themeScript.includes("host.classList.add('pratix-masthead')") || !themeScript.includes('nativeToggle.replaceWith(button)') || !themeScript.includes("document.querySelectorAll('#themeBtn, #theme')")) failures.push('Theme script must mark the language-control masthead and reuse native theme controls.');
 if (!themeScript.includes('normalizePratixHeading') || !themeScript.includes("seoSection.remove()")) failures.push('Theme script must merge fallback H1 content into an existing tool hero.');
 if (!themeScript.includes('new MutationObserver') || !themeScript.includes('existingH1')) failures.push('Theme script must normalize late-rendered tool titles and remove duplicate SEO headings.');
 if (!themeScript.includes('allToolsLink.href = `/${language}/`') || !themeScript.includes('existingAllToolsLink.href = `/${language}/`') || !themeScript.includes('querySelectorAll(\'aside, .ad,') || !themeScript.includes('removeExtraAdPlaceholders')) failures.push('Theme script must add localized all-tools navigation and remove only duplicate ad placeholders.');
