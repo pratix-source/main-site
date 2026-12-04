@@ -4,6 +4,214 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
+      "source": "/en/excel-data-visualizer",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Fen%2Fexcel-data-visualizer&route=%2Fen%2Fexcel-data-visualizer"
+    },
+    {
+      "source": "/en/excel-data-visualizer/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Fen%2Fexcel-data-visualizer&route=%2Fen%2Fexcel-data-visualizer%2F"
+    },
+    {
+      "source": "/tr/excel-veri-gorsellestirici",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Ftr%2Fexcel-veri-gorsellestirici&route=%2Ftr%2Fexcel-veri-gorsellestirici"
+    },
+    {
+      "source": "/tr/excel-veri-gorsellestirici/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Ftr%2Fexcel-veri-gorsellestirici&route=%2Ftr%2Fexcel-veri-gorsellestirici%2F"
+    },
+    {
+      "source": "/de/excel-datenvisualisierung",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Fde%2Fexcel-datenvisualisierung&route=%2Fde%2Fexcel-datenvisualisierung"
+    },
+    {
+      "source": "/de/excel-datenvisualisierung/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Fde%2Fexcel-datenvisualisierung&route=%2Fde%2Fexcel-datenvisualisierung%2F"
+    },
+    {
+      "source": "/fr/visualiseur-donnees-excel",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Ffr%2Fvisualiseur-donnees-excel&route=%2Ffr%2Fvisualiseur-donnees-excel"
+    },
+    {
+      "source": "/fr/visualiseur-donnees-excel/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Ffr%2Fvisualiseur-donnees-excel&route=%2Ffr%2Fvisualiseur-donnees-excel%2F"
+    },
+    {
+      "source": "/es/visualizador-datos-excel",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Fes%2Fvisualizador-datos-excel&route=%2Fes%2Fvisualizador-datos-excel"
+    },
+    {
+      "source": "/es/visualizador-datos-excel/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Fes%2Fvisualizador-datos-excel&route=%2Fes%2Fvisualizador-datos-excel%2F"
+    },
+    {
+      "source": "/it/visualizzatore-dati-excel",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Fit%2Fvisualizzatore-dati-excel&route=%2Fit%2Fvisualizzatore-dati-excel"
+    },
+    {
+      "source": "/it/visualizzatore-dati-excel/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Fit%2Fvisualizzatore-dati-excel&route=%2Fit%2Fvisualizzatore-dati-excel%2F"
+    },
+    {
+      "source": "/nl/excel-data-visualizer",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Fnl%2Fexcel-data-visualizer&route=%2Fnl%2Fexcel-data-visualizer"
+    },
+    {
+      "source": "/nl/excel-data-visualizer/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Fnl%2Fexcel-data-visualizer&route=%2Fnl%2Fexcel-data-visualizer%2F"
+    },
+    {
+      "source": "/sv/excel-datavisualisering",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Fsv%2Fexcel-datavisualisering&route=%2Fsv%2Fexcel-datavisualisering"
+    },
+    {
+      "source": "/sv/excel-datavisualisering/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Fsv%2Fexcel-datavisualisering&route=%2Fsv%2Fexcel-datavisualisering%2F"
+    },
+    {
+      "source": "/da/excel-datavisualisering",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Fda%2Fexcel-datavisualisering&route=%2Fda%2Fexcel-datavisualisering"
+    },
+    {
+      "source": "/da/excel-datavisualisering/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Fda%2Fexcel-datavisualisering&route=%2Fda%2Fexcel-datavisualisering%2F"
+    },
+    {
+      "source": "/no/excel-datavisualisering",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Fno%2Fexcel-datavisualisering&route=%2Fno%2Fexcel-datavisualisering"
+    },
+    {
+      "source": "/no/excel-datavisualisering/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Fno%2Fexcel-datavisualisering&route=%2Fno%2Fexcel-datavisualisering%2F"
+    },
+    {
+      "source": "/fi/excel-datan-visualisointi",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Ffi%2Fexcel-datan-visualisointi&route=%2Ffi%2Fexcel-datan-visualisointi"
+    },
+    {
+      "source": "/fi/excel-datan-visualisointi/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Ffi%2Fexcel-datan-visualisointi&route=%2Ffi%2Fexcel-datan-visualisointi%2F"
+    },
+    {
+      "source": "/zh/excel-shuju-keshihua",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Fzh%2Fexcel-shuju-keshihua&route=%2Fzh%2Fexcel-shuju-keshihua"
+    },
+    {
+      "source": "/zh/excel-shuju-keshihua/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Fzh%2Fexcel-shuju-keshihua&route=%2Fzh%2Fexcel-shuju-keshihua%2F"
+    },
+    {
+      "source": "/pt/visualizador-dados-excel",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Fpt%2Fvisualizador-dados-excel&route=%2Fpt%2Fvisualizador-dados-excel"
+    },
+    {
+      "source": "/pt/visualizador-dados-excel/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-excel-data-visualizer.vercel.app%2Fpt%2Fvisualizador-dados-excel&route=%2Fpt%2Fvisualizador-dados-excel%2F"
+    },
+    {
+      "source": "/en/project-planner",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Fen%2Fproject-planner&route=%2Fen%2Fproject-planner"
+    },
+    {
+      "source": "/en/project-planner/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Fen%2Fproject-planner&route=%2Fen%2Fproject-planner%2F"
+    },
+    {
+      "source": "/tr/proje-planlayici",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Ftr%2Fproje-planlayici&route=%2Ftr%2Fproje-planlayici"
+    },
+    {
+      "source": "/tr/proje-planlayici/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Ftr%2Fproje-planlayici&route=%2Ftr%2Fproje-planlayici%2F"
+    },
+    {
+      "source": "/de/projektplaner",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Fde%2Fprojektplaner&route=%2Fde%2Fprojektplaner"
+    },
+    {
+      "source": "/de/projektplaner/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Fde%2Fprojektplaner&route=%2Fde%2Fprojektplaner%2F"
+    },
+    {
+      "source": "/fr/planificateur-projet",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Ffr%2Fplanificateur-projet&route=%2Ffr%2Fplanificateur-projet"
+    },
+    {
+      "source": "/fr/planificateur-projet/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Ffr%2Fplanificateur-projet&route=%2Ffr%2Fplanificateur-projet%2F"
+    },
+    {
+      "source": "/es/planificador-proyectos",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Fes%2Fplanificador-proyectos&route=%2Fes%2Fplanificador-proyectos"
+    },
+    {
+      "source": "/es/planificador-proyectos/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Fes%2Fplanificador-proyectos&route=%2Fes%2Fplanificador-proyectos%2F"
+    },
+    {
+      "source": "/it/pianificatore-progetti",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Fit%2Fpianificatore-progetti&route=%2Fit%2Fpianificatore-progetti"
+    },
+    {
+      "source": "/it/pianificatore-progetti/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Fit%2Fpianificatore-progetti&route=%2Fit%2Fpianificatore-progetti%2F"
+    },
+    {
+      "source": "/nl/projectplanner",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Fnl%2Fprojectplanner&route=%2Fnl%2Fprojectplanner"
+    },
+    {
+      "source": "/nl/projectplanner/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Fnl%2Fprojectplanner&route=%2Fnl%2Fprojectplanner%2F"
+    },
+    {
+      "source": "/sv/projektplanerare",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Fsv%2Fprojektplanerare&route=%2Fsv%2Fprojektplanerare"
+    },
+    {
+      "source": "/sv/projektplanerare/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Fsv%2Fprojektplanerare&route=%2Fsv%2Fprojektplanerare%2F"
+    },
+    {
+      "source": "/da/projektplanlaegger",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Fda%2Fprojektplanlaegger&route=%2Fda%2Fprojektplanlaegger"
+    },
+    {
+      "source": "/da/projektplanlaegger/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Fda%2Fprojektplanlaegger&route=%2Fda%2Fprojektplanlaegger%2F"
+    },
+    {
+      "source": "/no/prosjektplanlegger",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Fno%2Fprosjektplanlegger&route=%2Fno%2Fprosjektplanlegger"
+    },
+    {
+      "source": "/no/prosjektplanlegger/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Fno%2Fprosjektplanlegger&route=%2Fno%2Fprosjektplanlegger%2F"
+    },
+    {
+      "source": "/fi/projektisuunnittelija",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Ffi%2Fprojektisuunnittelija&route=%2Ffi%2Fprojektisuunnittelija"
+    },
+    {
+      "source": "/fi/projektisuunnittelija/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Ffi%2Fprojektisuunnittelija&route=%2Ffi%2Fprojektisuunnittelija%2F"
+    },
+    {
+      "source": "/zh/xiangmu-jihuaqi",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Fzh%2Fxiangmu-jihuaqi&route=%2Fzh%2Fxiangmu-jihuaqi"
+    },
+    {
+      "source": "/zh/xiangmu-jihuaqi/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Fzh%2Fxiangmu-jihuaqi&route=%2Fzh%2Fxiangmu-jihuaqi%2F"
+    },
+    {
+      "source": "/pt/planejador-projetos",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Fpt%2Fplanejador-projetos&route=%2Fpt%2Fplanejador-projetos"
+    },
+    {
+      "source": "/pt/planejador-projetos/",
+      "destination": "/api/tool-proxy?target=https%3A%2F%2Fpratix-project-planner.vercel.app%2Fpt%2Fplanejador-projetos&route=%2Fpt%2Fplanejador-projetos%2F"
+    },
+    {
       "source": "/en/organization-schema-generator",
       "destination": "/tools/organization-schema-generator/en.html"
     },
