@@ -354,6 +354,21 @@ body:not([data-pratix-hub]) .pratix-masthead .pratix-theme-toggle {
   max-height: 40px !important;
   padding: 0 !important;
 }
+body:not([data-pratix-hub]) .pratix-theme-toggle svg {
+  display: block !important;
+  flex: 0 0 19px !important;
+  width: 19px !important;
+  min-width: 19px !important;
+  max-width: 19px !important;
+  height: 19px !important;
+  min-height: 19px !important;
+  max-height: 19px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  overflow: visible !important;
+}
 
 /* Tool names and section titles keep the same ink, weight and scale across legacy tools. */
 body:not([data-pratix-hub]) h1 {
@@ -425,6 +440,12 @@ body:not([data-pratix-hub]) :is(.hero, .tool-hero, .page-hero) {
 body:not([data-pratix-hub]) :is(.hero, .tool-hero, .page-hero) :is(h1, h2, h3, p) {
   margin-inline: auto;
   text-align: center !important;
+}
+body:not([data-pratix-hub]) :is(.hero, .tool-hero, .page-hero):has(> :only-child) {
+  justify-content: center !important;
+}
+body:not([data-pratix-hub]) :is(.hero, .tool-hero, .page-hero):has(> :only-child) > :only-child {
+  flex: 1 1 100%;
 }
 body:not([data-pratix-hub]) :is(.hero, .tool-hero, .page-hero) :is(.pill, .badge, .trust-badge) {
   display: inline-flex;

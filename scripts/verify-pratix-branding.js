@@ -49,6 +49,8 @@ const requiredRules = [
   'html[data-pratix-theme="dark"] body:not([data-pratix-hub]) #builder',
   '#builder :is(.badge, .history-item, .preview)',
   '.pratix-theme-toggle',
+  '.pratix-theme-toggle svg',
+  ':has(> :only-child)',
   'html[data-pratix-theme="dark"] body:not([data-pratix-hub]) .pratix-masthead a:first-child',
   ':is(.notice, .limit, .warning, .alert, .info, [role="alert"])',
 ];
