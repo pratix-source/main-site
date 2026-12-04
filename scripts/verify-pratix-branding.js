@@ -53,6 +53,7 @@ const requiredRules = [
   ':has(> :only-child)',
   'main h1',
   '.pratix-masthead label:has(select',
+  'data-pratix-tool="gps-area-measurer"] .pratix-masthead label:has(select)',
   '.privacy, .legal-notice, .disclaimer',
   'body:not([data-pratix-hub])[data-pratix-tool] main > :is(section, div)',
   '.stat, .note, .stats > div, .result, main > article, main > aside',

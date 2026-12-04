@@ -337,6 +337,12 @@ body:not([data-pratix-hub]) .pratix-masthead label:has(select[id*="lang" i], sel
   margin: 0 !important;
   white-space: nowrap;
 }
+body:not([data-pratix-hub])[data-pratix-tool="gps-area-measurer"] .pratix-masthead label:has(select) {
+  font-size: 0 !important;
+}
+body:not([data-pratix-hub])[data-pratix-tool="gps-area-measurer"] .pratix-masthead label:has(select) select {
+  font-size: 13px !important;
+}
 body:not([data-pratix-hub]) .pratix-masthead .pratix-all-tools-link {
   display: inline-flex !important;
   min-height: 36px;
