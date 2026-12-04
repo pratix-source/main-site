@@ -329,6 +329,14 @@ body:not([data-pratix-hub]) .pratix-masthead .links {
   flex-wrap: wrap;
   gap: 8px;
 }
+body:not([data-pratix-hub]) .pratix-masthead label:has(select[id*="lang" i], select[aria-label*="language" i], select[aria-label*="dil" i]) {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  gap: 8px;
+  margin: 0 !important;
+  white-space: nowrap;
+}
 body:not([data-pratix-hub]) .pratix-masthead .pratix-all-tools-link {
   display: inline-flex !important;
   min-height: 36px;
@@ -378,6 +386,9 @@ body:not([data-pratix-hub]) h1 {
   font-weight: 800 !important;
   line-height: 1.15 !important;
   letter-spacing: -.035em !important;
+}
+body:not([data-pratix-hub]) main h1 {
+  text-align: center !important;
 }
 body:not([data-pratix-hub]) h2 {
   color: #172b4d !important;
@@ -442,6 +453,7 @@ body:not([data-pratix-hub]) :is(.hero, .tool-hero, .page-hero) :is(h1, h2, h3, p
   text-align: center !important;
 }
 body:not([data-pratix-hub]) :is(.hero, .tool-hero, .page-hero):has(> :only-child) {
+  display: flex !important;
   justify-content: center !important;
 }
 body:not([data-pratix-hub]) :is(.hero, .tool-hero, .page-hero):has(> :only-child) > :only-child {
@@ -611,8 +623,8 @@ html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(
   background-color: #111827 !important;
   border-color: #334155 !important;
 }
-html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(.notice, .limit, .warning, .alert, .info, [role="alert"]),
-html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(.notice, .limit, .warning, .alert, .info, [role="alert"]) :is(p, span, strong, em) {
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(.notice, .limit, .warning, .alert, .info, .privacy, .legal-notice, .disclaimer, [role="alert"]),
+html[data-pratix-theme="dark"] body:not([data-pratix-hub]) :is(.notice, .limit, .warning, .alert, .info, .privacy, .legal-notice, .disclaimer, [role="alert"]) :is(p, span, strong, em) {
   background-color: #1e293b !important;
   background-image: none !important;
   border-color: #475569 !important;
