@@ -145,7 +145,8 @@
 
     const language = (root.lang || location.pathname.match(/^\/([a-z]{2})(?:\/|$)/)?.[1] || 'en').slice(0, 2);
     const localizedAllTools = allToolsWords[language] || allToolsWords.en;
-    if (!document.body?.hasAttribute('data-pratix-hub')) {
+    const isHomePage = /^\/(?:[a-z]{2})?\/?$/i.test(location.pathname);
+    if (!document.body?.hasAttribute('data-pratix-hub') && !isHomePage) {
       const existingAllToolsLink = [...host.querySelectorAll('a')].find(anchor => {
         const label = anchor.textContent.trim().toLocaleLowerCase(language);
         try {

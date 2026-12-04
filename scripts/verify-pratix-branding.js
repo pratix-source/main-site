@@ -55,7 +55,7 @@ const requiredRules = [
   '.pratix-masthead label:has(select',
   '.privacy, .legal-notice, .disclaimer',
   'body:not([data-pratix-hub])[data-pratix-tool] main > :is(section, div)',
-  '.stats > div, .result, main > article, main > aside',
+  '.stat, .note, .stats > div, .result, main > article, main > aside',
   'html[data-pratix-theme="dark"] body:not([data-pratix-hub]) .pratix-masthead a:first-child',
   ':is(.notice, .limit, .warning, .alert, .info, .privacy',
 ];
@@ -78,7 +78,7 @@ if (/body:not\(\[data-pratix-hub\]\)\s+header\s*\{/.test(stylesheet)) failures.p
 if (!themeScript.includes("host.classList.add('pratix-masthead')") || !themeScript.includes('nativeToggle.replaceWith(button)') || !themeScript.includes("document.querySelectorAll('#themeBtn, #theme')")) failures.push('Theme script must mark the language-control masthead and reuse native theme controls.');
 if (!themeScript.includes('normalizePratixHeading') || !themeScript.includes("seoSection.remove()")) failures.push('Theme script must merge fallback H1 content into an existing tool hero.');
 if (!themeScript.includes('new MutationObserver') || !themeScript.includes('existingH1')) failures.push('Theme script must normalize late-rendered tool titles and remove duplicate SEO headings.');
-if (!themeScript.includes('allToolsLink.href = `/${language}/`') || !themeScript.includes('existingAllToolsLink.href = `/${language}/`') || !themeScript.includes('querySelectorAll(\'aside, .ad,') || !themeScript.includes('removeExtraAdPlaceholders')) failures.push('Theme script must add localized all-tools navigation and remove only duplicate ad placeholders.');
+if (!themeScript.includes('allToolsLink.href = `/${language}/`') || !themeScript.includes('existingAllToolsLink.href = `/${language}/`') || !themeScript.includes('const isHomePage = /^\\/(?:[a-z]{2})?\\/?$/i.test(location.pathname)') || !themeScript.includes('&& !isHomePage') || !themeScript.includes('querySelectorAll(\'aside, .ad,') || !themeScript.includes('removeExtraAdPlaceholders')) failures.push('Theme script must keep localized tool navigation off home headers and remove only duplicate ad placeholders.');
 if (!fs.existsSync(path.join(dist, 'pratix-theme.js'))) failures.push('Shared theme script missing from build output.');
 
 if (failures.length) throw new Error(failures.slice(0, 40).join('\n'));
