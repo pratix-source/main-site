@@ -114,9 +114,10 @@
     const localeControl = document.querySelector(
       '#lang, select[id*="lang" i], select[aria-label*="language" i], select[aria-label*="idioma" i], select[aria-label*="dil" i], #langDropdownContainer, nav[aria-label*="language" i] a[hreflang], nav[aria-label*="dil" i] a[hreflang], nav[aria-label*="idioma" i] a[hreflang], a[hreflang]'
     );
-    let host = document.querySelector('#langDropdownContainer')?.closest('nav, header')
-      || localeControl?.closest('.tool-controls, .nav-actions, .header-actions, .navlinks, .links, .actions')
+    let host = localeControl?.closest('.tool-controls')
+      || document.querySelector('#langDropdownContainer')?.closest('nav, header')
       || localeControl?.closest('nav, header')
+      || localeControl?.closest('.nav-actions, .header-actions, .navlinks, .links, .actions')
       || document.querySelector('nav.sticky, nav.nav, nav, header')
       || localeControl?.parentElement;
 

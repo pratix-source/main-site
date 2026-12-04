@@ -25,6 +25,7 @@ if (brandedProxyPage.indexOf('data-pratix-theme-bootstrap') > brandedProxyPage.i
 if (!/<script defer src="\/pratix-theme\.js" data-pratix-theme-script="true"><\/script>/.test(brandedProxyPage)) failures.push('shared theme script should be deferred and carry its idempotency marker');
 if (!themeScript.includes("'#lang, select[id*=\"lang\" i]")) failures.push('theme script must discover native language controls such as #lang before choosing the masthead');
 if (!themeScript.includes("localeControl?.closest('nav, header')")) failures.push('theme controls must be anchored to the navigation/header containing the locale selector, not its label');
+if (themeScript.indexOf("localeControl?.closest('nav, header')") > themeScript.indexOf("localeControl?.closest('.nav-actions")) failures.push('actual nav/header must take precedence over a generic actions wrapper');
 if (themeScript.includes("document.querySelector('body[data-pratix-tool] header')")) failures.push('content headers must not be selected as navigation by the old fallback');
 if (!themeScript.includes("document.querySelectorAll('#themeBtn, #theme')")) failures.push('native #themeBtn controls must be reused instead of duplicated');
 if (!themeScript.includes('existingToggles.slice(1)')) failures.push('repeated theme-script execution must remove duplicate toggles');
