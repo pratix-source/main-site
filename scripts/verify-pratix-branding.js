@@ -59,6 +59,7 @@ const requiredRules = [
   '.stat, .note, .stats > div, .result, main > article, main > aside',
   'data-pratix-tool="territory-csv-auditor"] main :is(.grid, #status)',
   'data-pratix-tool="territory-csv-auditor"] main :is(input[type="file"], textarea)',
+  'data-pratix-tool="territory-csv-auditor"] main > section.card:first-child textarea#poly',
   'html[data-pratix-theme="dark"] body:not([data-pratix-hub]) .pratix-masthead a:first-child',
   ':is(.notice, .limit, .warning, .alert, .info, .privacy',
 ];
