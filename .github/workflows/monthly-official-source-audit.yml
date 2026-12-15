@@ -1,0 +1,40 @@
+name: Monthly official-source audit
+on:
+  schedule:
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: monthly-official-source-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch and compare official public sources
+        id: scan
+        run: python scripts/audit-official-sources.py
+      - name: Open a human-review pull request
+        if: steps.scan.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          base: main
+          branch: automation/monthly-official-source-audit
+          delete-branch: true
+          add-paths: |
+            data/monthly-source-audit-state.json
+            reports/monthly-source-audit.md
+          commit-message: "chore: refresh monthly official-source audit"
+          title: "Monthly official-source audit — review required"
+          body: |
+            Official reference text or availability changed. Review `reports/monthly-source-audit.md` and linked sources before any product changes.
+
+            This workflow records evidence and opens a review PR only. It never changes application copy, tax data, crawler rules, or production behavior automatically. Run the repository's tests before merging any manually prepared changes.
