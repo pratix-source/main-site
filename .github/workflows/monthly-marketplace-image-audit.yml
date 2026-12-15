@@ -1,0 +1,52 @@
+name: Monthly marketplace image-source audit
+
+on:
+  schedule:
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: monthly-marketplace-image-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    name: Check official marketplace image rules
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch and compare official sources
+        id: scan
+        run: python scripts/audit-marketplace-image-sources.py
+
+      - name: Open or update a review pull request
+        if: steps.scan.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          base: main
+          branch: automation/monthly-marketplace-image-audit
+          delete-branch: true
+          add-paths: |
+            data/marketplace-image-source-state.json
+            reports/monthly-marketplace-image-audit.md
+          commit-message: "chore: refresh marketplace image source audit"
+          title: "Monthly marketplace image-source audit"
+          body: |
+            The monthly workflow detected changed official image-guideline pages or sources that need access review.
+
+            Read `reports/monthly-marketplace-image-audit.md`, verify each linked official source, and update `data/marketplace-image-profiles.json` only when the page supports a rule change. This workflow does not automatically promote extracted values into production presets.
+
+            After updating profile data, run `npm test` before merging. Merging to `main` will publish the reviewed profile changes through the site's existing deployment integration.

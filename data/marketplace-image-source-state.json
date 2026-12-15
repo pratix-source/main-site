@@ -1,0 +1,459 @@
+{
+  "schema_version": 1,
+  "last_scanned_utc": "2026-12-15T22:13:44+00:00",
+  "sources": {
+    "https://developer.octopia-io.net/api-reference/product-management/": {
+      "url": "https://developer.octopia-io.net/api-reference/product-management/",
+      "profiles": [
+        "cdiscount-fr"
+      ],
+      "status": 200,
+      "final_url": "https://developer.octopia-io.net/api-reference/product-management/",
+      "content_type": "text/html",
+      "title": "Product management – Octopia API documentation",
+      "sha256": "236311a4769906c06472a107bba5d436e74cdd7de5c8ba23fb49ff2801f6c539",
+      "text_chars": 87011,
+      "readable": true,
+      "truncated": false,
+      "snippets": [
+        "— The incident that started on 30/11/2026 at 22:10 CET has been resolved.",
+        "HTTPS, 500 × 500 https://….jpeg",
+        "\"2022-01-14T07:35:19.0000000+00:00\" \"updatedAt\"",
+        "\"2021-03-28T08:32:30.0000000+00:00\" \"integratedProductId\"",
+        "\"2022-05-24T07:38:39.0000000+00:00\" \"submissionType\"",
+        "\"2021-03-28T08:32:30.125Z\" \"https://static.education.francetv.fr/media/img/hd/img.gif\"",
+        "\"2021-03-28T08:32:30.125Z\" \"category\"",
+        "\"2021-03-28T08:32:30.0000000+00:00\" } ] } ],",
+        "\"2021-03-28T08:32:30.125Z\" \"createdAt\"",
+        "\"2022-01-14T07:35:19.045Z\" \"expireAt\"",
+        "\"2022-01-14T07:35:19.045Z\" \"sellers\"",
+        "To be able to sell a product, all mandatory data must be filled in correctly ("
+      ],
+      "error": ""
+    },
+    "https://developer.alibaba.com/support/announcementDetail.htm?source=search&id=25721": {
+      "url": "https://developer.alibaba.com/support/announcementDetail.htm?source=search&id=25721",
+      "profiles": [
+        "taobao-cn"
+      ],
+      "status": 200,
+      "final_url": "https://developer.alibaba.com/support/announcementDetail.htm?source=search&id=25721",
+      "content_type": "text/html",
+      "title": "淘宝开放平台 - 支持中心",
+      "sha256": "17486224fac134418e18c10f26b0dacbd6fdb31d12c3bf055cd6df3adff864f2",
+      "text_chars": 1030,
+      "readable": true,
+      "truncated": false,
+      "snippets": [
+        "发布于: 2024-01-26 16:38:01 为降低卖家作图成本，帮助卖家提升详情主图展示效率，同时为了防止卖家因图片尺寸误上传而影响商品转化，商品发布端将在主图区域为卖家提供尺寸校验能力。"
+      ],
+      "error": ""
+    },
+    "https://developers.trendyol.com/v2.0/docs/product-create-v2": {
+      "url": "https://developers.trendyol.com/v2.0/docs/product-create-v2",
+      "profiles": [
+        "trendyol-tr"
+      ],
+      "status": 200,
+      "final_url": "https://developers.trendyol.com/v2.0/docs/product-create-v2",
+      "content_type": "text/html",
+      "title": "Product Create v2",
+      "sha256": "2f6efe9489473c6201f3134fc417d1e9552a9a8765bae5b123796884b7fece6b",
+      "text_chars": 7410,
+      "readable": true,
+      "truncated": false,
+      "snippets": [
+        "This is a list of URL addresses for product images. Image URLs must be SSL-certified \"https\" formatted addresses. A maximum of 8 images can be added to one barcode. The image dimensions must be 1200x1800 pixels and 96dpi.",
+        "-Before transferring products using this method, relevant details must be retrieved via the Trendyol Brand List, Category List, Category Attribute Information, and Category Attribute Values services.",
+        "-To define a value in the \"fastDeliveryType\" field, the \"deliveryDuration\" field must be set to 1.",
+        "-Following a successful product create request, product approval process starts. Products that are under approval or rejected will not go live. In this case you need to check product status through the productFilter service.",
+        "dimensionalWeight Decimal quantity",
+        "Passing a value in the \"fastDeliveryType\" field will no longer be required, and even if sent, it will not be processed. You can only enter one of the values specified above under \"deliveryDuration\".",
+        "In accordance with the relevant legislation, you are required to enter the relevant information about your product into the system using the \"Batch/Lot/Expiration Date Information\" field. For example: Batch No: 011220, Serial No: M00A59153, Expiration Date: 12/12/2012, Lot No: 0301A79",
+        "{ \"items\": [ { \"barcode\": \"TestBarcode\", \"title\": \"string\", \"description\": \"string\", \"productMainId\": \"string\", \"brandId\": 1, \"categoryId\": 1, \"quantity\": 0, \"stockCode\": \"string\", \"origin\": \"AD\", \"dimensionalWeight\": 0, \"listPrice\": 0, \"salePrice\": 0, \"vatRate\": 0, \"lotNumber\": \"string\", \"cargoProviders\": [\"cargo company code\"], \"shipmentAddressId\": 0, \"ret",
+        "NOT : If a product has more than one variant (such as XL and L size of the product), the request is expected to be sent in multiple instances. Only the attributes section of the product must be differentiated.",
+        "The product opens in separate contents. The most commonly used slicer value on the system is color, but in electronics categories, it can be used as a slicer value (like for internal memory) to allow the product to open in separate contents. (The category feature service must return slicer=true.)",
+        "These are different sizes of the same product within the same content. The product will not open in different content sections. Only one variant can be selected per category. Multiple selections are not allowed."
+      ],
+      "error": ""
+    },
+    "https://help.etsy.com/hc/en-us/articles/115015663347-Requirements-and-Best-Practices-for-Images-in-Your-Etsy-Shop": {
+      "url": "https://help.etsy.com/hc/en-us/articles/115015663347-Requirements-and-Best-Practices-for-Images-in-Your-Etsy-Shop",
+      "profiles": [
+        "etsy-global"
+      ],
+      "status": 200,
+      "final_url": "https://help.etsy.com/hc/en-us/articles/115015663347-Requirements-and-Best-Practices-for-Images-in-Your-Etsy-Shop",
+      "content_type": "text/html",
+      "title": "Requirements and Best Practices for Images in Your Etsy Shop – Etsy Help",
+      "sha256": "dd7f678505acdcbd090f2fd72cca49c21e1f0d3a3c0cd9e8f2e85117d97fb281",
+      "text_chars": 9059,
+      "readable": true,
+      "truncated": false,
+      "snippets": [
+        "We recommend your listing photos have a width and height of at least 2000 pixels or more. Your first listing photo should have a width and height of at least 635 pixels to avoid showing up lower in searches.",
+        "500 x 500px Learn more about uploading a logo.",
+        "00 x 400px Learn more about uploading a profile photo.",
+        "170 x 100px Learn more about Etsy Teams",
+        "760 x 100px Learn more about uploading an order receipt banner here.",
+        "The minimum required size for mini shop banners is 1200 x 160px. The recommended size is 1600 x 213px.",
+        "1200 x 300px. The recommended size is",
+        "600 x 400px Learn more about uploading a big shop banner here.",
+        "1200 x 300px. Learn more about uploading a carousel banner here.",
+        "For 2 images, the minimum required size is 600 x 300px.",
+        "For 3 images, the minimum required size is 400 x 300px.",
+        "For 4 images, the minimum required size is 300 x 300px."
+      ],
+      "error": ""
+    },
+    "https://marketplacelearn.walmart.com/guides/Item%20setup/Item%20content,%20imagery,%20and%20media/Product-detail-page:-Image-guidelines-&-requirements": {
+      "url": "https://marketplacelearn.walmart.com/guides/Item%20setup/Item%20content,%20imagery,%20and%20media/Product-detail-page:-Image-guidelines-&-requirements",
+      "profiles": [
+        "walmart-us"
+      ],
+      "status": 200,
+      "final_url": "https://marketplacelearn.walmart.com/guides/Item%20setup/Item%20content,%20imagery,%20and%20media/Product-detail-page:-Image-guidelines-&-requirements",
+      "content_type": "text/html",
+      "title": "Marketplace Learn Walmart Marketplace Learn",
+      "sha256": "13613380133d9250b432318591b4682d8fdae66fe5baf34c3b414f6ceb5893ca",
+      "text_chars": 7898,
+      "readable": true,
+      "truncated": false,
+      "snippets": [
+        "2200px x 2200px Minimum Pixel Dimensions for Zoom:",
+        "1500px x 1500px Swatch Pixel Dimensions:",
+        "100px x 100px Aspect Ratio:",
+        "1:1 (Square) Background:",
+        "As a Marketplace seller, you must comply with Walmart Marketplace’s image guidelines and requirements. High quality images help provide accurate content for customers so they can enjoy a positive shopping experience on Walmart.com.",
+        "Images must not violate the Prohibited Products Policy",
+        "Prohibited Products Policy or any other Walmart policies. This includes but is not limited to:",
+        "Images must be truthful, rights-compliant and accurately represent the product customers will receive, including its size, color, quantity, materials or ingredients, features, benefits and limitations.",
+        "AI-generated images must depict an actual product without materially altering or misrepresenting it. Images of fictional products are prohibited.",
+        "All imagery must comply with Marketplace policies, including our",
+        "Images must not misrepresent a product, make unsubstantiated or unsafe claims, or fabricate reviews or endorsements.",
+        "File Format: JPEG, JPG, PNG, BMP (GIF images aren't permitted)"
+      ],
+      "error": ""
+    },
+    "https://developers.hepsiburada.com/tr/companies/hepsiburada?product=katalog-urun-entegrasyonu&guide=katalog-onemli-bilgiler&view=guide": {
+      "url": "https://developers.hepsiburada.com/tr/companies/hepsiburada?product=katalog-urun-entegrasyonu&guide=katalog-onemli-bilgiler&view=guide",
+      "profiles": [
+        "hepsiburada-tr"
+      ],
+      "status": null,
+      "final_url": "",
+      "content_type": "",
+      "title": "",
+      "sha256": "",
+      "text_chars": 0,
+      "readable": false,
+      "truncated": false,
+      "snippets": [],
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    "https://sellercentral-europe.amazon.com/": {
+      "url": "https://sellercentral-europe.amazon.com/",
+      "profiles": [
+        "amazon-pt"
+      ],
+      "status": 200,
+      "final_url": "https://sellercentral-europe.amazon.com/",
+      "content_type": "text/html",
+      "title": "Expand Your Business Across Europe — Amazon Seller Central",
+      "sha256": "09192c7e202d02ef17dcfe5e94ea7a0ee66e2eb4dfb9101db9865fd243dce412",
+      "text_chars": 7215,
+      "readable": true,
+      "truncated": false,
+      "snippets": [],
+      "error": ""
+    },
+    "https://open.aliexpress.com/doc/api.htm": {
+      "url": "https://open.aliexpress.com/doc/api.htm",
+      "profiles": [
+        "aliexpress-global"
+      ],
+      "status": 200,
+      "final_url": "https://open.aliexpress.com/doc/api.htm",
+      "content_type": "text/html",
+      "title": "API Reference - AliExpress Open Platform",
+      "sha256": "4d79fad9b6fa2a2f9cbc417ed35401436a8e3da058da87cd14db3979c2e580d4",
+      "text_chars": 51,
+      "readable": false,
+      "truncated": false,
+      "snippets": [],
+      "error": ""
+    },
+    "https://sellercentral.amazon.com/help/hub/reference/external/G1881": {
+      "url": "https://sellercentral.amazon.com/help/hub/reference/external/G1881",
+      "profiles": [
+        "amazon-us"
+      ],
+      "status": 200,
+      "final_url": "https://sellercentral.amazon.com/help/hub/reference/external/G1881",
+      "content_type": "text/html",
+      "title": "Amazon",
+      "sha256": "09192c7e202d02ef17dcfe5e94ea7a0ee66e2eb4dfb9101db9865fd243dce412",
+      "text_chars": 937,
+      "readable": true,
+      "truncated": false,
+      "snippets": [],
+      "error": ""
+    },
+    "https://magazadestek.n11.com/satis-surecleri/excel-ile-urun-yukleme-864": {
+      "url": "https://magazadestek.n11.com/satis-surecleri/excel-ile-urun-yukleme-864",
+      "profiles": [
+        "n11-tr"
+      ],
+      "status": null,
+      "final_url": "",
+      "content_type": "",
+      "title": "",
+      "sha256": "",
+      "text_chars": 0,
+      "readable": false,
+      "truncated": false,
+      "snippets": [],
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    "https://sellercentral.amazon.co.uk/help/hub/reference/external/G200216080": {
+      "url": "https://sellercentral.amazon.co.uk/help/hub/reference/external/G200216080",
+      "profiles": [
+        "amazon-uk"
+      ],
+      "status": 200,
+      "final_url": "https://sellercentral.amazon.co.uk/help/hub/reference/external/G200216080",
+      "content_type": "text/html",
+      "title": "Amazon",
+      "sha256": "09192c7e202d02ef17dcfe5e94ea7a0ee66e2eb4dfb9101db9865fd243dce412",
+      "text_chars": 846,
+      "readable": true,
+      "truncated": false,
+      "snippets": [],
+      "error": ""
+    },
+    "https://partnerplatform.bol.com/en/idp/rules-for-images": {
+      "url": "https://partnerplatform.bol.com/en/idp/rules-for-images",
+      "profiles": [
+        "bol-nl-be"
+      ],
+      "status": 200,
+      "final_url": "https://partnerplatform.bol.com/en/idp/rules-for-images",
+      "content_type": "text/html",
+      "title": "These rules apply to your images | Partnerplatform",
+      "sha256": "5f60a0d3827bc1abc7031193bff0f3f15c9333a9ce638fc1c352e66bc950c1ee",
+      "text_chars": 6406,
+      "readable": true,
+      "truncated": false,
+      "snippets": [
+        "at least 500×500 pixels and a maximum of 6000×6000 pixels",
+        "minimum size of 1200×1200 pixels Ensure that the main image has a",
+        "minimum size of 1200×1200 pixels. Ensure that the",
+        "The main image must meet the following requirements: The file size must be",
+        "The file size must be at least 30 KB and a maximum of 10 MB",
+        "The image must be at least 500×500 pixels and a maximum of 6000×6000 pixels",
+        "towards the stated minimum and maximum pixels. zoom function",
+        "zoom function , which makes details of an item visible, works with images with a",
+        "white, neutral background with no visible shadows.",
+        "The main image must not contain models, texts, or other statements",
+        "The main image must not be a lifestyle image",
+        "white, neutral background with no visible shadows. For the"
+      ],
+      "error": ""
+    },
+    "https://sellercentral.amazon.de/help/hub/reference/external/G1881?mons_sel_locale=en_DE": {
+      "url": "https://sellercentral.amazon.de/help/hub/reference/external/G1881?mons_sel_locale=en_DE",
+      "profiles": [
+        "amazon-de"
+      ],
+      "status": 200,
+      "final_url": "https://sellercentral.amazon.de/help/hub/reference/external/G1881?mons_sel_locale=en_DE",
+      "content_type": "text/html",
+      "title": "Amazon",
+      "sha256": "09192c7e202d02ef17dcfe5e94ea7a0ee66e2eb4dfb9101db9865fd243dce412",
+      "text_chars": 794,
+      "readable": true,
+      "truncated": false,
+      "snippets": [],
+      "error": ""
+    },
+    "https://sellercentral.amazon.it/help/hub/reference/external/G1881?mons_sel_locale=en_IT": {
+      "url": "https://sellercentral.amazon.it/help/hub/reference/external/G1881?mons_sel_locale=en_IT",
+      "profiles": [
+        "amazon-it"
+      ],
+      "status": 200,
+      "final_url": "https://sellercentral.amazon.it/help/hub/reference/external/G1881?mons_sel_locale=en_IT",
+      "content_type": "text/html",
+      "title": "Amazon",
+      "sha256": "09192c7e202d02ef17dcfe5e94ea7a0ee66e2eb4dfb9101db9865fd243dce412",
+      "text_chars": 784,
+      "readable": true,
+      "truncated": false,
+      "snippets": [],
+      "error": ""
+    },
+    "https://sellercentral.amazon.es/help/hub/reference/external/G1881?mons_sel_locale=en_ES": {
+      "url": "https://sellercentral.amazon.es/help/hub/reference/external/G1881?mons_sel_locale=en_ES",
+      "profiles": [
+        "amazon-es"
+      ],
+      "status": 200,
+      "final_url": "https://sellercentral.amazon.es/help/hub/reference/external/G1881?mons_sel_locale=en_ES",
+      "content_type": "text/html",
+      "title": "Amazon",
+      "sha256": "09192c7e202d02ef17dcfe5e94ea7a0ee66e2eb4dfb9101db9865fd243dce412",
+      "text_chars": 799,
+      "readable": true,
+      "truncated": false,
+      "snippets": [],
+      "error": ""
+    },
+    "https://sellercentral.amazon.fr/help/hub/reference/external/G1881?mons_sel_locale=en_FR": {
+      "url": "https://sellercentral.amazon.fr/help/hub/reference/external/G1881?mons_sel_locale=en_FR",
+      "profiles": [
+        "amazon-fr"
+      ],
+      "status": 200,
+      "final_url": "https://sellercentral.amazon.fr/help/hub/reference/external/G1881?mons_sel_locale=en_FR",
+      "content_type": "text/html",
+      "title": "Amazon",
+      "sha256": "09192c7e202d02ef17dcfe5e94ea7a0ee66e2eb4dfb9101db9865fd243dce412",
+      "text_chars": 799,
+      "readable": true,
+      "truncated": false,
+      "snippets": [],
+      "error": ""
+    },
+    "https://sellercentral.amazon.nl/help/hub/reference/external/G1881": {
+      "url": "https://sellercentral.amazon.nl/help/hub/reference/external/G1881",
+      "profiles": [
+        "amazon-nl"
+      ],
+      "status": 200,
+      "final_url": "https://sellercentral.amazon.nl/help/hub/reference/external/G1881",
+      "content_type": "text/html",
+      "title": "Amazon",
+      "sha256": "09192c7e202d02ef17dcfe5e94ea7a0ee66e2eb4dfb9101db9865fd243dce412",
+      "text_chars": 754,
+      "readable": true,
+      "truncated": false,
+      "snippets": [],
+      "error": ""
+    },
+    "https://support.cdon.com/en/support/solutions/articles/206000131834-product-image-guidelines": {
+      "url": "https://support.cdon.com/en/support/solutions/articles/206000131834-product-image-guidelines",
+      "profiles": [
+        "cdon-nordics"
+      ],
+      "status": 200,
+      "final_url": "https://support.cdon.com/en/support/solutions/articles/206000131834-product-image-guidelines",
+      "content_type": "text/html",
+      "title": "Product Image Guidelines : Merchant Help Center - CDON",
+      "sha256": "4d79fad9b6fa2a2f9cbc417ed35401436a8e3da058da87cd14db3979c2e580d4",
+      "text_chars": 2605,
+      "readable": false,
+      "truncated": false,
+      "snippets": [
+        "Modified on Wed, 18 Nov at 10:56 AM Our objective is to provide high-quality products to our customers - not only in terms of functionality but also through visually appealing advertising. A key component of any product ad is the image, which is often the first impression a customer gets when clicking on a product. As we all know, first impressions matter, a",
+        "Minimum resolution: 600 x 600 pixels. Images below this resolution will be automatically rejected.",
+        "Background: All product images must have a white or transparent background.",
+        "Restrictions: Images must not contain watermarks, logos, URLs, borders, or any kind of text.",
+        "Supported formats: PNG and JPEG only. Product accuracy: The image must accurately represent the actual product being sold. Variations in color, pattern, or material are not permitted.",
+        "Product accuracy: The image must accurately represent the actual product being sold. Variations in color, pattern, or material are not permitted.",
+        "Bundled products: If multiple items are sold as a package, all items must be visible in the image. If a multi-pack of identical items is sold, the image should show a single unit.",
+        "Copyright compliance: As a merchant, you must either own the copyright to the images used or have explicit rights to use them for commercial purposes."
+      ],
+      "error": ""
+    },
+    "https://www.ebay.com/sellercenter/listings/photo-tips": {
+      "url": "https://www.ebay.com/sellercenter/listings/photo-tips",
+      "profiles": [
+        "ebay-us"
+      ],
+      "status": 200,
+      "final_url": "https://www.ebay.com/sellercenter/listings/photo-tips",
+      "content_type": "text/html",
+      "title": "Take great photos | Seller Center Página inicial do eBay",
+      "sha256": "ad52d053a9ee66ddcd3bab362bce2034a092c812ccfbaa2f7f32647b02734913",
+      "text_chars": 3434,
+      "readable": true,
+      "truncated": false,
+      "snippets": [
+        "Make sure your photos don’t appear blurry or pixelated. Images need a minimum resolution of 500 x 500 pixels, but we recommend 1600 x 1600.",
+        "Make sure your photos don’t appear blurry or pixelated. Images need a minimum resolution of 500 x 500 pixels, but we recommend at least 1600 x 1600.",
+        "Choose the right background Your photos make a big difference",
+        "Keep your background uncluttered Photograph your items in an uncluttered space, against a white/neutral background to make them stand out.",
+        "Photograph your items in an uncluttered space, against a white/neutral background to make them stand out.",
+        "Don’t add text, artwork, logos, or watermarks to your photos. It can prevent your images from showing up in third-party search results.",
+        "Choose the right background No studio backdrop? No problem. Our in-app photo tools give you multiple options to replace your photos’ backgrounds to help your items stand out.",
+        "No studio backdrop? No problem. Our in-app photo tools give you multiple options to replace your photos’ backgrounds to help your items stand out.",
+        "White background A plain white background is always a safe choice. It lets your item take center stage without any distractions.",
+        "A plain white background is always a safe choice. It lets your item take center stage without any distractions.",
+        "Studio background Choose from a range of solid colored studio-inspired backgrounds. This might be the best option if your item is a light color that won’t stand out against a white background, or if you want to help your item’s colors pop.",
+        "Choose from a range of solid colored studio-inspired backgrounds. This might be the best option if your item is a light color that won’t stand out against a white background, or if you want to help your item’s colors pop."
+      ],
+      "error": ""
+    },
+    "https://www.ebay.co.uk/help/selling/listings/adding-pictures-listings?id=4148": {
+      "url": "https://www.ebay.co.uk/help/selling/listings/adding-pictures-listings?id=4148",
+      "profiles": [
+        "ebay-uk"
+      ],
+      "status": 200,
+      "final_url": "https://www.ebay.co.uk/splashui/captcha?ap=1&appName=orch&ru=https%3A%2F%2Fwww.ebay.co.uk%2Fhelp%2Fselling%2Flistings%2Fadding-pictures-listings%3Fid%3D4148&iid=364314c0-ab06-4938-9353-733eba873ff0&iim=aMTc3Ljb&iia=mlExNy4ySc&iiz=wGZMTQuNTE*eMX",
+      "content_type": "text/html",
+      "title": "Security measure | eBay eBay Home",
+      "sha256": "4d79fad9b6fa2a2f9cbc417ed35401436a8e3da058da87cd14db3979c2e580d4",
+      "text_chars": 506,
+      "readable": false,
+      "truncated": false,
+      "snippets": [],
+      "error": ""
+    },
+    "https://www.kauflandglobalmarketplace.com/en/seller-university/selling/product-data/product-data-guideline/": {
+      "url": "https://www.kauflandglobalmarketplace.com/en/seller-university/selling/product-data/product-data-guideline/",
+      "profiles": [
+        "kaufland-de"
+      ],
+      "status": 200,
+      "final_url": "https://www.kauflandglobalmarketplace.com/en/seller-university/selling/product-data/product-data-guideline/",
+      "content_type": "text/html",
+      "title": "Product Data Guidelines - Kaufland Global Marketplace",
+      "sha256": "a40e40f299a05f67bab6474665bb5631d1877433f6aa4b9bddb9203f1dc76e8a",
+      "text_chars": 28850,
+      "readable": true,
+      "truncated": false,
+      "snippets": [
+        "“Bestway ‘Pavilion’ plunge pool, 140 x 140 x 114 cm” Brand clearly visible",
+        "Standard size: minimum of 1024px in height or width Zoom function: minimum of 2048px in height or width",
+        "Zoom function: minimum of 2048px in height or width Number of images: 5 to 10 pictures from different perspectives/detail shots",
+        "To ensure that our customers are able to use all the features properly, we recommend an image size of at least 2,048px in height or width for all product images. Customers like to use the",
+        "to take a closer look at a product. To do this, you will need to provide an image with a higher resolution than the standard size. Your products are also marketed through other marketing channels. Images are transferred to other services for this purpose. Many social media platforms also recommend a minimum image size of 1200 pixels by 1200 pixels, for examp",
+        "Alternative dispute resolution for consumers (ADR) VAT ID number validation requirement",
+        "a white background, as well as additional images from",
+        "Clear silhouette of the product visible on a white background in the first photo (necessary for Google Shopping, among other things)",
+        "Recommended image sizes Standard size: minimum of 1024px in height or width",
+        "Maximum file size: 10 MB Supported image formats: .png, .jpg, .jpeg, .webp, .tiff, .gif",
+        "Supported image formats: .png, .jpg, .jpeg, .webp, .tiff, .gif",
+        "zoom function to take a closer look at a product. To do this, you will need to provide an image with a higher resolution than the standard size. Your products are also marketed through other marketing channels. Images are transferred to other services for this purpose. Many social media platforms also recommend a minimum image size of 1200 pixels by 1200 pix"
+      ],
+      "error": ""
+    },
+    "https://www.mercadolivre.com.br/ajuda/Como-tirar-boas-fotos-dos-seus-produtos_805": {
+      "url": "https://www.mercadolivre.com.br/ajuda/Como-tirar-boas-fotos-dos-seus-produtos_805",
+      "profiles": [
+        "mercadolivre-br"
+      ],
+      "status": null,
+      "final_url": "",
+      "content_type": "",
+      "title": "",
+      "sha256": "",
+      "text_chars": 0,
+      "readable": false,
+      "truncated": false,
+      "snippets": [],
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+  }
+}

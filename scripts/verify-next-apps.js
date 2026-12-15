@@ -16,6 +16,14 @@ if (routeSection) {
     routeMap[match[1]] = Object.fromEntries([...match[2].matchAll(/(en|tr|de|fr|es|it|nl|sv|da|no|fi|zh|pt): '([^']+)'/g)].map(x => [x[1], x[2]]));
   }
 }
+const profiles = JSON.parse(fs.readFileSync(path.join(root, 'data', 'marketplace-image-profiles.json'), 'utf8'));
+if (profiles.length !== 22) failures.push(`market profiles: expected 22, found ${profiles.length}`);
+for (const profile of profiles) {
+  for (const lang of langs) {
+    const localized = profile.i18n?.[lang];
+    if (!localized?.country || !localized?.min || !localized?.note) failures.push(`market profile ${profile.id}: missing ${lang} country/min/note translation`);
+  }
+}
 for (const id of ids) {
   const entry = catalog.find(x => x.id === id);
   if (!entry) failures.push(`catalog: ${id} missing`);
@@ -41,6 +49,21 @@ for (const id of ids) for (const lang of langs) {
   if ((html.match(/<h1\b/g) || []).length !== 1) failures.push(`${lang}/${slug}: expected exactly one H1`);
   if (!html.includes('id="lang"') || !html.includes('APP_SLUGS')) failures.push(`${lang}/${slug}: localized language switch missing`);
   if (!html.includes('class="ad"')) failures.push(`${lang}/${slug}: discreet ad reserve missing`);
+  if (id === 'multi-market-image-kit') {
+    const marketPayload = html.match(/window\.APP_MARKETS=(\[[\s\S]*?\]);/);
+    const stringPayload = html.match(/window\.APP_STRINGS=(\{[\s\S]*?\});window\.APP_MARKETS=/);
+    if (!marketPayload || !stringPayload) failures.push(`${lang}/${slug}: marketplace data or localized strings missing`);
+    else {
+      try {
+        const embeddedMarkets = JSON.parse(marketPayload[1]);
+        const embeddedStrings = JSON.parse(stringPayload[1]);
+        if (embeddedMarkets.length !== 22) failures.push(`${lang}/${slug}: expected 22 marketplace entries`);
+        if (embeddedMarkets.some(x => !x.countryLabel || !x.min || !x.note)) failures.push(`${lang}/${slug}: untranslated country or market rules`);
+        for (const key of ['faq','mode','uploadImage','targetLabel','autoLong','autoFixed','manualTarget','noUpscaleNote']) if (!embeddedStrings[key]) failures.push(`${lang}/${slug}: missing localized image-tool string ${key}`);
+        if (!html.includes('Automatic target') && lang === 'en') failures.push(`${lang}/${slug}: automatic-target explanation missing`);
+      } catch (e) { failures.push(`${lang}/${slug}: malformed marketplace/string payload ${e.message}`); }
+    }
+  }
   const scriptBlocks = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(x => x[1]);
   for (const script of scriptBlocks) { try { new vm.Script(script); } catch (e) { failures.push(`${lang}/${slug}: inline JS syntax ${e.message}`); } }
   const schemas = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(x => JSON.parse(x[1]));

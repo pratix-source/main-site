@@ -1,0 +1,1776 @@
+[
+  {
+    "id": "amazon-us",
+    "country": "United States",
+    "store": "Amazon.com",
+    "status": "recommended",
+    "min": "Technical range: 500–10,000 px on the longest edge; 1,000+ px is recommended and enables zoom.",
+    "note": "No fixed width × height or aspect ratio is stated. Main image: pure white RGB(255,255,255) background; product fills 85% of the image area. JPEG, TIFF, PNG and non-animated GIF are listed; JPEG is recommended. Do not enlarge images below the minimum.",
+    "url": "https://sellercentral.amazon.com/help/hub/reference/external/G1881",
+    "auto": {
+      "type": "long",
+      "n": 1000,
+      "noUpscale": true
+    },
+    "i18n": {
+      "tr": {
+        "country": "Amerika Birleşik Devletleri",
+        "min": "Teknik aralık: uzun kenarda 500–10.000 px; 1.000+ px önerilir ve yakınlaştırmayı etkinleştirir.",
+        "note": "Sabit genişlik × yükseklik veya en-boy oranı belirtilmemiştir. Ana görsel: RGB(255,255,255) saf beyaz arka plan; ürün görsel alanının %85'ini kaplamalıdır. JPEG, TIFF, PNG ve animasyonsuz GIF listelenmiştir; JPEG önerilir. Minimumun altındaki görselleri büyütmeyin."
+      },
+      "fr": {
+        "country": "États-Unis",
+        "min": "Plage technique : 500–10 000 px sur le côté le plus long ; 1 000 px ou plus est recommandé et permet le zoom.",
+        "note": "Aucune largeur × hauteur ni aucun ratio fixe n’est indiqué. Image principale : fond blanc pur RGB(255,255,255) ; le produit occupe 85 % de la surface de l’image. Les formats JPEG, TIFF, PNG et GIF non animé sont indiqués ; JPEG est recommandé. Ne pas agrandir les images inférieures au minimum."
+      },
+      "de": {
+        "country": "Vereinigte Staaten",
+        "min": "Technischer Bereich: 500–10.000 px an der längsten Kante; 1.000+ px werden empfohlen und ermöglichen Zoom.",
+        "note": "Es sind weder feste Breite × Höhe noch ein Seitenverhältnis angegeben. Hauptbild: reinweißer Hintergrund RGB(255,255,255); das Produkt füllt 85 % der Bildfläche. JPEG, TIFF, PNG und nicht animiertes GIF sind aufgeführt; JPEG wird empfohlen. Bilder unterhalb des Minimums nicht vergrößern."
+      },
+      "nl": {
+        "country": "Verenigde Staten",
+        "min": "Technisch bereik: 500–10.000 px aan de langste zijde; 1.000+ px wordt aanbevolen en maakt zoomen mogelijk.",
+        "note": "Er is geen vaste breedte × hoogte of beeldverhouding opgegeven. Hoofdafbeelding: zuiver witte achtergrond RGB(255,255,255); het product vult 85% van het afbeeldingsgebied. JPEG, TIFF, PNG en niet-geanimeerde GIF worden vermeld; JPEG wordt aanbevolen. Vergroot afbeeldingen die kleiner zijn dan het minimum niet."
+      },
+      "it": {
+        "country": "Stati Uniti",
+        "min": "Intervallo tecnico: 500–10.000 px sul lato più lungo; sono consigliati almeno 1.000 px, che abilitano lo zoom.",
+        "note": "Non è indicata una larghezza × altezza fissa né un rapporto d’aspetto. Immagine principale: sfondo bianco puro RGB(255,255,255); il prodotto occupa l’85% dell’area dell’immagine. Sono elencati JPEG, TIFF, PNG e GIF non animato; JPEG è consigliato. Non ingrandire le immagini inferiori al minimo."
+      },
+      "es": {
+        "country": "Estados Unidos",
+        "min": "Rango técnico: 500–10.000 px en el lado más largo; se recomiendan 1.000+ px y permiten el zoom.",
+        "note": "No se indica un ancho × alto ni una relación de aspecto fijos. Imagen principal: fondo blanco puro RGB(255,255,255); el producto ocupa el 85% del área de la imagen. Se enumeran JPEG, TIFF, PNG y GIF no animado; se recomienda JPEG. No amplíes imágenes por debajo del mínimo."
+      },
+      "no": {
+        "country": "USA",
+        "min": "Teknisk spenn: 500–10,000 px på lengste side; 1,000+ px anbefales og aktiverer zoom.",
+        "note": "Ingen fast bredde × høyde eller sideforhold er angitt. Hovedbilde: ren hvit bakgrunn RGB(255,255,255); produktet fyller 85 % av bildeområdet. JPEG, TIFF, PNG og ikke-animert GIF er oppført; JPEG anbefales. Ikke forstørr bilder som er mindre enn minimumsstørrelsen."
+      },
+      "sv": {
+        "country": "USA",
+        "min": "Tekniskt intervall: 500–10 000 px på den längsta sidan; 1 000+ px rekommenderas och möjliggör zoom.",
+        "note": "Ingen fast bredd × höjd eller bildproportion anges. Huvudbild: helt vit RGB(255,255,255)-bakgrund; produkten fyller 85 % av bildytan. JPEG, TIFF, PNG och icke-animerad GIF anges; JPEG rekommenderas. Förstora inte bilder som understiger minimimåttet."
+      },
+      "da": {
+        "country": "USA",
+        "min": "Teknisk interval: 500–10,000 px på den længste kant; 1.000+ px anbefales og muliggør zoom.",
+        "note": "Der er ikke angivet en fast bredde × højde eller et fast højde-bredde-forhold. Hovedbillede: ren hvid baggrund RGB(255,255,255); produktet fylder 85 % af billedarealet. JPEG, TIFF, PNG og ikke-animeret GIF er angivet; JPEG anbefales. Forstør ikke billeder, der er under minimumskravet."
+      },
+      "zh": {
+        "country": "美国",
+        "min": "技术范围：最长边 500–10,000 px；建议 1,000+ px，可启用缩放。",
+        "note": "未规定固定宽 × 高或宽高比。主图：纯白 RGB(255,255,255) 背景；产品占图像区域的 85%。列出的格式有 JPEG、TIFF、PNG 和非动态 GIF；建议使用 JPEG。请勿放大低于最小尺寸的图像。"
+      },
+      "fi": {
+        "country": "Yhdysvallat",
+        "min": "Tekninen vaihteluväli: 500–10 000 px pisimmällä sivulla; vähintään 1 000 px on suositeltu ja mahdollistaa zoomauksen.",
+        "note": "Kiinteää leveyden × korkeuden arvoa tai kuvasuhdetta ei ole ilmoitettu. Pääkuva: puhtaan valkoinen RGB(255,255,255)-tausta; tuote täyttää 85 % kuva-alasta. Lueteltuja tiedostomuotoja ovat JPEG, TIFF, PNG ja animoimaton GIF; JPEG on suositeltu. Älä suurenna vähimmäiskokoa pienempiä kuvia."
+      },
+      "pt": {
+        "country": "Estados Unidos",
+        "min": "Intervalo técnico: 500–10,000 px no lado mais comprido; recomenda-se 1,000+ px, que permite zoom.",
+        "note": "Não é indicada nenhuma largura × altura nem proporção fixa. Imagem principal: fundo branco puro RGB(255,255,255); o produto ocupa 85% da área da imagem. São indicados JPEG, TIFF, PNG e GIF não animado; recomenda-se JPEG. Não amplie imagens abaixo do mínimo."
+      },
+      "en": {
+        "country": "United States",
+        "min": "Technical range: 500–10,000 px on the longest edge; 1,000+ px is recommended and enables zoom.",
+        "note": "No fixed width × height or aspect ratio is stated. Main image: pure white RGB(255,255,255) background; product fills 85% of the image area. JPEG, TIFF, PNG and non-animated GIF are listed; JPEG is recommended. Do not enlarge images below the minimum."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "amazon-uk",
+    "country": "United Kingdom",
+    "store": "Amazon.co.uk",
+    "status": "none",
+    "min": "No UK-specific pixel minimum, maximum or target was confirmed.",
+    "note": "Keep dimensions manual. Do not transfer rules from another Amazon storefront. The indexed UK file-format guidance does not confirm pixel dimensions.",
+    "url": "https://sellercentral.amazon.co.uk/help/hub/reference/external/G200216080",
+    "auto": null,
+    "i18n": {
+      "tr": {
+        "country": "Birleşik Krallık",
+        "min": "Birleşik Krallık'a özel piksel minimumu, maksimumu veya hedefi doğrulanmamıştır.",
+        "note": "Boyutları manuel belirleyin. Başka bir mağazanın kurallarını aktarmayın. Dizine eklenmiş Birleşik Krallık dosya biçimi yönergeleri piksel boyutlarını doğrulamamaktadır."
+      },
+      "fr": {
+        "country": "Royaume-Uni",
+        "min": "Aucun minimum, maximum ou objectif en pixels propre au Royaume-Uni n’a été confirmé.",
+        "note": "Saisir les dimensions manuellement. Ne pas reprendre les règles d’une autre vitrine. Les indications indexées sur les formats de fichiers au Royaume-Uni ne confirment pas les dimensions en pixels."
+      },
+      "de": {
+        "country": "Vereinigtes Königreich",
+        "min": "Es wurde kein für das Vereinigte Königreich spezifisches Pixelminimum, -maximum oder Ziel bestätigt.",
+        "note": "Abmessungen manuell festlegen. Regeln anderer Amazon-Marktplätze nicht übertragen. Die indexierten Hinweise zu Dateiformaten im Vereinigten Königreich bestätigen keine Pixelabmessungen."
+      },
+      "nl": {
+        "country": "Verenigd Koninkrijk",
+        "min": "Er is geen VK-specifiek pixelminimum, maximum of streefwaarde bevestigd.",
+        "note": "Voer de afmetingen handmatig in. Pas geen regels van een andere Amazon-marktplaats toe. De geïndexeerde richtlijnen voor bestandsindelingen in het VK bevestigen geen pixeldimensies."
+      },
+      "it": {
+        "country": "Regno Unito",
+        "min": "Non è stato confermato alcun minimo, massimo o valore obiettivo in pixel specifico per il Regno Unito.",
+        "note": "Impostare manualmente le dimensioni. Non trasferire regole da un altro negozio Amazon. Le indicazioni indicizzate sui formati di file nel Regno Unito non confermano le dimensioni in pixel."
+      },
+      "es": {
+        "country": "Reino Unido",
+        "min": "No se confirmó ningún mínimo, máximo ni valor objetivo de píxeles específico para el Reino Unido.",
+        "note": "Configura las dimensiones manualmente. No transfieras reglas de otra tienda de Amazon. La documentación indexada sobre formatos de archivo del Reino Unido no confirma las dimensiones en píxeles."
+      },
+      "no": {
+        "country": "Storbritannia",
+        "min": "Ingen pikselminimum, maksimum eller målstørrelse spesifikt for Storbritannia ble bekreftet.",
+        "note": "Angi dimensjonene manuelt. Ikke overfør regler fra en annen Amazon-butikk. Den indekserte veiledningen for filformater i Storbritannia bekrefter ikke pikselmål."
+      },
+      "sv": {
+        "country": "Storbritannien",
+        "min": "Ingen pixelminimi-, maximi- eller målstorlek specifik för Storbritannien har bekräftats.",
+        "note": "Ange måtten manuellt. Överför inte regler från en annan Amazon-butik. Den indexerade brittiska vägledningen om filformat bekräftar inte pixeldimensioner."
+      },
+      "da": {
+        "country": "Storbritannien",
+        "min": "Der blev ikke bekræftet noget pixelminimum, maksimum eller mål specifikt for Storbritannien.",
+        "note": "Angiv dimensioner manuelt. Overfør ikke regler fra en anden Amazon-butik. Den indekserede britiske vejledning om filformater bekræfter ikke pixeldimensioner."
+      },
+      "zh": {
+        "country": "英国",
+        "min": "未确认英国特定的像素最小值、最大值或目标值。",
+        "note": "尺寸请手动设置。请勿套用其他店铺的规则。已索引的英国文件格式指南未确认像素尺寸。"
+      },
+      "fi": {
+        "country": "Yhdistynyt kuningaskunta",
+        "min": "Yhdistyneen kuningaskunnan omaa pikselien vähimmäis-, enimmäis- tai tavoitekokoa ei vahvistettu.",
+        "note": "Jätä mitat manuaalisesti asetettaviksi. Älä siirrä toisen Amazon-kauppapaikan sääntöjä. Indeksoidut Yhdistyneen kuningaskunnan tiedostomuoto-ohjeet eivät vahvista pikselimittoja."
+      },
+      "pt": {
+        "country": "Reino Unido",
+        "min": "Não foi confirmado nenhum mínimo, máximo ou valor-alvo de píxeis específico para o Reino Unido.",
+        "note": "Mantenha as dimensões manuais. Não transfira regras de outra loja Amazon. As orientações britânicas indexadas sobre formatos de ficheiro não confirmam dimensões em píxeis."
+      },
+      "en": {
+        "country": "United Kingdom",
+        "min": "No UK-specific pixel minimum, maximum or target was confirmed.",
+        "note": "Keep dimensions manual. Do not transfer rules from another Amazon storefront. The indexed UK file-format guidance does not confirm pixel dimensions."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "amazon-de",
+    "country": "Germany",
+    "store": "Amazon.de",
+    "status": "recommended",
+    "min": "500–10,000 px on the longest edge; 1,000+ px is recommended and enables zoom.",
+    "note": "No fixed aspect ratio was confirmed. Preserve the source ratio. JPEG, TIFF, PNG and non-animated GIF are listed; JPEG is recommended. Germany-specific main-image background and crop rules were not confirmed.",
+    "url": "https://sellercentral.amazon.de/help/hub/reference/external/G1881?mons_sel_locale=en_DE",
+    "auto": {
+      "type": "long",
+      "n": 1000,
+      "noUpscale": true
+    },
+    "i18n": {
+      "tr": {
+        "country": "Almanya",
+        "min": "Uzun kenarda 500–10.000 px; 1.000+ px önerilir ve yakınlaştırmayı etkinleştirir.",
+        "note": "Sabit bir en-boy oranı doğrulanmamıştır. Kaynak oranı koruyun. JPEG, TIFF, PNG ve animasyonsuz GIF listelenmiştir; JPEG önerilir. Almanya'ya özel ana görsel arka planı ve kırpma kuralları doğrulanmamıştır."
+      },
+      "fr": {
+        "country": "Allemagne",
+        "min": "500–10 000 px sur le côté le plus long ; 1 000 px ou plus est recommandé et permet le zoom.",
+        "note": "Aucun ratio fixe n’a été confirmé. Conserver le ratio de la source. Les formats JPEG, TIFF, PNG et GIF non animé sont indiqués ; JPEG est recommandé. Les règles propres à l’Allemagne concernant le fond et le recadrage de l’image principale n’ont pas été confirmées."
+      },
+      "de": {
+        "country": "Deutschland",
+        "min": "500–10.000 px an der längsten Kante; 1.000+ px werden empfohlen und ermöglichen Zoom.",
+        "note": "Es wurde kein festes Seitenverhältnis bestätigt. Seitenverhältnis der Quelle beibehalten. JPEG, TIFF, PNG und nicht animiertes GIF sind aufgeführt; JPEG wird empfohlen. Für Deutschland spezifische Regeln zu Hintergrund und Zuschnitt des Hauptbilds wurden nicht bestätigt."
+      },
+      "nl": {
+        "country": "Duitsland",
+        "min": "500–10.000 px aan de langste zijde; 1.000+ px wordt aanbevolen en maakt zoomen mogelijk.",
+        "note": "Er is geen vaste beeldverhouding bevestigd. Behoud de oorspronkelijke verhouding. JPEG, TIFF, PNG en niet-geanimeerde GIF worden vermeld; JPEG wordt aanbevolen. Regels voor de achtergrond en uitsnede van hoofdafbeeldingen specifiek voor Duitsland zijn niet bevestigd."
+      },
+      "it": {
+        "country": "Germania",
+        "min": "500–10.000 px sul lato più lungo; sono consigliati almeno 1.000 px, che abilitano lo zoom.",
+        "note": "Non è stato confermato alcun rapporto d’aspetto fisso. Mantenere il rapporto originale. Sono elencati JPEG, TIFF, PNG e GIF non animato; JPEG è consigliato. Non sono state confermate regole specifiche per la Germania sullo sfondo e sul ritaglio dell’immagine principale."
+      },
+      "es": {
+        "country": "Alemania",
+        "min": "500–10.000 px en el lado más largo; se recomiendan 1.000+ px y permiten el zoom.",
+        "note": "No se confirmó una relación de aspecto fija. Conserva la relación de origen. Se enumeran JPEG, TIFF, PNG y GIF no animado; se recomienda JPEG. No se confirmaron reglas específicas de Alemania para el fondo y el recorte de la imagen principal."
+      },
+      "no": {
+        "country": "Tyskland",
+        "min": "500–10,000 px på lengste side; 1,000+ px anbefales og aktiverer zoom.",
+        "note": "Ingen fast sideforhold ble bekreftet. Behold kildebildets sideforhold. JPEG, TIFF, PNG og ikke-animert GIF er oppført; JPEG anbefales. Regler spesifikt for Tyskland om bakgrunn og beskjæring av hovedbildet ble ikke bekreftet."
+      },
+      "sv": {
+        "country": "Tyskland",
+        "min": "500–10 000 px på den längsta sidan; 1 000+ px rekommenderas och möjliggör zoom.",
+        "note": "Ingen fast bildproportion har bekräftats. Behåll källans bildproportion. JPEG, TIFF, PNG och icke-animerad GIF anges; JPEG rekommenderas. Regler för bakgrund och beskärning av huvudbild specifika för Tyskland har inte bekräftats."
+      },
+      "da": {
+        "country": "Tyskland",
+        "min": "500–10.000 px på den længste kant; 1.000+ px anbefales og muliggør zoom.",
+        "note": "Der blev ikke bekræftet noget fast højde-bredde-forhold. Bevar kildens forhold. JPEG, TIFF, PNG og ikke-animeret GIF er angivet; JPEG anbefales. Regler for baggrund og beskæring af hovedbilleder specifikt for Tyskland blev ikke bekræftet."
+      },
+      "zh": {
+        "country": "德国",
+        "min": "最长边 500–10,000 px；建议 1,000+ px，可启用缩放。",
+        "note": "未确认固定宽高比。请保留原始比例。列出的格式有 JPEG、TIFF、PNG 和非动态 GIF；建议使用 JPEG。未确认德国特定的主图背景和裁剪规则。"
+      },
+      "fi": {
+        "country": "Saksa",
+        "min": "500–10 000 px pisimmällä sivulla; vähintään 1 000 px on suositeltu ja mahdollistaa zoomauksen.",
+        "note": "Kiinteää kuvasuhdetta ei vahvistettu. Säilytä lähteen kuvasuhde. Lueteltuja tiedostomuotoja ovat JPEG, TIFF, PNG ja animoimaton GIF; JPEG on suositeltu. Saksakohtaisia pääkuvan tausta- ja rajausvaatimuksia ei vahvistettu."
+      },
+      "pt": {
+        "country": "Alemanha",
+        "min": "500–10,000 px no lado mais comprido; recomenda-se 1,000+ px, que permite zoom.",
+        "note": "Não foi confirmada nenhuma proporção fixa. Preserve a proporção original. São indicados JPEG, TIFF, PNG e GIF não animado; recomenda-se JPEG. Não foram confirmadas regras específicas da Alemanha para o fundo e o recorte da imagem principal."
+      },
+      "en": {
+        "country": "Germany",
+        "min": "500–10,000 px on the longest edge; 1,000+ px is recommended and enables zoom.",
+        "note": "No fixed aspect ratio was confirmed. Preserve the source ratio. JPEG, TIFF, PNG and non-animated GIF are listed; JPEG is recommended. Germany-specific main-image background and crop rules were not confirmed."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "amazon-fr",
+    "country": "France",
+    "store": "Amazon.fr",
+    "status": "verified",
+    "min": "500–10,000 px on the longest edge. A France-specific zoom target was not confirmed.",
+    "note": "No fixed aspect ratio was confirmed. The 1,000 × 1,000 px canvas is an optional Pratix working canvas, not an official target.",
+    "url": "https://sellercentral.amazon.fr/help/hub/reference/external/G1881?mons_sel_locale=en_FR",
+    "auto": {
+      "type": "square",
+      "w": 1000,
+      "h": 1000,
+      "work": true
+    },
+    "i18n": {
+      "tr": {
+        "country": "Fransa",
+        "min": "Uzun kenarda 500–10.000 px. Fransa'ya özel yakınlaştırma hedefi doğrulanmamıştır.",
+        "note": "Sabit bir en-boy oranı doğrulanmamıştır. 1.000 × 1.000 px tuval, isteğe bağlı bir Pratix çalışma tuvalidir; resmî hedef değildir."
+      },
+      "fr": {
+        "country": "France",
+        "min": "500–10 000 px sur le côté le plus long. Aucun objectif de zoom propre à la France n’a été confirmé.",
+        "note": "Aucun ratio fixe n’a été confirmé. Le canevas de 1 000 × 1 000 px est un canevas de travail Pratix facultatif, et non un objectif officiel."
+      },
+      "de": {
+        "country": "Frankreich",
+        "min": "500–10.000 px an der längsten Kante. Ein für Frankreich spezifischer Zoom-Zielwert wurde nicht bestätigt.",
+        "note": "Es wurde kein festes Seitenverhältnis bestätigt. Die Arbeitsfläche von 1.000 × 1.000 px ist eine optionale Pratix-Arbeitsfläche, kein offizieller Zielwert."
+      },
+      "nl": {
+        "country": "Frankrijk",
+        "min": "500–10.000 px aan de langste zijde. Er is geen zoomdoel specifiek voor Frankrijk bevestigd.",
+        "note": "Er is geen vaste beeldverhouding bevestigd. Het canvas van 1.000 × 1.000 px is een optioneel Pratix-werkcanvas, geen officieel streefdoel."
+      },
+      "it": {
+        "country": "Francia",
+        "min": "500–10.000 px sul lato più lungo. Non è stato confermato un valore obiettivo specifico per lo zoom in Francia.",
+        "note": "Non è stato confermato alcun rapporto d’aspetto fisso. Il formato 1.000 × 1.000 px è un canvas di lavoro facoltativo di Pratix, non un valore obiettivo ufficiale."
+      },
+      "es": {
+        "country": "Francia",
+        "min": "500–10.000 px en el lado más largo. No se confirmó un objetivo de zoom específico para Francia.",
+        "note": "No se confirmó una relación de aspecto fija. El lienzo de 1.000 × 1.000 px es un lienzo de trabajo opcional de Pratix, no un objetivo oficial."
+      },
+      "no": {
+        "country": "Frankrike",
+        "min": "500–10,000 px på lengste side. Et zoommål spesifikt for Frankrike ble ikke bekreftet.",
+        "note": "Ingen fast sideforhold ble bekreftet. Lerretet på 1,000 × 1,000 px er et valgfritt arbeidslerret fra Pratix, ikke et offisielt mål."
+      },
+      "sv": {
+        "country": "Frankrike",
+        "min": "500–10 000 px på den längsta sidan. Inget zoommål specifikt för Frankrike har bekräftats.",
+        "note": "Ingen fast bildproportion har bekräftats. Ytan 1 000 × 1 000 px är en valfri Pratix-arbetsyta, inte ett officiellt mål."
+      },
+      "da": {
+        "country": "Frankrig",
+        "min": "500–10.000 px på den længste kant. Et zoommål specifikt for Frankrig blev ikke bekræftet.",
+        "note": "Der blev ikke bekræftet noget fast højde-bredde-forhold. Lærredet på 1.000 × 1.000 px er et valgfrit Pratix-arbejdslærred, ikke et officielt mål."
+      },
+      "zh": {
+        "country": "法国",
+        "min": "最长边 500–10,000 px。未确认法国特定的缩放目标值。",
+        "note": "未确认固定宽高比。1,000 × 1,000 px 画布是可选的工作画布，并非官方目标值。"
+      },
+      "fi": {
+        "country": "Ranska",
+        "min": "500–10 000 px pisimmällä sivulla. Ranskakohtaista zoomauksen tavoitekokoa ei vahvistettu.",
+        "note": "Kiinteää kuvasuhdetta ei vahvistettu. 1 000 × 1 000 px:n piirtoalue on valinnainen Pratixin työskentelypohja, ei virallinen tavoitekoko."
+      },
+      "pt": {
+        "country": "França",
+        "min": "500–10,000 px no lado mais comprido. Não foi confirmado um valor-alvo de zoom específico para França.",
+        "note": "Não foi confirmada nenhuma proporção fixa. A tela de 1,000 × 1,000 px é uma tela de trabalho opcional da Pratix, não um valor-alvo oficial."
+      },
+      "en": {
+        "country": "France",
+        "min": "500–10,000 px on the longest edge. A France-specific zoom target was not confirmed.",
+        "note": "No fixed aspect ratio was confirmed. The 1,000 × 1,000 px canvas is an optional Pratix working canvas, not an official target."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "amazon-es",
+    "country": "Spain",
+    "store": "Amazon.es",
+    "status": "verified",
+    "min": "500–10,000 px on the longest edge; a Spain-specific zoom target was not confirmed.",
+    "note": "No fixed aspect ratio or automatic target was confirmed. Main-image rules and file limits were not verified for Spain.",
+    "url": "https://sellercentral.amazon.es/help/hub/reference/external/G1881?mons_sel_locale=en_ES",
+    "auto": null,
+    "i18n": {
+      "tr": {
+        "country": "İspanya",
+        "min": "Uzun kenarda 500–10.000 px; İspanya'ya özel yakınlaştırma hedefi doğrulanmamıştır.",
+        "note": "Sabit bir en-boy oranı veya otomatik hedef doğrulanmamıştır. İspanya'ya özel ana görsel kuralları ve dosya sınırları doğrulanmamıştır."
+      },
+      "fr": {
+        "country": "Espagne",
+        "min": "500–10 000 px sur le côté le plus long ; aucun objectif de zoom propre à l’Espagne n’a été confirmé.",
+        "note": "Aucun ratio fixe ni objectif automatique n’a été confirmé. Les règles relatives à l’image principale et les limites de fichiers n’ont pas été vérifiées pour l’Espagne."
+      },
+      "de": {
+        "country": "Spanien",
+        "min": "500–10.000 px an der längsten Kante; ein für Spanien spezifischer Zoom-Zielwert wurde nicht bestätigt.",
+        "note": "Es wurden weder ein festes Seitenverhältnis noch ein automatischer Zielwert bestätigt. Regeln für das Hauptbild und Dateibeschränkungen wurden für Spanien nicht verifiziert."
+      },
+      "nl": {
+        "country": "Spanje",
+        "min": "500–10.000 px aan de langste zijde; er is geen zoomdoel specifiek voor Spanje bevestigd.",
+        "note": "Er is geen vaste beeldverhouding of automatische streefwaarde bevestigd. Regels voor hoofdafbeeldingen en bestandslimieten zijn niet geverifieerd voor Spanje."
+      },
+      "it": {
+        "country": "Spagna",
+        "min": "500–10.000 px sul lato più lungo; non è stato confermato un valore obiettivo specifico per lo zoom in Spagna.",
+        "note": "Non sono stati confermati rapporti d’aspetto fissi né valori obiettivo automatici. Le regole per l’immagine principale e i limiti dei file non sono stati verificati per la Spagna."
+      },
+      "es": {
+        "country": "España",
+        "min": "500–10.000 px en el lado más largo; no se confirmó un objetivo de zoom específico para España.",
+        "note": "No se confirmó una relación de aspecto fija ni un objetivo automático. No se verificaron para España las reglas de imagen principal ni los límites de archivos."
+      },
+      "no": {
+        "country": "Spania",
+        "min": "500–10,000 px på lengste side; et zoommål spesifikt for Spania ble ikke bekreftet.",
+        "note": "Ingen fast sideforhold eller automatisk mål ble bekreftet. Regler for hovedbilder og filgrenser ble ikke verifisert for Spania."
+      },
+      "sv": {
+        "country": "Spanien",
+        "min": "500–10 000 px på den längsta sidan; inget zoommål specifikt för Spanien har bekräftats.",
+        "note": "Ingen fast bildproportion eller automatisk målstorlek har bekräftats. Regler för huvudbilder och filgränser har inte verifierats för Spanien."
+      },
+      "da": {
+        "country": "Spanien",
+        "min": "500–10.000 px på den længste kant; et zoommål specifikt for Spanien blev ikke bekræftet.",
+        "note": "Der blev ikke bekræftet noget fast højde-bredde-forhold eller automatisk mål. Regler for hovedbilleder og filgrænser blev ikke verificeret for Spanien."
+      },
+      "zh": {
+        "country": "西班牙",
+        "min": "最长边 500–10,000 px；未确认西班牙特定的缩放目标值。",
+        "note": "未确认固定宽高比或自动目标值。尚未核实西班牙的主图规则和文件限制。"
+      },
+      "fi": {
+        "country": "Espanja",
+        "min": "500–10 000 px pisimmällä sivulla; Espanjakohtaista zoomauksen tavoitekokoa ei vahvistettu.",
+        "note": "Kiinteää kuvasuhdetta tai automaattista tavoitekokoa ei vahvistettu. Espanjan pääkuvasääntöjä ja tiedostorajoituksia ei varmistettu."
+      },
+      "pt": {
+        "country": "Espanha",
+        "min": "500–10,000 px no lado mais comprido; não foi confirmado um valor-alvo de zoom específico para Espanha.",
+        "note": "Não foi confirmada nenhuma proporção fixa nem valor-alvo automático. As regras da imagem principal e os limites dos ficheiros não foram verificados para Espanha."
+      },
+      "en": {
+        "country": "Spain",
+        "min": "500–10,000 px on the longest edge; a Spain-specific zoom target was not confirmed.",
+        "note": "No fixed aspect ratio or automatic target was confirmed. Main-image rules and file limits were not verified for Spain."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "amazon-it",
+    "country": "Italy",
+    "store": "Amazon.it",
+    "status": "context",
+    "min": "Images over 10,000 px in either width or height may trigger an upload error; the minimum is unconfirmed.",
+    "note": "JPEG, TIFF, PNG and non-animated GIF are listed; RGB and CMYK are accepted, RGB preferred. JPEG is recommended. No fixed ratio or automatic target was confirmed.",
+    "url": "https://sellercentral.amazon.it/help/hub/reference/external/G1881?mons_sel_locale=en_IT",
+    "auto": null,
+    "i18n": {
+      "tr": {
+        "country": "İtalya",
+        "min": "Genişliği veya yüksekliği 10.000 px'i aşan görseller yükleme hatasına yol açabilir; minimum doğrulanmamıştır.",
+        "note": "JPEG, TIFF, PNG ve animasyonsuz GIF listelenmiştir; RGB ve CMYK kabul edilir, RGB tercih edilir. JPEG önerilir. Sabit oran veya otomatik hedef doğrulanmamıştır."
+      },
+      "fr": {
+        "country": "Italie",
+        "min": "Les images dépassant 10 000 px en largeur ou en hauteur peuvent déclencher une erreur de téléversement ; le minimum n’est pas confirmé.",
+        "note": "Les formats JPEG, TIFF, PNG et GIF non animé sont indiqués ; les modes RGB et CMYK sont acceptés, avec une préférence pour RGB. JPEG est recommandé. Aucun ratio fixe ni objectif automatique n’a été confirmé."
+      },
+      "de": {
+        "country": "Italien",
+        "min": "Bilder mit mehr als 10.000 px in Breite oder Höhe können einen Uploadfehler auslösen; das Minimum ist unbestätigt.",
+        "note": "JPEG, TIFF, PNG und nicht animiertes GIF sind aufgeführt; RGB und CMYK werden akzeptiert, RGB wird bevorzugt. JPEG wird empfohlen. Es wurden weder ein festes Seitenverhältnis noch ein automatischer Zielwert bestätigt."
+      },
+      "nl": {
+        "country": "Italië",
+        "min": "Afbeeldingen van meer dan 10.000 px in breedte of hoogte kunnen een uploadfout veroorzaken; het minimum is niet bevestigd.",
+        "note": "JPEG, TIFF, PNG en niet-geanimeerde GIF worden vermeld; RGB en CMYK worden geaccepteerd, met voorkeur voor RGB. JPEG wordt aanbevolen. Er is geen vaste beeldverhouding of automatische streefwaarde bevestigd."
+      },
+      "it": {
+        "country": "Italia",
+        "min": "Le immagini superiori a 10.000 px in larghezza o altezza possono generare un errore di caricamento; il minimo non è confermato.",
+        "note": "Sono elencati JPEG, TIFF, PNG e GIF non animato; sono accettati RGB e CMYK, ma è preferito RGB. JPEG è consigliato. Non sono stati confermati rapporti fissi né valori obiettivo automatici."
+      },
+      "es": {
+        "country": "Italia",
+        "min": "Las imágenes de más de 10.000 px de ancho o de alto pueden provocar un error de carga; el mínimo no está confirmado.",
+        "note": "Se enumeran JPEG, TIFF, PNG y GIF no animado; se aceptan RGB y CMYK, con preferencia por RGB. Se recomienda JPEG. No se confirmó ninguna relación fija ni un objetivo automático."
+      },
+      "no": {
+        "country": "Italia",
+        "min": "Bilder over 10,000 px i enten bredde eller høyde kan utløse en opplastingsfeil; minimumsstørrelsen er ikke bekreftet.",
+        "note": "JPEG, TIFF, PNG og ikke-animert GIF er oppført; RGB og CMYK godtas, RGB foretrekkes. JPEG anbefales. Ingen fast sideforhold eller automatisk mål ble bekreftet."
+      },
+      "sv": {
+        "country": "Italien",
+        "min": "Bilder som överstiger 10 000 px i bredd eller höjd kan utlösa ett uppladdningsfel; minimimåttet är inte bekräftat.",
+        "note": "JPEG, TIFF, PNG och icke-animerad GIF anges; RGB och CMYK godtas, RGB föredras. JPEG rekommenderas. Ingen fast bildproportion eller automatisk målstorlek har bekräftats."
+      },
+      "da": {
+        "country": "Italien",
+        "min": "Billeder over 10.000 px i enten bredden eller højden kan udløse en uploadfejl; minimumskravet er ikke bekræftet.",
+        "note": "JPEG, TIFF, PNG og ikke-animeret GIF er angivet; RGB og CMYK accepteres, og RGB foretrækkes. JPEG anbefales. Der blev ikke bekræftet noget fast forhold eller automatisk mål."
+      },
+      "zh": {
+        "country": "意大利",
+        "min": "宽度或高度任一超过 10,000 px 都可能触发上传错误；最小值未确认。",
+        "note": "列出的格式有 JPEG、TIFF、PNG 和非动态 GIF；支持 RGB 和 CMYK，优先使用 RGB。建议使用 JPEG。未确认固定比例或自动目标值。"
+      },
+      "fi": {
+        "country": "Italia",
+        "min": "Yli 10 000 px leveät tai korkeat kuvat voivat aiheuttaa latausvirheen; vähimmäiskokoa ei ole vahvistettu.",
+        "note": "Lueteltuja tiedostomuotoja ovat JPEG, TIFF, PNG ja animoimaton GIF; RGB ja CMYK hyväksytään, RGB on suositeltu. JPEG on suositeltu. Kiinteää kuvasuhdetta tai automaattista tavoitekokoa ei vahvistettu."
+      },
+      "pt": {
+        "country": "Itália",
+        "min": "Imagens com mais de 10,000 px de largura ou altura podem provocar um erro de carregamento; o mínimo não foi confirmado.",
+        "note": "São indicados JPEG, TIFF, PNG e GIF não animado; RGB e CMYK são aceites, sendo RGB preferível. Recomenda-se JPEG. Não foi confirmada nenhuma proporção fixa nem valor-alvo automático."
+      },
+      "en": {
+        "country": "Italy",
+        "min": "Images over 10,000 px in either width or height may trigger an upload error; the minimum is unconfirmed.",
+        "note": "JPEG, TIFF, PNG and non-animated GIF are listed; RGB and CMYK are accepted, RGB preferred. JPEG is recommended. No fixed ratio or automatic target was confirmed."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "amazon-nl",
+    "country": "Netherlands",
+    "store": "Amazon.nl",
+    "status": "context",
+    "min": "The help text advises an image below 10,000 px on the longest side; the minimum and zoom target are unconfirmed.",
+    "note": "The main image must show only the product on a white background and fill the image frame. No percentage or fixed ratio was confirmed. File formats are listed; no automatic target.",
+    "url": "https://sellercentral.amazon.nl/help/hub/reference/external/G1881",
+    "auto": null,
+    "i18n": {
+      "tr": {
+        "country": "Hollanda",
+        "min": "Yardım metni, görselin uzun kenarının 10.000 px'in altında olmasını önerir; minimum ve yakınlaştırma hedefi doğrulanmamıştır.",
+        "note": "Ana görsel yalnızca ürünü beyaz arka planda göstermeli ve görsel çerçevesini doldurmalıdır. Yüzde veya sabit oran doğrulanmamıştır. Dosya biçimleri listelenmiştir; otomatik hedef yoktur."
+      },
+      "fr": {
+        "country": "Pays-Bas",
+        "min": "Le texte d’aide conseille une image de moins de 10 000 px sur le côté le plus long ; le minimum et l’objectif de zoom ne sont pas confirmés.",
+        "note": "L’image principale doit montrer uniquement le produit sur fond blanc et remplir le cadre de l’image. Aucun pourcentage ni ratio fixe n’a été confirmé. Les formats de fichiers sont indiqués ; aucun objectif automatique."
+      },
+      "de": {
+        "country": "Niederlande",
+        "min": "Der Hilfetext empfiehlt ein Bild mit weniger als 10.000 px an der längsten Kante; Minimum und Zoom-Zielwert sind unbestätigt.",
+        "note": "Das Hauptbild darf nur das Produkt auf weißem Hintergrund zeigen und muss den Bildrahmen ausfüllen. Es wurde weder ein Prozentsatz noch ein festes Seitenverhältnis bestätigt. Dateiformate sind aufgeführt; kein automatischer Zielwert."
+      },
+      "nl": {
+        "country": "Nederland",
+        "min": "De helptekst adviseert een afbeelding kleiner dan 10.000 px aan de langste zijde; het minimum en de zoomdoelwaarde zijn niet bevestigd.",
+        "note": "De hoofdafbeelding moet alleen het product op een witte achtergrond tonen en het afbeeldingskader vullen. Er is geen percentage of vaste beeldverhouding bevestigd. Bestandsindelingen worden vermeld; er is geen automatische streefwaarde."
+      },
+      "it": {
+        "country": "Paesi Bassi",
+        "min": "Il testo della guida consiglia un’immagine inferiore a 10.000 px sul lato più lungo; il minimo e il valore obiettivo per lo zoom non sono confermati.",
+        "note": "L’immagine principale deve mostrare solo il prodotto su uno sfondo bianco e riempire la cornice dell’immagine. Non sono state confermate percentuali né rapporti fissi. Sono elencati i formati di file; non è previsto alcun valore obiettivo automatico."
+      },
+      "es": {
+        "country": "Países Bajos",
+        "min": "El texto de ayuda recomienda que la imagen mida menos de 10.000 px en el lado más largo; el mínimo y el objetivo de zoom no están confirmados.",
+        "note": "La imagen principal debe mostrar solo el producto sobre fondo blanco y llenar el marco de la imagen. No se confirmó ningún porcentaje ni relación fija. Se enumeran formatos de archivo; no hay un objetivo automático."
+      },
+      "no": {
+        "country": "Nederland",
+        "min": "Hjelpeteksten anbefaler et bilde under 10,000 px på lengste side; minimumsstørrelsen og zoommålet er ikke bekreftet.",
+        "note": "Hovedbildet må bare vise produktet på hvit bakgrunn og fylle bilderammen. Ingen prosentandel eller fast sideforhold ble bekreftet. Filformater er oppført; ingen automatisk målverdi."
+      },
+      "sv": {
+        "country": "Nederländerna",
+        "min": "Hjälptexten rekommenderar en bild under 10 000 px på den längsta sidan; minimimått och zoommål är inte bekräftade.",
+        "note": "Huvudbilden måste endast visa produkten mot vit bakgrund och fylla bildramen. Ingen procentsats eller fast bildproportion har bekräftats. Filformat anges; ingen automatisk målstorlek."
+      },
+      "da": {
+        "country": "Nederlandene",
+        "min": "Hjælpeteksten anbefaler et billede under 10.000 px på den længste side; minimumskravet og zoommålet er ikke bekræftet.",
+        "note": "Hovedbilledet skal kun vise produktet på en hvid baggrund og udfylde billedrammen. Der blev ikke bekræftet nogen procentværdi eller noget fast forhold. Filformater er angivet; der er intet automatisk mål."
+      },
+      "zh": {
+        "country": "荷兰",
+        "min": "帮助文本建议最长边低于 10,000 px；最小值和缩放目标值未确认。",
+        "note": "主图必须仅显示白色背景上的产品，并填满图像画框。未确认占比或固定比例。已列出文件格式；没有自动目标值。"
+      },
+      "fi": {
+        "country": "Alankomaat",
+        "min": "Ohjeteksti neuvoo pitämään kuvan pisimmän sivun alle 10 000 px:n; vähimmäiskokoa ja zoomauksen tavoitekokoa ei ole vahvistettu.",
+        "note": "Pääkuvassa saa näkyä vain tuote valkoisella taustalla, ja sen on täytettävä kuvakehys. Prosenttiosuutta tai kiinteää kuvasuhdetta ei vahvistettu. Tiedostomuodot on lueteltu; automaattista tavoitekokoa ei ole."
+      },
+      "pt": {
+        "country": "Países Baixos",
+        "min": "O texto de ajuda aconselha uma imagem com menos de 10,000 px no lado mais comprido; o mínimo e o valor-alvo de zoom não foram confirmados.",
+        "note": "A imagem principal deve mostrar apenas o produto sobre um fundo branco e preencher a moldura da imagem. Não foi confirmada nenhuma percentagem nem proporção fixa. São indicados formatos de ficheiro; não há valor-alvo automático."
+      },
+      "en": {
+        "country": "Netherlands",
+        "min": "The help text advises an image below 10,000 px on the longest side; the minimum and zoom target are unconfirmed.",
+        "note": "The main image must show only the product on a white background and fill the image frame. No percentage or fixed ratio was confirmed. File formats are listed; no automatic target."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "amazon-pt",
+    "country": "Portugal",
+    "store": "Amazon.pt",
+    "status": "none",
+    "min": "No Portugal-specific pixel minimum, maximum or target was confirmed.",
+    "note": "Keep dimensions manual. Format, file limit, aspect ratio and main-image rules were not confirmed for Amazon.pt.",
+    "url": "https://sellercentral-europe.amazon.com/",
+    "auto": null,
+    "i18n": {
+      "tr": {
+        "country": "Portekiz",
+        "min": "Portekiz'e özel piksel minimumu, maksimumu veya hedefi doğrulanmamıştır.",
+        "note": "Boyutları manuel belirleyin. Amazon.pt için biçim, dosya sınırı, en-boy oranı ve ana görsel kuralları doğrulanmamıştır."
+      },
+      "fr": {
+        "country": "Portugal",
+        "min": "Aucun minimum, maximum ou objectif en pixels propre au Portugal n’a été confirmé.",
+        "note": "Saisir les dimensions manuellement. Le format, la limite de fichier, le ratio et les règles relatives à l’image principale n’ont pas été confirmés pour Amazon.pt."
+      },
+      "de": {
+        "country": "Portugal",
+        "min": "Es wurde kein für Portugal spezifisches Pixelminimum, -maximum oder Ziel bestätigt.",
+        "note": "Abmessungen manuell festlegen. Format, Dateigrößenlimit, Seitenverhältnis und Regeln für das Hauptbild wurden für Amazon.pt nicht bestätigt."
+      },
+      "nl": {
+        "country": "Portugal",
+        "min": "Er is geen pixelminimum, maximum of streefwaarde specifiek voor Portugal bevestigd.",
+        "note": "Voer de afmetingen handmatig in. Indeling, bestandslimiet, beeldverhouding en regels voor hoofdafbeeldingen zijn niet bevestigd voor Amazon.pt."
+      },
+      "it": {
+        "country": "Portogallo",
+        "min": "Non è stato confermato alcun minimo, massimo o valore obiettivo in pixel specifico per il Portogallo.",
+        "note": "Impostare manualmente le dimensioni. Formato, limite di dimensione dei file, rapporto d’aspetto e regole per l’immagine principale non sono stati confermati per Amazon.pt."
+      },
+      "es": {
+        "country": "Portugal",
+        "min": "No se confirmó ningún mínimo, máximo ni valor objetivo de píxeles específico para Portugal.",
+        "note": "Configura las dimensiones manualmente. No se confirmaron para Amazon.pt el formato, el límite de archivo, la relación de aspecto ni las reglas de imagen principal."
+      },
+      "no": {
+        "country": "Portugal",
+        "min": "Ingen pikselminimum, maksimum eller målstørrelse spesifikt for Portugal ble bekreftet.",
+        "note": "Angi dimensjonene manuelt. Format, filgrense, sideforhold og regler for hovedbilder ble ikke bekreftet for Amazon.pt."
+      },
+      "sv": {
+        "country": "Portugal",
+        "min": "Ingen pixelminimi-, maximi- eller målstorlek specifik för Portugal har bekräftats.",
+        "note": "Ange måtten manuellt. Format, filgräns, bildproportion och regler för huvudbild har inte bekräftats för Amazon.pt."
+      },
+      "da": {
+        "country": "Portugal",
+        "min": "Der blev ikke bekræftet noget pixelminimum, maksimum eller mål specifikt for Portugal.",
+        "note": "Angiv dimensioner manuelt. Format, filgrænse, højde-bredde-forhold og regler for hovedbilleder blev ikke bekræftet for Amazon.pt."
+      },
+      "zh": {
+        "country": "葡萄牙",
+        "min": "未确认葡萄牙特定的像素最小值、最大值或目标值。",
+        "note": "尺寸请手动设置。尚未确认 Amazon.pt 的格式、文件限制、宽高比和主图规则。"
+      },
+      "fi": {
+        "country": "Portugali",
+        "min": "Portugalikohtaista pikselien vähimmäis-, enimmäis- tai tavoitekokoa ei vahvistettu.",
+        "note": "Jätä mitat manuaalisesti asetettaviksi. Amazon.pt:n tiedostomuotoa, tiedostokokorajoitusta, kuvasuhdetta ja pääkuvasääntöjä ei vahvistettu."
+      },
+      "pt": {
+        "country": "Portugal",
+        "min": "Não foi confirmado nenhum mínimo, máximo ou valor-alvo de píxeis específico para Portugal.",
+        "note": "Mantenha as dimensões manuais. O formato, o limite de ficheiro, a proporção e as regras da imagem principal não foram confirmados para Amazon.pt."
+      },
+      "en": {
+        "country": "Portugal",
+        "min": "No Portugal-specific pixel minimum, maximum or target was confirmed.",
+        "note": "Keep dimensions manual. Format, file limit, aspect ratio and main-image rules were not confirmed for Amazon.pt."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "walmart-us",
+    "country": "United States",
+    "store": "Walmart Marketplace",
+    "status": "ambiguous",
+    "min": "The official guide lists 2,200 × 2,200 px as Pixel Dimensions and 1,500 × 1,500 px as the zoom minimum. It does not label 2,200 as a min or max. File limit: 5 MB.",
+    "note": "Aspect ratio 1:1 is required. JPG/JPEG, PNG and BMP are listed; GIF is not accepted. Main image requires seamless white RGB(255,255,255). Keep the 2,200 px value separate from the zoom threshold.",
+    "url": "https://marketplacelearn.walmart.com/guides/Item%20setup/Item%20content,%20imagery,%20and%20media/Product-detail-page:-Image-guidelines-&-requirements",
+    "auto": {
+      "type": "square",
+      "w": 2200,
+      "h": 2200
+    },
+    "i18n": {
+      "tr": {
+        "country": "Amerika Birleşik Devletleri",
+        "min": "Resmî kılavuz, Piksel Boyutları olarak 2.200 × 2.200 px ve yakınlaştırma minimumu olarak 1.500 × 1.500 px belirtir. 2.200 değerini minimum veya maksimum olarak tanımlamaz. Dosya sınırı: 5 MB.",
+        "note": "1:1 en-boy oranı zorunludur. JPG/JPEG, PNG ve BMP listelenmiştir; GIF kabul edilmez. Ana görsel için kesintisiz beyaz RGB(255,255,255) gerekir. 2.200 px değerini yakınlaştırma eşiğinden ayrı tutun."
+      },
+      "fr": {
+        "country": "États-Unis",
+        "min": "Le guide officiel indique 2 200 × 2 200 px comme dimensions en pixels et 1 500 × 1 500 px comme seuil minimal pour le zoom. Il ne qualifie pas 2 200 de minimum ni de maximum. Limite de fichier : 5 MB.",
+        "note": "Le ratio 1:1 est obligatoire. Les formats JPG/JPEG, PNG et BMP sont indiqués ; GIF n’est pas accepté. L’image principale doit avoir un fond blanc uni RGB(255,255,255). Distinguer la valeur de 2 200 px du seuil de zoom."
+      },
+      "de": {
+        "country": "Vereinigte Staaten",
+        "min": "Der offizielle Leitfaden nennt 2.200 × 2.200 px als Pixelabmessungen und 1.500 × 1.500 px als Zoom-Mindestwert. 2.200 wird nicht als Minimum oder Maximum bezeichnet. Dateigrößenlimit: 5 MB.",
+        "note": "Seitenverhältnis 1:1 ist erforderlich. JPG/JPEG, PNG und BMP sind aufgeführt; GIF wird nicht akzeptiert. Für das Hauptbild ist ein nahtloser weißer Hintergrund RGB(255,255,255) erforderlich. Den Wert 2.200 px getrennt vom Zoom-Schwellenwert behandeln."
+      },
+      "nl": {
+        "country": "Verenigde Staten",
+        "min": "De officiële handleiding vermeldt 2.200 × 2.200 px als pixelafmetingen en 1.500 × 1.500 px als zoomminimum. 2.200 wordt niet als minimum of maximum aangeduid. Bestandslimiet: 5 MB.",
+        "note": "Beeldverhouding 1:1 is verplicht. JPG/JPEG, PNG en BMP worden vermeld; GIF wordt niet geaccepteerd. Voor de hoofdafbeelding is naadloos wit RGB(255,255,255) vereist. Houd de waarde van 2.200 px gescheiden van de zoomdrempel."
+      },
+      "it": {
+        "country": "Stati Uniti",
+        "min": "La guida ufficiale indica 2.200 × 2.200 px come dimensioni in pixel e 1.500 × 1.500 px come soglia minima per lo zoom. Non definisce 2.200 come minimo o massimo. Limite dei file: 5 MB.",
+        "note": "Il rapporto d’aspetto 1:1 è obbligatorio. Sono elencati JPG/JPEG, PNG e BMP; GIF non è accettato. L’immagine principale richiede uno sfondo bianco uniforme RGB(255,255,255). Tenere distinto il valore di 2.200 px dalla soglia per lo zoom."
+      },
+      "es": {
+        "country": "Estados Unidos",
+        "min": "La guía oficial indica 2.200 × 2.200 px como dimensiones en píxeles y 1.500 × 1.500 px como mínimo para el zoom. No especifica que 2.200 sea un mínimo o un máximo. Límite de archivo: 5 MB.",
+        "note": "Se requiere una relación de aspecto de 1:1. Se enumeran JPG/JPEG, PNG y BMP; GIF no es aceptado. La imagen principal requiere un blanco uniforme RGB(255,255,255). Mantén el valor de 2.200 px separado del umbral de zoom."
+      },
+      "no": {
+        "country": "USA",
+        "min": "Den offisielle veiledningen oppgir 2,200 × 2,200 px som pikselmål og 1,500 × 1,500 px som minimum for zoom. Den angir ikke 2,200 som minimum eller maksimum. Filgrense: 5 MB.",
+        "note": "Sideforholdet 1:1 er obligatorisk. JPG/JPEG, PNG og BMP er oppført; GIF godtas ikke. Hovedbildet må ha sømløs hvit bakgrunn RGB(255,255,255). Hold verdien 2,200 px atskilt fra zoomterskelen."
+      },
+      "sv": {
+        "country": "USA",
+        "min": "Den officiella guiden anger 2 200 × 2 200 px som pixeldimensioner och 1 500 × 1 500 px som zoomgräns. Den anger inte att 2 200 är ett minimi- eller maximimått. Filgräns: 5 MB.",
+        "note": "Bildproportionen 1:1 är obligatorisk. JPG/JPEG, PNG och BMP anges; GIF godtas inte. Huvudbilden måste ha sömlös vit RGB(255,255,255)-bakgrund. Håll värdet 2 200 px åtskilt från zoomgränsen."
+      },
+      "da": {
+        "country": "USA",
+        "min": "Den officielle vejledning angiver 2.200 × 2.200 px som pixeldimensioner og 1.500 × 1.500 px som minimum for zoom. Den betegner ikke 2.200 som et minimum eller maksimum. Filgrænse: 5 MB.",
+        "note": "Højde-bredde-forholdet 1:1 er påkrævet. JPG/JPEG, PNG og BMP er angivet; GIF accepteres ikke. Hovedbilledet skal have en jævn, hvid RGB(255,255,255)-baggrund. Hold værdien 2.200 px adskilt fra zoomgrænsen."
+      },
+      "zh": {
+        "country": "美国",
+        "min": "官方指南将 2,200 × 2,200 px 列为像素尺寸，将 1,500 × 1,500 px 列为缩放最低值。指南未将 2,200 标为最小值或最大值。文件限制：5 MB。",
+        "note": "必须使用 1:1 宽高比。列出的格式有 JPG/JPEG、PNG 和 BMP；不支持 GIF。主图必须使用无缝白色 RGB(255,255,255) 背景。请将 2,200 px 数值与缩放阈值区分开。"
+      },
+      "fi": {
+        "country": "Yhdysvallat",
+        "min": "Virallisessa oppaassa luetellaan 2 200 × 2 200 px pikselimittoina ja 1 500 × 1 500 px zoomauksen vähimmäiskokona. Oppaassa ei määritellä 2 200:aa vähimmäis- tai enimmäiskooksi. Tiedostoraja: 5 MB.",
+        "note": "Kuvasuhde 1:1 on pakollinen. Lueteltuja tiedostomuotoja ovat JPG/JPEG, PNG ja BMP; GIF-tiedostoa ei hyväksytä. Pääkuvan taustan on oltava saumattoman valkoinen RGB(255,255,255). Pidä 2 200 px:n arvo erillään zoomauksen kynnysarvosta."
+      },
+      "pt": {
+        "country": "Estados Unidos",
+        "min": "O guia oficial indica 2,200 × 2,200 px como dimensões em píxeis e 1,500 × 1,500 px como mínimo para zoom. Não identifica 2,200 como mínimo nem como máximo. Limite de ficheiro: 5 MB.",
+        "note": "A proporção 1:1 é obrigatória. São indicados JPG/JPEG, PNG e BMP; GIF não é aceite. A imagem principal exige um fundo branco uniforme RGB(255,255,255). Mantenha o valor de 2,200 px separado do limite de zoom."
+      },
+      "en": {
+        "country": "United States",
+        "min": "The official guide lists 2,200 × 2,200 px as Pixel Dimensions and 1,500 × 1,500 px as the zoom minimum. It does not label 2,200 as a min or max. File limit: 5 MB.",
+        "note": "Aspect ratio 1:1 is required. JPG/JPEG, PNG and BMP are listed; GIF is not accepted. Main image requires seamless white RGB(255,255,255). Keep the 2,200 px value separate from the zoom threshold."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "etsy-global",
+    "country": "Global",
+    "store": "Etsy",
+    "status": "recommended",
+    "min": "At least 2,000 px on each edge is recommended. The first image should be at least 635 px for search visibility; this is not a hard upload minimum.",
+    "note": "A 2,000 × 2,000 px square is a Pratix working canvas, not a required ratio. JPG, GIF, PNG, SVG and HEIC are listed; animated GIF and transparent PNG are unsupported. Images over 1 MB may fail on slow connections; this is not a hard file cap.",
+    "url": "https://help.etsy.com/hc/en-us/articles/115015663347-Requirements-and-Best-Practices-for-Images-in-Your-Etsy-Shop",
+    "auto": {
+      "type": "square",
+      "w": 2000,
+      "h": 2000,
+      "work": true
+    },
+    "i18n": {
+      "tr": {
+        "country": "Küresel",
+        "min": "Her kenarda en az 2.000 px önerilir. Arama görünürlüğü için ilk görsel en az 635 px olmalıdır; bu, katı bir yükleme minimumu değildir.",
+        "note": "2.000 × 2.000 px kare, zorunlu oran değil, Pratix çalışma tuvalidir. JPG, GIF, PNG, SVG ve HEIC listelenmiştir; animasyonlu GIF ve şeffaf PNG desteklenmez. 1 MB üzerindeki görseller yavaş bağlantılarda yüklenemeyebilir; bu, katı bir dosya sınırı değildir."
+      },
+      "fr": {
+        "country": "International",
+        "min": "Au moins 2 000 px sur chaque côté est recommandé. La première image doit mesurer au moins 635 px pour être visible dans les résultats de recherche ; il ne s’agit pas d’un minimum strict de téléversement.",
+        "note": "Un carré de 2 000 × 2 000 px est un canevas de travail Pratix, et non un ratio obligatoire. Les formats JPG, GIF, PNG, SVG et HEIC sont indiqués ; les GIF animés et les PNG transparents ne sont pas pris en charge. Les images de plus de 1 MB peuvent échouer sur les connexions lentes ; il ne s’agit pas d’une limite stricte de taille de fichier."
+      },
+      "de": {
+        "country": "Weltweit",
+        "min": "Mindestens 2.000 px an jeder Kante werden empfohlen. Das erste Bild sollte für die Sichtbarkeit in der Suche mindestens 635 px groß sein; dies ist kein verbindliches Uploadminimum.",
+        "note": "Ein Quadrat mit 2.000 × 2.000 px ist eine Pratix-Arbeitsfläche, kein vorgeschriebenes Seitenverhältnis. JPG, GIF, PNG, SVG und HEIC sind aufgeführt; animiertes GIF und transparentes PNG werden nicht unterstützt. Bilder über 1 MB können bei langsamen Verbindungen fehlschlagen; dies ist keine feste Dateigrößenbeschränkung."
+      },
+      "nl": {
+        "country": "Wereldwijd",
+        "min": "Minimaal 2.000 px aan elke zijde wordt aanbevolen. De eerste afbeelding moet minimaal 635 px zijn voor zichtbaarheid in zoekresultaten; dit is geen harde uploadminimum.",
+        "note": "Een vierkant van 2.000 × 2.000 px is een Pratix-werkcanvas, geen verplichte beeldverhouding. JPG, GIF, PNG, SVG en HEIC worden vermeld; geanimeerde GIF en transparante PNG worden niet ondersteund. Afbeeldingen van meer dan 1 MB kunnen mislukken op trage verbindingen; dit is geen harde bestandslimiet."
+      },
+      "it": {
+        "country": "Globale",
+        "min": "Sono consigliati almeno 2.000 px su ciascun lato. La prima immagine dovrebbe essere di almeno 635 px per la visibilità nelle ricerche; non è un minimo obbligatorio per il caricamento.",
+        "note": "Un quadrato di 2.000 × 2.000 px è un canvas di lavoro di Pratix, non un rapporto obbligatorio. Sono elencati JPG, GIF, PNG, SVG e HEIC; GIF animati e PNG trasparenti non sono supportati. Le immagini oltre 1 MB potrebbero non essere caricate con connessioni lente; non è un limite rigido per i file."
+      },
+      "es": {
+        "country": "Global",
+        "min": "Se recomienda un mínimo de 2.000 px en cada lado. La primera imagen debe medir al menos 635 px para tener visibilidad en búsquedas; no es un mínimo estricto de carga.",
+        "note": "Un cuadrado de 2.000 × 2.000 px es un lienzo de trabajo de Pratix, no una relación obligatoria. Se enumeran JPG, GIF, PNG, SVG y HEIC; no se admiten GIF animados ni PNG transparentes. Las imágenes de más de 1 MB pueden fallar con conexiones lentas; no es un límite estricto de archivo."
+      },
+      "no": {
+        "country": "Globalt",
+        "min": "Minst 2,000 px på hver side anbefales. Det første bildet bør være minst 635 px for synlighet i søk; dette er ikke et absolutt opplastingsminimum.",
+        "note": "Et kvadrat på 2,000 × 2,000 px er et arbeidslerret fra Pratix, ikke et påkrevd sideforhold. JPG, GIF, PNG, SVG og HEIC er oppført; animert GIF og transparent PNG støttes ikke. Bilder over 1 MB kan mislykkes ved trege tilkoblinger; dette er ikke en fast filgrense."
+      },
+      "sv": {
+        "country": "Global",
+        "min": "Minst 2 000 px på varje sida rekommenderas. Den första bilden bör vara minst 635 px för synlighet i sökresultat; detta är inte ett strikt minimimått för uppladdning.",
+        "note": "En kvadrat på 2 000 × 2 000 px är en Pratix-arbetsyta, inte en obligatorisk bildproportion. JPG, GIF, PNG, SVG och HEIC anges; animerad GIF och transparent PNG stöds inte. Bilder över 1 MB kan misslyckas vid långsamma anslutningar; detta är inte en strikt filgräns."
+      },
+      "da": {
+        "country": "Globalt",
+        "min": "Mindst 2.000 px på hver kant anbefales. Det første billede bør være mindst 635 px for at blive synligt i søgninger; dette er ikke et obligatorisk uploadminimum.",
+        "note": "Et kvadrat på 2.000 × 2.000 px er et Pratix-arbejdslærred, ikke et påkrævet forhold. JPG, GIF, PNG, SVG og HEIC er angivet; animeret GIF og transparent PNG understøttes ikke. Billeder over 1 MB kan fejle ved langsomme forbindelser; dette er ikke en fast filgrænse."
+      },
+      "zh": {
+        "country": "全球",
+        "min": "建议每条边至少 2,000 px。首张图应至少为 635 px，以提高搜索可见度；这不是硬性上传最低值。",
+        "note": "2,000 × 2,000 px 正方形是工作画布，并非强制比例。列出的格式有 JPG、GIF、PNG、SVG 和 HEIC；不支持动态 GIF 和透明 PNG。超过 1 MB 的图像在网速较慢时可能上传失败；这不是硬性文件大小上限。"
+      },
+      "fi": {
+        "country": "Maailmanlaajuinen",
+        "min": "Vähintään 2 000 px kummallakin sivulla on suositeltu. Ensimmäisen kuvan tulisi olla vähintään 635 px näkyäkseen haussa; tämä ei ole ehdoton latauksen vähimmäiskoko.",
+        "note": "2 000 × 2 000 px:n neliö on Pratixin työskentelypohja, ei pakollinen kuvasuhde. Lueteltuja tiedostomuotoja ovat JPG, GIF, PNG, SVG ja HEIC; animoitua GIF-tiedostoa ja läpinäkyvää PNG-tiedostoa ei tueta. Yli 1 MB:n kuvat eivät ehkä lataudu hitailla yhteyksillä; tämä ei ole ehdoton tiedostokokoraja."
+      },
+      "pt": {
+        "country": "Global",
+        "min": "Recomenda-se pelo menos 2,000 px em cada lado. A primeira imagem deve ter pelo menos 635 px para visibilidade na pesquisa; este não é um mínimo rígido para carregamento.",
+        "note": "Um quadrado de 2,000 × 2,000 px é uma tela de trabalho da Pratix, não uma proporção obrigatória. São indicados JPG, GIF, PNG, SVG e HEIC; GIF animado e PNG transparente não são suportados. Imagens com mais de 1 MB podem falhar em ligações lentas; este não é um limite rígido de ficheiro."
+      },
+      "en": {
+        "country": "Global",
+        "min": "At least 2,000 px on each edge is recommended. The first image should be at least 635 px for search visibility; this is not a hard upload minimum.",
+        "note": "A 2,000 × 2,000 px square is a Pratix working canvas, not a required ratio. JPG, GIF, PNG, SVG and HEIC are listed; animated GIF and transparent PNG are unsupported. Images over 1 MB may fail on slow connections; this is not a hard file cap."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "ebay-us",
+    "country": "United States",
+    "store": "eBay.com",
+    "status": "recommended",
+    "min": "Minimum 500 px on the longest side. No maximum pixel size was confirmed.",
+    "note": "About 1,600 × 1,600 px is recommended. A fixed aspect ratio is not required. The reviewed US sources did not confirm a file-size limit or accepted-format list.",
+    "url": "https://www.ebay.com/sellercenter/listings/photo-tips",
+    "auto": {
+      "type": "square",
+      "w": 1600,
+      "h": 1600,
+      "work": true
+    },
+    "i18n": {
+      "tr": {
+        "country": "Amerika Birleşik Devletleri",
+        "min": "Uzun kenarda minimum 500 px. Maksimum piksel boyutu doğrulanmamıştır.",
+        "note": "Yaklaşık 1.600 × 1.600 px önerilir. Sabit bir en-boy oranı zorunlu değildir. İncelenen ABD kaynaklarında dosya boyutu sınırı veya kabul edilen biçim listesi doğrulanmamıştır."
+      },
+      "fr": {
+        "country": "États-Unis",
+        "min": "Minimum de 500 px sur le côté le plus long. Aucun maximum en pixels n’a été confirmé.",
+        "note": "Environ 1 600 × 1 600 px est recommandé. Aucun ratio fixe n’est obligatoire. Les sources américaines examinées n’ont confirmé ni limite de taille de fichier ni liste de formats acceptés."
+      },
+      "de": {
+        "country": "Vereinigte Staaten",
+        "min": "Mindestens 500 px an der längsten Kante. Es wurde kein maximales Pixelmaß bestätigt.",
+        "note": "Etwa 1.600 × 1.600 px werden empfohlen. Ein festes Seitenverhältnis ist nicht erforderlich. Die geprüften US-Quellen bestätigten weder ein Dateigrößenlimit noch eine Liste akzeptierter Formate."
+      },
+      "nl": {
+        "country": "Verenigde Staten",
+        "min": "Minimaal 500 px aan de langste zijde. Er is geen maximale pixelgrootte bevestigd.",
+        "note": "Ongeveer 1.600 × 1.600 px wordt aanbevolen. Een vaste beeldverhouding is niet vereist. De beoordeelde Amerikaanse bronnen bevestigden geen bestandsgroottebeperking of lijst met geaccepteerde indelingen."
+      },
+      "it": {
+        "country": "Stati Uniti",
+        "min": "Minimo 500 px sul lato più lungo. Non è stata confermata una dimensione massima in pixel.",
+        "note": "Sono consigliati circa 1.600 × 1.600 px. Non è richiesto un rapporto d’aspetto fisso. Le fonti statunitensi esaminate non hanno confermato un limite di dimensione dei file né un elenco di formati accettati."
+      },
+      "es": {
+        "country": "Estados Unidos",
+        "min": "Mínimo de 500 px en el lado más largo. No se confirmó un tamaño máximo en píxeles.",
+        "note": "Se recomiendan aproximadamente 1.600 × 1.600 px. No se requiere una relación de aspecto fija. Las fuentes de EE. UU. revisadas no confirmaron un límite de tamaño de archivo ni una lista de formatos aceptados."
+      },
+      "no": {
+        "country": "USA",
+        "min": "Minimum 500 px på lengste side. Maksimal pikselstørrelse ble ikke bekreftet.",
+        "note": "Omtrent 1,600 × 1,600 px anbefales. Et fast sideforhold er ikke påkrevd. De gjennomgåtte amerikanske kildene bekreftet ikke en filstørrelsesgrense eller en liste over godkjente formater."
+      },
+      "sv": {
+        "country": "USA",
+        "min": "Minst 500 px på den längsta sidan. Ingen maximal pixeldimension har bekräftats.",
+        "note": "Cirka 1 600 × 1 600 px rekommenderas. Fast bildproportion krävs inte. De granskade amerikanska källorna bekräftade inte någon filstorleksgräns eller lista över godkända format."
+      },
+      "da": {
+        "country": "USA",
+        "min": "Minimum 500 px på den længste side. Der blev ikke bekræftet nogen maksimal pixelstørrelse.",
+        "note": "Ca. 1.600 × 1.600 px anbefales. Et fast højde-bredde-forhold er ikke påkrævet. De gennemgåede amerikanske kilder bekræftede ikke en filstørrelsesgrænse eller en liste over accepterede formater."
+      },
+      "zh": {
+        "country": "美国",
+        "min": "最长边至少 500 px。未确认像素尺寸上限。",
+        "note": "建议约 1,600 × 1,600 px。无需固定宽高比。已审阅的美国来源未确认文件大小限制或支持的格式列表。"
+      },
+      "fi": {
+        "country": "Yhdysvallat",
+        "min": "Vähintään 500 px pisimmällä sivulla. Pikselien enimmäiskokoa ei vahvistettu.",
+        "note": "Noin 1 600 × 1 600 px on suositeltu. Kiinteää kuvasuhdetta ei vaadita. Tarkastelluissa Yhdysvaltojen lähteissä ei vahvistettu tiedostokokorajaa eikä hyväksyttyjen tiedostomuotojen luetteloa."
+      },
+      "pt": {
+        "country": "Estados Unidos",
+        "min": "Mínimo de 500 px no lado mais comprido. Não foi confirmado nenhum tamanho máximo em píxeis.",
+        "note": "Recomenda-se cerca de 1,600 × 1,600 px. Não é obrigatória uma proporção fixa. As fontes dos EUA analisadas não confirmaram um limite de tamanho de ficheiro nem uma lista de formatos aceites."
+      },
+      "en": {
+        "country": "United States",
+        "min": "Minimum 500 px on the longest side. No maximum pixel size was confirmed.",
+        "note": "About 1,600 × 1,600 px is recommended. A fixed aspect ratio is not required. The reviewed US sources did not confirm a file-size limit or accepted-format list."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "ebay-uk",
+    "country": "United Kingdom",
+    "store": "eBay.co.uk",
+    "status": "recommended",
+    "min": "Minimum 500 × 500 px; maximum 12 MB per photo. About 1,600 × 1,600 px is recommended. A maximum pixel size was not stated.",
+    "note": "1:1 or 16:9 often displays well but is not mandatory. The UK guide lists JPEG, PNG, GIF, TIFF, BMP, WEBP, HEIC and AVIF.",
+    "url": "https://www.ebay.co.uk/help/selling/listings/adding-pictures-listings?id=4148",
+    "auto": {
+      "type": "square",
+      "w": 1600,
+      "h": 1600,
+      "work": true
+    },
+    "i18n": {
+      "tr": {
+        "country": "Birleşik Krallık",
+        "min": "Minimum 500 × 500 px; fotoğraf başına maksimum 12 MB. Yaklaşık 1.600 × 1.600 px önerilir. Maksimum piksel boyutu belirtilmemiştir.",
+        "note": "1:1 veya 16:9 genellikle iyi görüntülenir ancak zorunlu değildir. Birleşik Krallık kılavuzunda JPEG, PNG, GIF, TIFF, BMP, WEBP, HEIC ve AVIF listelenmiştir."
+      },
+      "fr": {
+        "country": "Royaume-Uni",
+        "min": "Minimum de 500 × 500 px ; maximum de 12 MB par photo. Environ 1 600 × 1 600 px est recommandé. Aucune taille maximale en pixels n’a été indiquée.",
+        "note": "Un ratio 1:1 ou 16:9 s’affiche souvent bien, mais n’est pas obligatoire. Le guide britannique indique les formats JPEG, PNG, GIF, TIFF, BMP, WEBP, HEIC et AVIF."
+      },
+      "de": {
+        "country": "Vereinigtes Königreich",
+        "min": "Mindestens 500 × 500 px; maximal 12 MB pro Foto. Etwa 1.600 × 1.600 px werden empfohlen. Ein maximales Pixelmaß wurde nicht angegeben.",
+        "note": "1:1 oder 16:9 wird oft gut angezeigt, ist aber nicht verpflichtend. Im britischen Leitfaden sind JPEG, PNG, GIF, TIFF, BMP, WEBP, HEIC und AVIF aufgeführt."
+      },
+      "nl": {
+        "country": "Verenigd Koninkrijk",
+        "min": "Minimaal 500 × 500 px; maximaal 12 MB per foto. Ongeveer 1.600 × 1.600 px wordt aanbevolen. Er is geen maximale pixelgrootte vermeld.",
+        "note": "1:1 of 16:9 wordt vaak goed weergegeven, maar is niet verplicht. De Britse handleiding vermeldt JPEG, PNG, GIF, TIFF, BMP, WEBP, HEIC en AVIF."
+      },
+      "it": {
+        "country": "Regno Unito",
+        "min": "Minimo 500 × 500 px; massimo 12 MB per foto. Sono consigliati circa 1.600 × 1.600 px. Non è stata indicata una dimensione massima in pixel.",
+        "note": "Il formato 1:1 o 16:9 spesso viene visualizzato bene, ma non è obbligatorio. La guida del Regno Unito elenca JPEG, PNG, GIF, TIFF, BMP, WEBP, HEIC e AVIF."
+      },
+      "es": {
+        "country": "Reino Unido",
+        "min": "Mínimo de 500 × 500 px; máximo de 12 MB por foto. Se recomiendan aproximadamente 1.600 × 1.600 px. No se indicó un tamaño máximo en píxeles.",
+        "note": "La relación 1:1 o 16:9 suele mostrarse bien, pero no es obligatoria. La guía del Reino Unido enumera JPEG, PNG, GIF, TIFF, BMP, WEBP, HEIC y AVIF."
+      },
+      "no": {
+        "country": "Storbritannia",
+        "min": "Minimum 500 × 500 px; maksimum 12 MB per bilde. Omtrent 1,600 × 1,600 px anbefales. Maksimal pikselstørrelse var ikke oppgitt.",
+        "note": "1:1 eller 16:9 vises ofte godt, men er ikke obligatorisk. Den britiske veiledningen oppgir JPEG, PNG, GIF, TIFF, BMP, WEBP, HEIC og AVIF."
+      },
+      "sv": {
+        "country": "Storbritannien",
+        "min": "Minst 500 × 500 px; högst 12 MB per foto. Cirka 1 600 × 1 600 px rekommenderas. Ingen maximal pixeldimension angavs.",
+        "note": "1:1 eller 16:9 visas ofta bra, men är inte obligatoriskt. Den brittiska guiden anger JPEG, PNG, GIF, TIFF, BMP, WEBP, HEIC och AVIF."
+      },
+      "da": {
+        "country": "Storbritannien",
+        "min": "Minimum 500 × 500 px; maksimum 12 MB pr. foto. Ca. 1.600 × 1.600 px anbefales. Der blev ikke angivet nogen maksimal pixelstørrelse.",
+        "note": "1:1 eller 16:9 vises ofte godt, men er ikke obligatorisk. Den britiske vejledning angiver JPEG, PNG, GIF, TIFF, BMP, WEBP, HEIC og AVIF."
+      },
+      "zh": {
+        "country": "英国",
+        "min": "最低 500 × 500 px；每张照片最大 12 MB。建议约 1,600 × 1,600 px。未说明像素尺寸上限。",
+        "note": "1:1 或 16:9 通常显示效果较好，但并非强制要求。英国指南列出的格式有 JPEG、PNG、GIF、TIFF、BMP、WEBP、HEIC 和 AVIF。"
+      },
+      "fi": {
+        "country": "Yhdistynyt kuningaskunta",
+        "min": "Vähintään 500 × 500 px; enintään 12 MB kuvaa kohden. Noin 1 600 × 1 600 px on suositeltu. Pikselien enimmäiskokoa ei ilmoitettu.",
+        "note": "Kuvasuhteet 1:1 ja 16:9 näkyvät usein hyvin, mutta ne eivät ole pakollisia. Yhdistyneen kuningaskunnan oppaassa luetellaan JPEG, PNG, GIF, TIFF, BMP, WEBP, HEIC ja AVIF."
+      },
+      "pt": {
+        "country": "Reino Unido",
+        "min": "Mínimo de 500 × 500 px; máximo de 12 MB por fotografia. Recomenda-se cerca de 1,600 × 1,600 px. Não foi indicado um tamanho máximo em píxeis.",
+        "note": "1:1 ou 16:9 costuma ser apresentado corretamente, mas não é obrigatório. O guia do Reino Unido indica JPEG, PNG, GIF, TIFF, BMP, WEBP, HEIC e AVIF."
+      },
+      "en": {
+        "country": "United Kingdom",
+        "min": "Minimum 500 × 500 px; maximum 12 MB per photo. About 1,600 × 1,600 px is recommended. A maximum pixel size was not stated.",
+        "note": "1:1 or 16:9 often displays well but is not mandatory. The UK guide lists JPEG, PNG, GIF, TIFF, BMP, WEBP, HEIC and AVIF."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "trendyol-tr",
+    "country": "Türkiye",
+    "store": "Trendyol",
+    "status": "verified",
+    "min": "The API requires an exact output of 1,200 × 1,800 px at 96 dpi; up to 8 images per barcode. The image URL must use HTTPS.",
+    "note": "The source defines an API output size, not a minimum or recommendation. A fixed 2:3 ratio follows from the dimensions. Format and file-size limits were not stated.",
+    "url": "https://developers.trendyol.com/v2.0/docs/product-create-v2",
+    "auto": {
+      "type": "exact",
+      "w": 1200,
+      "h": 1800
+    },
+    "i18n": {
+      "tr": {
+        "country": "Türkiye",
+        "min": "API, 96 dpi'de tam olarak 1.200 × 1.800 px çıktı gerektirir; barkod başına en fazla 8 görsel. Görsel URL'si HTTPS kullanmalıdır.",
+        "note": "Kaynak, minimum veya öneri değil, API çıktı boyutu tanımlar. Boyutlardan sabit 2:3 oranı çıkar. Biçim ve dosya boyutu sınırları belirtilmemiştir."
+      },
+      "fr": {
+        "country": "Turquie",
+        "min": "L’API exige une sortie exacte de 1 200 × 1 800 px à 96 dpi ; jusqu’à 8 images par code-barres. L’URL de l’image doit utiliser HTTPS.",
+        "note": "La source définit une taille de sortie de l’API, et non un minimum ou une recommandation. Les dimensions impliquent un ratio fixe de 2:3. Le format et les limites de taille de fichier ne sont pas indiqués."
+      },
+      "de": {
+        "country": "Türkei",
+        "min": "Die API verlangt eine exakte Ausgabegröße von 1.200 × 1.800 px bei 96 dpi; bis zu 8 Bilder pro Barcode. Die Bild-URL muss HTTPS verwenden.",
+        "note": "Die Quelle legt eine API-Ausgabegröße fest, kein Minimum und keine Empfehlung. Aus den Abmessungen ergibt sich ein festes Seitenverhältnis von 2:3. Format und Dateigrößenlimits wurden nicht angegeben."
+      },
+      "nl": {
+        "country": "Turkije",
+        "min": "De API vereist een exacte uitvoer van 1.200 × 1.800 px bij 96 dpi; maximaal 8 afbeeldingen per barcode. De afbeeldings-URL moet HTTPS gebruiken.",
+        "note": "De bron definieert een API-uitvoerformaat, geen minimum of aanbeveling. Uit de afmetingen volgt een vaste verhouding van 2:3. Indeling en bestandslimieten zijn niet vermeld."
+      },
+      "it": {
+        "country": "Turchia",
+        "min": "L’API richiede un output esatto di 1.200 × 1.800 px a 96 dpi; fino a 8 immagini per codice a barre. L’URL dell’immagine deve usare HTTPS.",
+        "note": "La fonte definisce una dimensione di output dell’API, non un minimo né una raccomandazione. Le dimensioni determinano un rapporto fisso di 2:3. Non sono stati indicati formato né limiti di dimensione dei file."
+      },
+      "es": {
+        "country": "Turquía",
+        "min": "La API requiere una salida exacta de 1.200 × 1.800 px a 96 dpi; hasta 8 imágenes por código de barras. La URL de la imagen debe usar HTTPS.",
+        "note": "La fuente define un tamaño de salida de la API, no un mínimo ni una recomendación. Las dimensiones implican una relación fija de 2:3. No se indicaron el formato ni los límites de tamaño de archivo."
+      },
+      "no": {
+        "country": "Tyrkia",
+        "min": "API-et krever nøyaktig utdata på 1,200 × 1,800 px ved 96 dpi; opptil 8 bilder per strekkode. Bilde-URL-en må bruke HTTPS.",
+        "note": "Kilden angir en API-utdatastørrelse, ikke et minimum eller en anbefaling. Et fast sideforhold på 2:3 følger av dimensjonene. Format og filstørrelsesgrenser var ikke oppgitt."
+      },
+      "sv": {
+        "country": "Turkiet",
+        "min": "API:t kräver en exakt utdata på 1 200 × 1 800 px vid 96 dpi; upp till 8 bilder per streckkod. Bildens URL måste använda HTTPS.",
+        "note": "Källan anger en API-utdatastorlek, inte ett minimimått eller en rekommendation. En fast bildproportion på 2:3 följer av dimensionerna. Format och filstorleksgränser angavs inte."
+      },
+      "da": {
+        "country": "Tyrkiet",
+        "min": "API'et kræver et præcist output på 1.200 × 1.800 px ved 96 dpi; op til 8 billeder pr. stregkode. Billedets URL skal bruge HTTPS.",
+        "note": "Kilden angiver en outputstørrelse for API'et, ikke et minimum eller en anbefaling. Et fast forhold på 2:3 følger af dimensionerne. Format og filstørrelsesgrænser er ikke angivet."
+      },
+      "zh": {
+        "country": "土耳其",
+        "min": "API 要求输出尺寸恰为 1,200 × 1,800 px，分辨率为 96 dpi；每个条形码最多 8 张图。图像 URL 必须使用 HTTPS。",
+        "note": "来源规定的是 API 输出尺寸，并非最低值或建议值。由尺寸可得固定 2:3 比例。未说明格式和文件大小限制。"
+      },
+      "fi": {
+        "country": "Turkki",
+        "min": "API edellyttää tarkkaa tulostekokoa 1 200 × 1 800 px, 96 dpi; enintään 8 kuvaa viivakoodia kohden. Kuvan URL-osoitteessa on käytettävä HTTPS-protokollaa.",
+        "note": "Lähteessä määritellään API:n tulostekoko, ei vähimmäiskokoa tai suositusta. Mittojen perusteella kuvasuhde on kiinteä 2:3. Tiedostomuotoa ja tiedostokokorajoituksia ei ilmoitettu."
+      },
+      "pt": {
+        "country": "Turquia",
+        "min": "A API exige um tamanho de saída exato de 1,200 × 1,800 px a 96 dpi; até 8 imagens por código de barras. O URL da imagem tem de usar HTTPS.",
+        "note": "A fonte define um tamanho de saída da API, não um mínimo nem uma recomendação. Das dimensões resulta uma proporção fixa de 2:3. Não foram indicados o formato nem os limites de tamanho de ficheiro."
+      },
+      "en": {
+        "country": "Türkiye",
+        "min": "The API requires an exact output of 1,200 × 1,800 px at 96 dpi; up to 8 images per barcode. The image URL must use HTTPS.",
+        "note": "The source defines an API output size, not a minimum or recommendation. A fixed 2:3 ratio follows from the dimensions. Format and file-size limits were not stated."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "hepsiburada-tr",
+    "country": "Türkiye",
+    "store": "Hepsiburada",
+    "status": "none",
+    "min": "No official pixel dimensions were confirmed in the reviewed source.",
+    "note": "Keep dimensions manual. The official portal did not confirm format, file size or image-count details; older PNG/JPG and 10-image notes remain unverified.",
+    "url": "https://developers.hepsiburada.com/tr/companies/hepsiburada?product=katalog-urun-entegrasyonu&guide=katalog-onemli-bilgiler&view=guide",
+    "auto": null,
+    "i18n": {
+      "tr": {
+        "country": "Türkiye",
+        "min": "İncelenen kaynakta resmî piksel boyutları doğrulanmamıştır.",
+        "note": "Boyutları manuel belirleyin. Resmî portal biçimi, dosya boyutunu veya görsel sayısı ayrıntılarını doğrulamamıştır; eski PNG/JPG ve 10 görsel notları doğrulanmamıştır."
+      },
+      "fr": {
+        "country": "Turquie",
+        "min": "Aucune dimension officielle en pixels n’a été confirmée dans la source examinée.",
+        "note": "Saisir les dimensions manuellement. Le portail officiel n’a confirmé ni format, ni taille de fichier, ni détails sur le nombre d’images ; les anciennes indications concernant PNG/JPG et 10 images restent non vérifiées."
+      },
+      "de": {
+        "country": "Türkei",
+        "min": "In der geprüften Quelle wurden keine offiziellen Pixelabmessungen bestätigt.",
+        "note": "Abmessungen manuell festlegen. Das offizielle Portal bestätigte keine Angaben zu Format, Dateigröße oder Bildanzahl; ältere Hinweise zu PNG/JPG und 10 Bildern sind weiterhin nicht verifiziert."
+      },
+      "nl": {
+        "country": "Turkije",
+        "min": "In de beoordeelde bron zijn geen officiële pixeldimensies bevestigd.",
+        "note": "Voer de afmetingen handmatig in. De officiële portal bevestigde geen details over indeling, bestandsgrootte of aantal afbeeldingen; oudere vermeldingen van PNG/JPG en 10 afbeeldingen zijn niet geverifieerd."
+      },
+      "it": {
+        "country": "Turchia",
+        "min": "Nella fonte esaminata non sono state confermate dimensioni in pixel ufficiali.",
+        "note": "Impostare manualmente le dimensioni. Il portale ufficiale non ha confermato formato, dimensione dei file né dettagli sul numero di immagini; le indicazioni precedenti su PNG/JPG e 10 immagini restano non verificate."
+      },
+      "es": {
+        "country": "Turquía",
+        "min": "No se confirmaron dimensiones oficiales en píxeles en la fuente revisada.",
+        "note": "Configura las dimensiones manualmente. El portal oficial no confirmó el formato, el tamaño de archivo ni los detalles sobre el número de imágenes; las notas antiguas sobre PNG/JPG y 10 imágenes siguen sin verificarse."
+      },
+      "no": {
+        "country": "Tyrkia",
+        "min": "Ingen offisielle pikselmål ble bekreftet i den gjennomgåtte kilden.",
+        "note": "Angi dimensjonene manuelt. Den offisielle portalen bekreftet ikke format, filstørrelse eller detaljer om antall bilder; eldre opplysninger om PNG/JPG og 10 bilder er fortsatt ubekreftet."
+      },
+      "sv": {
+        "country": "Turkiet",
+        "min": "Inga officiella pixeldimensioner bekräftades i den granskade källan.",
+        "note": "Ange måtten manuellt. Den officiella portalen bekräftade inte format, filstorlek eller antal bilder; äldre uppgifter om PNG/JPG och 10 bilder är fortfarande overifierade."
+      },
+      "da": {
+        "country": "Tyrkiet",
+        "min": "Der blev ikke bekræftet nogen officielle pixeldimensioner i den gennemgåede kilde.",
+        "note": "Angiv dimensioner manuelt. Den officielle portal bekræftede ikke oplysninger om format, filstørrelse eller antal billeder; ældre noter om PNG/JPG og 10 billeder er fortsat ubekræftede."
+      },
+      "zh": {
+        "country": "土耳其",
+        "min": "已审阅的来源未确认官方像素尺寸。",
+        "note": "尺寸请手动设置。官方门户未确认格式、文件大小或图像数量详情；较早的 PNG/JPG 和 10 张图说明仍未核实。"
+      },
+      "fi": {
+        "country": "Turkki",
+        "min": "Tarkastellusta lähteestä ei vahvistettu virallisia pikselimittoja.",
+        "note": "Jätä mitat manuaalisesti asetettaviksi. Virallinen portaali ei vahvistanut tiedostomuotoa, tiedostokokoa eikä kuvalukumäärää; vanhempia PNG/JPG- ja 10 kuvan tietoja ei ole varmennettu."
+      },
+      "pt": {
+        "country": "Turquia",
+        "min": "Não foram confirmadas dimensões oficiais em píxeis na fonte analisada.",
+        "note": "Mantenha as dimensões manuais. O portal oficial não confirmou o formato, o tamanho do ficheiro nem os detalhes do número de imagens; as indicações antigas sobre PNG/JPG e 10 imagens continuam por verificar."
+      },
+      "en": {
+        "country": "Türkiye",
+        "min": "No official pixel dimensions were confirmed in the reviewed source.",
+        "note": "Keep dimensions manual. The official portal did not confirm format, file size or image-count details; older PNG/JPG and 10-image notes remain unverified."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "n11-tr",
+    "country": "Türkiye",
+    "store": "n11",
+    "status": "none",
+    "min": "No universal pixel dimensions were confirmed in the public help page.",
+    "note": "Keep dimensions manual. Image standards may be specified in the category-specific Excel template under “Image Standards”.",
+    "url": "https://magazadestek.n11.com/satis-surecleri/excel-ile-urun-yukleme-864",
+    "auto": null,
+    "i18n": {
+      "tr": {
+        "country": "Türkiye",
+        "min": "Herkese açık yardım sayfasında genel geçer piksel boyutları doğrulanmamıştır.",
+        "note": "Boyutları manuel belirleyin. Görsel standartları, kategoriye özel Excel şablonundaki “Görsel Standartları” bölümünde belirtilmiş olabilir."
+      },
+      "fr": {
+        "country": "Turquie",
+        "min": "Aucune dimension universelle en pixels n’a été confirmée dans la page d’aide publique.",
+        "note": "Saisir les dimensions manuellement. Les normes d’image peuvent être précisées dans le modèle Excel propre à la catégorie, sous « Image Standards »."
+      },
+      "de": {
+        "country": "Türkei",
+        "min": "Auf der öffentlichen Hilfeseite wurden keine allgemeingültigen Pixelabmessungen bestätigt.",
+        "note": "Abmessungen manuell festlegen. Bildstandards können in der kategoriespezifischen Excel-Vorlage unter „Image Standards“ angegeben sein."
+      },
+      "nl": {
+        "country": "Turkije",
+        "min": "Op de openbare helppagina zijn geen universele pixeldimensies bevestigd.",
+        "note": "Voer de afmetingen handmatig in. Afbeeldingsstandaarden kunnen worden vermeld in de Excel-categoriesjabloon onder “Image Standards”."
+      },
+      "it": {
+        "country": "Turchia",
+        "min": "Nella pagina di assistenza pubblica non sono state confermate dimensioni in pixel universali.",
+        "note": "Impostare manualmente le dimensioni. Gli standard per le immagini possono essere specificati nel modello Excel specifico per categoria, nella sezione “Standard immagini”."
+      },
+      "es": {
+        "country": "Turquía",
+        "min": "La página de ayuda pública no confirmó dimensiones universales en píxeles.",
+        "note": "Configura las dimensiones manualmente. Los estándares de imagen pueden especificarse en la plantilla de Excel específica de la categoría, en «Estándares de imagen»."
+      },
+      "no": {
+        "country": "Tyrkia",
+        "min": "Ingen universelle pikselmål ble bekreftet på den offentlige hjelpesiden.",
+        "note": "Angi dimensjonene manuelt. Bildestandarder kan være angitt i den kategorispesifikke Excel-malen under «Image Standards»."
+      },
+      "sv": {
+        "country": "Turkiet",
+        "min": "Inga universella pixeldimensioner bekräftades på den offentliga hjälpsidan.",
+        "note": "Ange måtten manuellt. Bildstandarder kan anges i den kategorispecifika Excel-mallen under ”Image Standards”."
+      },
+      "da": {
+        "country": "Tyrkiet",
+        "min": "Der blev ikke bekræftet universelle pixeldimensioner på den offentlige hjælpeside.",
+        "note": "Angiv dimensioner manuelt. Billedstandarder kan være angivet i den kategorispecifikke Excel-skabelon under “Image Standards”."
+      },
+      "zh": {
+        "country": "土耳其",
+        "min": "公开帮助页面未确认通用像素尺寸。",
+        "note": "尺寸请手动设置。图像标准可能列在分类专用 Excel 模板的“图像标准”下。"
+      },
+      "fi": {
+        "country": "Turkki",
+        "min": "Julkisella ohjesivulla ei vahvistettu yleisiä pikselimittoja.",
+        "note": "Jätä mitat manuaalisesti asetettaviksi. Kuvastandardit voidaan määritellä luokkakohtaisen Excel-mallin kohdassa ”Image Standards”."
+      },
+      "pt": {
+        "country": "Turquia",
+        "min": "Não foram confirmadas dimensões universais em píxeis na página pública de ajuda.",
+        "note": "Mantenha as dimensões manuais. As normas de imagem podem estar especificadas no modelo Excel específico da categoria, na secção “Image Standards”."
+      },
+      "en": {
+        "country": "Türkiye",
+        "min": "No universal pixel dimensions were confirmed in the public help page.",
+        "note": "Keep dimensions manual. Image standards may be specified in the category-specific Excel template under “Image Standards”."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "kaufland-de",
+    "country": "Germany",
+    "store": "Kaufland Global Marketplace",
+    "status": "recommended",
+    "min": "At least 1,024 px on either width or height; 2,048 px on either edge is the zoom threshold and recommendation. Maximum file size: 10 MB.",
+    "note": "No fixed aspect ratio was confirmed. PNG, JPG/JPEG, WEBP, TIFF and GIF are listed. Scale the longest edge to 2,048 px while preserving the original aspect ratio.",
+    "url": "https://www.kauflandglobalmarketplace.com/en/seller-university/selling/product-data/product-data-guideline/",
+    "auto": {
+      "type": "long",
+      "n": 2048
+    },
+    "i18n": {
+      "tr": {
+        "country": "Almanya",
+        "min": "Genişlik veya yükseklikten en az biri 1.024 px olmalıdır; herhangi bir kenarda 2.048 px yakınlaştırma eşiği ve önerisidir. Maksimum dosya boyutu: 10 MB.",
+        "note": "Sabit bir en-boy oranı doğrulanmamıştır. PNG, JPG/JPEG, WEBP, TIFF ve GIF listelenmiştir. Orijinal en-boy oranını koruyarak uzun kenarı 2.048 px'e ölçeklendirin."
+      },
+      "fr": {
+        "country": "Allemagne",
+        "min": "Au moins 1 024 px en largeur ou en hauteur ; 2 048 px sur l’un ou l’autre côté constitue le seuil de zoom et la recommandation. Taille maximale du fichier : 10 MB.",
+        "note": "Aucun ratio fixe n’a été confirmé. Les formats PNG, JPG/JPEG, WEBP, TIFF et GIF sont indiqués. Mettre le côté le plus long à l’échelle de 2 048 px en conservant le ratio d’origine."
+      },
+      "de": {
+        "country": "Deutschland",
+        "min": "Mindestens 1.024 px in Breite oder Höhe; 2.048 px an einer der Kanten ist der Zoom-Schwellenwert und die Empfehlung. Maximale Dateigröße: 10 MB.",
+        "note": "Es wurde kein festes Seitenverhältnis bestätigt. PNG, JPG/JPEG, WEBP, TIFF und GIF sind aufgeführt. Längste Kante auf 2.048 px skalieren und dabei das ursprüngliche Seitenverhältnis beibehalten."
+      },
+      "nl": {
+        "country": "Duitsland",
+        "min": "Minimaal 1.024 px in breedte of hoogte; 2.048 px aan een van beide zijden is de zoomdrempel en aanbeveling. Maximale bestandsgrootte: 10 MB.",
+        "note": "Er is geen vaste beeldverhouding bevestigd. PNG, JPG/JPEG, WEBP, TIFF en GIF worden vermeld. Schaal de langste zijde naar 2.048 px met behoud van de oorspronkelijke beeldverhouding."
+      },
+      "it": {
+        "country": "Germania",
+        "min": "Almeno 1.024 px in larghezza o altezza; 2.048 px su uno dei lati è la soglia per lo zoom e la dimensione consigliata. Dimensione massima del file: 10 MB.",
+        "note": "Non è stato confermato alcun rapporto d’aspetto fisso. Sono elencati PNG, JPG/JPEG, WEBP, TIFF e GIF. Ridimensionare il lato più lungo a 2.048 px mantenendo il rapporto d’aspetto originale."
+      },
+      "es": {
+        "country": "Alemania",
+        "min": "Mínimo de 1.024 px en el ancho o el alto; 2.048 px en cualquiera de los lados es el umbral y la recomendación para el zoom. Tamaño máximo de archivo: 10 MB.",
+        "note": "No se confirmó una relación de aspecto fija. Se enumeran PNG, JPG/JPEG, WEBP, TIFF y GIF. Ajusta el lado más largo a 2.048 px y conserva la relación de aspecto original."
+      },
+      "no": {
+        "country": "Tyskland",
+        "min": "Minst 1,024 px i enten bredde eller høyde; 2,048 px på en av sidene er zoomterskel og anbefaling. Maksimal filstørrelse: 10 MB.",
+        "note": "Ingen fast sideforhold ble bekreftet. PNG, JPG/JPEG, WEBP, TIFF og GIF er oppført. Skaler lengste side til 2,048 px, og behold det opprinnelige sideforholdet."
+      },
+      "sv": {
+        "country": "Tyskland",
+        "min": "Minst 1 024 px i bredd eller höjd; 2 048 px på valfri sida är zoomgräns och rekommendation. Maximal filstorlek: 10 MB.",
+        "note": "Ingen fast bildproportion har bekräftats. PNG, JPG/JPEG, WEBP, TIFF och GIF anges. Skala den längsta sidan till 2 048 px och behåll den ursprungliga bildproportionen."
+      },
+      "da": {
+        "country": "Tyskland",
+        "min": "Mindst 1.024 px i enten bredden eller højden; 2.048 px på en af kanterne er zoomgrænsen og anbefalingen. Maksimal filstørrelse: 10 MB.",
+        "note": "Der blev ikke bekræftet noget fast højde-bredde-forhold. PNG, JPG/JPEG, WEBP, TIFF og GIF er angivet. Skalér den længste kant til 2.048 px, og bevar det oprindelige højde-bredde-forhold."
+      },
+      "zh": {
+        "country": "德国",
+        "min": "宽度或高度至少为 1,024 px；任一边达到 2,048 px 是缩放阈值和建议值。最大文件大小：10 MB。",
+        "note": "未确认固定宽高比。列出的格式有 PNG、JPG/JPEG、WEBP、TIFF 和 GIF。保留原始宽高比，将最长边缩放至 2,048 px。"
+      },
+      "fi": {
+        "country": "Saksa",
+        "min": "Vähintään 1 024 px joko leveydeltä tai korkeudelta; 2 048 px kummalla tahansa sivulla on zoomauksen kynnysarvo ja suositus. Tiedoston enimmäiskoko: 10 MB.",
+        "note": "Kiinteää kuvasuhdetta ei vahvistettu. Lueteltuja tiedostomuotoja ovat PNG, JPG/JPEG, WEBP, TIFF ja GIF. Skaalaa pisin sivu 2 048 px:iin ja säilytä alkuperäinen kuvasuhde."
+      },
+      "pt": {
+        "country": "Alemanha",
+        "min": "Pelo menos 1,024 px na largura ou na altura; 2,048 px em qualquer dos lados é o limite e a recomendação para zoom. Tamanho máximo do ficheiro: 10 MB.",
+        "note": "Não foi confirmada nenhuma proporção fixa. São indicados PNG, JPG/JPEG, WEBP, TIFF e GIF. Ajuste o lado mais comprido para 2,048 px, preservando a proporção original."
+      },
+      "en": {
+        "country": "Germany",
+        "min": "At least 1,024 px on either width or height; 2,048 px on either edge is the zoom threshold and recommendation. Maximum file size: 10 MB.",
+        "note": "No fixed aspect ratio was confirmed. PNG, JPG/JPEG, WEBP, TIFF and GIF are listed. Scale the longest edge to 2,048 px while preserving the original aspect ratio."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "cdiscount-fr",
+    "country": "France",
+    "store": "Cdiscount / Octopia",
+    "status": "ambiguous",
+    "min": "The API table lists an HTTPS image URL and 500 × 500 px, with 1–6 images. It is unclear whether 500 × 500 is a minimum or exact size.",
+    "note": "The 1,000 × 1,000 px canvas is an optional Pratix working preset, not an official target. No maximum, file-size cap or fixed ratio was confirmed.",
+    "url": "https://developer.octopia-io.net/api-reference/product-management/",
+    "auto": {
+      "type": "square",
+      "w": 1000,
+      "h": 1000,
+      "work": true
+    },
+    "i18n": {
+      "tr": {
+        "country": "Fransa",
+        "min": "API tablosunda HTTPS görsel URL'si, 500 × 500 px ve 1–6 görsel listelenmiştir. 500 × 500 değerinin minimum mu yoksa tam boyut mu olduğu belirsizdir.",
+        "note": "1.000 × 1.000 px tuval, isteğe bağlı Pratix çalışma ayarıdır; resmî hedef değildir. Maksimum boyut, dosya boyutu sınırı veya sabit oran doğrulanmamıştır."
+      },
+      "fr": {
+        "country": "France",
+        "min": "Le tableau de l’API indique une URL d’image HTTPS et 500 × 500 px, avec 1–6 images. Il n’est pas précisé si 500 × 500 correspond à un minimum ou à une taille exacte.",
+        "note": "Le canevas de 1 000 × 1 000 px est un préréglage de travail Pratix facultatif, et non un objectif officiel. Aucun maximum, plafond de taille de fichier ou ratio fixe n’a été confirmé."
+      },
+      "de": {
+        "country": "Frankreich",
+        "min": "Die API-Tabelle nennt eine HTTPS-Bild-URL und 500 × 500 px bei 1–6 Bildern. Es ist unklar, ob 500 × 500 ein Minimum oder eine exakte Größe ist.",
+        "note": "Die Arbeitsfläche von 1.000 × 1.000 px ist eine optionale Pratix-Arbeitsvoreinstellung, kein offizieller Zielwert. Es wurden weder ein Maximum noch ein Dateigrößenlimit oder ein festes Seitenverhältnis bestätigt."
+      },
+      "nl": {
+        "country": "Frankrijk",
+        "min": "De API-tabel vermeldt een HTTPS-afbeeldings-URL en 500 × 500 px, met 1–6 afbeeldingen. Het is onduidelijk of 500 × 500 een minimum of exacte afmeting is.",
+        "note": "Het canvas van 1.000 × 1.000 px is een optionele Pratix-werkpreset, geen officieel streefdoel. Er is geen maximum, bestandsgroottebeperking of vaste beeldverhouding bevestigd."
+      },
+      "it": {
+        "country": "Francia",
+        "min": "La tabella dell’API indica un URL dell’immagine HTTPS e 500 × 500 px, con 1–6 immagini. Non è chiaro se 500 × 500 sia una dimensione minima o esatta.",
+        "note": "Il canvas di 1.000 × 1.000 px è un preset di lavoro facoltativo di Pratix, non un valore obiettivo ufficiale. Non sono stati confermati un massimo, un limite di dimensione dei file né un rapporto fisso."
+      },
+      "es": {
+        "country": "Francia",
+        "min": "La tabla de la API indica una URL de imagen HTTPS y 500 × 500 px, con 1–6 imágenes. No está claro si 500 × 500 es un mínimo o un tamaño exacto.",
+        "note": "El lienzo de 1.000 × 1.000 px es un ajuste de trabajo opcional de Pratix, no un objetivo oficial. No se confirmó ningún máximo, límite de tamaño de archivo ni relación fija."
+      },
+      "no": {
+        "country": "Frankrike",
+        "min": "API-tabellen oppgir en HTTPS-bilde-URL og 500 × 500 px, med 1–6 bilder. Det er uklart om 500 × 500 er et minimum eller en nøyaktig størrelse.",
+        "note": "Lerretet på 1,000 × 1,000 px er en valgfri arbeidsforhåndsinnstilling fra Pratix, ikke et offisielt mål. Maksimum, filstørrelsesgrense og fast sideforhold ble ikke bekreftet."
+      },
+      "sv": {
+        "country": "Frankrike",
+        "min": "API-tabellen anger en HTTPS-bild-URL och 500 × 500 px, med 1–6 bilder. Det är oklart om 500 × 500 är ett minimimått eller en exakt storlek.",
+        "note": "Ytan 1 000 × 1 000 px är en valfri Pratix-arbetsförinställning, inte ett officiellt mål. Inget maximimått, ingen filstorleksgräns och ingen fast bildproportion har bekräftats."
+      },
+      "da": {
+        "country": "Frankrig",
+        "min": "API-tabellen angiver en HTTPS-billed-URL og 500 × 500 px med 1–6 billeder. Det er uklart, om 500 × 500 er et minimum eller en præcis størrelse.",
+        "note": "Lærredet på 1.000 × 1.000 px er en valgfri Pratix-arbejdsforudindstilling, ikke et officielt mål. Der blev ikke bekræftet noget maksimum, nogen filstørrelsesgrænse eller noget fast forhold."
+      },
+      "zh": {
+        "country": "法国",
+        "min": "API 表格列出 HTTPS 图像 URL 和 500 × 500 px，并规定 1–6 张图。500 × 500 是否为最低尺寸或精确尺寸尚不明确。",
+        "note": "1,000 × 1,000 px 画布是可选的工作预设，并非官方目标值。未确认最大尺寸、文件大小上限或固定比例。"
+      },
+      "fi": {
+        "country": "Ranska",
+        "min": "API-taulukossa luetellaan HTTPS-kuvan URL-osoite ja 500 × 500 px sekä 1–6 kuvaa. Ei ole selvää, onko 500 × 500 vähimmäiskoko vai tarkka koko.",
+        "note": "1 000 × 1 000 px:n piirtoalue on valinnainen Pratixin työskentelypohja, ei virallinen tavoitekoko. Enimmäiskokoa, tiedostokokorajaa tai kiinteää kuvasuhdetta ei vahvistettu."
+      },
+      "pt": {
+        "country": "França",
+        "min": "A tabela da API indica um URL de imagem HTTPS e 500 × 500 px, com 1–6 imagens. Não é claro se 500 × 500 é um mínimo ou um tamanho exato.",
+        "note": "A tela de 1,000 × 1,000 px é uma predefinição de trabalho opcional da Pratix, não um valor-alvo oficial. Não foram confirmados um máximo, um limite de tamanho de ficheiro nem uma proporção fixa."
+      },
+      "en": {
+        "country": "France",
+        "min": "The API table lists an HTTPS image URL and 500 × 500 px, with 1–6 images. It is unclear whether 500 × 500 is a minimum or exact size.",
+        "note": "The 1,000 × 1,000 px canvas is an optional Pratix working preset, not an official target. No maximum, file-size cap or fixed ratio was confirmed."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "bol-nl-be",
+    "country": "Netherlands / Belgium",
+    "store": "bol.com",
+    "status": "ambiguous",
+    "min": "Legacy guidance lists 500 × 500 to 6,000 × 6,000 px and 30 KB–10 MB. It also says image guidelines have not been enforced since 1 July 2025.",
+    "note": "The 1,200 × 1,200 px canvas is a Pratix working preset based on the legacy zoom threshold, not an active upload requirement. Do not use legacy values as hard validation.",
+    "url": "https://partnerplatform.bol.com/en/idp/rules-for-images",
+    "auto": {
+      "type": "square",
+      "w": 1200,
+      "h": 1200,
+      "work": true
+    },
+    "i18n": {
+      "tr": {
+        "country": "Hollanda / Belçika",
+        "min": "Eski yönergelerde 500 × 500 ile 6.000 × 6.000 px aralığı ve 30 KB–10 MB belirtilir. Ayrıca görsel yönergelerinin 1 Temmuz 2025'ten beri uygulanmadığı söylenir.",
+        "note": "1.200 × 1.200 px tuval, eski yakınlaştırma eşiğine dayanan bir Pratix çalışma ayarıdır; etkin bir yükleme gerekliliği değildir. Eski değerleri katı doğrulama ölçütleri olarak kullanmayın."
+      },
+      "fr": {
+        "country": "Pays-Bas / Belgique",
+        "min": "Les anciennes indications donnent une plage de 500 × 500 à 6 000 × 6 000 px et une taille de 30 KB–10 MB. Elles précisent également que les consignes relatives aux images ne sont plus appliquées depuis le 1 juillet 2025.",
+        "note": "Le canevas de 1 200 × 1 200 px est un préréglage de travail Pratix fondé sur l’ancien seuil de zoom, et non une exigence de téléversement en vigueur. Ne pas utiliser les anciennes valeurs comme critères de validation stricts."
+      },
+      "de": {
+        "country": "Niederlande / Belgien",
+        "min": "Ältere Hinweise nennen 500 × 500 bis 6.000 × 6.000 px und 30 KB–10 MB. Außerdem heißt es, dass die Bildrichtlinien seit dem 1. Juli 2025 nicht mehr durchgesetzt werden.",
+        "note": "Die Arbeitsfläche von 1.200 × 1.200 px ist eine Pratix-Arbeitsvoreinstellung auf Grundlage des älteren Zoom-Schwellenwerts, keine aktive Uploadanforderung. Ältere Werte nicht als strenge Validierung verwenden."
+      },
+      "nl": {
+        "country": "Nederland / België",
+        "min": "Verouderde richtlijnen vermelden 500 × 500 tot 6.000 × 6.000 px en 30 KB–10 MB. Er staat ook dat afbeeldingsrichtlijnen sinds 1 juli 2025 niet worden gehandhaafd.",
+        "note": "Het canvas van 1.200 × 1.200 px is een Pratix-werkpreset op basis van de verouderde zoomdrempel, geen actieve uploadvereiste. Gebruik verouderde waarden niet als harde validatie."
+      },
+      "it": {
+        "country": "Paesi Bassi / Belgio",
+        "min": "Le indicazioni precedenti riportano da 500 × 500 a 6.000 × 6.000 px e da 30 KB a 10 MB. Indicano inoltre che le linee guida per le immagini non sono applicate dal 1 luglio 2025.",
+        "note": "Il canvas di 1.200 × 1.200 px è un preset di lavoro di Pratix basato sulla precedente soglia per lo zoom, non un requisito attivo per il caricamento. Non usare i valori precedenti come vincoli rigidi di convalida."
+      },
+      "es": {
+        "country": "Países Bajos / Bélgica",
+        "min": "La documentación antigua indica de 500 × 500 a 6.000 × 6.000 px y de 30 KB a 10 MB. También dice que las directrices de imagen no se aplican desde el 1 de julio de 2025.",
+        "note": "El lienzo de 1.200 × 1.200 px es un ajuste de trabajo de Pratix basado en el antiguo umbral de zoom, no un requisito de carga vigente. No uses los valores antiguos como validaciones estrictas."
+      },
+      "no": {
+        "country": "Nederland / Belgia",
+        "min": "Eldre veiledning oppgir 500 × 500 til 6,000 × 6,000 px og 30 KB–10 MB. Den sier også at retningslinjene for bilder ikke har blitt håndhevet siden 1. juli 2025.",
+        "note": "Lerretet på 1,200 × 1,200 px er en arbeidsforhåndsinnstilling fra Pratix basert på den eldre zoomterskelen, ikke et aktivt opplastingskrav. Ikke bruk eldre verdier som absolutte valideringsgrenser."
+      },
+      "sv": {
+        "country": "Nederländerna / Belgien",
+        "min": "Äldre vägledning anger 500 × 500 till 6 000 × 6 000 px och 30 KB–10 MB. Den anger också att bildriktlinjerna inte har tillämpats sedan 1 juli 2025.",
+        "note": "Ytan 1 200 × 1 200 px är en Pratix-arbetsförinställning baserad på den äldre zoomgränsen, inte ett aktivt uppladdningskrav. Använd inte äldre värden som fasta valideringsregler."
+      },
+      "da": {
+        "country": "Nederlandene / Belgien",
+        "min": "Ældre vejledning angiver 500 × 500 til 6.000 × 6.000 px og 30 KB–10 MB. Den siger også, at billedretningslinjerne ikke er blevet håndhævet siden 1. juli 2025.",
+        "note": "Lærredet på 1.200 × 1.200 px er en Pratix-arbejdsforudindstilling baseret på den ældre zoomgrænse, ikke et aktivt uploadkrav. Brug ikke ældre værdier som faste valideringskrav."
+      },
+      "zh": {
+        "country": "荷兰 / 比利时",
+        "min": "旧版指南列出 500 × 500 至 6,000 × 6,000 px，以及 30 KB–10 MB。指南还称，自 1 July 2025 起不再执行图像规范。",
+        "note": "1,200 × 1,200 px 画布是基于旧版缩放阈值的工作预设，并非当前上传要求。请勿将旧版数值用作硬性验证标准。"
+      },
+      "fi": {
+        "country": "Alankomaat / Belgia",
+        "min": "Vanhoissa ohjeissa luetellaan 500 × 500–6 000 × 6 000 px ja 30 KB–10 MB. Niissä myös sanotaan, ettei kuvanlaatuohjeita ole valvottu 1.7.2025 jälkeen.",
+        "note": "1 200 × 1 200 px:n piirtoalue on vanhaan zoomauksen kynnysarvoon perustuva Pratixin työskentelypohja, ei voimassa oleva latausvaatimus. Älä käytä vanhoja arvoja tiukkoina tarkistusehtoina."
+      },
+      "pt": {
+        "country": "Países Baixos / Bélgica",
+        "min": "As orientações antigas indicam 500 × 500 a 6,000 × 6,000 px e 30 KB–10 MB. Também referem que as diretrizes de imagem não são aplicadas desde 1 de julho de 2025.",
+        "note": "A tela de 1,200 × 1,200 px é uma predefinição de trabalho da Pratix baseada no antigo limite de zoom, não um requisito de carregamento ativo. Não use os valores antigos como validação rígida."
+      },
+      "en": {
+        "country": "Netherlands / Belgium",
+        "min": "Legacy guidance lists 500 × 500 to 6,000 × 6,000 px and 30 KB–10 MB. It also says image guidelines have not been enforced since 1 July 2025.",
+        "note": "The 1,200 × 1,200 px canvas is a Pratix working preset based on the legacy zoom threshold, not an active upload requirement. Do not use legacy values as hard validation."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "cdon-nordics",
+    "country": "Sweden / Denmark / Finland / Norway",
+    "store": "CDON Marketplace",
+    "status": "verified",
+    "min": "Images must be at least 600 × 600 px; smaller images are automatically rejected. No maximum or higher zoom target was stated.",
+    "note": "PNG and JPEG are listed. White or transparent backgrounds are allowed. No fixed aspect ratio is required; keep the original ratio when using a larger image.",
+    "url": "https://support.cdon.com/en/support/solutions/articles/206000131834-product-image-guidelines",
+    "auto": {
+      "type": "square",
+      "w": 600,
+      "h": 600
+    },
+    "i18n": {
+      "tr": {
+        "country": "İsveç / Danimarka / Finlandiya / Norveç",
+        "min": "Görseller en az 600 × 600 px olmalıdır; daha küçük görseller otomatik olarak reddedilir. Maksimum veya daha yüksek bir yakınlaştırma hedefi belirtilmemiştir.",
+        "note": "PNG ve JPEG listelenmiştir. Beyaz veya şeffaf arka planlara izin verilir. Sabit bir en-boy oranı gerekmez; daha büyük görsel kullanırken orijinal oranı koruyun."
+      },
+      "fr": {
+        "country": "Suède / Danemark / Finlande / Norvège",
+        "min": "Les images doivent mesurer au moins 600 × 600 px ; les images plus petites sont automatiquement rejetées. Aucun maximum ni objectif de zoom supérieur n’a été indiqué.",
+        "note": "Les formats PNG et JPEG sont indiqués. Les fonds blancs ou transparents sont autorisés. Aucun ratio fixe n’est obligatoire ; conserver le ratio d’origine pour les images de plus grande taille."
+      },
+      "de": {
+        "country": "Schweden / Dänemark / Finnland / Norwegen",
+        "min": "Bilder müssen mindestens 600 × 600 px groß sein; kleinere Bilder werden automatisch abgelehnt. Ein Maximum oder höherer Zoom-Zielwert wurde nicht angegeben.",
+        "note": "PNG und JPEG sind aufgeführt. Weiße oder transparente Hintergründe sind zulässig. Ein festes Seitenverhältnis ist nicht erforderlich; bei größeren Bildern das ursprüngliche Seitenverhältnis beibehalten."
+      },
+      "nl": {
+        "country": "Zweden / Denemarken / Finland / Noorwegen",
+        "min": "Afbeeldingen moeten minimaal 600 × 600 px zijn; kleinere afbeeldingen worden automatisch afgewezen. Er is geen maximum of hogere zoomdoelwaarde vermeld.",
+        "note": "PNG en JPEG worden vermeld. Witte of transparante achtergronden zijn toegestaan. Een vaste beeldverhouding is niet vereist; behoud de oorspronkelijke verhouding bij gebruik van een grotere afbeelding."
+      },
+      "it": {
+        "country": "Svezia / Danimarca / Finlandia / Norvegia",
+        "min": "Le immagini devono essere di almeno 600 × 600 px; quelle più piccole vengono rifiutate automaticamente. Non sono stati indicati un massimo né una soglia superiore per lo zoom.",
+        "note": "Sono elencati PNG e JPEG. Sono ammessi sfondi bianchi o trasparenti. Non è richiesto un rapporto d’aspetto fisso; mantenere il rapporto originale quando si usa un’immagine più grande."
+      },
+      "es": {
+        "country": "Suecia / Dinamarca / Finlandia / Noruega",
+        "min": "Las imágenes deben medir al menos 600 × 600 px; las más pequeñas se rechazan automáticamente. No se indicó ningún máximo ni un objetivo de zoom superior.",
+        "note": "Se enumeran PNG y JPEG. Se permiten fondos blancos o transparentes. No se requiere una relación de aspecto fija; conserva la relación original si usas una imagen más grande."
+      },
+      "no": {
+        "country": "Sverige / Danmark / Finland / Norge",
+        "min": "Bilder må være minst 600 × 600 px; mindre bilder avvises automatisk. Ingen maksimumsstørrelse eller høyere zoommål ble oppgitt.",
+        "note": "PNG og JPEG er oppført. Hvit eller transparent bakgrunn er tillatt. Fast sideforhold er ikke påkrevd; behold det opprinnelige sideforholdet ved bruk av et større bilde."
+      },
+      "sv": {
+        "country": "Sverige / Danmark / Finland / Norge",
+        "min": "Bilder måste vara minst 600 × 600 px; mindre bilder avvisas automatiskt. Inget maximimått eller högre zoommål angavs.",
+        "note": "PNG och JPEG anges. Vit eller transparent bakgrund är tillåten. Fast bildproportion krävs inte; behåll den ursprungliga bildproportionen vid användning av en större bild."
+      },
+      "da": {
+        "country": "Sverige / Danmark / Finland / Norge",
+        "min": "Billeder skal være mindst 600 × 600 px; mindre billeder afvises automatisk. Der blev ikke angivet noget maksimum eller et højere zoommål.",
+        "note": "PNG og JPEG er angivet. Hvide eller transparente baggrunde er tilladt. Et fast højde-bredde-forhold er ikke påkrævet; bevar det oprindelige forhold ved brug af et større billede."
+      },
+      "zh": {
+        "country": "瑞典 / 丹麦 / 芬兰 / 挪威",
+        "min": "图像必须至少为 600 × 600 px；较小图像会被自动拒绝。未说明最大尺寸或更高的缩放目标值。",
+        "note": "列出的格式有 PNG 和 JPEG。允许白色或透明背景。无需固定宽高比；使用较大图像时请保留原始比例。"
+      },
+      "fi": {
+        "country": "Ruotsi / Tanska / Suomi / Norja",
+        "min": "Kuvien on oltava vähintään 600 × 600 px; pienemmät kuvat hylätään automaattisesti. Enimmäiskokoa tai suurempaa zoomauksen tavoitekokoa ei ilmoitettu.",
+        "note": "Lueteltuja tiedostomuotoja ovat PNG ja JPEG. Valkoinen tai läpinäkyvä tausta sallitaan. Kiinteää kuvasuhdetta ei vaadita; säilytä alkuperäinen kuvasuhde suurempaa kuvaa käytettäessä."
+      },
+      "pt": {
+        "country": "Suécia / Dinamarca / Finlândia / Noruega",
+        "min": "As imagens têm de ter pelo menos 600 × 600 px; imagens menores são rejeitadas automaticamente. Não foi indicado nenhum máximo nem um valor-alvo de zoom superior.",
+        "note": "São indicados PNG e JPEG. São permitidos fundos brancos ou transparentes. Não é obrigatória uma proporção fixa; preserve a proporção original ao usar uma imagem maior."
+      },
+      "en": {
+        "country": "Sweden / Denmark / Finland / Norway",
+        "min": "Images must be at least 600 × 600 px; smaller images are automatically rejected. No maximum or higher zoom target was stated.",
+        "note": "PNG and JPEG are listed. White or transparent backgrounds are allowed. No fixed aspect ratio is required; keep the original ratio when using a larger image."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "taobao-cn",
+    "country": "China",
+    "store": "Taobao / Tmall (mainland)",
+    "status": "context",
+    "min": "No universal pixel minimum, maximum or target was confirmed.",
+    "note": "The ratio depends on the selected image slot: a 1:1 slot accepts 1:1 images and a 3:4 slot accepts 3:4 images. No default canvas should be applied before a slot is selected.",
+    "url": "https://developer.alibaba.com/support/announcementDetail.htm?source=search&id=25721",
+    "auto": null,
+    "i18n": {
+      "tr": {
+        "country": "Çin",
+        "min": "Genel geçer piksel minimumu, maksimumu veya hedefi doğrulanmamıştır.",
+        "note": "Oran, seçilen görsel yuvasına bağlıdır: 1:1 yuva 1:1 görselleri, 3:4 yuva ise 3:4 görselleri kabul eder. Yuva seçilmeden varsayılan tuval uygulanmamalıdır."
+      },
+      "fr": {
+        "country": "Chine",
+        "min": "Aucun minimum, maximum ou objectif universel en pixels n’a été confirmé.",
+        "note": "Le ratio dépend de l’emplacement d’image sélectionné : un emplacement 1:1 accepte les images 1:1 et un emplacement 3:4 accepte les images 3:4. N’appliquer aucun canevas par défaut avant d’avoir sélectionné un emplacement."
+      },
+      "de": {
+        "country": "China",
+        "min": "Es wurden kein allgemeingültiges Pixelminimum, -maximum oder Ziel bestätigt.",
+        "note": "Das Seitenverhältnis hängt vom ausgewählten Bildfeld ab: Ein Feld im Verhältnis 1:1 akzeptiert Bilder im Verhältnis 1:1, ein Feld im Verhältnis 3:4 akzeptiert Bilder im Verhältnis 3:4. Vor der Auswahl eines Bildfelds keine Standardarbeitsfläche anwenden."
+      },
+      "nl": {
+        "country": "China",
+        "min": "Er is geen universeel pixelminimum, maximum of streefdoel bevestigd.",
+        "note": "De beeldverhouding hangt af van het geselecteerde afbeeldingsvak: een vak van 1:1 accepteert afbeeldingen van 1:1 en een vak van 3:4 accepteert afbeeldingen van 3:4. Pas geen standaardcanvas toe voordat een vak is geselecteerd."
+      },
+      "it": {
+        "country": "Cina",
+        "min": "Non è stato confermato alcun minimo, massimo o valore obiettivo universale in pixel.",
+        "note": "Il rapporto dipende dal riquadro immagine selezionato: un riquadro 1:1 accetta immagini 1:1 e un riquadro 3:4 accetta immagini 3:4. Non applicare un canvas predefinito prima di selezionare un riquadro."
+      },
+      "es": {
+        "country": "China",
+        "min": "No se confirmó ningún mínimo, máximo ni valor objetivo universal de píxeles.",
+        "note": "La relación depende del espacio de imagen seleccionado: un espacio 1:1 acepta imágenes 1:1 y uno 3:4 acepta imágenes 3:4. No apliques un lienzo predeterminado antes de seleccionar un espacio."
+      },
+      "no": {
+        "country": "Kina",
+        "min": "Ingen universell pikselminimumsstørrelse, maksimumsstørrelse eller målstørrelse ble bekreftet.",
+        "note": "Sideforholdet avhenger av det valgte bildefeltet: et felt på 1:1 godtar bilder på 1:1, og et felt på 3:4 godtar bilder på 3:4. Ikke bruk et standardlerret før et felt er valgt."
+      },
+      "sv": {
+        "country": "Kina",
+        "min": "Ingen universell pixelminimi-, maximi- eller målstorlek har bekräftats.",
+        "note": "Bildproportionen beror på vald bildplats: en plats med 1:1 godtar bilder i 1:1 och en plats med 3:4 godtar bilder i 3:4. Ingen standardyta ska användas innan en bildplats har valts."
+      },
+      "da": {
+        "country": "Kina",
+        "min": "Der blev ikke bekræftet noget universelt pixelminimum, maksimum eller mål.",
+        "note": "Forholdet afhænger af det valgte billedfelt: Et 1:1-felt accepterer 1:1-billeder, og et 3:4-felt accepterer 3:4-billeder. Anvend ikke et standardlærred, før et felt er valgt."
+      },
+      "zh": {
+        "country": "中国",
+        "min": "未确认通用像素最小值、最大值或目标值。",
+        "note": "比例取决于所选图像槽位：1:1 槽位接受 1:1 图像，3:4 槽位接受 3:4 图像。选定槽位前不应应用默认画布。"
+      },
+      "fi": {
+        "country": "Kiina",
+        "min": "Yleistä pikselien vähimmäis-, enimmäis- tai tavoitekokoa ei vahvistettu.",
+        "note": "Kuvasuhde määräytyy valitun kuvatyypin mukaan: 1:1-paikka hyväksyy 1:1-kuvat ja 3:4-paikka 3:4-kuvat. Oletuspiirtoaluetta ei pidä käyttää ennen paikan valintaa."
+      },
+      "pt": {
+        "country": "China",
+        "min": "Não foi confirmado nenhum mínimo, máximo ou valor-alvo universal em píxeis.",
+        "note": "A proporção depende do espaço de imagem selecionado: um espaço 1:1 aceita imagens 1:1 e um espaço 3:4 aceita imagens 3:4. Não aplique uma tela predefinida antes de selecionar um espaço."
+      },
+      "en": {
+        "country": "China",
+        "min": "No universal pixel minimum, maximum or target was confirmed.",
+        "note": "The ratio depends on the selected image slot: a 1:1 slot accepts 1:1 images and a 3:4 slot accepts 3:4 images. No default canvas should be applied before a slot is selected."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "mercadolivre-br",
+    "country": "Brazil",
+    "store": "Mercado Livre",
+    "status": "recommended",
+    "min": "At least 500 px on the longest side; 1,200 × 1,200 px is recommended for zoom. The source’s “up to 50 px” short-edge wording is ambiguous and is not used as a limit.",
+    "note": "A 1,200 × 1,200 px square is a zoom-focused Pratix target; the source does not require a fixed ratio. Main-image background rules have category exceptions. The general guide says the product should fill about 95% of the image.",
+    "url": "https://www.mercadolivre.com.br/ajuda/Como-tirar-boas-fotos-dos-seus-produtos_805",
+    "auto": {
+      "type": "square",
+      "w": 1200,
+      "h": 1200,
+      "work": true
+    },
+    "i18n": {
+      "tr": {
+        "country": "Brezilya",
+        "min": "Uzun kenarda en az 500 px; yakınlaştırma için 1.200 × 1.200 px önerilir. Kaynaktaki “kısa kenarda en fazla 50 px” ifadesi belirsizdir ve sınır olarak kullanılmaz.",
+        "note": "1.200 × 1.200 px kare, yakınlaştırma odaklı bir Pratix hedefidir; kaynak sabit bir oran gerektirmez. Ana görsel arka planı kurallarında kategori istisnaları vardır. Genel kılavuz, ürünün görselin yaklaşık %95'ini kaplaması gerektiğini söyler."
+      },
+      "fr": {
+        "country": "Brésil",
+        "min": "Au moins 500 px sur le côté le plus long ; 1 200 × 1 200 px est recommandé pour le zoom. La mention « jusqu’à 50 px » concernant le côté le plus court dans la source est ambiguë et n’est pas utilisée comme limite.",
+        "note": "Un carré de 1 200 × 1 200 px est un objectif Pratix axé sur le zoom ; la source n’impose pas de ratio fixe. Les règles de fond de l’image principale comportent des exceptions selon la catégorie. Le guide général indique que le produit doit occuper environ 95 % de l’image."
+      },
+      "de": {
+        "country": "Brasilien",
+        "min": "Mindestens 500 px an der längsten Kante; 1.200 × 1.200 px werden für Zoom empfohlen. Die Quellenangabe „bis zu 50 px“ für die kürzere Kante ist mehrdeutig und wird nicht als Limit verwendet.",
+        "note": "Ein Quadrat mit 1.200 × 1.200 px ist ein zoomorientierter Pratix-Zielwert; die Quelle schreibt kein festes Seitenverhältnis vor. Für Regeln zum Hintergrund des Hauptbilds gibt es Kategorieausnahmen. Laut allgemeinem Leitfaden sollte das Produkt etwa 95 % des Bildes ausfüllen."
+      },
+      "nl": {
+        "country": "Brazilië",
+        "min": "Minimaal 500 px aan de langste zijde; 1.200 × 1.200 px wordt aanbevolen voor zoomen. De formulering in de bron “tot 50 px” voor de korte zijde is ambigu en wordt niet als limiet gebruikt.",
+        "note": "Een vierkant van 1.200 × 1.200 px is een op zoomen gerichte Pratix-streefwaarde; de bron vereist geen vaste beeldverhouding. Regels voor de achtergrond van de hoofdafbeelding kennen uitzonderingen per categorie. Volgens de algemene handleiding moet het product ongeveer 95% van de afbeelding vullen."
+      },
+      "it": {
+        "country": "Brasile",
+        "min": "Almeno 500 px sul lato più lungo; sono consigliati 1.200 × 1.200 px per lo zoom. La dicitura della fonte “fino a 50 px” riferita al lato più corto è ambigua e non viene usata come limite.",
+        "note": "Un quadrato di 1.200 × 1.200 px è un valore obiettivo di Pratix orientato allo zoom; la fonte non richiede un rapporto fisso. Le regole per lo sfondo dell’immagine principale prevedono eccezioni per categoria. La guida generale dice che il prodotto dovrebbe occupare circa il 95% dell’immagine."
+      },
+      "es": {
+        "country": "Brasil",
+        "min": "Mínimo de 500 px en el lado más largo; se recomiendan 1.200 × 1.200 px para el zoom. La indicación de la fuente «hasta 50 px» para el lado corto es ambigua y no se usa como límite.",
+        "note": "Un cuadrado de 1.200 × 1.200 px es un objetivo de Pratix centrado en el zoom; la fuente no requiere una relación fija. Las reglas de fondo para la imagen principal tienen excepciones por categoría. La guía general indica que el producto debe ocupar aproximadamente el 95% de la imagen."
+      },
+      "no": {
+        "country": "Brasil",
+        "min": "Minst 500 px på lengste side; 1,200 × 1,200 px anbefales for zoom. Kildens formulering «up to 50 px» om korteste side er tvetydig og brukes ikke som en grense.",
+        "note": "Et kvadrat på 1,200 × 1,200 px er et zoomfokusert mål fra Pratix; kilden krever ikke et fast sideforhold. Regler for bakgrunnen på hovedbildet har kategorivise unntak. Den generelle veiledningen sier at produktet bør fylle omtrent 95 % av bildet."
+      },
+      "sv": {
+        "country": "Brasilien",
+        "min": "Minst 500 px på den längsta sidan; 1 200 × 1 200 px rekommenderas för zoom. Källans formulering ”upp till 50 px” för den kortaste sidan är tvetydig och används inte som gräns.",
+        "note": "En kvadrat på 1 200 × 1 200 px är ett zoomfokuserat Pratix-mål; källan kräver inte en fast bildproportion. Regler för huvudbildens bakgrund har undantag för vissa kategorier. Den allmänna guiden anger att produkten bör fylla cirka 95 % av bilden."
+      },
+      "da": {
+        "country": "Brasilien",
+        "min": "Mindst 500 px på den længste side; 1.200 × 1.200 px anbefales til zoom. Kildens formulering “up to 50 px” om den korte kant er tvetydig og bruges ikke som grænse.",
+        "note": "Et kvadrat på 1.200 × 1.200 px er et zoomorienteret Pratix-mål; kilden kræver ikke et fast forhold. Regler for baggrunden på hovedbilleder har undtagelser efter kategori. Den generelle vejledning siger, at produktet bør fylde ca. 95 % af billedet."
+      },
+      "zh": {
+        "country": "巴西",
+        "min": "最长边至少 500 px；建议使用 1,200 × 1,200 px 以支持缩放。来源中“短边最大 50 px”的表述含义不明，不作为限制。",
+        "note": "1,200 × 1,200 px 正方形是侧重缩放的目标值，并非来源要求的固定比例。主图背景规则有分类例外。通用指南称产品应占图像约 95%。"
+      },
+      "fi": {
+        "country": "Brasilia",
+        "min": "Vähintään 500 px pisimmällä sivulla; 1 200 × 1 200 px on suositeltu zoomausta varten. Lähteen ilmaus ”up to 50 px” lyhyemmän sivun osalta on epäselvä, eikä sitä käytetä rajoituksena.",
+        "note": "1 200 × 1 200 px:n neliö on zoomaukseen suunnattu Pratixin tavoitekoko; lähde ei edellytä kiinteää kuvasuhdetta. Pääkuvan taustasääntöihin on luokkakohtaisia poikkeuksia. Yleisohjeessa sanotaan, että tuotteen tulisi täyttää noin 95 % kuvasta."
+      },
+      "pt": {
+        "country": "Brasil",
+        "min": "Pelo menos 500 px no lado mais comprido; recomenda-se 1,200 × 1,200 px para zoom. A indicação da fonte “até 50 px” para o lado mais curto é ambígua e não é usada como limite.",
+        "note": "Um quadrado de 1,200 × 1,200 px é um valor-alvo da Pratix focado no zoom; a fonte não exige uma proporção fixa. As regras de fundo da imagem principal têm exceções por categoria. O guia geral indica que o produto deve ocupar cerca de 95% da imagem."
+      },
+      "en": {
+        "country": "Brazil",
+        "min": "At least 500 px on the longest side; 1,200 × 1,200 px is recommended for zoom. The source’s “up to 50 px” short-edge wording is ambiguous and is not used as a limit.",
+        "note": "A 1,200 × 1,200 px square is a zoom-focused Pratix target; the source does not require a fixed ratio. Main-image background rules have category exceptions. The general guide says the product should fill about 95% of the image."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  },
+  {
+    "id": "aliexpress-global",
+    "country": "Global",
+    "store": "AliExpress",
+    "status": "none",
+    "min": "No official, readable pixel dimensions were confirmed in the reviewed sources.",
+    "note": "Keep dimensions manual. A fixed ratio, accepted formats, file-size limit and main-image rules were not confirmed; third-party size claims are not used.",
+    "url": "https://open.aliexpress.com/doc/api.htm",
+    "auto": null,
+    "i18n": {
+      "tr": {
+        "country": "Küresel",
+        "min": "İncelenen kaynaklarda okunabilir resmî piksel boyutları doğrulanmamıştır.",
+        "note": "Boyutları manuel belirleyin. Sabit oran, kabul edilen biçimler, dosya boyutu sınırı ve ana görsel kuralları doğrulanmamıştır; üçüncü tarafların boyut iddiaları kullanılmamıştır."
+      },
+      "fr": {
+        "country": "International",
+        "min": "Aucune dimension officielle en pixels lisible n’a été confirmée dans les sources examinées.",
+        "note": "Saisir les dimensions manuellement. Aucun ratio fixe, format accepté, limite de taille de fichier ni règle relative à l’image principale n’a été confirmé ; les indications de taille provenant de tiers ne sont pas utilisées."
+      },
+      "de": {
+        "country": "Weltweit",
+        "min": "In den geprüften Quellen wurden keine offiziellen, lesbaren Pixelabmessungen bestätigt.",
+        "note": "Abmessungen manuell festlegen. Ein festes Seitenverhältnis, akzeptierte Formate, ein Dateigrößenlimit und Regeln für das Hauptbild wurden nicht bestätigt; Angaben Dritter zu Bildgrößen werden nicht verwendet."
+      },
+      "nl": {
+        "country": "Wereldwijd",
+        "min": "In de beoordeelde bronnen zijn geen officiële, leesbare pixeldimensies bevestigd.",
+        "note": "Voer de afmetingen handmatig in. Een vaste beeldverhouding, geaccepteerde indelingen, bestandsgroottebeperking en regels voor hoofdafbeeldingen zijn niet bevestigd; beweringen van derden over afmetingen worden niet gebruikt."
+      },
+      "it": {
+        "country": "Globale",
+        "min": "Nelle fonti esaminate non sono state confermate dimensioni in pixel ufficiali e leggibili.",
+        "note": "Impostare manualmente le dimensioni. Non sono stati confermati un rapporto fisso, i formati accettati, un limite di dimensione dei file né le regole per l’immagine principale; le indicazioni sulle dimensioni di terze parti non vengono utilizzate."
+      },
+      "es": {
+        "country": "Global",
+        "min": "Las fuentes revisadas no confirmaron dimensiones oficiales legibles en píxeles.",
+        "note": "Configura las dimensiones manualmente. No se confirmaron una relación fija, los formatos aceptados, el límite de tamaño de archivo ni las reglas de imagen principal; no se usan las afirmaciones de terceros sobre tamaños."
+      },
+      "no": {
+        "country": "Globalt",
+        "min": "Ingen offisielle, lesbare pikselmål ble bekreftet i de gjennomgåtte kildene.",
+        "note": "Angi dimensjonene manuelt. Fast sideforhold, godkjente formater, filstørrelsesgrense og regler for hovedbilder ble ikke bekreftet; påstander fra tredjeparter om størrelse brukes ikke."
+      },
+      "sv": {
+        "country": "Global",
+        "min": "Inga officiella, läsbara pixeldimensioner bekräftades i de granskade källorna.",
+        "note": "Ange måtten manuellt. Fast bildproportion, godkända format, filstorleksgräns och regler för huvudbild har inte bekräftats; påståenden om storlekar från tredje part används inte."
+      },
+      "da": {
+        "country": "Globalt",
+        "min": "Der blev ikke bekræftet nogen officielle, læsbare pixeldimensioner i de gennemgåede kilder.",
+        "note": "Angiv dimensioner manuelt. Et fast forhold, accepterede formater, filstørrelsesgrænse og regler for hovedbilleder blev ikke bekræftet; påstande om størrelser fra tredjeparter bruges ikke."
+      },
+      "zh": {
+        "country": "全球",
+        "min": "已审阅的来源未确认清晰可读的官方像素尺寸。",
+        "note": "尺寸请手动设置。未确认固定比例、支持的格式、文件大小限制和主图规则；不采用第三方提供的尺寸说法。"
+      },
+      "fi": {
+        "country": "Maailmanlaajuinen",
+        "min": "Tarkastelluista lähteistä ei vahvistettu virallisia, luettavia pikselimittoja.",
+        "note": "Jätä mitat manuaalisesti asetettaviksi. Kiinteää kuvasuhdetta, hyväksyttyjä tiedostomuotoja, tiedostokokorajaa tai pääkuvasääntöjä ei vahvistettu; kolmansien osapuolten kokoväitteitä ei käytetä."
+      },
+      "pt": {
+        "country": "Global",
+        "min": "Não foram confirmadas dimensões oficiais legíveis em píxeis nas fontes analisadas.",
+        "note": "Mantenha as dimensões manuais. Não foram confirmados uma proporção fixa, formatos aceites, um limite de tamanho de ficheiro nem regras da imagem principal; não são usadas alegações de terceiros sobre tamanhos."
+      },
+      "en": {
+        "country": "Global",
+        "min": "No official, readable pixel dimensions were confirmed in the reviewed sources.",
+        "note": "Keep dimensions manual. A fixed ratio, accepted formats, file-size limit and main-image rules were not confirmed; third-party size claims are not used."
+      }
+    },
+    "auditedAt": "2026-12-16"
+  }
+]
