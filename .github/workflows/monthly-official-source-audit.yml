@@ -5,7 +5,6 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  pull-requests: write
 concurrency:
   group: monthly-official-source-audit
   cancel-in-progress: false
@@ -18,23 +17,30 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Restore previous audit baseline from the review branch
+        run: |
+          branch=automation/monthly-official-source-audit
+          mkdir -p data reports
+          if git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
+            git fetch origin "refs/heads/$branch:refs/remotes/origin/$branch"
+            git show "origin/$branch:data/monthly-source-audit-state.json" > data/monthly-source-audit-state.json || true
+          fi
       - name: Fetch and compare official public sources
         id: scan
         run: python scripts/audit-official-sources.py
-      - name: Open a human-review pull request
+      - name: Publish changed audit evidence to isolated review branch
         if: steps.scan.outputs.changed == 'true'
-        uses: peter-evans/create-pull-request@v7
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          base: main
-          branch: automation/monthly-official-source-audit
-          delete-branch: true
-          add-paths: |
-            data/monthly-source-audit-state.json
-            reports/monthly-source-audit.md
-          commit-message: "chore: refresh monthly official-source audit"
-          title: "Monthly official-source audit — review required"
-          body: |
-            Official reference text or availability changed. Review `reports/monthly-source-audit.md` and linked sources before any product changes.
-
-            This workflow records evidence and opens a review PR only. It never changes application copy, tax data, crawler rules, or production behavior automatically. Run the repository's tests before merging any manually prepared changes.
+        env:
+          GH_REPOSITORY: ${{ github.repository }}
+        run: |
+          branch=automation/monthly-official-source-audit
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --orphan "$branch"
+          git add data/monthly-source-audit-state.json reports/monthly-source-audit.md
+          git commit -m "chore: refresh monthly official-source audit"
+          git push --force origin "$branch"
+          echo "Audit changes detected. Review report and snapshots on branch: https://github.com/${GH_REPOSITORY}/tree/${branch}" >> "$GITHUB_STEP_SUMMARY"
+      - name: Record no-change result
+        if: steps.scan.outputs.changed != 'true'
+        run: echo "No monitored source text or access changes detected." >> "$GITHUB_STEP_SUMMARY"
