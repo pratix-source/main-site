@@ -4754,6 +4754,422 @@
     {
       "source": "/pt/auditor-csv-coordenadas-territoriais/",
       "destination": "/pt/auditor-csv-coordenadas-territoriais/index.html"
+    },
+    {
+      "source": "/en/bulk-qr-campaign-print-pack",
+      "destination": "/en/bulk-qr-campaign-print-pack/index.html"
+    },
+    {
+      "source": "/en/bulk-qr-campaign-print-pack/",
+      "destination": "/en/bulk-qr-campaign-print-pack/index.html"
+    },
+    {
+      "source": "/tr/toplu-kampanya-qr-baski-paketi",
+      "destination": "/tr/toplu-kampanya-qr-baski-paketi/index.html"
+    },
+    {
+      "source": "/tr/toplu-kampanya-qr-baski-paketi/",
+      "destination": "/tr/toplu-kampanya-qr-baski-paketi/index.html"
+    },
+    {
+      "source": "/de/qr-kampagnen-druckpaket",
+      "destination": "/de/qr-kampagnen-druckpaket/index.html"
+    },
+    {
+      "source": "/de/qr-kampagnen-druckpaket/",
+      "destination": "/de/qr-kampagnen-druckpaket/index.html"
+    },
+    {
+      "source": "/fr/kit-qr-campagne-impression",
+      "destination": "/fr/kit-qr-campagne-impression/index.html"
+    },
+    {
+      "source": "/fr/kit-qr-campagne-impression/",
+      "destination": "/fr/kit-qr-campagne-impression/index.html"
+    },
+    {
+      "source": "/es/paquete-qr-campana-impresion",
+      "destination": "/es/paquete-qr-campana-impresion/index.html"
+    },
+    {
+      "source": "/es/paquete-qr-campana-impresion/",
+      "destination": "/es/paquete-qr-campana-impresion/index.html"
+    },
+    {
+      "source": "/it/pacchetto-qr-campagna-stampa",
+      "destination": "/it/pacchetto-qr-campagna-stampa/index.html"
+    },
+    {
+      "source": "/it/pacchetto-qr-campagna-stampa/",
+      "destination": "/it/pacchetto-qr-campagna-stampa/index.html"
+    },
+    {
+      "source": "/nl/qr-campagne-printpakket",
+      "destination": "/nl/qr-campagne-printpakket/index.html"
+    },
+    {
+      "source": "/nl/qr-campagne-printpakket/",
+      "destination": "/nl/qr-campagne-printpakket/index.html"
+    },
+    {
+      "source": "/sv/qr-kampanj-tryckpaket",
+      "destination": "/sv/qr-kampanj-tryckpaket/index.html"
+    },
+    {
+      "source": "/sv/qr-kampanj-tryckpaket/",
+      "destination": "/sv/qr-kampanj-tryckpaket/index.html"
+    },
+    {
+      "source": "/da/qr-kampagne-printpakke",
+      "destination": "/da/qr-kampagne-printpakke/index.html"
+    },
+    {
+      "source": "/da/qr-kampagne-printpakke/",
+      "destination": "/da/qr-kampagne-printpakke/index.html"
+    },
+    {
+      "source": "/no/qr-kampanje-utskriftspakke",
+      "destination": "/no/qr-kampanje-utskriftspakke/index.html"
+    },
+    {
+      "source": "/no/qr-kampanje-utskriftspakke/",
+      "destination": "/no/qr-kampanje-utskriftspakke/index.html"
+    },
+    {
+      "source": "/fi/qr-kampanja-tulostuspaketti",
+      "destination": "/fi/qr-kampanja-tulostuspaketti/index.html"
+    },
+    {
+      "source": "/fi/qr-kampanja-tulostuspaketti/",
+      "destination": "/fi/qr-kampanja-tulostuspaketti/index.html"
+    },
+    {
+      "source": "/zh/erwei-ma-yingxiao-yinshua-taozhuang",
+      "destination": "/zh/erwei-ma-yingxiao-yinshua-taozhuang/index.html"
+    },
+    {
+      "source": "/zh/erwei-ma-yingxiao-yinshua-taozhuang/",
+      "destination": "/zh/erwei-ma-yingxiao-yinshua-taozhuang/index.html"
+    },
+    {
+      "source": "/pt/pacote-qr-campanha-impressao",
+      "destination": "/pt/pacote-qr-campanha-impressao/index.html"
+    },
+    {
+      "source": "/pt/pacote-qr-campanha-impressao/",
+      "destination": "/pt/pacote-qr-campanha-impressao/index.html"
+    },
+    {
+      "source": "/en/bilingual-invoice-receipt-builder",
+      "destination": "/en/bilingual-invoice-receipt-builder/index.html"
+    },
+    {
+      "source": "/en/bilingual-invoice-receipt-builder/",
+      "destination": "/en/bilingual-invoice-receipt-builder/index.html"
+    },
+    {
+      "source": "/tr/cift-dilli-fatura-tahsilat-makbuzu",
+      "destination": "/tr/cift-dilli-fatura-tahsilat-makbuzu/index.html"
+    },
+    {
+      "source": "/tr/cift-dilli-fatura-tahsilat-makbuzu/",
+      "destination": "/tr/cift-dilli-fatura-tahsilat-makbuzu/index.html"
+    },
+    {
+      "source": "/de/zweisprachiger-rechnungsbeleg-generator",
+      "destination": "/de/zweisprachiger-rechnungsbeleg-generator/index.html"
+    },
+    {
+      "source": "/de/zweisprachiger-rechnungsbeleg-generator/",
+      "destination": "/de/zweisprachiger-rechnungsbeleg-generator/index.html"
+    },
+    {
+      "source": "/fr/facture-recu-paiement-bilingue",
+      "destination": "/fr/facture-recu-paiement-bilingue/index.html"
+    },
+    {
+      "source": "/fr/facture-recu-paiement-bilingue/",
+      "destination": "/fr/facture-recu-paiement-bilingue/index.html"
+    },
+    {
+      "source": "/es/generador-factura-recibo-bilingue",
+      "destination": "/es/generador-factura-recibo-bilingue/index.html"
+    },
+    {
+      "source": "/es/generador-factura-recibo-bilingue/",
+      "destination": "/es/generador-factura-recibo-bilingue/index.html"
+    },
+    {
+      "source": "/it/generatore-fattura-ricevuta-bilingue",
+      "destination": "/it/generatore-fattura-ricevuta-bilingue/index.html"
+    },
+    {
+      "source": "/it/generatore-fattura-ricevuta-bilingue/",
+      "destination": "/it/generatore-fattura-ricevuta-bilingue/index.html"
+    },
+    {
+      "source": "/nl/tweetalige-factuur-betalingsbewijs",
+      "destination": "/nl/tweetalige-factuur-betalingsbewijs/index.html"
+    },
+    {
+      "source": "/nl/tweetalige-factuur-betalingsbewijs/",
+      "destination": "/nl/tweetalige-factuur-betalingsbewijs/index.html"
+    },
+    {
+      "source": "/sv/tvaprakig-faktura-betalningskvitto",
+      "destination": "/sv/tvaprakig-faktura-betalningskvitto/index.html"
+    },
+    {
+      "source": "/sv/tvaprakig-faktura-betalningskvitto/",
+      "destination": "/sv/tvaprakig-faktura-betalningskvitto/index.html"
+    },
+    {
+      "source": "/da/tosproget-faktura-betalingskvittering",
+      "destination": "/da/tosproget-faktura-betalingskvittering/index.html"
+    },
+    {
+      "source": "/da/tosproget-faktura-betalingskvittering/",
+      "destination": "/da/tosproget-faktura-betalingskvittering/index.html"
+    },
+    {
+      "source": "/no/tospraklig-faktura-betalingskvittering",
+      "destination": "/no/tospraklig-faktura-betalingskvittering/index.html"
+    },
+    {
+      "source": "/no/tospraklig-faktura-betalingskvittering/",
+      "destination": "/no/tospraklig-faktura-betalingskvittering/index.html"
+    },
+    {
+      "source": "/fi/kaksikielinen-lasku-maksukuitti",
+      "destination": "/fi/kaksikielinen-lasku-maksukuitti/index.html"
+    },
+    {
+      "source": "/fi/kaksikielinen-lasku-maksukuitti/",
+      "destination": "/fi/kaksikielinen-lasku-maksukuitti/index.html"
+    },
+    {
+      "source": "/zh/shuangyu-fapiao-fukuan-pingzheng",
+      "destination": "/zh/shuangyu-fapiao-fukuan-pingzheng/index.html"
+    },
+    {
+      "source": "/zh/shuangyu-fapiao-fukuan-pingzheng/",
+      "destination": "/zh/shuangyu-fapiao-fukuan-pingzheng/index.html"
+    },
+    {
+      "source": "/pt/fatura-recibo-pagamento-bilingue",
+      "destination": "/pt/fatura-recibo-pagamento-bilingue/index.html"
+    },
+    {
+      "source": "/pt/fatura-recibo-pagamento-bilingue/",
+      "destination": "/pt/fatura-recibo-pagamento-bilingue/index.html"
+    },
+    {
+      "source": "/en/ai-answer-visibility-tracker",
+      "destination": "/en/ai-answer-visibility-tracker/index.html"
+    },
+    {
+      "source": "/en/ai-answer-visibility-tracker/",
+      "destination": "/en/ai-answer-visibility-tracker/index.html"
+    },
+    {
+      "source": "/tr/yapay-zeka-yanit-gorunurluk-takip",
+      "destination": "/tr/yapay-zeka-yanit-gorunurluk-takip/index.html"
+    },
+    {
+      "source": "/tr/yapay-zeka-yanit-gorunurluk-takip/",
+      "destination": "/tr/yapay-zeka-yanit-gorunurluk-takip/index.html"
+    },
+    {
+      "source": "/de/ki-antwort-sichtbarkeit-tracker",
+      "destination": "/de/ki-antwort-sichtbarkeit-tracker/index.html"
+    },
+    {
+      "source": "/de/ki-antwort-sichtbarkeit-tracker/",
+      "destination": "/de/ki-antwort-sichtbarkeit-tracker/index.html"
+    },
+    {
+      "source": "/fr/suivi-visibilite-reponses-ia",
+      "destination": "/fr/suivi-visibilite-reponses-ia/index.html"
+    },
+    {
+      "source": "/fr/suivi-visibilite-reponses-ia/",
+      "destination": "/fr/suivi-visibilite-reponses-ia/index.html"
+    },
+    {
+      "source": "/es/rastreador-visibilidad-respuestas-ia",
+      "destination": "/es/rastreador-visibilidad-respuestas-ia/index.html"
+    },
+    {
+      "source": "/es/rastreador-visibilidad-respuestas-ia/",
+      "destination": "/es/rastreador-visibilidad-respuestas-ia/index.html"
+    },
+    {
+      "source": "/it/monitor-visibilita-risposte-ia",
+      "destination": "/it/monitor-visibilita-risposte-ia/index.html"
+    },
+    {
+      "source": "/it/monitor-visibilita-risposte-ia/",
+      "destination": "/it/monitor-visibilita-risposte-ia/index.html"
+    },
+    {
+      "source": "/nl/ai-antwoord-zichtbaarheid-tracker",
+      "destination": "/nl/ai-antwoord-zichtbaarheid-tracker/index.html"
+    },
+    {
+      "source": "/nl/ai-antwoord-zichtbaarheid-tracker/",
+      "destination": "/nl/ai-antwoord-zichtbaarheid-tracker/index.html"
+    },
+    {
+      "source": "/sv/ai-svar-varumarkessynlighet",
+      "destination": "/sv/ai-svar-varumarkessynlighet/index.html"
+    },
+    {
+      "source": "/sv/ai-svar-varumarkessynlighet/",
+      "destination": "/sv/ai-svar-varumarkessynlighet/index.html"
+    },
+    {
+      "source": "/da/ai-svar-brand-synlighed",
+      "destination": "/da/ai-svar-brand-synlighed/index.html"
+    },
+    {
+      "source": "/da/ai-svar-brand-synlighed/",
+      "destination": "/da/ai-svar-brand-synlighed/index.html"
+    },
+    {
+      "source": "/no/ai-svar-merkevaresynlighet",
+      "destination": "/no/ai-svar-merkevaresynlighet/index.html"
+    },
+    {
+      "source": "/no/ai-svar-merkevaresynlighet/",
+      "destination": "/no/ai-svar-merkevaresynlighet/index.html"
+    },
+    {
+      "source": "/fi/tekoalyvastausten-nakyvyysseuranta",
+      "destination": "/fi/tekoalyvastausten-nakyvyysseuranta/index.html"
+    },
+    {
+      "source": "/fi/tekoalyvastausten-nakyvyysseuranta/",
+      "destination": "/fi/tekoalyvastausten-nakyvyysseuranta/index.html"
+    },
+    {
+      "source": "/zh/ai-daan-anjiankangzong",
+      "destination": "/zh/ai-daan-anjiankangzong/index.html"
+    },
+    {
+      "source": "/zh/ai-daan-anjiankangzong/",
+      "destination": "/zh/ai-daan-anjiankangzong/index.html"
+    },
+    {
+      "source": "/pt/rastreador-visibilidade-respostas-ia",
+      "destination": "/pt/rastreador-visibilidade-respostas-ia/index.html"
+    },
+    {
+      "source": "/pt/rastreador-visibilidade-respostas-ia/",
+      "destination": "/pt/rastreador-visibilidade-respostas-ia/index.html"
+    },
+    {
+      "source": "/en/image-resizer-editor",
+      "destination": "/en/image-resizer-editor/index.html"
+    },
+    {
+      "source": "/en/image-resizer-editor/",
+      "destination": "/en/image-resizer-editor/index.html"
+    },
+    {
+      "source": "/tr/resim-boyutlandirici-duzenleyici",
+      "destination": "/tr/resim-boyutlandirici-duzenleyici/index.html"
+    },
+    {
+      "source": "/tr/resim-boyutlandirici-duzenleyici/",
+      "destination": "/tr/resim-boyutlandirici-duzenleyici/index.html"
+    },
+    {
+      "source": "/de/bildgroessen-editor",
+      "destination": "/de/bildgroessen-editor/index.html"
+    },
+    {
+      "source": "/de/bildgroessen-editor/",
+      "destination": "/de/bildgroessen-editor/index.html"
+    },
+    {
+      "source": "/fr/redimensionneur-editeur-image",
+      "destination": "/fr/redimensionneur-editeur-image/index.html"
+    },
+    {
+      "source": "/fr/redimensionneur-editeur-image/",
+      "destination": "/fr/redimensionneur-editeur-image/index.html"
+    },
+    {
+      "source": "/es/redimensionador-editor-imagen",
+      "destination": "/es/redimensionador-editor-imagen/index.html"
+    },
+    {
+      "source": "/es/redimensionador-editor-imagen/",
+      "destination": "/es/redimensionador-editor-imagen/index.html"
+    },
+    {
+      "source": "/it/ridimensionatore-modifica-immagini",
+      "destination": "/it/ridimensionatore-modifica-immagini/index.html"
+    },
+    {
+      "source": "/it/ridimensionatore-modifica-immagini/",
+      "destination": "/it/ridimensionatore-modifica-immagini/index.html"
+    },
+    {
+      "source": "/nl/afbeelding-formaat-editor",
+      "destination": "/nl/afbeelding-formaat-editor/index.html"
+    },
+    {
+      "source": "/nl/afbeelding-formaat-editor/",
+      "destination": "/nl/afbeelding-formaat-editor/index.html"
+    },
+    {
+      "source": "/sv/bildstorlek-redigerare",
+      "destination": "/sv/bildstorlek-redigerare/index.html"
+    },
+    {
+      "source": "/sv/bildstorlek-redigerare/",
+      "destination": "/sv/bildstorlek-redigerare/index.html"
+    },
+    {
+      "source": "/da/billedstorrelse-editor",
+      "destination": "/da/billedstorrelse-editor/index.html"
+    },
+    {
+      "source": "/da/billedstorrelse-editor/",
+      "destination": "/da/billedstorrelse-editor/index.html"
+    },
+    {
+      "source": "/no/bildestorrelse-editor",
+      "destination": "/no/bildestorrelse-editor/index.html"
+    },
+    {
+      "source": "/no/bildestorrelse-editor/",
+      "destination": "/no/bildestorrelse-editor/index.html"
+    },
+    {
+      "source": "/fi/kuvan-koon-muuttaja-editor",
+      "destination": "/fi/kuvan-koon-muuttaja-editor/index.html"
+    },
+    {
+      "source": "/fi/kuvan-koon-muuttaja-editor/",
+      "destination": "/fi/kuvan-koon-muuttaja-editor/index.html"
+    },
+    {
+      "source": "/zh/tupian-chicun-bianjiqi",
+      "destination": "/zh/tupian-chicun-bianjiqi/index.html"
+    },
+    {
+      "source": "/zh/tupian-chicun-bianjiqi/",
+      "destination": "/zh/tupian-chicun-bianjiqi/index.html"
+    },
+    {
+      "source": "/pt/redimensionador-editor-imagens",
+      "destination": "/pt/redimensionador-editor-imagens/index.html"
+    },
+    {
+      "source": "/pt/redimensionador-editor-imagens/",
+      "destination": "/pt/redimensionador-editor-imagens/index.html"
     }
   ],
   "redirects": [

@@ -1,0 +1,71 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const root = path.resolve(__dirname, '..');
+const toolId = 'ai-answer-visibility-tracker';
+const localesData = JSON.parse(fs.readFileSync(path.join(root, 'data', `${toolId}-locales.json`), 'utf8'));
+const languages = ['en', 'tr', 'de', 'fr', 'es', 'it', 'nl', 'sv', 'da', 'no', 'fi', 'zh', 'pt'];
+const sourceIndex = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+const catalogMatch = sourceIndex.match(/let PRATIX_TOOLS = (\[[\s\S]*?\]);/);
+assert.ok(catalogMatch, 'Homepage catalog is not parseable');
+const catalog = JSON.parse(catalogMatch[1]);
+const catalogTool = catalog.find(tool => tool.id === toolId);
+assert.equal(catalogTool?.category, 'seo', 'SEO category assignment missing');
+assert.deepEqual(Object.keys(catalogTool?.name || {}).sort(), [...languages].sort(), 'Catalog name translations must cover 13 languages');
+assert.deepEqual(Object.keys(catalogTool?.desc || {}).sort(), [...languages].sort(), 'Catalog description translations must cover 13 languages');
+const slugBlock = sourceIndex.match(/const LOCALIZED_SLUGS = \{([\s\S]*?)\n    \};/)?.[1] || '';
+const slugEntry = slugBlock.match(/'ai-answer-visibility-tracker': \{([^}]+)\}/)?.[1];
+assert.ok(slugEntry, 'Localized slug entry missing');
+const slugs = Object.fromEntries([...slugEntry.matchAll(/(en|tr|de|fr|es|it|nl|sv|da|no|fi|zh|pt): '([^']+)'/g)].map(m => [m[1], m[2]]));
+assert.deepEqual(Object.keys(slugs).sort(), [...languages].sort(), 'Expected 13 localized slugs');
+assert.deepEqual(localesData.languages, languages, 'Locale file language list must match supported languages');
+const expectedKeys = Object.keys(localesData.locales.en).sort();
+for (const language of languages) assert.deepEqual(Object.keys(localesData.locales[language]).sort(), expectedKeys, `Locale keys mismatch: ${language}`);
+const { getRouteMeta } = require('../api/seo-route-meta');
+const sitemap = fs.readFileSync(path.join(root, 'dist', 'sitemap.xml'), 'utf8');
+const rewrites = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8')).rewrites;
+const localToolIds = fs.readFileSync(path.join(root, 'scripts', 'prerender.js'), 'utf8').match(/const localToolIds = \[([^\]]+)\]/)?.[1] || '';
+assert.ok(localToolIds.includes(`"${toolId}"`), 'Prerender local-tool registry missing');
+for (const language of languages) {
+  const slug = slugs[language];
+  const route = `/${language}/${slug}`;
+  const meta = getRouteMeta(route);
+  assert.equal(meta?.toolId, toolId, `SEO route mapping failed: ${route}`);
+  const file = path.join(root, 'dist', language, slug, 'index.html');
+  assert.ok(fs.existsSync(file), `Prerendered route missing: ${route}`);
+  const html = fs.readFileSync(file, 'utf8');
+  assert.match(html, new RegExp(`<html\\b[^>]*\\blang="${language}"`), `HTML lang missing: ${route}`);
+  assert.ok(html.includes(`<link rel="canonical" href="https://www.pratix.io${route}">`), `Canonical missing: ${route}`);
+  assert.match(html, /<title>[^<]{12,75}<\/title>/, `SEO title missing or too long: ${route}`);
+  assert.match(html, /<meta name="description" content="[^"]{80,240}"/, `SEO description missing or too short: ${route}`);
+  assert.equal((html.match(/hreflang="(?:en|tr|de|fr|es|it|nl|sv|da|no|fi|zh|pt)"/g) || []).length, 13, `hreflang count mismatch: ${route}`);
+  const visibleFaqs = [...html.matchAll(/<details><summary>([\s\S]*?)<\/summary><p>([\s\S]*?)<\/p><\/details>/g)].map(m => [m[1], m[2]]);
+  assert.equal(visibleFaqs.length, 5, `Expected five visible FAQs: ${route}`);
+  const faqJson = html.match(/<script type="application\/ld\+json" data-faq-jsonld="true">([\s\S]*?)<\/script>/)?.[1];
+  assert.ok(faqJson, `FAQPage JSON-LD missing: ${route}`);
+  const faq = JSON.parse(faqJson);
+  assert.equal(faq['@type'], 'FAQPage');
+  assert.equal(faq.mainEntity.length, 5);
+  const plain = s => s.replaceAll('&amp;', '&').replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&quot;', '"').replaceAll('&#39;', "'");
+  for (let i = 0; i < 5; i++) {
+    assert.equal(plain(visibleFaqs[i][0]), faq.mainEntity[i].name, `FAQ question/schema mismatch: ${route} #${i + 1}`);
+    assert.equal(plain(visibleFaqs[i][1]), faq.mainEntity[i].acceptedAnswer.text, `FAQ answer/schema mismatch: ${route} #${i + 1}`);
+  }
+  assert.match(html, /<div class="ad-slot"[^>]*>/, `Non-intrusive ad slot missing: ${route}`);
+  assert.match(html, /@media\(max-width:560px\)/, `Mobile styles missing: ${route}`);
+  assert.ok(html.includes('pratix-ai-answer-visibility-v1'), `Local storage key missing: ${route}`);
+  assert.ok(html.includes('localStorage.getItem') && html.includes('localStorage.setItem'), `Local storage read/write missing: ${route}`);
+  assert.ok(html.includes('text/csv;charset=utf-8') && html.includes('pratix-ai-answer-snapshots.csv'), `CSV export missing: ${route}`);
+  assert.ok(html.includes('Copy prompt') || html.includes(localesData.locales[language].copyPrompt), `Manual prompt copy control missing: ${route}`);
+  assert.ok(html.includes(localesData.locales[language].privacyBanner), `Manual/no-AI privacy banner missing: ${route}`);
+  assert.doesNotMatch(html, /api\.openai\.com|openai\.com\/v1|generativelanguage\.googleapis\.com|api\.anthropic\.com|huggingface\.co|transformers\.js|onnx-community\/whisper/i, `External AI integration found: ${route}`);
+  const appScript = html.match(/<script>\s*(const T=JSON\.parse\(document\.getElementById\('toolCopy'\)\.textContent\);[\s\S]*?)<\/script>/)?.[1];
+  assert.ok(appScript, `Client app script missing: ${route}`);
+  assert.doesNotMatch(appScript, /\bfetch\s*\(|XMLHttpRequest|WebSocket/, `Tool app must not make network requests: ${route}`);
+  new Function(appScript);
+  assert.ok(sitemap.includes(`https://www.pratix.io${route}`), `Sitemap route missing: ${route}`);
+  for (const source of [route, `${route}/`]) {
+    assert.ok(rewrites.some(rewrite => rewrite.source === source && rewrite.destination === `${route}/index.html`), `Vercel rewrite missing: ${source}`);
+  }
+}
+console.log(`AI Answer Visibility Tracker verified: ${languages.length} localized routes, SEO metadata, 5 FAQ/schema matches, sitemap, Vercel rewrites, local-only snapshots and CSV export.`);

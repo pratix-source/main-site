@@ -1,0 +1,2892 @@
+{
+  "locales": [
+    "en",
+    "tr",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "nl",
+    "sv",
+    "da",
+    "no",
+    "fi",
+    "zh",
+    "pt"
+  ],
+  "data": {
+    "en": {
+      "common": {
+        "jsonLdHeading": "Example Product JSON-LD",
+        "agentChecks": [
+          "Product structured data (Product JSON-LD)",
+          "Offer and price data",
+          "Page title",
+          "Meta description",
+          "Canonical URL",
+          "Product-image alt text",
+          "Availability or stock information",
+          "Shipping or delivery details",
+          "Returns or refund details",
+          "Visible product heading"
+        ],
+        "statusPass": "PASS",
+        "statusCheck": "CHECK",
+        "auditDisclaimer": "This is a source-level checklist, not a certification, search ranking guarantee, or claim about any AI system.",
+        "downloadReport": "Download audit report",
+        "rightsNotice": "This record summarizes terms entered by you; it is not a signed license or legal advice. Have the parties review and sign an appropriate agreement.",
+        "usagePlaceholder": "Organic social, paid ads, website…",
+        "channelsPlaceholder": "Website, Instagram, online marketplace…",
+        "termPlaceholder": "12 months, or specify an end date…",
+        "territoryPlaceholder": "Worldwide, or list countries…",
+        "feePlaceholder": "Amount, currency, or agreed compensation…",
+        "quoteTaxNote": "Estimate only. Verify measurements, scope, applicable tax rules and the final amount before issuing a quote.",
+        "invalidBackup": "This file is not a valid seller-pocket backup."
+      },
+      "tools": {
+        "agent-store-assistant": {
+          "title": "Agent-Ready Store Assistant",
+          "description": "Audit a pasted product page for machine-readable shopping signals. Get a practical checklist and sample structured data; everything stays in your browser.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "Public product-page HTML",
+            "inputPlaceholder": "Paste public product-page HTML here. Do not include private pages, account credentials, or customer data.",
+            "action": "Audit product page",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "What does the Agent-Ready Store Assistant check?",
+              "a": "It checks pasted product-page HTML for signals such as Product or Offer structured data, a title, meta description, canonical link, image alt text, availability, shipping, returns and a visible product heading. It reports whether these signals were found in the supplied source."
+            },
+            {
+              "q": "Does a PASS result guarantee that my product will appear in AI answers or search results?",
+              "a": "No. PASS only means that this simple source-level check found a particular signal. It is not a search-engine approval, ranking prediction, AI visibility measurement or guarantee. Search engines and answer systems use changing, broader signals."
+            },
+            {
+              "q": "Do I need to provide a store URL, password or customer information?",
+              "a": "No. Paste public product-page HTML or select a public HTML file. Do not provide passwords, private account pages or personal customer data; they are not needed for this checklist."
+            },
+            {
+              "q": "Is the page HTML sent to Pratix?",
+              "a": "No. The checks run in your browser, and this tool does not upload the supplied text or file. You can review the page source yourself before pasting it."
+            },
+            {
+              "q": "What is included in the downloadable audit report?",
+              "a": "The JSON report contains the checklist results and the structured-data types detected in the supplied page. It is a lightweight diagnostic record, not a compliance certificate or a substitute for testing the live storefront."
+            }
+          ]
+        },
+        "creator-rights-kit": {
+          "title": "Creator Proof & Rights Kit",
+          "description": "Organize creator, asset, usage, credit and term details into a shareable rights record. A practical record-keeping aid, not legal advice.",
+          "labels": {
+            "formTitle": "Creator rights record",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "Organic social, paid ads, website…",
+            "channelsPlaceholder": "Website, Instagram, online marketplace…",
+            "termPlaceholder": "12 months, or specify an end date…",
+            "territoryPlaceholder": "Worldwide, or list countries…",
+            "feePlaceholder": "Amount, currency, or agreed compensation…",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Does this tool create a legally binding license agreement?",
+              "a": "No. It organizes information you enter into a practical record, but it is not a signed contract, legal advice or a determination that a use is lawful. Ask the relevant parties and a qualified legal professional to review and sign an appropriate agreement."
+            },
+            {
+              "q": "Which usage terms can I record?",
+              "a": "You can note the creator, asset or content, client or licensee, permitted use, channels, term, territory, credit or attribution, and fee or compensation. Include only terms the parties have actually discussed or agreed."
+            },
+            {
+              "q": "Are my rights details uploaded or saved to a Pratix account?",
+              "a": "No account is used. The record is assembled in your browser; you can copy it or download a JSON file. The tool does not upload it to Pratix or provide cloud storage."
+            },
+            {
+              "q": "How can I share the rights record with a client?",
+              "a": "Copy the generated text or download the JSON file, then share it through a channel you choose. This tool does not create a hosted link, collect signatures or send messages on your behalf."
+            },
+            {
+              "q": "How should I document a change to the agreed terms?",
+              "a": "Create and export an updated record after the parties confirm the change, and keep prior versions in your own files if you need an audit trail. This tool does not track revisions or determine which version is legally controlling."
+            }
+          ]
+        },
+        "field-quote-builder": {
+          "title": "Field Measure & Quote",
+          "description": "Capture dimensions and line items on site, calculate a clear estimate with tax, and print or export it from your phone.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": "Project or customer name"
+          },
+          "faqs": [
+            {
+              "q": "How does the field quote builder calculate the estimate?",
+              "a": "It multiplies each line item's quantity by its unit price, adds the line items, and applies the tax percentage you enter. The result is an estimate based only on your inputs; check the measurements and scope before sharing it."
+            },
+            {
+              "q": "Does it calculate the correct tax for my country or region?",
+              "a": "No. The tool applies a basic percentage that you provide; it does not look up tax rates, assess exemptions, or determine tax treatment. Check the rules that apply to your location and transaction."
+            },
+            {
+              "q": "Can I add multiple work items and choose a currency?",
+              "a": "Yes. Add or remove line items, enter a description, quantity and unit price, then choose one of the listed currencies. Make sure the currency and units match the agreement with your customer."
+            },
+            {
+              "q": "Can I save or send the estimate as a document?",
+              "a": "Use your browser's print dialog to print or save a PDF, or export the line items and totals as JSON. The tool does not email the estimate or submit it to an invoicing service."
+            },
+            {
+              "q": "Are measurements and quote details stored online?",
+              "a": "No. The calculation runs in your browser and is not saved to a Pratix account. Export the JSON or print a PDF before leaving if you need to keep a copy."
+            }
+          ]
+        },
+        "multi-market-image-kit": {
+          "title": "Multi-Market Product Image Kit",
+          "description": "Resize one product photo for 22 country-and-store profiles, inspect evidence notes, or enter custom dimensions for any marketplace.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "How is this marketplace image kit different from a general image editor?",
+              "a": "This tool focuses on product-photo canvas sizing for its listed country and marketplace profiles. It is not a general photo retoucher: it does not provide layers, color correction, object removal or broad creative editing controls."
+            },
+            {
+              "q": "Are the marketplace image dimensions guaranteed to be accepted?",
+              "a": "No. Profiles include source notes and may distinguish verified requirements, recommendations, contextual guidance or a Pratix working preset. Marketplace policies can change; open the linked source and confirm the current requirements before publishing."
+            },
+            {
+              "q": "Can I set custom image dimensions instead of choosing a preset?",
+              "a": "Yes. Turn off the automatic profile option and enter the desired width and height in pixels. A custom canvas is only your chosen output size; it is not an endorsement or approval from a marketplace."
+            },
+            {
+              "q": "Are my product images uploaded to Pratix?",
+              "a": "No. Image selection, canvas rendering and PNG or JPEG export happen in your browser. The tool does not upload the selected image to a Pratix server."
+            },
+            {
+              "q": "What is the difference between Fit and Fill?",
+              "a": "Fit scales the full image inside the selected canvas without cropping, so blank margins may remain. Fill (cover) scales the image until the canvas is covered and crops the overflow. Both modes preserve the image's proportions."
+            }
+          ]
+        },
+        "offline-seller-pocket": {
+          "title": "Offline Seller Operations Pocket",
+          "description": "Keep lightweight seller tasks, orders and stock notes on this device. Works without an account and stores records locally.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Where are my seller-pocket records stored?",
+              "a": "Records are stored in this browser on this device, not in a Pratix account. Clearing browser storage or site data can remove them, so export a backup if the information matters."
+            },
+            {
+              "q": "Will the seller pocket work without an internet connection?",
+              "a": "After the page has been opened online and its offline resources have been cached successfully, the app can reopen from the browser cache. Offline availability depends on that device and browser retaining the cached files."
+            },
+            {
+              "q": "What can I record in the seller pocket?",
+              "a": "Create a short task, order, stock entry or note, add free-text details and choose a date. It is a lightweight notebook, not an accounting system, order-management platform or inventory synchronization service."
+            },
+            {
+              "q": "How do I back up or restore my records?",
+              "a": "Choose Export backup to download a JSON file. To restore it, select that backup file in the import control. Keep a separate copy somewhere safe; the tool does not maintain a second cloud backup."
+            },
+            {
+              "q": "Are my records synchronized across devices?",
+              "a": "No. Records stay in the browser storage on the current device and are not synced to other phones or computers. You can manually export a backup and import it on another device."
+            }
+          ]
+        }
+      }
+    },
+    "tr": {
+      "common": {
+        "jsonLdHeading": "Örnek Ürün JSON-LD",
+        "agentChecks": [
+          "Ürün yapılandırılmış verisi (Product JSON-LD)",
+          "Teklif ve fiyat bilgileri",
+          "Sayfa başlığı",
+          "Meta açıklaması",
+          "Kanonik URL",
+          "Ürün görseli alternatif metni",
+          "Stokta olma veya bulunabilirlik bilgisi",
+          "Kargo veya teslimat ayrıntıları",
+          "İade veya para iadesi ayrıntıları",
+          "Görünür ürün başlığı"
+        ],
+        "statusPass": "GEÇTİ",
+        "statusCheck": "KONTROL ET",
+        "auditDisclaimer": "Bu, kaynak düzeyinde bir kontrol listesidir; sertifika, arama sıralaması garantisi veya herhangi bir yapay zekâ sistemi hakkında iddia değildir.",
+        "downloadReport": "Denetim raporunu indir",
+        "rightsNotice": "Bu kayıt, girdiğiniz koşulları özetler; imzalı bir lisans veya hukuki danışmanlık değildir. Taraflar uygun bir sözleşmeyi inceleyip imzalamalıdır.",
+        "usagePlaceholder": "Organik sosyal medya, ücretli reklamlar, web sitesi…",
+        "channelsPlaceholder": "Web sitesi, Instagram, çevrim içi pazaryeri…",
+        "termPlaceholder": "12 ay veya bitiş tarihini belirtin…",
+        "territoryPlaceholder": "Dünya geneli veya ülkeleri listeleyin…",
+        "feePlaceholder": "Tutar, para birimi veya kararlaştırılan karşılık…",
+        "quoteTaxNote": "Yalnızca tahmindir. Teklif vermeden önce ölçüleri, kapsamı, geçerli vergi kurallarını ve nihai tutarı doğrulayın.",
+        "invalidBackup": "Bu dosya geçerli bir satıcı cebi yedeği değil."
+      },
+      "tools": {
+        "agent-store-assistant": {
+          "title": "Yapay Zekâ Ajanlarına Hazır Mağaza Asistanı",
+          "description": "Makine tarafından okunabilir alışveriş sinyalleri için yapıştırdığınız ürün sayfasını denetleyin. Kullanışlı bir kontrol listesi ve örnek yapılandırılmış veri alın; tüm işlemler tarayıcınızda gerçekleşir.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "Herkese açık ürün sayfası HTML’i",
+            "inputPlaceholder": "Herkese açık ürün sayfasının HTML’ini buraya yapıştırın. Özel sayfaları, hesap bilgilerini veya müşteri verilerini eklemeyin.",
+            "action": "Ürün sayfasını denetle",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Yapay Zekâ Ajanlarına Hazır Mağaza Asistanı neleri kontrol eder?",
+              "a": "Yapıştırdığınız ürün sayfası HTML’inde Product veya Offer yapılandırılmış verisi, başlık, meta açıklaması, kanonik bağlantı, görsel alternatif metni, stok durumu, kargo, iadeler ve görünür ürün başlığı gibi sinyalleri kontrol eder. Verilen kaynakta bunların bulunup bulunmadığını bildirir."
+            },
+            {
+              "q": "GEÇTİ sonucu, ürünümün yapay zekâ yanıtlarında veya arama sonuçlarında görüneceğini garanti eder mi?",
+              "a": "Hayır. GEÇTİ, yalnızca bu basit kaynak denetiminin belirli bir sinyali bulduğu anlamına gelir. Arama motoru onayı, sıralama tahmini, yapay zekâ görünürlüğü ölçümü veya garanti değildir. Arama motorları ve yanıt sistemleri değişen ve daha kapsamlı sinyaller kullanır."
+            },
+            {
+              "q": "Mağaza URL’si, parola veya müşteri bilgisi vermem gerekir mi?",
+              "a": "Hayır. Herkese açık ürün sayfası HTML’ini yapıştırın veya herkese açık bir HTML dosyası seçin. Parola, özel hesap sayfası ya da kişisel müşteri verisi vermeyin; bu kontrol listesi için bunlar gerekli değildir."
+            },
+            {
+              "q": "Sayfanın HTML’i Pratix’e gönderiliyor mu?",
+              "a": "Hayır. Kontroller tarayıcınızda çalışır ve bu araç sağladığınız metni ya da dosyayı yüklemez. Yapıştırmadan önce sayfa kaynağını kendiniz inceleyebilirsiniz."
+            },
+            {
+              "q": "İndirilebilir denetim raporunda neler bulunur?",
+              "a": "JSON raporu, kontrol listesi sonuçlarını ve verilen sayfada tespit edilen yapılandırılmış veri türlerini içerir. Hafif kapsamlı bir tanılama kaydıdır; uyumluluk sertifikası değildir ve canlı mağazayı test etmenin yerini tutmaz."
+            }
+          ]
+        },
+        "creator-rights-kit": {
+          "title": "İçerik Üreticisi Hakları Kaydı",
+          "description": "İçerik üreticisi, varlık, kullanım, atıf ve süre bilgilerini paylaşılabilir bir haklar kaydında düzenleyin. Hukuki danışmanlık değil, pratik bir kayıt tutma aracıdır.",
+          "labels": {
+            "formTitle": "İçerik üreticisi hakları kaydı",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "Organik sosyal medya, ücretli reklamlar, web sitesi…",
+            "channelsPlaceholder": "Web sitesi, Instagram, çevrim içi pazaryeri…",
+            "termPlaceholder": "12 ay veya bitiş tarihini belirtin…",
+            "territoryPlaceholder": "Dünya geneli veya ülkeleri listeleyin…",
+            "feePlaceholder": "Tutar, para birimi veya kararlaştırılan karşılık…",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Bu araç hukuken bağlayıcı bir lisans sözleşmesi oluşturur mu?",
+              "a": "Hayır. Girdiğiniz bilgileri pratik bir kayıtta düzenler; imzalı bir sözleşme, hukuki danışmanlık veya kullanımın yasal olduğuna dair karar değildir. İlgili taraflardan ve yetkin bir hukuk uzmanından uygun bir sözleşmeyi inceleyip imzalamasını isteyin."
+            },
+            {
+              "q": "Hangi kullanım koşullarını kaydedebilirim?",
+              "a": "İçerik üreticisini, varlığı veya içeriği, müşteriyi ya da lisans alanı, izin verilen kullanımı, kanalları, süreyi, bölgeyi, atıf bilgisini ve ücreti veya karşılığı not edebilirsiniz. Yalnızca tarafların gerçekten görüştüğü ya da kabul ettiği koşulları ekleyin."
+            },
+            {
+              "q": "Hak bilgilerim Pratix’e yükleniyor veya Pratix hesabına kaydediliyor mu?",
+              "a": "Hesap kullanılmaz. Kayıt tarayıcınızda oluşturulur; metni kopyalayabilir veya JSON dosyası indirebilirsiniz. Araç bunu Pratix’e yüklemez ve bulut depolama sağlamaz."
+            },
+            {
+              "q": "Haklar kaydını müşterimle nasıl paylaşabilirim?",
+              "a": "Oluşturulan metni kopyalayın veya JSON dosyasını indirin, ardından seçtiğiniz bir kanaldan paylaşın. Bu araç barındırılan bir bağlantı oluşturmaz, imza toplamaz veya sizin adınıza mesaj göndermez."
+            },
+            {
+              "q": "Üzerinde anlaşılan koşullardaki değişikliği nasıl belgelemeliyim?",
+              "a": "Taraflar değişikliği onayladıktan sonra kaydı güncelleyip dışa aktarın; denetim izi gerekiyorsa önceki sürümleri kendi dosyalarınızda saklayın. Araç sürüm değişikliklerini izlemez veya hangi sürümün hukuken geçerli olduğunu belirlemez."
+            }
+          ]
+        },
+        "field-quote-builder": {
+          "title": "Saha Ölçümü ve Teklif",
+          "description": "Sahada ölçüleri ve kalemleri kaydedin, vergi dâhil anlaşılır bir tahmin hesaplayın; telefonunuzdan yazdırın veya dışa aktarın.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": "Proje veya müşteri adı"
+          },
+          "faqs": [
+            {
+              "q": "Saha teklif aracı tahmini nasıl hesaplar?",
+              "a": "Her kalemin miktarını birim fiyatıyla çarpar, kalemleri toplar ve girdiğiniz vergi yüzdesini uygular. Sonuç yalnızca sağladığınız bilgilere dayalı bir tahmindir; paylaşmadan önce ölçüleri ve kapsamı kontrol edin."
+            },
+            {
+              "q": "Ülkem veya bölgem için doğru vergiyi hesaplar mı?",
+              "a": "Hayır. Araç, belirttiğiniz temel yüzdeyi uygular; vergi oranlarını bulmaz, muafiyetleri değerlendirmez veya vergi uygulamasını belirlemez. Konumunuz ve işleminiz için geçerli kuralları kontrol edin."
+            },
+            {
+              "q": "Birden fazla iş kalemi ekleyip para birimi seçebilir miyim?",
+              "a": "Evet. Kalem ekleyip kaldırabilir; açıklama, miktar ve birim fiyat girebilir, ardından listelenen para birimlerinden birini seçebilirsiniz. Para biriminin ve ölçü birimlerinin müşterinizle yaptığınız anlaşmaya uygun olduğundan emin olun."
+            },
+            {
+              "q": "Tahmini belge olarak kaydedebilir veya gönderebilir miyim?",
+              "a": "Yazdırmak ya da PDF olarak kaydetmek için tarayıcınızın yazdırma penceresini kullanın veya kalemleri ve toplamları JSON olarak dışa aktarın. Araç tahmini e-postayla göndermez ve faturalama hizmetine iletmez."
+            },
+            {
+              "q": "Ölçüler ve teklif bilgileri çevrim içi saklanıyor mu?",
+              "a": "Hayır. Hesaplama tarayıcınızda gerçekleşir ve Pratix hesabına kaydedilmez. Kopyaya ihtiyacınız varsa sayfadan ayrılmadan önce JSON’u dışa aktarın veya PDF yazdırın."
+            }
+          ]
+        },
+        "multi-market-image-kit": {
+          "title": "Çoklu Pazaryeri Ürün Görseli Aracı",
+          "description": "Tek bir ürün fotoğrafını 22 ülke ve mağaza profiline göre yeniden boyutlandırın, kaynak notlarını inceleyin veya herhangi bir pazaryeri için özel ölçüler girin.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Bu pazaryeri görsel aracı genel bir görsel düzenleyiciden nasıl farklıdır?",
+              "a": "Araç, listelenen ülke ve pazaryeri profilleri için ürün fotoğrafı tuval boyutlarına odaklanır. Genel amaçlı bir fotoğraf rötuş aracı değildir; katman, renk düzeltme, nesne kaldırma veya kapsamlı yaratıcı düzenleme kontrolleri sunmaz."
+            },
+            {
+              "q": "Pazaryeri görsel ölçülerinin kabul edileceği garanti ediliyor mu?",
+              "a": "Hayır. Profiller kaynak notları içerir ve doğrulanmış gereklilikleri, önerileri, bağlama bağlı yönlendirmeleri veya Pratix çalışma ayarlarını birbirinden ayırabilir. Pazaryeri politikaları değişebilir; yayınlamadan önce bağlantılı kaynağı açıp güncel gereklilikleri doğrulayın."
+            },
+            {
+              "q": "Hazır ayar seçmek yerine özel görsel ölçüleri belirleyebilir miyim?",
+              "a": "Evet. Otomatik profil seçeneğini kapatın ve istediğiniz genişlik ile yüksekliği piksel cinsinden girin. Özel tuval yalnızca seçtiğiniz çıktı boyutudur; pazaryerinin onayı veya kabulü anlamına gelmez."
+            },
+            {
+              "q": "Ürün görsellerim Pratix’e yükleniyor mu?",
+              "a": "Hayır. Görsel seçimi, tuval oluşturma ve PNG veya JPEG dışa aktarma işlemleri tarayıcınızda gerçekleşir. Araç seçtiğiniz görseli Pratix sunucusuna yüklemez."
+            },
+            {
+              "q": "Sığdır ve Doldur arasındaki fark nedir?",
+              "a": "Sığdır, kırpma yapmadan görselin tamamını seçilen tuvalin içine ölçekler; bu nedenle boş kenar boşlukları kalabilir. Doldur (cover), tuvali kaplayana kadar ölçekler ve taşan kısımları kırpar. Her iki mod da görselin en-boy oranını korur."
+            }
+          ]
+        },
+        "offline-seller-pocket": {
+          "title": "Çevrim Dışı Satıcı İşlemleri Defteri",
+          "description": "Hafif satıcı görevlerini, siparişleri ve stok notlarını bu cihazda tutun. Hesap gerektirmez; kayıtları yerel olarak saklar.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Satıcı defteri kayıtlarım nerede saklanıyor?",
+              "a": "Kayıtlar Pratix hesabında değil, bu cihazdaki tarayıcıda saklanır. Tarayıcı depolama alanını veya site verilerini temizlemek kayıtları silebilir; önemli bilgileri yedeklemek için dışa aktarın."
+            },
+            {
+              "q": "Satıcı defteri internet bağlantısı olmadan çalışır mı?",
+              "a": "Sayfa çevrim içiyken açılıp çevrim dışı kaynaklar önbelleğe alındıktan sonra uygulama tarayıcı önbelleğinden yeniden açılabilir. Çevrim dışı kullanılabilirlik, önbelleğe alınan dosyaların cihaz ve tarayıcıda kalmasına bağlıdır."
+            },
+            {
+              "q": "Satıcı defterine neleri kaydedebilirim?",
+              "a": "Kısa bir görev, sipariş, stok girişi veya not oluşturabilir, serbest metin ayrıntıları ekleyebilir ve tarih seçebilirsiniz. Hafif bir not defteridir; muhasebe sistemi, sipariş yönetim platformu veya envanter eşitleme hizmeti değildir."
+            },
+            {
+              "q": "Kayıtlarımı nasıl yedekler veya geri yüklerim?",
+              "a": "JSON dosyasını indirmek için Yedeği dışa aktar’ı seçin. Geri yüklemek için içe aktarma alanında bu yedek dosyasını seçin. Ayrı bir kopyayı güvenli bir yerde saklayın; araç ikinci bir bulut yedeği tutmaz."
+            },
+            {
+              "q": "Kayıtlarım cihazlar arasında eşitleniyor mu?",
+              "a": "Hayır. Kayıtlar mevcut cihazdaki tarayıcı depolama alanında kalır ve diğer telefon ya da bilgisayarlarla eşitlenmez. Yedeği elle dışa aktarabilir ve başka bir cihaza içe aktarabilirsiniz."
+            }
+          ]
+        }
+      }
+    },
+    "de": {
+      "common": {
+        "jsonLdHeading": "Beispiel für Product-JSON-LD",
+        "agentChecks": [
+          "Strukturierte Produktdaten (Product-JSON-LD)",
+          "Angebots- und Preisdaten",
+          "Seitentitel",
+          "Meta-Beschreibung",
+          "Kanonische URL",
+          "Alternativtext des Produktbilds",
+          "Verfügbarkeit oder Lagerbestand",
+          "Versand- oder Lieferangaben",
+          "Rückgabe- oder Erstattungsangaben",
+          "Sichtbare Produktüberschrift"
+        ],
+        "statusPass": "BESTANDEN",
+        "statusCheck": "PRÜFEN",
+        "auditDisclaimer": "Dies ist eine Checkliste zur Quelltextprüfung, keine Zertifizierung, Garantie für Suchrankings oder Aussage über ein KI-System.",
+        "downloadReport": "Prüfbericht herunterladen",
+        "rightsNotice": "Dieser Eintrag fasst die von Ihnen eingegebenen Bedingungen zusammen. Er ist weder eine unterzeichnete Lizenz noch eine Rechtsberatung. Lassen Sie die Parteien eine geeignete Vereinbarung prüfen und unterzeichnen.",
+        "usagePlaceholder": "Organische Social-Media-Beiträge, bezahlte Anzeigen, Website …",
+        "channelsPlaceholder": "Website, Instagram, Online-Marktplatz …",
+        "termPlaceholder": "12 Monate oder ein Enddatum angeben …",
+        "territoryPlaceholder": "Weltweit oder Länder auflisten …",
+        "feePlaceholder": "Betrag, Währung oder vereinbarte Vergütung …",
+        "quoteTaxNote": "Nur ein Richtwert. Prüfen Sie Maße, Leistungsumfang, geltende Steuervorschriften und den Endbetrag, bevor Sie ein Angebot erstellen.",
+        "invalidBackup": "Diese Datei ist keine gültige Seller-Pocket-Sicherung."
+      },
+      "tools": {
+        "agent-store-assistant": {
+          "title": "Produktseiten für KI-Systeme prüfen",
+          "description": "Prüfen Sie den HTML-Quelltext einer Produktseite auf maschinenlesbare Kaufsignale. Erhalten Sie eine praktische Checkliste und Beispieldaten – alles bleibt im Browser.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "Öffentlicher HTML-Code einer Produktseite",
+            "inputPlaceholder": "Fügen Sie hier den HTML-Code einer öffentlichen Produktseite ein. Keine privaten Seiten, Zugangsdaten oder Kundendaten.",
+            "action": "Produktseite prüfen",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Was prüft der Agent-Ready Store Assistant?",
+              "a": "Er prüft den eingefügten HTML-Code auf Signale wie strukturierte Produkt- oder Angebotsdaten, Titel, Meta-Beschreibung, kanonischen Link, Bild-Alternativtext, Verfügbarkeit, Versand, Rückgabe und sichtbare Produktüberschrift. Angezeigt wird, ob diese Signale in der bereitgestellten Quelle gefunden wurden."
+            },
+            {
+              "q": "Garantiert ein Ergebnis „BESTANDEN“, dass mein Produkt in KI-Antworten oder Suchergebnissen erscheint?",
+              "a": "Nein. „BESTANDEN“ bedeutet nur, dass diese einfache Prüfung ein bestimmtes Signal in der Quelle gefunden hat. Es ist weder eine Genehmigung durch eine Suchmaschine noch eine Ranking-Prognose, Messung der KI-Sichtbarkeit oder Garantie. Suchmaschinen und Antwortsysteme verwenden vielfältige und veränderliche Signale."
+            },
+            {
+              "q": "Muss ich eine Shop-URL, ein Passwort oder Kundendaten angeben?",
+              "a": "Nein. Fügen Sie den HTML-Code einer öffentlichen Produktseite ein oder wählen Sie eine öffentliche HTML-Datei aus. Geben Sie keine Passwörter, privaten Kontoseiten oder personenbezogenen Kundendaten an – sie werden für diese Checkliste nicht benötigt."
+            },
+            {
+              "q": "Wird der HTML-Code der Seite an Pratix gesendet?",
+              "a": "Nein. Die Prüfungen laufen in Ihrem Browser. Dieses Tool lädt weder den bereitgestellten Text noch die Datei hoch. Sie können den Seitenquelltext selbst prüfen, bevor Sie ihn einfügen."
+            },
+            {
+              "q": "Was enthält der herunterladbare Prüfbericht?",
+              "a": "Der JSON-Bericht enthält die Ergebnisse der Checkliste und die in der bereitgestellten Seite erkannten Arten strukturierter Daten. Er ist eine einfache Diagnoseaufzeichnung, kein Konformitätszertifikat und kein Ersatz für Tests im Live-Shop."
+            }
+          ]
+        },
+        "creator-rights-kit": {
+          "title": "Nachweis- und Rechtepaket für Creator",
+          "description": "Bündeln Sie Angaben zu Creator, Inhalten, Nutzung, Namensnennung und Laufzeit in einem teilbaren Rechtevermerk. Eine praktische Dokumentationshilfe, keine Rechtsberatung.",
+          "labels": {
+            "formTitle": "Rechtevermerk für Creator",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "Organische Social-Media-Beiträge, bezahlte Anzeigen, Website …",
+            "channelsPlaceholder": "Website, Instagram, Online-Marktplatz …",
+            "termPlaceholder": "12 Monate oder ein Enddatum angeben …",
+            "territoryPlaceholder": "Weltweit oder Länder auflisten …",
+            "feePlaceholder": "Betrag, Währung oder vereinbarte Vergütung …",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Erstellt dieses Tool einen rechtsverbindlichen Lizenzvertrag?",
+              "a": "Nein. Es ordnet die von Ihnen eingegebenen Angaben in einem praktischen Vermerk, ist aber weder ein unterzeichneter Vertrag noch eine Rechtsberatung oder Feststellung, dass eine Nutzung rechtmäßig ist. Lassen Sie die Beteiligten und eine qualifizierte juristische Fachkraft eine geeignete Vereinbarung prüfen und unterzeichnen."
+            },
+            {
+              "q": "Welche Nutzungsbedingungen kann ich festhalten?",
+              "a": "Sie können Creator, Inhalt oder Asset, Auftraggeber oder Lizenznehmer, erlaubte Nutzung, Kanäle, Laufzeit, Gebiet, Namensnennung und Honorar oder Vergütung eintragen. Halten Sie nur Bedingungen fest, die die Beteiligten tatsächlich besprochen oder vereinbart haben."
+            },
+            {
+              "q": "Werden meine Rechteangaben hochgeladen oder in einem Pratix-Konto gespeichert?",
+              "a": "Es wird kein Konto verwendet. Der Vermerk wird in Ihrem Browser erstellt; Sie können ihn kopieren oder als JSON-Datei herunterladen. Das Tool lädt ihn nicht zu Pratix hoch und bietet keinen Cloud-Speicher."
+            },
+            {
+              "q": "Wie kann ich den Rechtevermerk mit einem Kunden teilen?",
+              "a": "Kopieren Sie den erstellten Text oder laden Sie die JSON-Datei herunter und teilen Sie sie über einen Kanal Ihrer Wahl. Dieses Tool erstellt keinen gehosteten Link, sammelt keine Unterschriften und versendet keine Nachrichten in Ihrem Namen."
+            },
+            {
+              "q": "Wie sollte ich Änderungen an den vereinbarten Bedingungen dokumentieren?",
+              "a": "Erstellen und exportieren Sie einen aktualisierten Vermerk, nachdem die Beteiligten die Änderung bestätigt haben. Bewahren Sie frühere Versionen bei Bedarf selbst für einen Prüfpfad auf. Das Tool verfolgt keine Änderungen und bestimmt nicht, welche Version rechtlich maßgeblich ist."
+            }
+          ]
+        },
+        "field-quote-builder": {
+          "title": "Vor-Ort-Aufmaß und Angebot",
+          "description": "Erfassen Sie vor Ort Maße und Positionen, berechnen Sie einen übersichtlichen Kostenvoranschlag inklusive Steuer und drucken oder exportieren Sie ihn per Smartphone.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": "Projekt- oder Kundenname"
+          },
+          "faqs": [
+            {
+              "q": "Wie berechnet der Angebotsrechner den Kostenvoranschlag?",
+              "a": "Er multipliziert die Menge jeder Position mit ihrem Einzelpreis, addiert die Positionen und wendet den von Ihnen eingegebenen Steuersatz an. Das Ergebnis basiert ausschließlich auf Ihren Angaben. Prüfen Sie Maße und Leistungsumfang, bevor Sie es weitergeben."
+            },
+            {
+              "q": "Berechnet das Tool die korrekte Steuer für mein Land oder meine Region?",
+              "a": "Nein. Das Tool wendet einen von Ihnen angegebenen einfachen Prozentsatz an. Es ruft keine Steuersätze ab, prüft keine Befreiungen und ermittelt keine steuerliche Behandlung. Informieren Sie sich über die Regeln für Ihren Standort und Ihre Transaktion."
+            },
+            {
+              "q": "Kann ich mehrere Arbeitspositionen hinzufügen und eine Währung auswählen?",
+              "a": "Ja. Fügen Sie Positionen hinzu oder entfernen Sie sie, geben Sie Beschreibung, Menge und Einzelpreis ein und wählen Sie anschließend eine der aufgeführten Währungen. Achten Sie darauf, dass Währung und Einheiten Ihrer Vereinbarung mit dem Kunden entsprechen."
+            },
+            {
+              "q": "Kann ich den Kostenvoranschlag als Dokument speichern oder versenden?",
+              "a": "Nutzen Sie den Druckdialog Ihres Browsers, um zu drucken oder eine PDF-Datei zu speichern, oder exportieren Sie Positionen und Summen als JSON. Das Tool versendet den Kostenvoranschlag nicht per E-Mail und übermittelt ihn nicht an einen Rechnungsdienst."
+            },
+            {
+              "q": "Werden Maße und Angebotsangaben online gespeichert?",
+              "a": "Nein. Die Berechnung läuft in Ihrem Browser und wird nicht in einem Pratix-Konto gespeichert. Wenn Sie eine Kopie benötigen, exportieren Sie die JSON-Datei oder drucken Sie eine PDF-Datei, bevor Sie die Seite verlassen."
+            }
+          ]
+        },
+        "multi-market-image-kit": {
+          "title": "Produktbilder für mehrere Marktplätze",
+          "description": "Passen Sie ein Produktfoto an 22 Länder- und Shopprofile an, prüfen Sie Quellenhinweise oder geben Sie eigene Abmessungen für beliebige Marktplätze ein.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Wie unterscheidet sich dieses Marktplatz-Bildtool von einem allgemeinen Bildeditor?",
+              "a": "Das Tool konzentriert sich auf die Größe der Arbeitsfläche für Produktfotos und die aufgeführten Länder- und Marktplatzprofile. Es ist kein allgemeines Bildbearbeitungsprogramm und bietet keine Ebenen, Farbkorrektur, Objektentfernung oder umfassenden kreativen Bearbeitungsfunktionen."
+            },
+            {
+              "q": "Werden die Bildmaße garantiert von den Marktplätzen akzeptiert?",
+              "a": "Nein. Die Profile enthalten Quellenhinweise und können verifizierte Anforderungen, Empfehlungen, kontextbezogene Hinweise oder eine Pratix-Arbeitseinstellung unterscheiden. Marktplatzregeln können sich ändern. Öffnen Sie die verlinkte Quelle und prüfen Sie die aktuellen Vorgaben vor der Veröffentlichung."
+            },
+            {
+              "q": "Kann ich eigene Bildmaße festlegen, statt ein Profil auszuwählen?",
+              "a": "Ja. Deaktivieren Sie die automatische Profilwahl und geben Sie die gewünschte Breite und Höhe in Pixeln ein. Eine benutzerdefinierte Arbeitsfläche bestimmt nur die gewählte Ausgabegröße; sie ist keine Empfehlung oder Genehmigung eines Marktplatzes."
+            },
+            {
+              "q": "Werden meine Produktbilder zu Pratix hochgeladen?",
+              "a": "Nein. Bildauswahl, Darstellung auf der Arbeitsfläche und PNG- oder JPEG-Export finden in Ihrem Browser statt. Das Tool lädt das ausgewählte Bild nicht auf einen Pratix-Server hoch."
+            },
+            {
+              "q": "Was ist der Unterschied zwischen „Einpassen“ und „Füllen“?",
+              "a": "„Einpassen“ skaliert das gesamte Bild ohne Beschnitt in die ausgewählte Arbeitsfläche; dadurch können leere Ränder bleiben. „Füllen“ skaliert das Bild, bis die Fläche bedeckt ist, und schneidet überstehende Bereiche ab. Beide Modi erhalten die Bildproportionen."
+            }
+          ]
+        },
+        "offline-seller-pocket": {
+          "title": "Offline-Notizbuch für Händler",
+          "description": "Verwalten Sie einfache Händleraufgaben, Bestellungen und Lagerbestandsnotizen auf diesem Gerät. Funktioniert ohne Konto und speichert Einträge lokal.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Wo werden meine Einträge im Händler-Notizbuch gespeichert?",
+              "a": "Die Einträge werden in diesem Browser auf diesem Gerät gespeichert, nicht in einem Pratix-Konto. Wenn Sie Browser- oder Websitedaten löschen, können die Einträge verloren gehen. Exportieren Sie eine Sicherung, wenn die Informationen wichtig sind."
+            },
+            {
+              "q": "Funktioniert das Händler-Notizbuch ohne Internetverbindung?",
+              "a": "Nachdem die Seite online geöffnet und ihre Offline-Ressourcen erfolgreich zwischengespeichert wurden, kann die App aus dem Browser-Cache erneut geöffnet werden. Die Offline-Verfügbarkeit hängt davon ab, ob Gerät und Browser die zwischengespeicherten Dateien behalten."
+            },
+            {
+              "q": "Was kann ich im Händler-Notizbuch festhalten?",
+              "a": "Erstellen Sie eine kurze Aufgabe, einen Bestell- oder Lagereintrag oder eine Notiz, ergänzen Sie Freitext und wählen Sie ein Datum. Das Tool ist ein einfaches Notizbuch, kein Buchhaltungs- oder Auftragsverwaltungssystem und kein Dienst zur Bestandssynchronisierung."
+            },
+            {
+              "q": "Wie sichere ich meine Einträge und stelle sie wieder her?",
+              "a": "Wählen Sie „Sicherung exportieren“, um eine JSON-Datei herunterzuladen. Zum Wiederherstellen wählen Sie diese Sicherungsdatei über die Importfunktion aus. Bewahren Sie eine separate Kopie an einem sicheren Ort auf; das Tool erstellt keine zusätzliche Cloud-Sicherung."
+            },
+            {
+              "q": "Werden meine Einträge zwischen Geräten synchronisiert?",
+              "a": "Nein. Die Einträge bleiben im Browserspeicher des aktuellen Geräts und werden nicht mit anderen Smartphones oder Computern synchronisiert. Sie können eine Sicherung manuell exportieren und auf einem anderen Gerät importieren."
+            }
+          ]
+        }
+      }
+    },
+    "fr": {
+      "common": {
+        "jsonLdHeading": "Exemple de données JSON-LD produit",
+        "agentChecks": [
+          "Données structurées produit (JSON-LD Product)",
+          "Données sur l’offre et le prix",
+          "Titre de la page",
+          "Méta-description",
+          "URL canonique",
+          "Texte alternatif de l’image du produit",
+          "Disponibilité ou informations sur le stock",
+          "Informations sur l’expédition ou la livraison",
+          "Conditions de retour ou de remboursement",
+          "Titre du produit visible"
+        ],
+        "statusPass": "CONFORME",
+        "statusCheck": "À VÉRIFIER",
+        "auditDisclaimer": "Cette liste de contrôle porte uniquement sur le code source. Elle ne constitue ni une certification, ni une garantie de positionnement dans les résultats de recherche, ni une affirmation concernant un système d’IA.",
+        "downloadReport": "Télécharger le rapport d’audit",
+        "rightsNotice": "Ce document récapitule les conditions que vous avez saisies ; il ne s’agit ni d’une licence signée ni d’un conseil juridique. Demandez aux parties de relire et de signer un accord adapté.",
+        "usagePlaceholder": "Réseaux sociaux organiques, publicités payantes, site web…",
+        "channelsPlaceholder": "Site web, Instagram, place de marché en ligne…",
+        "termPlaceholder": "12 mois, ou indiquez une date de fin…",
+        "territoryPlaceholder": "Monde entier, ou indiquez les pays…",
+        "feePlaceholder": "Montant, devise ou contrepartie convenue…",
+        "quoteTaxNote": "Estimation uniquement. Vérifiez les mesures, le périmètre, les règles fiscales applicables et le montant final avant d’émettre un devis.",
+        "invalidBackup": "Ce fichier n’est pas une sauvegarde valide de Seller Pocket."
+      },
+      "tools": {
+        "agent-store-assistant": {
+          "title": "Audit des fiches produit pour les agents IA",
+          "description": "Analysez le code HTML d’une fiche produit pour repérer les signaux lisibles par les outils d’achat. Obtenez une liste de contrôle et des exemples de données structurées, directement dans votre navigateur.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "Code HTML public d’une fiche produit",
+            "inputPlaceholder": "Collez ici le code HTML public d’une fiche produit. N’incluez pas de pages privées, d’identifiants de compte ni de données client.",
+            "action": "Analyser la fiche produit",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Que vérifie l’Assistant de boutique prête pour les agents ?",
+              "a": "Il analyse le code HTML fourni pour repérer des éléments comme les données structurées Product ou Offer, le titre, la méta-description, le lien canonique, le texte alternatif des images, la disponibilité, la livraison, les retours et le titre de produit visible. Il indique les éléments trouvés dans la source fournie."
+            },
+            {
+              "q": "Un résultat CONFORME garantit-il que mon produit apparaîtra dans les réponses de l’IA ou les résultats de recherche ?",
+              "a": "Non. CONFORME signifie uniquement que cette vérification simple a trouvé un élément donné dans le code source. Ce n’est ni une approbation d’un moteur de recherche, ni une prévision de classement, ni une mesure ou garantie de visibilité dans l’IA. Les critères évoluent et sont plus nombreux."
+            },
+            {
+              "q": "Dois-je fournir l’URL de ma boutique, un mot de passe ou des informations client ?",
+              "a": "Non. Collez le code HTML public de la fiche produit ou sélectionnez un fichier HTML public. Ne fournissez pas de mot de passe, de page de compte privée ou de données personnelles de clients : cette liste de contrôle n’en a pas besoin."
+            },
+            {
+              "q": "Le code HTML de la page est-il envoyé à Pratix ?",
+              "a": "Non. Les vérifications s’effectuent dans votre navigateur et l’outil ne téléverse ni le texte ni le fichier fourni. Vous pouvez examiner vous-même le code source de la page avant de le coller."
+            },
+            {
+              "q": "Que contient le rapport d’audit à télécharger ?",
+              "a": "Le rapport JSON contient les résultats de la liste de contrôle et les types de données structurées détectés dans la page fournie. Il s’agit d’un relevé de diagnostic simple, pas d’un certificat de conformité ni d’un substitut aux tests de la boutique en ligne."
+            }
+          ]
+        },
+        "creator-rights-kit": {
+          "title": "Fiche de droits et preuves pour créateurs",
+          "description": "Rassemblez les informations sur le créateur, le contenu, les usages, les crédits et la durée dans une fiche de droits partageable. Un outil pratique de suivi, qui ne constitue pas un conseil juridique.",
+          "labels": {
+            "formTitle": "Fiche de droits du créateur",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "Réseaux sociaux organiques, publicités payantes, site web…",
+            "channelsPlaceholder": "Site web, Instagram, place de marché en ligne…",
+            "termPlaceholder": "12 mois, ou indiquez une date de fin…",
+            "territoryPlaceholder": "Monde entier, ou indiquez les pays…",
+            "feePlaceholder": "Montant, devise ou contrepartie convenue…",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Cet outil crée-t-il un contrat de licence juridiquement contraignant ?",
+              "a": "Non. Il organise les informations que vous saisissez dans une fiche pratique, mais ne constitue ni un contrat signé, ni un conseil juridique, ni une décision sur la légalité d’un usage. Demandez aux parties concernées et à un professionnel du droit qualifié de relire et de signer un accord adapté."
+            },
+            {
+              "q": "Quelles conditions d’utilisation puis-je consigner ?",
+              "a": "Vous pouvez noter le créateur, le contenu ou l’élément concerné, le client ou licencié, l’usage autorisé, les canaux, la durée, le territoire, le crédit ou l’attribution, ainsi que les frais ou la contrepartie. Indiquez uniquement les conditions dont les parties ont réellement discuté ou convenu."
+            },
+            {
+              "q": "Les informations sur mes droits sont-elles envoyées ou enregistrées dans un compte Pratix ?",
+              "a": "Aucun compte n’est utilisé. La fiche est créée dans votre navigateur ; vous pouvez la copier ou télécharger un fichier JSON. L’outil ne l’envoie pas à Pratix et ne fournit pas de stockage dans le cloud."
+            },
+            {
+              "q": "Comment partager la fiche de droits avec un client ?",
+              "a": "Copiez le texte généré ou téléchargez le fichier JSON, puis partagez-le par le moyen de votre choix. Cet outil ne crée pas de lien hébergé, ne recueille pas de signatures et n’envoie pas de messages pour vous."
+            },
+            {
+              "q": "Comment documenter une modification des conditions convenues ?",
+              "a": "Créez et exportez une fiche mise à jour après confirmation de la modification par les parties. Si vous avez besoin d’un historique, conservez les versions précédentes dans vos propres fichiers. L’outil ne suit pas les modifications et ne détermine pas quelle version fait foi juridiquement."
+            }
+          ]
+        },
+        "field-quote-builder": {
+          "title": "Mesures et devis sur le terrain",
+          "description": "Relevez les dimensions et les postes sur place, calculez une estimation détaillée avec les taxes, puis imprimez-la ou exportez-la depuis votre téléphone.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": "Nom du projet ou du client"
+          },
+          "faqs": [
+            {
+              "q": "Comment l’outil de devis sur le terrain calcule-t-il l’estimation ?",
+              "a": "Il multiplie la quantité de chaque poste par son prix unitaire, additionne les postes et applique le pourcentage de taxe que vous saisissez. Le résultat est une estimation basée uniquement sur vos données. Vérifiez les mesures et le périmètre avant de la partager."
+            },
+            {
+              "q": "L’outil calcule-t-il les taxes exactes pour mon pays ou ma région ?",
+              "a": "Non. L’outil applique un pourcentage simple que vous indiquez ; il ne recherche pas les taux de taxe, n’évalue pas les exonérations et ne détermine pas le traitement fiscal. Vérifiez les règles applicables à votre lieu et à votre transaction."
+            },
+            {
+              "q": "Puis-je ajouter plusieurs postes et choisir une devise ?",
+              "a": "Oui. Ajoutez ou supprimez des postes, saisissez une description, une quantité et un prix unitaire, puis choisissez l’une des devises proposées. Vérifiez que la devise et les unités correspondent à l’accord conclu avec votre client."
+            },
+            {
+              "q": "Puis-je enregistrer ou envoyer le devis sous forme de document ?",
+              "a": "Utilisez la boîte de dialogue d’impression de votre navigateur pour imprimer ou enregistrer un PDF, ou exportez les postes et les totaux au format JSON. L’outil n’envoie pas le devis par e-mail et ne le transmet pas à un service de facturation."
+            },
+            {
+              "q": "Les mesures et les détails du devis sont-ils enregistrés en ligne ?",
+              "a": "Non. Le calcul s’effectue dans votre navigateur et n’est pas enregistré dans un compte Pratix. Si vous souhaitez en garder une copie, exportez le JSON ou imprimez un PDF avant de quitter la page."
+            }
+          ]
+        },
+        "multi-market-image-kit": {
+          "title": "Images produit pour plusieurs marchés",
+          "description": "Redimensionnez une photo de produit selon 22 profils de pays et de boutiques, consultez les notes de référence ou saisissez des dimensions personnalisées pour toute place de marché.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "En quoi cet outil d’images pour places de marché diffère-t-il d’un éditeur d’images généraliste ?",
+              "a": "Cet outil se concentre sur le dimensionnement du canevas des photos de produits selon les profils de pays et de places de marché proposés. Ce n’est pas un outil général de retouche : il ne propose ni calques, ni correction des couleurs, ni suppression d’objets, ni fonctions créatives étendues."
+            },
+            {
+              "q": "Les dimensions d’image des places de marché sont-elles garanties comme acceptées ?",
+              "a": "Non. Les profils comportent des notes de source et peuvent distinguer les exigences vérifiées, les recommandations, les indications contextuelles ou un préréglage de travail Pratix. Les règles des places de marché peuvent évoluer : consultez la source liée et vérifiez les exigences en vigueur avant publication."
+            },
+            {
+              "q": "Puis-je définir des dimensions d’image personnalisées au lieu de choisir un préréglage ?",
+              "a": "Oui. Désactivez l’option de profil automatique et saisissez la largeur et la hauteur souhaitées en pixels. Un canevas personnalisé correspond uniquement à la taille de sortie que vous avez choisie ; il ne constitue ni une recommandation ni une approbation d’une place de marché."
+            },
+            {
+              "q": "Mes images de produits sont-elles envoyées à Pratix ?",
+              "a": "Non. La sélection de l’image, le rendu du canevas et l’export au format PNG ou JPEG s’effectuent dans votre navigateur. L’outil n’envoie pas l’image sélectionnée à un serveur Pratix."
+            },
+            {
+              "q": "Quelle est la différence entre Ajuster et Remplir ?",
+              "a": "Ajuster place l’image entière dans le canevas sélectionné sans la recadrer ; des marges vides peuvent donc subsister. Remplir (recouvrir) agrandit l’image jusqu’à couvrir le canevas et recadre la partie qui dépasse. Les deux modes conservent les proportions de l’image."
+            }
+          ]
+        },
+        "offline-seller-pocket": {
+          "title": "Carnet hors ligne pour vendeurs",
+          "description": "Notez les tâches, commandes et stocks de votre activité sur cet appareil. Utilisable sans compte, avec enregistrement local des données.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Où sont stockées les données de mon carnet vendeur ?",
+              "a": "Les données sont stockées dans le navigateur de cet appareil, et non dans un compte Pratix. L’effacement du stockage du navigateur ou des données du site peut les supprimer ; exportez une sauvegarde si vous souhaitez les conserver."
+            },
+            {
+              "q": "Le carnet vendeur fonctionne-t-il sans connexion Internet ?",
+              "a": "Après avoir ouvert la page en ligne et mis en cache ses ressources hors ligne, l’application peut se rouvrir depuis le cache du navigateur. Sa disponibilité hors ligne dépend de la conservation des fichiers mis en cache par l’appareil et le navigateur."
+            },
+            {
+              "q": "Que puis-je consigner dans le carnet vendeur ?",
+              "a": "Créez une tâche, une commande, une entrée de stock ou une note courte, ajoutez des détails en texte libre et choisissez une date. C’est un carnet simple, pas un outil de comptabilité, de gestion des commandes ou de synchronisation des stocks."
+            },
+            {
+              "q": "Comment sauvegarder ou restaurer mes données ?",
+              "a": "Choisissez Exporter la sauvegarde pour télécharger un fichier JSON. Pour restaurer les données, sélectionnez ce fichier de sauvegarde dans la commande d’importation. Gardez-en une copie séparée en lieu sûr : l’outil ne conserve pas de seconde sauvegarde dans le cloud."
+            },
+            {
+              "q": "Mes données sont-elles synchronisées entre plusieurs appareils ?",
+              "a": "Non. Elles restent dans le stockage du navigateur sur l’appareil utilisé et ne sont pas synchronisées avec d’autres téléphones ou ordinateurs. Vous pouvez exporter manuellement une sauvegarde et l’importer sur un autre appareil."
+            }
+          ]
+        }
+      }
+    },
+    "es": {
+      "common": {
+        "jsonLdHeading": "Ejemplo de JSON-LD de producto",
+        "agentChecks": [
+          "Datos estructurados de producto (JSON-LD de Product)",
+          "Datos de oferta y precio",
+          "Título de la página",
+          "Meta description",
+          "URL canónica",
+          "Texto alternativo de la imagen del producto",
+          "Información sobre disponibilidad o existencias",
+          "Detalles de envío o entrega",
+          "Detalles sobre devoluciones o reembolsos",
+          "Encabezado visible del producto"
+        ],
+        "statusPass": "APROBADO",
+        "statusCheck": "REVISAR",
+        "auditDisclaimer": "Esta es una lista de comprobación a nivel de código fuente, no una certificación, una garantía de posicionamiento ni una afirmación sobre ningún sistema de IA.",
+        "downloadReport": "Descargar informe de auditoría",
+        "rightsNotice": "Este registro resume las condiciones que has indicado; no es una licencia firmada ni asesoramiento jurídico. Pide a las partes que revisen y firmen un acuerdo adecuado.",
+        "usagePlaceholder": "Redes sociales orgánicas, anuncios de pago, sitio web…",
+        "channelsPlaceholder": "Sitio web, Instagram, marketplace online…",
+        "termPlaceholder": "12 meses o indica una fecha de finalización…",
+        "territoryPlaceholder": "En todo el mundo o indica los países…",
+        "feePlaceholder": "Importe, divisa o compensación acordada…",
+        "quoteTaxNote": "Solo es una estimación. Comprueba las medidas, el alcance, los impuestos aplicables y el importe final antes de emitir un presupuesto.",
+        "invalidBackup": "Este archivo no es una copia de seguridad válida de Seller Pocket."
+      },
+      "tools": {
+        "agent-store-assistant": {
+          "title": "Auditor de fichas de producto para IA",
+          "description": "Analiza el HTML de una ficha de producto en busca de señales legibles por sistemas de compra. Obtén una lista práctica y datos estructurados de ejemplo; todo se procesa en el navegador.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "HTML público de la ficha de producto",
+            "inputPlaceholder": "Pega aquí el HTML público de la ficha de producto. No incluyas páginas privadas, credenciales de cuenta ni datos de clientes.",
+            "action": "Analizar ficha de producto",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "¿Qué comprueba el asistente de tiendas para IA?",
+              "a": "Analiza el HTML pegado de una ficha de producto en busca de señales como datos estructurados Product u Offer, título, meta description, enlace canónico, texto alternativo de imagen, disponibilidad, envío, devoluciones y encabezado visible. Indica si encuentra esas señales en el código proporcionado."
+            },
+            {
+              "q": "¿Un resultado APROBADO garantiza que mi producto aparecerá en respuestas de IA o resultados de búsqueda?",
+              "a": "No. APROBADO solo significa que esta sencilla comprobación del código fuente ha encontrado una señal concreta. No es una aprobación de buscadores, una predicción de posicionamiento, una medición de visibilidad en IA ni una garantía. Los buscadores y sistemas de respuesta utilizan señales más amplias y cambiantes."
+            },
+            {
+              "q": "¿Tengo que proporcionar la URL de una tienda, una contraseña o datos de clientes?",
+              "a": "No. Pega el HTML público de una ficha de producto o selecciona un archivo HTML público. No proporciones contraseñas, páginas privadas de cuentas ni datos personales de clientes; no son necesarios para esta lista de comprobación."
+            },
+            {
+              "q": "¿Se envía a Pratix el HTML de la página?",
+              "a": "No. Las comprobaciones se ejecutan en tu navegador y la herramienta no carga el texto ni el archivo que proporcionas. Antes de pegarlo, puedes revisar por tu cuenta el código fuente de la página."
+            },
+            {
+              "q": "¿Qué incluye el informe de auditoría descargable?",
+              "a": "El informe JSON contiene los resultados de la lista de comprobación y los tipos de datos estructurados detectados en la página proporcionada. Es un registro de diagnóstico básico, no un certificado de cumplimiento ni un sustituto de probar la tienda publicada."
+            }
+          ]
+        },
+        "creator-rights-kit": {
+          "title": "Registro de derechos para creadores",
+          "description": "Organiza los datos del creador, el recurso, el uso, los créditos y la duración en un registro de derechos que puedes compartir. Una ayuda práctica para documentar acuerdos, no asesoramiento jurídico.",
+          "labels": {
+            "formTitle": "Registro de derechos del creador",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "Redes sociales orgánicas, anuncios de pago, sitio web…",
+            "channelsPlaceholder": "Sitio web, Instagram, marketplace online…",
+            "termPlaceholder": "12 meses o indica una fecha de finalización…",
+            "territoryPlaceholder": "En todo el mundo o indica los países…",
+            "feePlaceholder": "Importe, divisa o compensación acordada…",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "¿Esta herramienta crea un contrato de licencia legalmente vinculante?",
+              "a": "No. Organiza la información que introduces en un registro práctico, pero no es un contrato firmado, asesoramiento jurídico ni una determinación de que un uso sea legal. Pide a las partes implicadas y a un profesional jurídico cualificado que revisen y firmen un acuerdo adecuado."
+            },
+            {
+              "q": "¿Qué condiciones de uso puedo registrar?",
+              "a": "Puedes anotar el creador, el recurso o contenido, el cliente o licenciatario, los usos permitidos, los canales, la duración, el territorio, los créditos o la atribución, y los honorarios o la compensación. Incluye solo condiciones que las partes hayan tratado o acordado realmente."
+            },
+            {
+              "q": "¿Se suben mis datos de derechos o se guardan en una cuenta de Pratix?",
+              "a": "No se utiliza ninguna cuenta. El registro se crea en tu navegador; puedes copiarlo o descargarlo como archivo JSON. La herramienta no lo sube a Pratix ni ofrece almacenamiento en la nube."
+            },
+            {
+              "q": "¿Cómo puedo compartir el registro de derechos con un cliente?",
+              "a": "Copia el texto generado o descarga el archivo JSON y compártelo por el canal que elijas. Esta herramienta no crea un enlace alojado, recopila firmas ni envía mensajes en tu nombre."
+            },
+            {
+              "q": "¿Cómo documento un cambio en las condiciones acordadas?",
+              "a": "Crea y exporta un registro actualizado después de que las partes confirmen el cambio; guarda las versiones anteriores en tus propios archivos si necesitas un historial. La herramienta no registra revisiones ni determina qué versión tiene validez legal."
+            }
+          ]
+        },
+        "field-quote-builder": {
+          "title": "Mediciones y presupuestos en campo",
+          "description": "Registra medidas y conceptos en la obra, calcula un presupuesto claro con impuestos y, desde el móvil, imprímelo o expórtalo.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": "Nombre del proyecto o cliente"
+          },
+          "faqs": [
+            {
+              "q": "¿Cómo calcula el presupuesto la herramienta?",
+              "a": "Multiplica la cantidad de cada concepto por su precio unitario, suma los conceptos y aplica el porcentaje de impuestos que indiques. El resultado es una estimación basada únicamente en tus datos; comprueba las medidas y el alcance antes de compartirla."
+            },
+            {
+              "q": "¿Calcula los impuestos correctos para mi país o región?",
+              "a": "No. La herramienta aplica el porcentaje básico que proporciones; no consulta tipos impositivos, evalúa exenciones ni determina el tratamiento fiscal. Comprueba las normas aplicables a tu ubicación y operación."
+            },
+            {
+              "q": "¿Puedo añadir varios conceptos de trabajo y elegir una divisa?",
+              "a": "Sí. Añade o elimina conceptos, introduce una descripción, una cantidad y un precio unitario, y luego elige una de las divisas disponibles. Asegúrate de que la divisa y las unidades coinciden con lo acordado con el cliente."
+            },
+            {
+              "q": "¿Puedo guardar o enviar el presupuesto como documento?",
+              "a": "Utiliza el cuadro de impresión del navegador para imprimir o guardar un PDF, o exporta los conceptos y totales como JSON. La herramienta no envía el presupuesto por correo electrónico ni lo presenta a un servicio de facturación."
+            },
+            {
+              "q": "¿Se guardan las medidas y los detalles del presupuesto en internet?",
+              "a": "No. El cálculo se realiza en tu navegador y no se guarda en una cuenta de Pratix. Si necesitas conservar una copia, exporta el JSON o imprime un PDF antes de salir."
+            }
+          ]
+        },
+        "multi-market-image-kit": {
+          "title": "Imágenes de producto para varios mercados",
+          "description": "Adapta una foto de producto a 22 perfiles de países y tiendas, consulta las notas de referencia o introduce dimensiones personalizadas para cualquier marketplace.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "¿En qué se diferencia esta herramienta de imágenes para marketplaces de un editor de imágenes general?",
+              "a": "Esta herramienta se centra en ajustar el tamaño del lienzo de fotos de producto para los perfiles de países y marketplaces indicados. No es un editor fotográfico general: no ofrece capas, corrección de color, eliminación de objetos ni controles creativos amplios."
+            },
+            {
+              "q": "¿Se garantiza que aceptarán las dimensiones de imagen de los marketplaces?",
+              "a": "No. Los perfiles incluyen notas de fuentes y pueden distinguir entre requisitos verificados, recomendaciones, orientaciones contextuales o un preajuste de trabajo de Pratix. Las políticas pueden cambiar; consulta la fuente enlazada y confirma los requisitos actuales antes de publicar."
+            },
+            {
+              "q": "¿Puedo establecer dimensiones de imagen personalizadas en lugar de elegir un preajuste?",
+              "a": "Sí. Desactiva la opción de perfil automático e introduce la anchura y la altura deseadas en píxeles. Un lienzo personalizado solo define el tamaño de salida que eliges; no implica el respaldo ni la aprobación de ningún marketplace."
+            },
+            {
+              "q": "¿Se suben mis imágenes de producto a Pratix?",
+              "a": "No. La selección de imágenes, la composición del lienzo y la exportación a PNG o JPEG se realizan en tu navegador. La herramienta no sube la imagen seleccionada a un servidor de Pratix."
+            },
+            {
+              "q": "¿Qué diferencia hay entre Ajustar y Rellenar?",
+              "a": "Ajustar escala la imagen completa dentro del lienzo elegido sin recortarla, por lo que pueden quedar márgenes vacíos. Rellenar (cubrir) escala la imagen hasta cubrir el lienzo y recorta lo que sobresale. Ambos modos conservan las proporciones."
+            }
+          ]
+        },
+        "offline-seller-pocket": {
+          "title": "Gestión de ventas sin conexión",
+          "description": "Anota tareas, pedidos y existencias en este dispositivo con una herramienta sencilla. Funciona sin cuenta y guarda los registros localmente.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "¿Dónde se guardan los registros de Seller Pocket?",
+              "a": "Los registros se guardan en este navegador y dispositivo, no en una cuenta de Pratix. Si borras el almacenamiento del navegador o los datos del sitio, podrías perderlos; exporta una copia de seguridad si quieres conservar la información."
+            },
+            {
+              "q": "¿Seller Pocket funciona sin conexión a internet?",
+              "a": "Una vez abierta la página con conexión y almacenados correctamente en caché sus recursos para uso sin conexión, la aplicación puede volver a abrirse desde la caché del navegador. La disponibilidad depende de que el dispositivo y el navegador conserven esos archivos."
+            },
+            {
+              "q": "¿Qué puedo anotar en Seller Pocket?",
+              "a": "Puedes crear una tarea breve, una entrada de pedido o existencias, o una nota; añadir detalles de texto libre y elegir una fecha. Es una libreta sencilla, no un sistema contable, una plataforma de gestión de pedidos ni un servicio de sincronización de inventario."
+            },
+            {
+              "q": "¿Cómo hago una copia de seguridad o restauro mis registros?",
+              "a": "Elige Exportar copia de seguridad para descargar un archivo JSON. Para restaurarla, selecciona ese archivo en el control de importación. Guarda otra copia en un lugar seguro; la herramienta no mantiene una segunda copia en la nube."
+            },
+            {
+              "q": "¿Se sincronizan mis registros entre dispositivos?",
+              "a": "No. Los registros permanecen en el almacenamiento del navegador del dispositivo actual y no se sincronizan con otros móviles u ordenadores. Puedes exportar manualmente una copia de seguridad e importarla en otro dispositivo."
+            }
+          ]
+        }
+      }
+    },
+    "it": {
+      "common": {
+        "jsonLdHeading": "Esempio di JSON-LD del prodotto",
+        "agentChecks": [
+          "Dati strutturati del prodotto (JSON-LD Product)",
+          "Dati di offerta e prezzo",
+          "Titolo della pagina",
+          "Meta description",
+          "URL canonico",
+          "Testo alternativo dell’immagine del prodotto",
+          "Disponibilità o informazioni sulle scorte",
+          "Dettagli di spedizione o consegna",
+          "Dettagli su resi o rimborsi",
+          "Titolo del prodotto visibile"
+        ],
+        "statusPass": "SUPERATO",
+        "statusCheck": "VERIFICARE",
+        "auditDisclaimer": "È una checklist basata sul codice sorgente, non una certificazione, una garanzia di posizionamento nei risultati di ricerca né un’affermazione su un sistema di IA.",
+        "downloadReport": "Scarica il rapporto di verifica",
+        "rightsNotice": "Questo documento riepiloga i termini inseriti da te; non è una licenza firmata né una consulenza legale. Chiedi alle parti di esaminare e firmare un accordo adeguato.",
+        "usagePlaceholder": "Social organici, annunci a pagamento, sito web…",
+        "channelsPlaceholder": "Sito web, Instagram, marketplace online…",
+        "termPlaceholder": "12 mesi oppure specifica una data di scadenza…",
+        "territoryPlaceholder": "In tutto il mondo oppure elenca i Paesi…",
+        "feePlaceholder": "Importo, valuta o compenso concordato…",
+        "quoteTaxNote": "Solo una stima. Verifica misure, ambito del lavoro, norme fiscali applicabili e importo finale prima di emettere un preventivo.",
+        "invalidBackup": "Questo file non è un backup valido di Seller Pocket."
+      },
+      "tools": {
+        "agent-store-assistant": {
+          "title": "Verifica SEO delle schede prodotto",
+          "description": "Controlla i segnali leggibili dalle macchine nel codice HTML di una scheda prodotto e ottieni una checklist pratica con dati strutturati di esempio. Tutto resta nel browser.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "Codice HTML pubblico della scheda prodotto",
+            "inputPlaceholder": "Incolla qui il codice HTML pubblico della scheda prodotto. Non includere pagine private, credenziali di accesso o dati dei clienti.",
+            "action": "Verifica la scheda prodotto",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Che cosa controlla l’assistente per i negozi pronti per gli agenti?",
+              "a": "Esamina il codice HTML incollato e cerca segnali come dati strutturati Product o Offer, titolo, meta description, link canonico, testo alternativo dell’immagine, disponibilità, spedizione, resi e titolo del prodotto visibile. Indica quali segnali trova nel codice fornito."
+            },
+            {
+              "q": "Un risultato SUPERATO garantisce che il prodotto apparirà nelle risposte dell’IA o nei risultati di ricerca?",
+              "a": "No. SUPERATO significa soltanto che questo semplice controllo del codice ha trovato un determinato segnale. Non è un’approvazione dei motori di ricerca, una previsione di posizionamento, una misurazione della visibilità nell’IA né una garanzia."
+            },
+            {
+              "q": "Devo fornire l’URL del negozio, una password o informazioni sui clienti?",
+              "a": "No. Incolla il codice HTML pubblico della scheda prodotto oppure seleziona un file HTML pubblico. Non fornire password, pagine private dell’account o dati personali dei clienti: non servono per questa checklist."
+            },
+            {
+              "q": "Il codice HTML della pagina viene inviato a Pratix?",
+              "a": "No. I controlli vengono eseguiti nel browser e lo strumento non carica il testo o il file fornito. Prima di incollare il codice puoi esaminare autonomamente il sorgente della pagina."
+            },
+            {
+              "q": "Che cosa include il rapporto di verifica scaricabile?",
+              "a": "Il rapporto JSON contiene i risultati della checklist e i tipi di dati strutturati rilevati nella pagina fornita. È un semplice documento diagnostico, non un certificato di conformità né un sostituto dei test sul negozio online attivo."
+            }
+          ]
+        },
+        "creator-rights-kit": {
+          "title": "Registro di diritti e utilizzi creator",
+          "description": "Organizza creator, contenuti, utilizzi, crediti e durata in un registro dei diritti da condividere. Uno strumento pratico per tenere traccia delle informazioni, non una consulenza legale.",
+          "labels": {
+            "formTitle": "Registro dei diritti del creator",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "Social organici, annunci a pagamento, sito web…",
+            "channelsPlaceholder": "Sito web, Instagram, marketplace online…",
+            "termPlaceholder": "12 mesi oppure specifica una data di scadenza…",
+            "territoryPlaceholder": "In tutto il mondo oppure elenca i Paesi…",
+            "feePlaceholder": "Importo, valuta o compenso concordato…",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Questo strumento crea un accordo di licenza legalmente vincolante?",
+              "a": "No. Organizza le informazioni inserite in un registro pratico, ma non è un contratto firmato, una consulenza legale né una valutazione della liceità di un utilizzo. Chiedi alle parti interessate e a un professionista legale qualificato di esaminare e firmare un accordo adeguato."
+            },
+            {
+              "q": "Quali condizioni d’uso posso registrare?",
+              "a": "Puoi indicare creator, contenuto o risorsa, cliente o licenziatario, utilizzo consentito, canali, durata, territorio, crediti o attribuzione e compenso. Inserisci soltanto condizioni di cui le parti hanno effettivamente discusso o che hanno concordato."
+            },
+            {
+              "q": "I dettagli sui diritti vengono caricati o salvati in un account Pratix?",
+              "a": "Non viene usato alcun account. Il registro viene preparato nel browser; puoi copiarlo o scaricare un file JSON. Lo strumento non lo carica su Pratix né offre spazio di archiviazione cloud."
+            },
+            {
+              "q": "Come posso condividere il registro dei diritti con un cliente?",
+              "a": "Copia il testo generato o scarica il file JSON, quindi condividilo tramite il canale che preferisci. Lo strumento non crea un link ospitato, non raccoglie firme e non invia messaggi per conto tuo."
+            },
+            {
+              "q": "Come devo documentare una modifica ai termini concordati?",
+              "a": "Crea ed esporta un registro aggiornato dopo che le parti hanno confermato la modifica; se ti serve uno storico, conserva le versioni precedenti nei tuoi file. Lo strumento non tiene traccia delle revisioni né stabilisce quale versione abbia valore legale."
+            }
+          ]
+        },
+        "field-quote-builder": {
+          "title": "Misure e preventivi sul campo",
+          "description": "Registra misure e voci di costo sul posto, calcola un preventivo chiaro con imposte e stampalo o esportalo dal telefono.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": "Nome del progetto o del cliente"
+          },
+          "faqs": [
+            {
+              "q": "Come calcola la stima lo strumento per i preventivi sul campo?",
+              "a": "Moltiplica la quantità di ogni voce per il relativo prezzo unitario, somma le voci e applica la percentuale d’imposta inserita. Il risultato è una stima basata solo sui dati forniti: verifica misure e ambito del lavoro prima di condividerla."
+            },
+            {
+              "q": "Calcola l’imposta corretta per il mio Paese o la mia area geografica?",
+              "a": "No. Lo strumento applica una percentuale di base che inserisci tu; non consulta le aliquote, non valuta esenzioni né determina il trattamento fiscale. Verifica le regole applicabili alla tua area e alla transazione."
+            },
+            {
+              "q": "Posso aggiungere più voci di lavoro e scegliere una valuta?",
+              "a": "Sì. Aggiungi o rimuovi voci, inserisci una descrizione, la quantità e il prezzo unitario, poi scegli una delle valute disponibili. Assicurati che valuta e unità di misura corrispondano a quanto concordato con il cliente."
+            },
+            {
+              "q": "Posso salvare o inviare il preventivo come documento?",
+              "a": "Usa la finestra di stampa del browser per stampare o salvare un PDF, oppure esporta voci e totali in formato JSON. Lo strumento non invia il preventivo via e-mail né lo inoltra a un servizio di fatturazione."
+            },
+            {
+              "q": "Misure e dettagli del preventivo vengono archiviati online?",
+              "a": "No. Il calcolo viene eseguito nel browser e i dati non vengono salvati in un account Pratix. Se vuoi conservarne una copia, esporta il JSON o stampa un PDF prima di uscire."
+            }
+          ]
+        },
+        "multi-market-image-kit": {
+          "title": "Adatta immagini ai marketplace",
+          "description": "Ridimensiona una foto prodotto per 22 profili di Paese e negozio, consulta le note sulle fonti oppure inserisci misure personalizzate per qualsiasi marketplace.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "In che cosa si distingue da un editor di immagini generico?",
+              "a": "Lo strumento si concentra sulle dimensioni della tela per le foto prodotto, in base ai profili di Paese e marketplace disponibili. Non è un editor fotografico generico: non offre livelli, correzione del colore, rimozione di oggetti o ampi controlli creativi."
+            },
+            {
+              "q": "Le dimensioni delle immagini garantiscono l’accettazione da parte del marketplace?",
+              "a": "No. I profili includono note sulle fonti e possono distinguere tra requisiti verificati, raccomandazioni, indicazioni contestuali o un preset operativo di Pratix. Le regole dei marketplace possono cambiare: consulta la fonte collegata e verifica i requisiti aggiornati prima della pubblicazione."
+            },
+            {
+              "q": "Posso impostare dimensioni personalizzate invece di scegliere un preset?",
+              "a": "Sì. Disattiva l’opzione del profilo automatico e inserisci larghezza e altezza desiderate in pixel. La tela personalizzata è soltanto la dimensione di output scelta: non implica approvazione o avallo da parte di un marketplace."
+            },
+            {
+              "q": "Le immagini dei miei prodotti vengono caricate su Pratix?",
+              "a": "No. Selezione dell’immagine, rendering della tela ed esportazione PNG o JPEG avvengono nel browser. Lo strumento non carica l’immagine selezionata su un server Pratix."
+            },
+            {
+              "q": "Qual è la differenza tra Adatta e Riempi?",
+              "a": "Adatta ridimensiona l’intera immagine all’interno della tela selezionata senza ritagliarla; possono quindi restare margini vuoti. Riempi (cover) ingrandisce l’immagine fino a coprire la tela e ritaglia le parti in eccesso. Entrambe le modalità mantengono le proporzioni."
+            }
+          ]
+        },
+        "offline-seller-pocket": {
+          "title": "Strumenti offline per venditori",
+          "description": "Tieni su questo dispositivo attività, ordini e note sulle scorte con uno strumento leggero. Funziona senza account e archivia i dati in locale.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Dove vengono archiviati i miei dati di Seller Pocket?",
+              "a": "I dati vengono archiviati nel browser di questo dispositivo, non in un account Pratix. Cancellare lo spazio di archiviazione o i dati del sito nel browser può eliminarli: esporta un backup se vuoi conservarli."
+            },
+            {
+              "q": "Seller Pocket funziona senza connessione Internet?",
+              "a": "Dopo aver aperto la pagina online e aver memorizzato correttamente le risorse offline, l’app può riaprirsi dalla cache del browser. La disponibilità offline dipende dal fatto che il dispositivo e il browser conservino i file memorizzati."
+            },
+            {
+              "q": "Che cosa posso registrare in Seller Pocket?",
+              "a": "Puoi creare una breve attività, registrare ordini o scorte, oppure aggiungere una nota con testo libero e una data. È un taccuino essenziale, non un sistema contabile, una piattaforma per la gestione degli ordini o un servizio di sincronizzazione dell’inventario."
+            },
+            {
+              "q": "Come posso eseguire il backup o ripristinare i dati?",
+              "a": "Seleziona Esporta backup per scaricare un file JSON. Per ripristinare i dati, seleziona quel file di backup nel controllo di importazione. Conservane una copia separata in un luogo sicuro: lo strumento non mantiene un secondo backup cloud."
+            },
+            {
+              "q": "I miei dati vengono sincronizzati tra dispositivi?",
+              "a": "No. I dati restano nell’archivio del browser sul dispositivo in uso e non vengono sincronizzati con altri telefoni o computer. Puoi esportare manualmente un backup e importarlo su un altro dispositivo."
+            }
+          ]
+        }
+      }
+    },
+    "nl": {
+      "common": {
+        "jsonLdHeading": "Voorbeeld van Product-JSON-LD",
+        "agentChecks": [
+          "Gestructureerde productgegevens (Product-JSON-LD)",
+          "Aanbiedings- en prijsgegevens",
+          "Paginatitel",
+          "Metabeschrijving",
+          "Canonieke URL",
+          "Alternatieve tekst van productafbeelding",
+          "Beschikbaarheid of voorraad",
+          "Verzend- of bezorggegevens",
+          "Retour- of terugbetalingsgegevens",
+          "Zichtbare productkop"
+        ],
+        "statusPass": "GESLAAGD",
+        "statusCheck": "CONTROLEREN",
+        "auditDisclaimer": "Dit is een checklist op basis van de broncode, geen certificering, garantie op een zoekpositie of bewering over een AI-systeem.",
+        "downloadReport": "Auditrapport downloaden",
+        "rightsNotice": "Dit overzicht vat de door jou ingevoerde voorwaarden samen; het is geen ondertekende licentie of juridisch advies. Laat de partijen een passende overeenkomst beoordelen en ondertekenen.",
+        "usagePlaceholder": "Organische social media, betaalde advertenties, website…",
+        "channelsPlaceholder": "Website, Instagram, online marktplaats…",
+        "termPlaceholder": "12 maanden of geef een einddatum op…",
+        "territoryPlaceholder": "Wereldwijd of vermeld landen…",
+        "feePlaceholder": "Bedrag, valuta of afgesproken vergoeding…",
+        "quoteTaxNote": "Slechts een schatting. Controleer de maten, omvang, toepasselijke belastingregels en het eindbedrag voordat je een offerte uitbrengt.",
+        "invalidBackup": "Dit bestand is geen geldige back-up van de verkopersnotities."
+      },
+      "tools": {
+        "agent-store-assistant": {
+          "title": "Webshopassistent voor AI-agents",
+          "description": "Controleer HTML van een productpagina op machineleesbare winkelsignalen. Bekijk een praktische checklist en voorbeeldgegevens; alles blijft in je browser.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "HTML van openbare productpagina",
+            "inputPlaceholder": "Plak hier HTML van een openbare productpagina. Voeg geen privépagina's, accountgegevens of klantgegevens toe.",
+            "action": "Productpagina controleren",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Wat controleert de webshopassistent voor AI-agents?",
+              "a": "De tool controleert geplakte HTML van een productpagina op signalen zoals gestructureerde Product- of Offer-gegevens, een titel, metabeschrijving, canonieke link, alt-tekst, beschikbaarheid, verzending, retouren en een zichtbare productkop. Je ziet welke signalen in de aangeleverde bron zijn gevonden."
+            },
+            {
+              "q": "Garandeert een resultaat GESLAAGD dat mijn product in AI-antwoorden of zoekresultaten verschijnt?",
+              "a": "Nee. GESLAAGD betekent alleen dat deze eenvoudige controle in de bron een bepaald signaal heeft gevonden. Het is geen goedkeuring door een zoekmachine, voorspelling van een positie, meting van AI-zichtbaarheid of garantie. Zoekmachines en antwoorddiensten gebruiken steeds veranderende, bredere signalen."
+            },
+            {
+              "q": "Moet ik een webshop-URL, wachtwoord of klantgegevens opgeven?",
+              "a": "Nee. Plak HTML van een openbare productpagina of selecteer een openbaar HTML-bestand. Geef geen wachtwoorden, privé-accountpagina's of persoonlijke klantgegevens op; die zijn niet nodig voor deze checklist."
+            },
+            {
+              "q": "Wordt de HTML van de pagina naar Pratix gestuurd?",
+              "a": "Nee. De controles worden in je browser uitgevoerd en de tool uploadt de aangeleverde tekst of het bestand niet. Je kunt de paginabron zelf bekijken voordat je die plakt."
+            },
+            {
+              "q": "Wat staat er in het downloadbare auditrapport?",
+              "a": "Het JSON-rapport bevat de checklistresultaten en de typen gestructureerde gegevens die in de aangeleverde pagina zijn gevonden. Het is een beknopt diagnostisch overzicht, geen conformiteitscertificaat of vervanging voor tests van de live webshop."
+            }
+          ]
+        },
+        "creator-rights-kit": {
+          "title": "Rechtenoverzicht voor makers",
+          "description": "Zet gegevens over makers, materiaal, gebruik, naamsvermelding en looptijd in een deelbaar rechtenoverzicht. Een praktisch hulpmiddel voor administratie, geen juridisch advies.",
+          "labels": {
+            "formTitle": "Rechtenoverzicht maker",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "Organische social media, betaalde advertenties, website…",
+            "channelsPlaceholder": "Website, Instagram, online marktplaats…",
+            "termPlaceholder": "12 maanden of geef een einddatum op…",
+            "territoryPlaceholder": "Wereldwijd of vermeld landen…",
+            "feePlaceholder": "Bedrag, valuta of afgesproken vergoeding…",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Maakt deze tool een juridisch bindende licentieovereenkomst?",
+              "a": "Nee. De tool zet de door jou ingevoerde informatie in een praktisch overzicht, maar dit is geen ondertekend contract, juridisch advies of oordeel over de rechtmatigheid van gebruik. Vraag de betrokken partijen en een gekwalificeerde juridisch adviseur om een passende overeenkomst te beoordelen en te ondertekenen."
+            },
+            {
+              "q": "Welke gebruiksvoorwaarden kan ik vastleggen?",
+              "a": "Je kunt de maker, het materiaal of de inhoud, de klant of licentienemer, het toegestane gebruik, de kanalen, looptijd, het gebied, naamsvermelding of bronvermelding en de vergoeding noteren. Vermeld alleen voorwaarden die de partijen daadwerkelijk hebben besproken of afgesproken."
+            },
+            {
+              "q": "Worden mijn rechtengegevens geüpload of opgeslagen in een Pratix-account?",
+              "a": "Er wordt geen account gebruikt. Het overzicht wordt in je browser samengesteld; je kunt het kopiëren of als JSON-bestand downloaden. De tool uploadt het niet naar Pratix en biedt geen cloudopslag."
+            },
+            {
+              "q": "Hoe deel ik het rechtenoverzicht met een klant?",
+              "a": "Kopieer de gegenereerde tekst of download het JSON-bestand en deel het via een kanaal naar keuze. Deze tool maakt geen gehoste link aan, verzamelt geen handtekeningen en verstuurt geen berichten namens jou."
+            },
+            {
+              "q": "Hoe leg ik een wijziging van de afgesproken voorwaarden vast?",
+              "a": "Maak en exporteer een bijgewerkt overzicht nadat de partijen de wijziging hebben bevestigd. Bewaar eerdere versies zelf als je een controlespoor nodig hebt. De tool houdt geen wijzigingen bij en bepaalt niet welke versie juridisch leidend is."
+            }
+          ]
+        },
+        "field-quote-builder": {
+          "title": "Maten opnemen en offerte maken",
+          "description": "Leg ter plekke maten en kostenposten vast, bereken een duidelijke schatting inclusief belasting en print of exporteer die vanaf je telefoon.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": "Project- of klantnaam"
+          },
+          "faqs": [
+            {
+              "q": "Hoe berekent de offertebouwer de schatting?",
+              "a": "De tool vermenigvuldigt de hoeveelheid van elke kostenpost met de prijs per eenheid, telt de posten op en past het door jou ingevoerde belastingpercentage toe. Het resultaat is alleen een schatting op basis van jouw gegevens; controleer de maten en omvang voordat je die deelt."
+            },
+            {
+              "q": "Berekent de tool de juiste belasting voor mijn land of regio?",
+              "a": "Nee. De tool past een eenvoudig percentage toe dat je zelf opgeeft. Hij zoekt geen belastingtarieven op, beoordeelt geen vrijstellingen en bepaalt niet hoe belasting moet worden toegepast. Controleer de regels voor jouw locatie en transactie."
+            },
+            {
+              "q": "Kan ik meerdere werkzaamheden toevoegen en een valuta kiezen?",
+              "a": "Ja. Voeg kostenposten toe of verwijder ze, vul een omschrijving, hoeveelheid en prijs per eenheid in en kies een van de vermelde valuta's. Controleer of valuta en eenheden overeenkomen met de afspraak met je klant."
+            },
+            {
+              "q": "Kan ik de schatting opslaan of als document versturen?",
+              "a": "Gebruik het afdrukvenster van je browser om af te drukken of als PDF op te slaan, of exporteer de posten en totalen als JSON. De tool mailt de schatting niet en stuurt die niet naar een facturatiedienst."
+            },
+            {
+              "q": "Worden maten en offertegegevens online opgeslagen?",
+              "a": "Nee. De berekening vindt plaats in je browser en wordt niet opgeslagen in een Pratix-account. Exporteer de JSON of druk een PDF af voordat je de pagina verlaat als je een kopie wilt bewaren."
+            }
+          ]
+        },
+        "multi-market-image-kit": {
+          "title": "Productafbeeldingen voor marktplaatsen",
+          "description": "Pas één productfoto aan voor 22 land- en winkelprofielen, bekijk toelichtingen bij de bronnen of stel zelf afmetingen in voor elke marktplaats.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Waarin verschilt deze afbeeldingskit voor marktplaatsen van een algemene afbeeldingseditor?",
+              "a": "Deze tool is gericht op het formaat van het canvas voor productfoto's binnen de vermelde land- en marktplaatsprofielen. Het is geen algemene fotobewerker: lagen, kleurcorrectie, objecten verwijderen en uitgebreide creatieve bewerking zijn niet beschikbaar."
+            },
+            {
+              "q": "Wordt gegarandeerd dat de afmetingen voor marktplaatsafbeeldingen worden geaccepteerd?",
+              "a": "Nee. Profielen bevatten bronnotities en kunnen geverifieerde vereisten, aanbevelingen, contextuele richtlijnen of een werkpreset van Pratix onderscheiden. Beleid van marktplaatsen kan veranderen; open de gekoppelde bron en controleer de actuele vereisten voordat je publiceert."
+            },
+            {
+              "q": "Kan ik zelf afbeeldingsafmetingen instellen in plaats van een preset te kiezen?",
+              "a": "Ja. Schakel de automatische profieloptie uit en voer de gewenste breedte en hoogte in pixels in. Een aangepast canvas is alleen het door jou gekozen uitvoerformaat; het is geen aanbeveling of goedkeuring van een marktplaats."
+            },
+            {
+              "q": "Worden mijn productafbeeldingen naar Pratix geüpload?",
+              "a": "Nee. Een afbeelding selecteren, het canvas weergeven en exporteren als PNG of JPEG gebeurt in je browser. De tool uploadt de gekozen afbeelding niet naar een Pratix-server."
+            },
+            {
+              "q": "Wat is het verschil tussen Passend maken en Vullen?",
+              "a": "Passend maken schaalt de hele afbeelding binnen het gekozen canvas zonder bij te snijden; er kunnen lege randen overblijven. Vullen (bedekken) schaalt de afbeelding tot het canvas gevuld is en snijdt het overtollige deel bij. Beide modi behouden de verhoudingen van de afbeelding."
+            }
+          ]
+        },
+        "offline-seller-pocket": {
+          "title": "Offline notitieboek voor verkopers",
+          "description": "Beheer eenvoudige verkoperstaken, bestellingen en voorraadnotities op dit apparaat. Werkt zonder account en bewaart gegevens lokaal.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Waar worden mijn verkopersnotities bewaard?",
+              "a": "De gegevens worden in deze browser op dit apparaat bewaard, niet in een Pratix-account. Als je browseropslag of sitegegevens wist, kunnen ze verdwijnen. Exporteer daarom een back-up als de informatie belangrijk is."
+            },
+            {
+              "q": "Werkt het notitieboek voor verkopers zonder internetverbinding?",
+              "a": "Nadat de pagina online is geopend en de offlinebestanden in de cache zijn opgeslagen, kan de app opnieuw vanuit de browsercache worden geopend. Offline gebruik hangt ervan af of het apparaat en de browser die bestanden bewaren."
+            },
+            {
+              "q": "Wat kan ik in het notitieboek voor verkopers vastleggen?",
+              "a": "Maak een korte taak, bestelnotitie, voorraadnotitie of andere notitie, voeg vrije tekst toe en kies een datum. Het is een eenvoudig notitieboek, geen boekhoudsysteem, orderbeheerplatform of dienst voor voorraadsynchronisatie."
+            },
+            {
+              "q": "Hoe maak ik een back-up van mijn gegevens of zet ik die terug?",
+              "a": "Kies Back-up exporteren om een JSON-bestand te downloaden. Selecteer dat back-upbestand bij de importoptie om gegevens terug te zetten. Bewaar ook elders een kopie op een veilige plek; de tool maakt geen tweede cloudback-up."
+            },
+            {
+              "q": "Worden mijn gegevens op verschillende apparaten gesynchroniseerd?",
+              "a": "Nee. De gegevens blijven in de browseropslag op het huidige apparaat en worden niet gesynchroniseerd met andere telefoons of computers. Je kunt handmatig een back-up exporteren en die op een ander apparaat importeren."
+            }
+          ]
+        }
+      }
+    },
+    "sv": {
+      "common": {
+        "jsonLdHeading": "Exempel på produkt-JSON-LD",
+        "agentChecks": [
+          "Produktstrukturerad data (Product JSON-LD)",
+          "Erbjudande- och prisuppgifter",
+          "Sidtitel",
+          "Metabeskrivning",
+          "Kanonisk URL",
+          "Alt-text för produktbild",
+          "Tillgänglighets- eller lagerstatus",
+          "Frakt- eller leveransuppgifter",
+          "Retur- eller återbetalningsuppgifter",
+          "Synlig produktrubrik"
+        ],
+        "statusPass": "GODKÄND",
+        "statusCheck": "KONTROLLERA",
+        "auditDisclaimer": "Det här är en checklista för källkod, inte en certifiering, garanti för sökrankning eller ett påstående om något AI-system.",
+        "downloadReport": "Ladda ner granskningsrapport",
+        "rightsNotice": "Den här sammanställningen återger villkor som du har angett. Den är inte en undertecknad licens eller juridisk rådgivning. Låt parterna granska och underteckna ett lämpligt avtal.",
+        "usagePlaceholder": "Organiska sociala medier, betalda annonser, webbplats …",
+        "channelsPlaceholder": "Webbplats, Instagram, nätmarknadsplats …",
+        "termPlaceholder": "12 månader eller ange ett slutdatum …",
+        "territoryPlaceholder": "Hela världen eller ange länder …",
+        "feePlaceholder": "Belopp, valuta eller överenskommen ersättning …",
+        "quoteTaxNote": "Endast en uppskattning. Kontrollera mått, omfattning, gällande skatteregler och slutbelopp innan du lämnar en offert.",
+        "invalidBackup": "Filen är inte en giltig säkerhetskopia från säljarfickan."
+      },
+      "tools": {
+        "agent-store-assistant": {
+          "title": "Produktdata för AI och sök",
+          "description": "Granska en inklistrad produktsida efter maskinläsbara köpsignaler. Få en praktisk checklista och exempel på strukturerad data. Allt stannar i webbläsaren.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "HTML från offentlig produktsida",
+            "inputPlaceholder": "Klistra in HTML från en offentlig produktsida här. Ta inte med privata sidor, inloggningsuppgifter eller kunddata.",
+            "action": "Granska produktsida",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Vad kontrollerar verktyget för produktdata?",
+              "a": "Det granskar inklistrad HTML från en produktsida efter signaler som strukturerad Product- eller Offer-data, titel, metabeskrivning, kanonisk länk, alt-text, tillgänglighet, frakt, returer och synlig produktrubrik. Det visar vilka signaler som hittades i källan."
+            },
+            {
+              "q": "Garanterar resultatet GODKÄND att produkten visas i AI-svar eller sökresultat?",
+              "a": "Nej. GODKÄND betyder bara att den här enkla källkontrollen hittade en viss signal. Det är inget sökmotorgodkännande, ingen rankingprognos eller mätning av AI-synlighet. Sökmotorer och svarstjänster använder fler och föränderliga signaler."
+            },
+            {
+              "q": "Behöver jag ange en butiksadress, ett lösenord eller kunduppgifter?",
+              "a": "Nej. Klistra in HTML från en offentlig produktsida eller välj en offentlig HTML-fil. Ange inte lösenord, privata kontosidor eller personuppgifter om kunder; checklistan behöver dem inte."
+            },
+            {
+              "q": "Skickas sidans HTML till Pratix?",
+              "a": "Nej. Kontrollerna körs i din webbläsare och verktyget laddar inte upp texten eller filen. Du kan själv granska sidans källkod innan du klistrar in den."
+            },
+            {
+              "q": "Vad ingår i den nedladdningsbara granskningsrapporten?",
+              "a": "JSON-rapporten innehåller checklistans resultat och de typer av strukturerad data som hittades på sidan. Den är en enkel diagnostisk sammanställning, inte ett efterlevnadsintyg eller en ersättning för att testa den aktiva butiken."
+            }
+          ]
+        },
+        "creator-rights-kit": {
+          "title": "Rättighetsunderlag för kreatörer",
+          "description": "Samla uppgifter om kreatör, material, användning, kreditering och giltighetstid i ett delbart rättighetsunderlag. Ett praktiskt stöd för dokumentation, inte juridisk rådgivning.",
+          "labels": {
+            "formTitle": "Rättighetsunderlag för kreatör",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "Organiska sociala medier, betalda annonser, webbplats …",
+            "channelsPlaceholder": "Webbplats, Instagram, nätmarknadsplats …",
+            "termPlaceholder": "12 månader eller ange ett slutdatum …",
+            "territoryPlaceholder": "Hela världen eller ange länder …",
+            "feePlaceholder": "Belopp, valuta eller överenskommen ersättning …",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Skapar verktyget ett juridiskt bindande licensavtal?",
+              "a": "Nej. Verktyget sammanställer uppgifter du anger i ett praktiskt underlag, men det är varken ett undertecknat avtal, juridisk rådgivning eller ett besked om att användningen är laglig. Be berörda parter och en jurist granska och underteckna ett lämpligt avtal."
+            },
+            {
+              "q": "Vilka användningsvillkor kan jag dokumentera?",
+              "a": "Du kan ange kreatör, material eller innehåll, kund eller licenstagare, tillåten användning, kanaler, giltighetstid, territorium, kreditering och avgift eller ersättning. Ta bara med villkor som parterna faktiskt har diskuterat eller kommit överens om."
+            },
+            {
+              "q": "Laddas mina rättighetsuppgifter upp eller sparas på ett Pratix-konto?",
+              "a": "Nej. Inget konto används. Underlaget skapas i webbläsaren och du kan kopiera det eller ladda ner en JSON-fil. Verktyget laddar inte upp det till Pratix och erbjuder ingen molnlagring."
+            },
+            {
+              "q": "Hur delar jag rättighetsunderlaget med en kund?",
+              "a": "Kopiera den genererade texten eller ladda ner JSON-filen och dela den via en kanal du väljer. Verktyget skapar ingen delningslänk, samlar inte in underskrifter och skickar inga meddelanden åt dig."
+            },
+            {
+              "q": "Hur dokumenterar jag en ändring av överenskomna villkor?",
+              "a": "Skapa och exportera ett uppdaterat underlag när parterna har bekräftat ändringen. Spara tidigare versioner själv om du behöver en granskningshistorik. Verktyget spårar inte ändringar och avgör inte vilken version som är juridiskt gällande."
+            }
+          ]
+        },
+        "field-quote-builder": {
+          "title": "Mät och skapa offert på plats",
+          "description": "Anteckna mått och poster på plats, räkna fram en tydlig uppskattning inklusive skatt och skriv ut eller exportera den från mobilen.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": "Projekt- eller kundnamn"
+          },
+          "faqs": [
+            {
+              "q": "Hur räknar offertverktyget fram uppskattningen?",
+              "a": "Det multiplicerar varje posts antal med styckepriset, summerar posterna och lägger till den skatteprocent du anger. Resultatet bygger enbart på dina uppgifter; kontrollera mått och omfattning innan du delar det."
+            },
+            {
+              "q": "Beräknar verktyget rätt skatt för mitt land eller min region?",
+              "a": "Nej. Verktyget använder en grundläggande procentsats som du anger. Det hämtar inte skattesatser, bedömer undantag eller fastställer skattebehandling. Kontrollera reglerna som gäller för din plats och transaktion."
+            },
+            {
+              "q": "Kan jag lägga till flera arbetsmoment och välja valuta?",
+              "a": "Ja. Lägg till eller ta bort poster, ange beskrivning, antal och styckepris och välj sedan en av valutorna i listan. Se till att valuta och enheter stämmer med överenskommelsen med kunden."
+            },
+            {
+              "q": "Kan jag spara eller skicka uppskattningen som ett dokument?",
+              "a": "Använd webbläsarens utskriftsdialog för att skriva ut eller spara som PDF, eller exportera poster och totalsummor som JSON. Verktyget mejlar inte uppskattningen och skickar den inte till en faktureringstjänst."
+            },
+            {
+              "q": "Sparas mått och offertuppgifter online?",
+              "a": "Nej. Beräkningen körs i webbläsaren och sparas inte på ett Pratix-konto. Exportera JSON eller skriv ut en PDF innan du lämnar sidan om du vill behålla en kopia."
+            }
+          ]
+        },
+        "multi-market-image-kit": {
+          "title": "Produktbilder för flera marknader",
+          "description": "Ändra storlek på ett produktfoto för 22 lands- och butiksprofiler, granska källnoteringar eller ange egna mått för valfri marknadsplats.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Hur skiljer sig det här bildverktyget från en vanlig bildredigerare?",
+              "a": "Verktyget fokuserar på att anpassa produktbilders arbetsyta efter angivna lands- och marknadsplatsprofiler. Det är ingen allmän bildretuscheringstjänst och har inte lager, färgkorrigering, objektborttagning eller breda kreativa redigeringsfunktioner."
+            },
+            {
+              "q": "Är bildmåtten garanterat godkända av marknadsplatserna?",
+              "a": "Nej. Profilerna innehåller källnoteringar och kan skilja mellan verifierade krav, rekommendationer, vägledning eller en arbetsprofil från Pratix. Regler kan ändras; öppna den länkade källan och kontrollera aktuella krav före publicering."
+            },
+            {
+              "q": "Kan jag ange egna bildmått i stället för att välja en profil?",
+              "a": "Ja. Stäng av profilvalet och ange önskad bredd och höjd i pixlar. En anpassad arbetsyta är bara den storlek du valt för utdata; den innebär inte att en marknadsplats rekommenderar eller godkänner bilden."
+            },
+            {
+              "q": "Laddas mina produktbilder upp till Pratix?",
+              "a": "Nej. Bildval, återgivning av arbetsytan och export som PNG eller JPEG sker i webbläsaren. Verktyget laddar inte upp den valda bilden till en Pratix-server."
+            },
+            {
+              "q": "Vad är skillnaden mellan Anpassa och Fyll?",
+              "a": "Anpassa skalar hela bilden inom den valda arbetsytan utan beskärning, så tomma marginaler kan bli kvar. Fyll (täck) skalar bilden tills arbetsytan täcks och beskär det som hamnar utanför. Båda lägena bevarar bildens proportioner."
+            }
+          ]
+        },
+        "offline-seller-pocket": {
+          "title": "Säljarens offlineverktyg",
+          "description": "Samla enkla säljuppgifter, order och lagernoteringar på den här enheten. Fungerar utan konto och lagrar uppgifter lokalt.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Var lagras mina uppgifter i säljarverktyget?",
+              "a": "Uppgifterna lagras i webbläsaren på den här enheten, inte på ett Pratix-konto. Om du rensar webbläsarens lagring eller webbplatsdata kan de försvinna. Exportera därför en säkerhetskopia om uppgifterna är viktiga."
+            },
+            {
+              "q": "Fungerar säljarverktyget utan internetanslutning?",
+              "a": "När sidan har öppnats online och dess offlinefiler har sparats i cache kan appen öppnas igen från webbläsarens cache. Tillgång offline beror på att enheten och webbläsaren behåller de cachade filerna."
+            },
+            {
+              "q": "Vad kan jag registrera i säljarverktyget?",
+              "a": "Skapa en kort uppgift, order, lagerpost eller anteckning, lägg till fritext och välj ett datum. Det är en enkel anteckningsbok, inte ett bokföringssystem, orderhanteringssystem eller en tjänst för lagersynkronisering."
+            },
+            {
+              "q": "Hur säkerhetskopierar eller återställer jag mina uppgifter?",
+              "a": "Välj Exportera säkerhetskopia för att ladda ner en JSON-fil. Återställ genom att välja säkerhetskopian i importfunktionen. Förvara en separat kopia på en säker plats; verktyget skapar ingen extra säkerhetskopia i molnet."
+            },
+            {
+              "q": "Synkroniseras mina uppgifter mellan enheter?",
+              "a": "Nej. Uppgifterna stannar i webbläsarens lagring på den aktuella enheten och synkroniseras inte till andra mobiler eller datorer. Du kan exportera en säkerhetskopia manuellt och importera den på en annan enhet."
+            }
+          ]
+        }
+      }
+    },
+    "da": {
+      "common": {
+        "jsonLdHeading": "Eksempel på Product JSON-LD",
+        "agentChecks": [
+          "Strukturerede produktdata (Product JSON-LD)",
+          "Tilbuds- og prisoplysninger",
+          "Sidens titel",
+          "Metabeskrivelse",
+          "Kanonisk URL",
+          "Alt-tekst til produktbillede",
+          "Tilgængelighed eller lagerstatus",
+          "Forsendelses- eller leveringsoplysninger",
+          "Retur- eller refusionsoplysninger",
+          "Synlig produkttitel"
+        ],
+        "statusPass": "BESTÅET",
+        "statusCheck": "KONTROLLÉR",
+        "auditDisclaimer": "Dette er en tjekliste på kildeniveau, ikke en certificering, garanti for placering i søgeresultater eller påstand om et AI-system.",
+        "downloadReport": "Download kontrolrapport",
+        "rightsNotice": "Denne registrering opsummerer vilkår, du har indtastet; den er ikke en underskrevet licens eller juridisk rådgivning. Bed parterne gennemgå og underskrive en passende aftale.",
+        "usagePlaceholder": "Organiske sociale medier, betalte annoncer, website…",
+        "channelsPlaceholder": "Website, Instagram, online markedsplads…",
+        "termPlaceholder": "12 måneder eller angiv en slutdato…",
+        "territoryPlaceholder": "Hele verden eller angiv lande…",
+        "feePlaceholder": "Beløb, valuta eller aftalt kompensation…",
+        "quoteTaxNote": "Kun et estimat. Kontrollér mål, omfang, gældende skatteregler og det endelige beløb, før du afgiver et tilbud.",
+        "invalidBackup": "Denne fil er ikke en gyldig sælgerlomme-sikkerhedskopi."
+      },
+      "tools": {
+        "agent-store-assistant": {
+          "title": "Kontrollér produktsider til AI-shopping",
+          "description": "Kontrollér produktsidens HTML for maskinlæsbare shoppingoplysninger. Få en praktisk tjekliste og eksempler på strukturerede data; alt behandles i din browser.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "Offentlig HTML fra produktside",
+            "inputPlaceholder": "Indsæt HTML fra en offentlig produktside her. Medtag ikke private sider, kontooplysninger eller kundedata.",
+            "action": "Kontrollér produktside",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Hvad kontrollerer assistenten til AI-klare butikker?",
+              "a": "Den kontrollerer indsat HTML fra en produktside for signaler som Product- eller Offer-strukturerede data, titel, metabeskrivelse, kanonisk link, billeders alt-tekst, tilgængelighed, forsendelse, returvilkår og synlig produkttitel. Den viser, om signalerne findes i den angivne kilde."
+            },
+            {
+              "q": "Garanterer et BESTÅET-resultat, at mit produkt vises i AI-svar eller søgeresultater?",
+              "a": "Nej. BESTÅET betyder kun, at denne enkle kontrol på kildeniveau fandt et bestemt signal. Det er hverken en godkendelse fra en søgemaskine, en forudsigelse af placering, en måling af AI-synlighed eller en garanti. Søgemaskiner og svartjenester bruger mange signaler, som ændrer sig."
+            },
+            {
+              "q": "Skal jeg angive en butiks-URL, adgangskode eller kundeoplysninger?",
+              "a": "Nej. Indsæt HTML fra en offentlig produktside, eller vælg en offentlig HTML-fil. Angiv ikke adgangskoder, private kontosider eller personoplysninger om kunder; de er ikke nødvendige til denne tjekliste."
+            },
+            {
+              "q": "Sendes sidens HTML til Pratix?",
+              "a": "Nej. Kontrollerne køres i din browser, og værktøjet uploader ikke den angivne tekst eller fil. Du kan selv gennemgå sidens kildekode, før du indsætter den."
+            },
+            {
+              "q": "Hvad indeholder den downloadbare kontrolrapport?",
+              "a": "JSON-rapporten indeholder tjeklistens resultater og de typer strukturerede data, der blev fundet på den angivne side. Den er en enkel diagnostisk registrering, ikke et overensstemmelsescertifikat eller en erstatning for test af den aktive webshop."
+            }
+          ]
+        },
+        "creator-rights-kit": {
+          "title": "Rettighedsoversigt for kreatører",
+          "description": "Saml oplysninger om kreatør, materiale, brug, kreditering og periode i en overskuelig rettighedsregistrering. Praktisk hjælp til dokumentation, ikke juridisk rådgivning.",
+          "labels": {
+            "formTitle": "Rettighedsregistrering for kreatør",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "Organiske sociale medier, betalte annoncer, website…",
+            "channelsPlaceholder": "Website, Instagram, online markedsplads…",
+            "termPlaceholder": "12 måneder eller angiv en slutdato…",
+            "territoryPlaceholder": "Hele verden eller angiv lande…",
+            "feePlaceholder": "Beløb, valuta eller aftalt kompensation…",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Opretter værktøjet en juridisk bindende licensaftale?",
+              "a": "Nej. Det organiserer de oplysninger, du indtaster, i en praktisk registrering, men er ikke en underskrevet kontrakt, juridisk rådgivning eller en afgørelse af, om en brug er lovlig. Bed de relevante parter og en kvalificeret jurist gennemgå og underskrive en passende aftale."
+            },
+            {
+              "q": "Hvilke brugsvilkår kan jeg registrere?",
+              "a": "Du kan notere kreatør, materiale eller indhold, kunde eller licenstager, tilladt brug, kanaler, periode, geografisk område, kreditering eller tilskrivning samt honorar eller kompensation. Medtag kun vilkår, som parterne faktisk har drøftet eller aftalt."
+            },
+            {
+              "q": "Uploades mine rettighedsoplysninger eller gemmes de på en Pratix-konto?",
+              "a": "Der bruges ingen konto. Registreringen sammensættes i din browser; du kan kopiere den eller downloade en JSON-fil. Værktøjet uploader den ikke til Pratix og tilbyder ikke skylagring."
+            },
+            {
+              "q": "Hvordan deler jeg rettighedsregistreringen med en kunde?",
+              "a": "Kopiér den genererede tekst, eller download JSON-filen, og del den via en kanal, du selv vælger. Værktøjet opretter ikke et link, der ligger online, indsamler ikke underskrifter og sender ikke beskeder på dine vegne."
+            },
+            {
+              "q": "Hvordan dokumenterer jeg en ændring af de aftalte vilkår?",
+              "a": "Opret og eksportér en opdateret registrering, når parterne har bekræftet ændringen. Gem tidligere versioner i dine egne filer, hvis du har brug for et revisionsspor. Værktøjet sporer ikke ændringer og afgør ikke, hvilken version der er juridisk gældende."
+            }
+          ]
+        },
+        "field-quote-builder": {
+          "title": "Mål og beregn tilbud på stedet",
+          "description": "Notér mål og poster på stedet, beregn et overskueligt estimat inklusive moms, og udskriv eller eksportér det fra din telefon.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": "Projekt- eller kundenavn"
+          },
+          "faqs": [
+            {
+              "q": "Hvordan beregner værktøjet estimatet?",
+              "a": "Det ganger hver posts antal med enhedsprisen, lægger posterne sammen og anvender den momsprocent, du angiver. Resultatet er et estimat, der kun bygger på dine indtastninger; kontrollér mål og omfang, før du deler det."
+            },
+            {
+              "q": "Beregner værktøjet den korrekte skat for mit land eller område?",
+              "a": "Nej. Værktøjet anvender en grundlæggende procentsats, som du angiver; det slår ikke skattesatser op, vurderer fritagelser eller fastslår den skattemæssige behandling. Kontrollér reglerne for din placering og transaktion."
+            },
+            {
+              "q": "Kan jeg tilføje flere arbejdsopgaver og vælge valuta?",
+              "a": "Ja. Tilføj eller fjern poster, angiv en beskrivelse, et antal og en enhedspris, og vælg derefter en af de viste valutaer. Sørg for, at valuta og enheder stemmer med aftalen med kunden."
+            },
+            {
+              "q": "Kan jeg gemme eller sende estimatet som et dokument?",
+              "a": "Brug browserens udskriftsdialog til at udskrive eller gemme som PDF, eller eksportér poster og totaler som JSON. Værktøjet sender ikke estimatet via e-mail og indsender det ikke til en faktureringstjeneste."
+            },
+            {
+              "q": "Gemmes mål og tilbudsoplysninger online?",
+              "a": "Nej. Beregningen foregår i din browser og gemmes ikke på en Pratix-konto. Eksportér JSON-filen eller udskriv en PDF, inden du forlader siden, hvis du vil gemme en kopi."
+            }
+          ]
+        },
+        "multi-market-image-kit": {
+          "title": "Produktbilleder til flere markeder",
+          "description": "Tilpas størrelsen på ét produktfoto til 22 land- og butiksprofiler, se noter om grundlaget, eller angiv egne mål til enhver markedsplads.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Hvordan adskiller dette værktøj sig fra et almindeligt billedredigeringsprogram?",
+              "a": "Værktøjet fokuserer på størrelsen af produktbilleders lærred for de angivne land- og markedspladsprofiler. Det er ikke et almindeligt billedredigeringsprogram: Det tilbyder ikke lag, farvekorrektion, fjernelse af objekter eller brede kreative redigeringsværktøjer."
+            },
+            {
+              "q": "Er det garanteret, at markedspladserne accepterer billedmålene?",
+              "a": "Nej. Profilerne indeholder kildenoter og kan skelne mellem bekræftede krav, anbefalinger, kontekstuel vejledning og en arbejdsindstilling fra Pratix. Markedspladsers regler kan ændres; åbn den tilknyttede kilde, og bekræft de aktuelle krav, før du udgiver."
+            },
+            {
+              "q": "Kan jeg angive egne billedmål i stedet for at vælge en forudindstilling?",
+              "a": "Ja. Slå den automatiske profil fra, og indtast den ønskede bredde og højde i pixels. Et brugerdefineret lærred er blot den outputstørrelse, du har valgt; det er ikke en anbefaling eller godkendelse fra en markedsplads."
+            },
+            {
+              "q": "Uploades mine produktbilleder til Pratix?",
+              "a": "Nej. Valg af billede, gengivelse af lærred og eksport som PNG eller JPEG foregår i din browser. Værktøjet uploader ikke det valgte billede til en Pratix-server."
+            },
+            {
+              "q": "Hvad er forskellen på Tilpas og Udfyld?",
+              "a": "Tilpas skalerer hele billedet, så det passer inden for det valgte lærred uden beskæring; der kan derfor være tomme margener. Udfyld (dæk) skalerer billedet, indtil lærredet er dækket, og beskærer det overskydende. Begge tilstande bevarer billedets proportioner."
+            }
+          ]
+        },
+        "offline-seller-pocket": {
+          "title": "Sælgerens offlineværktøj",
+          "description": "Hold styr på enkle sælgeropgaver, ordrer og lagernoter på denne enhed. Virker uden konto og gemmer registreringer lokalt.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Hvor gemmes mine registreringer i sælgerværktøjet?",
+              "a": "Registreringer gemmes i denne browsers lager på enheden, ikke på en Pratix-konto. Hvis du rydder browserlager eller webstedsdata, kan de blive slettet, så eksportér en sikkerhedskopi, hvis oplysningerne er vigtige."
+            },
+            {
+              "q": "Virker sælgerværktøjet uden internetforbindelse?",
+              "a": "Når siden er åbnet online, og dens offlinefiler er blevet gemt i browserens cache, kan appen åbnes igen fra cachen. Offlineadgang afhænger af, at enheden og browseren beholder de cachelagrede filer."
+            },
+            {
+              "q": "Hvad kan jeg registrere i sælgerværktøjet?",
+              "a": "Opret en kort opgave, ordre, lagerpost eller note, tilføj fritekst, og vælg en dato. Det er en enkel notesbog, ikke et regnskabssystem, en ordreplatform eller en tjeneste til lagersynkronisering."
+            },
+            {
+              "q": "Hvordan sikkerhedskopierer eller gendanner jeg mine registreringer?",
+              "a": "Vælg Eksportér sikkerhedskopi for at downloade en JSON-fil. Gendan registreringerne ved at vælge filen i importfeltet. Gem en separat kopi et sikkert sted; værktøjet opretholder ikke en ekstra sikkerhedskopi i skyen."
+            },
+            {
+              "q": "Synkroniseres mine registreringer på tværs af enheder?",
+              "a": "Nej. Registreringerne bliver i browserens lager på den aktuelle enhed og synkroniseres ikke til andre telefoner eller computere. Du kan eksportere en sikkerhedskopi manuelt og importere den på en anden enhed."
+            }
+          ]
+        }
+      }
+    },
+    "no": {
+      "common": {
+        "jsonLdHeading": "Eksempel på Product JSON-LD",
+        "agentChecks": [
+          "Strukturerte produktdata (Product JSON-LD)",
+          "Tilbuds- og prisdata",
+          "Sidetittel",
+          "Metabeskrivelse",
+          "Kanonisk URL",
+          "Alternativ tekst for produktbilder",
+          "Tilgjengelighet eller lagerstatus",
+          "Frakt- eller leveringsinformasjon",
+          "Retur- eller refusjonsinformasjon",
+          "Synlig produkttittel"
+        ],
+        "statusPass": "BESTÅTT",
+        "statusCheck": "KONTROLLER",
+        "auditDisclaimer": "Dette er en sjekkliste på kildenivå, ikke en sertifisering, garanti for søkerangering eller påstand om et AI-system.",
+        "downloadReport": "Last ned revisjonsrapport",
+        "rightsNotice": "Denne oppføringen oppsummerer vilkår du har lagt inn. Den er ikke en signert lisens eller juridisk rådgivning. Be partene gjennomgå og signere en passende avtale.",
+        "usagePlaceholder": "Organiske innlegg, betalte annonser, nettsted …",
+        "channelsPlaceholder": "Nettsted, Instagram, nettbasert markedsplass …",
+        "termPlaceholder": "12 måneder, eller angi en sluttdato …",
+        "territoryPlaceholder": "Hele verden, eller oppgi land …",
+        "feePlaceholder": "Beløp, valuta eller avtalt kompensasjon …",
+        "quoteTaxNote": "Kun et estimat. Kontroller mål, omfang, gjeldende skatteregler og endelig beløp før du sender et tilbud.",
+        "invalidBackup": "Denne filen er ikke en gyldig sikkerhetskopi av selgerlommen."
+      },
+      "tools": {
+        "agent-store-assistant": {
+          "title": "Assistent for agentklare produktsider",
+          "description": "Kontroller HTML for produktsider og se etter maskinlesbare handelssignaler. Få en praktisk sjekkliste og eksempler på strukturerte data rett i nettleseren.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "Offentlig HTML for produktside",
+            "inputPlaceholder": "Lim inn offentlig HTML for produktsiden her. Ikke ta med private sider, kontoinformasjon eller kundedata.",
+            "action": "Kontroller produktside",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Hva kontrollerer assistenten for agentklare produktsider?",
+              "a": "Den undersøker HTML-koden du limer inn, etter signaler som Product- eller Offer-strukturerte data, tittel, metabeskrivelse, kanonisk lenke, alternativ bildetekst, tilgjengelighet, frakt, retur og synlig produkttittel. Den viser hvilke signaler som finnes i kilden."
+            },
+            {
+              "q": "Garanterer et BESTÅTT-resultat at produktet vises i AI-svar eller søkeresultater?",
+              "a": "Nei. BESTÅTT betyr bare at denne enkle kildekontrollen fant et bestemt signal. Det er ingen godkjenning fra en søkemotor, rangering eller garanti for synlighet i AI. Søke- og svartjenester bruker flere signaler som endres over tid."
+            },
+            {
+              "q": "Må jeg oppgi nettadressen til butikken, et passord eller kundeopplysninger?",
+              "a": "Nei. Lim inn offentlig HTML for produktsiden, eller velg en offentlig HTML-fil. Ikke oppgi passord, private kontosider eller personopplysninger om kunder; sjekklisten trenger ikke dette."
+            },
+            {
+              "q": "Sendes HTML-koden til Pratix?",
+              "a": "Nei. Kontrollene kjøres i nettleseren, og verktøyet laster ikke opp teksten eller filen du oppgir. Du kan selv gå gjennom kildekoden til siden før du limer den inn."
+            },
+            {
+              "q": "Hva inneholder den nedlastbare revisjonsrapporten?",
+              "a": "JSON-rapporten inneholder sjekklisteresultatene og typene strukturerte data som ble funnet i kilden. Den er en enkel diagnostisk oversikt, ikke et samsvarssertifikat eller en erstatning for testing av den aktive nettbutikken."
+            }
+          ]
+        },
+        "creator-rights-kit": {
+          "title": "Rettighetsoversikt for innholdsskapere",
+          "description": "Samle opplysninger om innholdsskaper, materiale, bruk, kreditering og varighet i en oversikt du kan dele. Et praktisk hjelpemiddel for dokumentasjon, ikke juridisk rådgivning.",
+          "labels": {
+            "formTitle": "Rettighetsoversikt for innholdsskaper",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "Organiske innlegg, betalte annonser, nettsted …",
+            "channelsPlaceholder": "Nettsted, Instagram, nettbasert markedsplass …",
+            "termPlaceholder": "12 måneder, eller angi en sluttdato …",
+            "territoryPlaceholder": "Hele verden, eller oppgi land …",
+            "feePlaceholder": "Beløp, valuta eller avtalt kompensasjon …",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Oppretter dette verktøyet en juridisk bindende lisensavtale?",
+              "a": "Nei. Det organiserer opplysningene du legger inn i en praktisk oversikt, men er ikke en signert kontrakt eller juridisk rådgivning og avgjør ikke om en bruk er lovlig. Be partene og en kvalifisert jurist gjennomgå og signere en passende avtale."
+            },
+            {
+              "q": "Hvilke bruksvilkår kan jeg føre opp?",
+              "a": "Du kan føre opp innholdsskaper, materiale eller innhold, kunde eller lisensinnehaver, tillatt bruk, kanaler, varighet, territorium, kreditering og gebyr eller kompensasjon. Ta bare med vilkår partene faktisk har diskutert eller avtalt."
+            },
+            {
+              "q": "Lastes rettighetsopplysningene mine opp eller lagres på en Pratix-konto?",
+              "a": "Nei. Du trenger ingen konto. Oversikten settes sammen i nettleseren; du kan kopiere den eller laste ned en JSON-fil. Verktøyet laster den ikke opp til Pratix og tilbyr ikke skylagring."
+            },
+            {
+              "q": "Hvordan deler jeg rettighetsoversikten med en kunde?",
+              "a": "Kopier den genererte teksten eller last ned JSON-filen, og del den gjennom en kanal du velger. Verktøyet oppretter ikke en lenke, innhenter ikke signaturer og sender ikke meldinger på dine vegne."
+            },
+            {
+              "q": "Hvordan dokumenterer jeg en endring i avtalte vilkår?",
+              "a": "Opprett og eksporter en oppdatert oversikt når partene har bekreftet endringen. Ta vare på tidligere versjoner i egne filer hvis du trenger en revisjonssporing. Verktøyet sporer ikke endringer eller avgjør hvilken versjon som er juridisk gjeldende."
+            }
+          ]
+        },
+        "field-quote-builder": {
+          "title": "Mål og lag pristilbud på stedet",
+          "description": "Registrer mål og poster på arbeidsstedet, beregn et oversiktlig estimat med skatt, og skriv det ut eller eksporter det fra mobilen.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": "Prosjekt- eller kundenavn"
+          },
+          "faqs": [
+            {
+              "q": "Hvordan beregner tilbudsverktøyet estimatet?",
+              "a": "Det ganger antallet for hver post med enhetsprisen, summerer postene og legger til skatteprosenten du oppgir. Resultatet bygger bare på opplysningene dine; kontroller mål og omfang før du deler det."
+            },
+            {
+              "q": "Beregner verktøyet riktig skatt for landet eller regionen min?",
+              "a": "Nei. Verktøyet bruker en enkel prosentsats du oppgir; det slår ikke opp skattesatser, vurderer unntak eller avgjør skattemessig behandling. Kontroller reglene som gjelder for stedet og transaksjonen din."
+            },
+            {
+              "q": "Kan jeg legge til flere arbeidsposter og velge valuta?",
+              "a": "Ja. Legg til eller fjern poster, angi en beskrivelse, et antall og en enhetspris, og velg deretter en av valutaene i listen. Kontroller at valuta og enheter stemmer med avtalen med kunden."
+            },
+            {
+              "q": "Kan jeg lagre eller sende estimatet som et dokument?",
+              "a": "Bruk nettleserens utskriftsdialog for å skrive ut eller lagre som PDF, eller eksporter postene og totalsummene som JSON. Verktøyet sender ikke estimatet på e-post eller til en faktureringstjeneste."
+            },
+            {
+              "q": "Lagres mål og opplysninger om tilbudet på nettet?",
+              "a": "Nei. Beregningen utføres i nettleseren og lagres ikke på en Pratix-konto. Eksporter JSON-filen eller skriv ut en PDF før du går ut av siden hvis du vil beholde en kopi."
+            }
+          ]
+        },
+        "multi-market-image-kit": {
+          "title": "Produktbilder til flere markedsplasser",
+          "description": "Tilpass ett produktbilde til 22 profiler for land og butikker, se kildenotater eller angi egne mål for en hvilken som helst markedsplass.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Hvordan skiller dette verktøyet seg fra et vanlig bilderedigeringsprogram?",
+              "a": "Verktøyet fokuserer på størrelsen på bildeflaten for produktbilder, med profiler for land og markedsplasser som er oppført. Det er ikke et generelt bilderedigeringsprogram med lag, fargejustering, fjerning av objekter eller omfattende kreative verktøy."
+            },
+            {
+              "q": "Er det garantert at markedsplassene godtar bildemålene?",
+              "a": "Nei. Profilene har kildenotater og kan skille mellom bekreftede krav, anbefalinger, veiledning i kontekst og en arbeidsinnstilling fra Pratix. Markedsplassregler kan endres; åpne den lenkede kilden og bekreft gjeldende krav før publisering."
+            },
+            {
+              "q": "Kan jeg angi egne bildemål i stedet for å velge en forhåndsinnstilling?",
+              "a": "Ja. Slå av profilvalget og angi ønsket bredde og høyde i piksler. Et egendefinert lerret angir bare størrelsen du ønsker på resultatet; det innebærer ikke støtte eller godkjenning fra en markedsplass."
+            },
+            {
+              "q": "Lastes produktbildene mine opp til Pratix?",
+              "a": "Nei. Valg av bilde, gjengivelse på lerret og eksport som PNG eller JPEG skjer i nettleseren. Verktøyet laster ikke opp det valgte bildet til en Pratix-server."
+            },
+            {
+              "q": "Hva er forskjellen på Tilpass og Fyll?",
+              "a": "Tilpass skalerer hele bildet innenfor det valgte lerretet uten beskjæring, så det kan bli tomme marger. Fyll (dekk) skalerer bildet til lerretet er dekket, og beskjærer det som stikker utenfor. Begge beholder proporsjonene."
+            }
+          ]
+        },
+        "offline-seller-pocket": {
+          "title": "Selgerverktøy for bruk uten nett",
+          "description": "Hold orden på enkle selgeroppgaver, bestillinger og lagermerknader på denne enheten. Brukes uten konto og lagrer oppføringer lokalt.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Hvor lagres oppføringene i selgerverktøyet?",
+              "a": "Oppføringene lagres i nettleseren på denne enheten, ikke på en Pratix-konto. Hvis du tømmer nettleserlagring eller nettstedsdata, kan de bli slettet. Eksporter en sikkerhetskopi hvis opplysningene er viktige."
+            },
+            {
+              "q": "Fungerer selgerverktøyet uten internettforbindelse?",
+              "a": "Når siden er åpnet på nett og frakoblingsressursene er bufret, kan appen åpnes igjen fra nettleserens hurtiglager. Tilgang uten nett avhenger av at enheten og nettleseren beholder de bufrede filene."
+            },
+            {
+              "q": "Hva kan jeg registrere i selgerverktøyet?",
+              "a": "Opprett en kort oppgave, bestilling, lageroppføring eller et notat, legg til fritekst og velg en dato. Dette er en enkel notatbok, ikke et regnskapssystem, en ordreplattform eller en tjeneste for lagersynkronisering."
+            },
+            {
+              "q": "Hvordan sikkerhetskopierer eller gjenoppretter jeg oppføringene?",
+              "a": "Velg Eksporter sikkerhetskopi for å laste ned en JSON-fil. Gjenopprett ved å velge sikkerhetskopifilen i importfeltet. Oppbevar en separat kopi på et trygt sted; verktøyet har ingen ekstra sikkerhetskopi i skyen."
+            },
+            {
+              "q": "Synkroniseres oppføringene mellom enheter?",
+              "a": "Nei. Oppføringene blir i nettleserlagringen på den aktuelle enheten og synkroniseres ikke til andre telefoner eller datamaskiner. Du kan eksportere en sikkerhetskopi manuelt og importere den på en annen enhet."
+            }
+          ]
+        }
+      }
+    },
+    "fi": {
+      "common": {
+        "jsonLdHeading": "Esimerkki tuotteen JSON-LD-tiedoista",
+        "agentChecks": [
+          "Tuotteen jäsennelty data (Product JSON-LD)",
+          "Tarjous- ja hintatiedot",
+          "Sivun otsikko",
+          "Metakuvaus",
+          "Canonical-URL-osoite",
+          "Tuotekuvan vaihtoehtoinen teksti",
+          "Saatavuus- tai varastotiedot",
+          "Toimitustiedot",
+          "Palautus- tai hyvitystiedot",
+          "Sivulla näkyvä tuoteotsikko"
+        ],
+        "statusPass": "OK",
+        "statusCheck": "TARKISTA",
+        "auditDisclaimer": "Tämä on lähdekoodin tarkistuslista, ei sertifiointi, lupaus hakusijoituksesta eikä väite minkään tekoälyjärjestelmän toiminnasta.",
+        "downloadReport": "Lataa tarkastusraportti",
+        "rightsNotice": "Tämä tietue kokoaa syöttämäsi ehdot. Se ei ole allekirjoitettu lisenssi eikä oikeudellista neuvontaa. Pyydä osapuolia tarkistamaan ja allekirjoittamaan asianmukainen sopimus.",
+        "usagePlaceholder": "Orgaaninen some, maksettu mainonta, verkkosivusto…",
+        "channelsPlaceholder": "Verkkosivusto, Instagram, verkkomarkkinapaikka…",
+        "termPlaceholder": "12 kuukautta tai määritä päättymispäivä…",
+        "territoryPlaceholder": "Maailmanlaajuisesti tai luettele maat…",
+        "feePlaceholder": "Summa, valuutta tai sovittu korvaus…",
+        "quoteTaxNote": "Vain arvio. Tarkista mitat, työn laajuus, sovellettavat verosäännöt ja lopullinen summa ennen tarjouksen antamista.",
+        "invalidBackup": "Tämä tiedosto ei ole kelvollinen myyjän taskutyökalun varmuuskopio."
+      },
+      "tools": {
+        "agent-store-assistant": {
+          "title": "Verkkokaupan tuotesivun tarkistus",
+          "description": "Tarkista tuotesivun HTML ostamisen koneluettavien tietojen varalta. Saat käytännöllisen tarkistuslistan ja esimerkkidataa suoraan selaimessa.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "Julkisen tuotesivun HTML",
+            "inputPlaceholder": "Liitä julkisen tuotesivun HTML tähän. Älä lisää yksityisiä sivuja, tilin kirjautumistietoja tai asiakastietoja.",
+            "action": "Tarkista tuotesivu",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Mitä verkkokaupan tuotesivun tarkistus tarkistaa?",
+              "a": "Se etsii liitetystä tuotesivun HTML:stä esimerkiksi Product- tai Offer-jäsenneltyä dataa, otsikkoa, metakuvausta, canonical-linkkiä, kuvan vaihtoehtoista tekstiä, saatavuutta, toimitus- ja palautustietoja sekä näkyvää tuoteotsikkoa. Tulos kertoo, löytyivätkö nämä tiedot annetusta lähteestä."
+            },
+            {
+              "q": "Takaako OK-tulos, että tuotteeni näkyy tekoälyn vastauksissa tai hakutuloksissa?",
+              "a": "Ei. OK tarkoittaa vain, että tämä yksinkertainen lähdetarkistus löysi kyseisen tiedon. Se ei ole hakukoneen hyväksyntä, sijoitusennuste, tekoälynäkyvyyden mittaus eikä takuu. Hakukoneet ja vastausjärjestelmät käyttävät laajempia ja muuttuvia signaaleja."
+            },
+            {
+              "q": "Pitääkö minun antaa kaupan URL-osoite, salasana tai asiakastietoja?",
+              "a": "Ei. Liitä julkisen tuotesivun HTML tai valitse julkinen HTML-tiedosto. Älä anna salasanoja, yksityisiä tilisivuja tai asiakkaiden henkilötietoja; niitä ei tarvita tässä tarkistuslistassa."
+            },
+            {
+              "q": "Lähetetäänkö sivun HTML Pratixille?",
+              "a": "Ei. Tarkistukset tehdään selaimessasi, eikä työkalu lataa antamaasi tekstiä tai tiedostoa palveluun. Voit tarkistaa sivun lähdekoodin itse ennen sen liittämistä."
+            },
+            {
+              "q": "Mitä ladattava tarkastusraportti sisältää?",
+              "a": "JSON-raportti sisältää tarkistuslistan tulokset ja annetulta sivulta havaitut jäsennellyn datan tyypit. Se on kevyt selvitys, ei vaatimustenmukaisuustodistus eikä korvaa toimivan verkkokaupan testaamista."
+            }
+          ]
+        },
+        "creator-rights-kit": {
+          "title": "Sisällöntuottajan oikeustietue",
+          "description": "Kokoa sisällöntuottajan, aineiston, käyttöoikeuksien, mainintojen ja voimassaolon tiedot jaettavaksi tietueeksi. Käytännön apu, ei oikeudellista neuvontaa.",
+          "labels": {
+            "formTitle": "Sisällöntuottajan oikeustietue",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "Orgaaninen some, maksettu mainonta, verkkosivusto…",
+            "channelsPlaceholder": "Verkkosivusto, Instagram, verkkomarkkinapaikka…",
+            "termPlaceholder": "12 kuukautta tai määritä päättymispäivä…",
+            "territoryPlaceholder": "Maailmanlaajuisesti tai luettele maat…",
+            "feePlaceholder": "Summa, valuutta tai sovittu korvaus…",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Laatiiko työkalu oikeudellisesti sitovan lisenssisopimuksen?",
+              "a": "Ei. Työkalu kokoaa syöttämäsi tiedot käytännölliseksi tietueeksi, mutta se ei ole allekirjoitettu sopimus tai oikeudellista neuvontaa eikä ratkaise, onko käyttö laillista. Pyydä asianosaisia ja pätevää juristia tarkistamaan ja allekirjoittamaan asianmukainen sopimus."
+            },
+            {
+              "q": "Mitä käyttöehtoja voin kirjata?",
+              "a": "Voit kirjata sisällöntuottajan, aineiston tai sisällön, asiakkaan tai lisenssinsaajan, sallitun käytön, kanavat, voimassaoloajan, alueen, krediitin tai tekijämaininnan sekä palkkion tai korvauksen. Lisää vain ehdoista, joista osapuolet ovat keskustelleet tai sopineet."
+            },
+            {
+              "q": "Ladataanko oikeustietoni tai tallennetaanko ne Pratix-tilille?",
+              "a": "Tilille kirjautumista ei käytetä. Tietue luodaan selaimessasi; voit kopioida sen tai ladata JSON-tiedoston. Työkalu ei lataa sitä Pratixille eikä tarjoa pilvitallennusta."
+            },
+            {
+              "q": "Miten jaan oikeustietueen asiakkaalle?",
+              "a": "Kopioi luotu teksti tai lataa JSON-tiedosto ja jaa se valitsemassasi kanavassa. Työkalu ei luo verkossa toimivaa jakolinkkiä, kerää allekirjoituksia eikä lähetä viestejä puolestasi."
+            },
+            {
+              "q": "Miten dokumentoin sovittujen ehtojen muutoksen?",
+              "a": "Luo ja vie päivitetty tietue, kun osapuolet ovat vahvistaneet muutoksen. Säilytä aiemmat versiot omissa tiedostoissasi, jos tarvitset muutoshistoriaa. Työkalu ei seuraa versioita eikä määritä, mikä niistä on oikeudellisesti voimassa."
+            }
+          ]
+        },
+        "field-quote-builder": {
+          "title": "Mitta- ja tarjouslaskuri työmaalle",
+          "description": "Kirjaa mitat ja työn rivit kohteessa, laske selkeä verollinen arvio ja tulosta tai vie se puhelimellasi.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": "Projektin tai asiakkaan nimi"
+          },
+          "faqs": [
+            {
+              "q": "Miten tarjouslaskuri laskee arvion?",
+              "a": "Se kertoo kunkin rivin määrän yksikköhinnalla, laskee rivit yhteen ja lisää syöttämäsi veroprosentin mukaisen veron. Tulos perustuu vain antamiisi tietoihin; tarkista mitat ja työn laajuus ennen jakamista."
+            },
+            {
+              "q": "Laskeeko se oikean veron maassani tai alueellani?",
+              "a": "Ei. Työkalu soveltaa antamaasi perusprosenttia. Se ei hae verokantoja, arvioi verovapautuksia eikä määritä verokohtelua. Tarkista sijaintiisi ja tapahtumaasi sovellettavat säännöt."
+            },
+            {
+              "q": "Voinko lisätä useita töitä ja valita valuutan?",
+              "a": "Kyllä. Lisää tai poista rivejä, anna kuvaus, määrä ja yksikköhinta ja valitse jokin luetelluista valuutoista. Varmista, että valuutta ja yksiköt vastaavat asiakkaan kanssa sovittua."
+            },
+            {
+              "q": "Voinko tallentaa tai lähettää arvion asiakirjana?",
+              "a": "Tulosta tai tallenna PDF selaimen tulostusvalikosta tai vie rivit ja summat JSON-tiedostona. Työkalu ei lähetä arviota sähköpostitse eikä toimita sitä laskutuspalveluun."
+            },
+            {
+              "q": "Tallennetaanko mitat ja tarjoustiedot verkkoon?",
+              "a": "Ei. Laskenta tehdään selaimessasi, eikä tietoja tallenneta Pratix-tilille. Vie JSON-tiedosto tai tulosta PDF ennen poistumista, jos haluat säilyttää kopion."
+            }
+          ]
+        },
+        "multi-market-image-kit": {
+          "title": "Tuotekuvien kokotyökalu markkinoille",
+          "description": "Muuta yksi tuotekuva 22 maa- ja kauppaprofiiliin, tarkastele lähdehuomioita tai määritä mitat itse eri markkinapaikoille.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Miten markkinapaikkojen kuvakokotyökalu eroaa tavallisesta kuvankäsittelyohjelmasta?",
+              "a": "Työkalu keskittyy tuotekuvan kuvapohjan kokoon luetelluissa maa- ja markkinapaikkaprofiileissa. Se ei ole yleinen kuvankäsittelyohjelma: siinä ei ole tasoja, värikorjausta, kohteiden poistoa tai laajoja luovia muokkaustyökaluja."
+            },
+            {
+              "q": "Hyväksytäänkö markkinapaikkojen kuvakoot varmasti?",
+              "a": "Ei. Profiileissa on lähdehuomioita, ja niissä voidaan erottaa vahvistetut vaatimukset, suositukset, tilannekohtaiset ohjeet ja Pratixin työskentelyasetukset. Markkinapaikkojen käytännöt voivat muuttua; avaa linkitetty lähde ja tarkista ajantasaiset vaatimukset ennen julkaisua."
+            },
+            {
+              "q": "Voinko määrittää kuvan mitat itse valmiin asetuksen sijaan?",
+              "a": "Kyllä. Poista automaattinen profiilivalinta käytöstä ja syötä haluamasi leveys ja korkeus pikseleinä. Mukautettu kuvapohja on vain valitsemasi vientikoko; se ei ole markkinapaikan hyväksyntä tai suositus."
+            },
+            {
+              "q": "Ladataanko tuotekuvani Pratixille?",
+              "a": "Ei. Kuvan valinta, kuvapohjan muodostaminen ja PNG- tai JPEG-vienti tapahtuvat selaimessasi. Työkalu ei lataa valittua kuvaa Pratixin palvelimelle."
+            },
+            {
+              "q": "Mitä eroa on Fit- ja Fill-toiminnolla?",
+              "a": "Fit sovittaa koko kuvan valittuun kuvapohjaan rajaamatta sitä, joten reunoille voi jäädä tyhjää tilaa. Fill (cover) suurentaa kuvan täyttämään pohjan ja rajaa ylimenevät osat. Molemmat säilyttävät kuvan mittasuhteet."
+            }
+          ]
+        },
+        "offline-seller-pocket": {
+          "title": "Myyjän offline-työkalupakki",
+          "description": "Kirjaa kevyet myyjän tehtävät, tilaukset ja varastomuistiinpanot tällä laitteella. Käytä ilman tiliä; tiedot tallentuvat paikallisesti.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Mihin myyjän työkalupakin tiedot tallentuvat?",
+              "a": "Tiedot tallentuvat tämän laitteen selaimeen, eivät Pratix-tilille. Selaimen tallennustilan tai sivustotietojen tyhjentäminen voi poistaa ne, joten vie varmuuskopio, jos tiedot ovat tärkeitä."
+            },
+            {
+              "q": "Toimiiko työkalupakki ilman internetyhteyttä?",
+              "a": "Kun sivu on avattu verkossa ja sen offline-resurssit on välimuistissa, sovellus voi avautua selaimen välimuistista. Käyttö ilman verkkoyhteyttä riippuu siitä, säilyttääkö laite ja selain välimuistitiedostot."
+            },
+            {
+              "q": "Mitä voin kirjata myyjän työkalupakkiin?",
+              "a": "Luo lyhyt tehtävä, tilaus, varastomerkintä tai muistiinpano, lisää vapaamuotoisia tietoja ja valitse päivämäärä. Työkalu on kevyt muistikirja, ei kirjanpitojärjestelmä, tilaustenhallinta-alusta tai varastosynkronointipalvelu."
+            },
+            {
+              "q": "Miten varmuuskopioin tai palautan tietueeni?",
+              "a": "Lataa JSON-tiedosto valitsemalla varmuuskopion vienti. Palauttaaksesi tiedot valitse varmuuskopiotiedosto tuontitoiminnolla. Säilytä erillinen kopio turvallisessa paikassa; työkalu ei ylläpidä toista pilvivarmuuskopiota."
+            },
+            {
+              "q": "Synkronoituvatko tietueeni eri laitteiden välillä?",
+              "a": "Eivät. Tietueet pysyvät nykyisen laitteen selaimen tallennustilassa, eikä niitä synkronoida muihin puhelimiin tai tietokoneisiin. Voit viedä varmuuskopion manuaalisesti ja tuoda sen toiselle laitteelle."
+            }
+          ]
+        }
+      }
+    },
+    "zh": {
+      "common": {
+        "jsonLdHeading": "产品 JSON-LD 示例",
+        "agentChecks": [
+          "产品结构化数据（Product JSON-LD）",
+          "优惠与价格数据",
+          "页面标题",
+          "元描述",
+          "规范网址",
+          "产品图片替代文本",
+          "供货或库存信息",
+          "配送或送货详情",
+          "退货或退款详情",
+          "页面可见的产品标题"
+        ],
+        "statusPass": "通过",
+        "statusCheck": "需检查",
+        "auditDisclaimer": "这是一份针对页面源代码的检查清单，不代表认证、搜索排名保证，也不代表对任何 AI 系统的结论。",
+        "downloadReport": "下载检查报告",
+        "rightsNotice": "此记录汇总了您填写的条款；它不是已签署的许可协议，也不构成法律建议。请相关各方审核并签署适当的协议。",
+        "usagePlaceholder": "自然流量社交内容、付费广告、网站……",
+        "channelsPlaceholder": "网站、Instagram、在线市场……",
+        "termPlaceholder": "12 个月，或填写截止日期……",
+        "territoryPlaceholder": "全球，或列出国家/地区……",
+        "feePlaceholder": "金额、币种或约定的报酬……",
+        "quoteTaxNote": "仅为估算。出具报价前，请核实测量数据、工作范围、适用税务规则和最终金额。",
+        "invalidBackup": "此文件不是有效的卖家工具包备份。"
+      },
+      "tools": {
+        "agent-store-assistant": {
+          "title": "AI购物就绪度：商品页检查",
+          "description": "粘贴商品页 HTML，检查机器可读的购物信息并获取实用清单与结构化数据示例；所有处理均在浏览器中完成。",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "公开商品页 HTML",
+            "inputPlaceholder": "在此粘贴公开商品页 HTML。请勿包含私人页面、账户凭据或客户数据。",
+            "action": "检查商品页",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "AI购物就绪度助手会检查哪些内容？",
+              "a": "它会检查粘贴的商品页 HTML，查看是否包含 Product 或 Offer 结构化数据、标题、元描述、规范链接、图片替代文本、供货情况、配送、退货信息和页面可见的商品标题，并报告在所提供源代码中找到的项目。"
+            },
+            {
+              "q": "显示“通过”是否能保证商品出现在 AI 答案或搜索结果中？",
+              "a": "不能。“通过”仅表示这项简单的源代码检查找到了特定信息。它不代表搜索引擎认可、排名预测、AI 可见度测量或任何保证。搜索引擎和问答系统会使用不断变化且范围更广的信号。"
+            },
+            {
+              "q": "我需要提供店铺网址、密码或客户信息吗？",
+              "a": "不需要。您可以粘贴公开商品页 HTML，或选择公开 HTML 文件。请勿提供密码、私人账户页面或客户个人数据；此清单不需要这些信息。"
+            },
+            {
+              "q": "页面 HTML 会发送给 Pratix 吗？",
+              "a": "不会。检查在您的浏览器中运行，此工具不会上传您提供的文本或文件。粘贴前，您可以自行查看页面源代码。"
+            },
+            {
+              "q": "可下载的检查报告包含哪些内容？",
+              "a": "JSON 报告包含清单检查结果，以及在所提供页面中检测到的结构化数据类型。它是一份轻量诊断记录，不是合规证书，也不能替代对线上店铺的测试。"
+            }
+          ]
+        },
+        "creator-rights-kit": {
+          "title": "创作者权利记录工具",
+          "description": "整理创作者、素材、使用方式、署名和期限等信息，生成便于分享的权利记录。它可辅助记录信息，但不构成法律建议。",
+          "labels": {
+            "formTitle": "创作者权利记录",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "自然流量社交内容、付费广告、网站……",
+            "channelsPlaceholder": "网站、Instagram、在线市场……",
+            "termPlaceholder": "12 个月，或填写截止日期……",
+            "territoryPlaceholder": "全球，或列出国家/地区……",
+            "feePlaceholder": "金额、币种或约定的报酬……",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "此工具会生成具有法律约束力的许可协议吗？",
+              "a": "不会。它会将您输入的信息整理成实用记录，但不是已签署的合同、法律建议，也不会判定某项使用是否合法。请相关各方及合格的法律专业人士审核并签署适当协议。"
+            },
+            {
+              "q": "可以记录哪些使用条款？",
+              "a": "您可以记录创作者、素材或内容、客户或被许可方、允许的用途、渠道、期限、地域、署名或归属信息，以及费用或报酬。请只填写各方实际讨论过或达成一致的条款。"
+            },
+            {
+              "q": "我的权利信息会上传或保存到 Pratix 账户吗？",
+              "a": "不会使用账户。记录在您的浏览器中生成；您可以复制内容或下载 JSON 文件。此工具不会将其上传到 Pratix，也不提供云存储。"
+            },
+            {
+              "q": "如何与客户分享权利记录？",
+              "a": "复制生成的文本或下载 JSON 文件，然后通过您选择的渠道分享。此工具不会创建托管链接、收集签名，也不会代您发送消息。"
+            },
+            {
+              "q": "如何记录已约定条款的变更？",
+              "a": "各方确认变更后，请创建并导出更新后的记录；如需保留审计轨迹，可在自己的文件中保存旧版本。此工具不会跟踪修订，也不会判定哪个版本具有法律效力。"
+            }
+          ]
+        },
+        "field-quote-builder": {
+          "title": "现场测量与报价工具",
+          "description": "现场记录尺寸和明细，计算含税预估金额，并通过手机打印或导出报价。",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": "项目或客户名称"
+          },
+          "faqs": [
+            {
+              "q": "现场报价工具如何计算预估金额？",
+              "a": "工具会将每项明细的数量乘以单价，汇总各项金额，再应用您输入的税率。结果仅根据您填写的信息估算；分享前请核对测量数据和工作范围。"
+            },
+            {
+              "q": "它会自动计算我所在国家或地区的正确税额吗？",
+              "a": "不会。工具只会应用您提供的基本百分比，不会查询税率、评估免税情形或判定税务处理方式。请核实适用于您所在地和交易的规则。"
+            },
+            {
+              "q": "我可以添加多个工作项目并选择币种吗？",
+              "a": "可以。您可以添加或删除明细，填写说明、数量和单价，并从所列币种中选择一种。请确保币种和单位与您和客户的约定一致。"
+            },
+            {
+              "q": "我可以将报价保存或发送为文档吗？",
+              "a": "您可以使用浏览器的打印对话框进行打印或保存为 PDF，也可以将明细和总额导出为 JSON。此工具不会通过电子邮件发送报价，也不会将其提交到开票服务。"
+            },
+            {
+              "q": "测量数据和报价详情会存储在线上吗？",
+              "a": "不会。计算在您的浏览器中进行，也不会保存到 Pratix 账户。如果需要留存副本，请在离开前导出 JSON 或打印为 PDF。"
+            }
+          ]
+        },
+        "multi-market-image-kit": {
+          "title": "多市场商品图片尺寸工具",
+          "description": "按 22 个国家/店铺配置调整一张商品照片，查看依据说明，或为任意市场输入自定义尺寸。",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "这款多市场图片工具与普通图片编辑器有什么不同？",
+              "a": "此工具专注于所列国家和市场配置的商品照片画布尺寸。它不是通用修图工具，不提供图层、色彩校正、对象移除或广泛的创意编辑功能。"
+            },
+            {
+              "q": "能保证市场接受这些商品图片尺寸吗？",
+              "a": "不能。配置包含来源说明，并可能区分已核实要求、建议、背景参考或 Pratix 工作预设。市场政策可能变化；发布前请打开链接来源并确认当前要求。"
+            },
+            {
+              "q": "我可以不选预设，改为设置自定义图片尺寸吗？",
+              "a": "可以。关闭自动配置选项，然后输入所需的宽度和高度（像素）。自定义画布仅代表您选择的输出尺寸，不代表市场认可或批准。"
+            },
+            {
+              "q": "商品图片会上传到 Pratix 吗？",
+              "a": "不会。选择图片、渲染画布以及导出 PNG 或 JPEG 都在您的浏览器中完成。此工具不会将所选图片上传到 Pratix 服务器。"
+            },
+            {
+              "q": "“适应”和“填满”有什么区别？",
+              "a": "“适应”会将整张图片缩放到所选画布内，不会裁剪，因此可能留有空白边缘。“填满”（覆盖）会缩放图片直至铺满画布，并裁去超出部分。两种模式都会保持图片比例。"
+            }
+          ]
+        },
+        "offline-seller-pocket": {
+          "title": "离线卖家事务记录工具",
+          "description": "在当前设备上轻松记录卖家任务、订单和库存备注。无需账户，记录保存在本地。",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "卖家事务记录保存在哪里？",
+              "a": "记录保存在此设备的浏览器中，而不是 Pratix 账户中。清除浏览器存储或网站数据可能会删除记录；如果信息重要，请导出备份。"
+            },
+            {
+              "q": "没有互联网连接时，卖家事务工具还能使用吗？",
+              "a": "页面在线打开且离线资源成功缓存后，应用可以从浏览器缓存重新打开。能否离线使用取决于设备和浏览器是否保留了缓存文件。"
+            },
+            {
+              "q": "我可以在卖家事务工具中记录什么？",
+              "a": "您可以创建简短的任务、订单、库存条目或备注，添加自由文本详情并选择日期。它是轻量记录本，不是会计系统、订单管理平台或库存同步服务。"
+            },
+            {
+              "q": "如何备份或恢复记录？",
+              "a": "选择“导出备份”即可下载 JSON 文件。要恢复记录，请在导入控件中选择该备份文件。请另行妥善保存副本；此工具不会提供第二份云端备份。"
+            },
+            {
+              "q": "我的记录会在不同设备间同步吗？",
+              "a": "不会。记录保存在当前设备的浏览器存储中，不会同步到其他手机或电脑。您可以手动导出备份，再在另一台设备上导入。"
+            }
+          ]
+        }
+      }
+    },
+    "pt": {
+      "common": {
+        "jsonLdHeading": "Exemplo de JSON-LD de produto",
+        "agentChecks": [
+          "Dados estruturados de produto (JSON-LD de Product)",
+          "Dados de oferta e preço",
+          "Título da página",
+          "Meta descrição",
+          "URL canônica",
+          "Texto alternativo da imagem do produto",
+          "Disponibilidade ou informações de estoque",
+          "Detalhes de envio ou entrega",
+          "Detalhes de devolução ou reembolso",
+          "Título do produto visível na página"
+        ],
+        "statusPass": "APROVADO",
+        "statusCheck": "VERIFICAR",
+        "auditDisclaimer": "Esta é uma lista de verificação no nível do código-fonte, não uma certificação, garantia de posicionamento nos resultados de busca nem afirmação sobre qualquer sistema de IA.",
+        "downloadReport": "Baixar relatório de auditoria",
+        "rightsNotice": "Este registro resume os termos informados por você; não é uma licença assinada nem aconselhamento jurídico. Peça às partes que revisem e assinem um contrato adequado.",
+        "usagePlaceholder": "Redes sociais orgânicas, anúncios pagos, site…",
+        "channelsPlaceholder": "Site, Instagram, marketplace…",
+        "termPlaceholder": "12 meses ou informe uma data de término…",
+        "territoryPlaceholder": "Mundo todo ou liste os países…",
+        "feePlaceholder": "Valor, moeda ou remuneração acordada…",
+        "quoteTaxNote": "Apenas uma estimativa. Confira as medidas, o escopo, as regras tributárias aplicáveis e o valor final antes de emitir um orçamento.",
+        "invalidBackup": "Este arquivo não é um backup válido do Seller Pocket."
+      },
+      "tools": {
+        "agent-store-assistant": {
+          "title": "Auditoria de página de produto para IA",
+          "description": "Audite uma página de produto para conferir sinais de compra legíveis por máquinas. Receba uma lista prática e dados estruturados de exemplo; tudo fica no navegador.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "HTML público da página do produto",
+            "inputPlaceholder": "Cole aqui o HTML público da página do produto. Não inclua páginas privadas, credenciais de conta nem dados de clientes.",
+            "action": "Auditar página do produto",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "O que a Auditoria de página de produto para IA verifica?",
+              "a": "Ela verifica o HTML fornecido em busca de sinais como dados estruturados Product ou Offer, título, meta descrição, link canônico, texto alternativo da imagem, disponibilidade, envio, devoluções e título visível do produto. Informa quais sinais encontrou no código enviado."
+            },
+            {
+              "q": "Um resultado APROVADO garante que meu produto aparecerá em respostas de IA ou resultados de busca?",
+              "a": "Não. APROVADO significa apenas que esta verificação simples encontrou determinado sinal no código-fonte. Não é aprovação de mecanismo de busca, previsão de posicionamento, medição de visibilidade em IA nem garantia. Os sistemas usam sinais mais amplos e variáveis."
+            },
+            {
+              "q": "Preciso informar o URL da loja, uma senha ou dados de clientes?",
+              "a": "Não. Cole o HTML público da página do produto ou selecione um arquivo HTML público. Não forneça senhas, páginas privadas da conta ou dados pessoais de clientes; eles não são necessários para esta lista."
+            },
+            {
+              "q": "O HTML da página é enviado à Pratix?",
+              "a": "Não. As verificações são executadas no seu navegador, e esta ferramenta não envia o texto ou arquivo fornecido. Você pode revisar o código-fonte da página antes de colá-lo."
+            },
+            {
+              "q": "O que vem no relatório de auditoria para download?",
+              "a": "O relatório JSON contém os resultados da lista de verificação e os tipos de dados estruturados detectados na página fornecida. É um registro de diagnóstico simples, não um certificado de conformidade nem substituto de testes na loja publicada."
+            }
+          ]
+        },
+        "creator-rights-kit": {
+          "title": "Kit de direitos para criadores",
+          "description": "Organize dados de criador, conteúdo, uso, créditos e prazo em um registro de direitos fácil de compartilhar. Um recurso prático de organização, não aconselhamento jurídico.",
+          "labels": {
+            "formTitle": "Registro de direitos do criador",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "Redes sociais orgânicas, anúncios pagos, site…",
+            "channelsPlaceholder": "Site, Instagram, marketplace…",
+            "termPlaceholder": "12 meses ou informe uma data de término…",
+            "territoryPlaceholder": "Mundo todo ou liste os países…",
+            "feePlaceholder": "Valor, moeda ou remuneração acordada…",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Esta ferramenta cria um contrato de licença juridicamente válido?",
+              "a": "Não. Ela organiza as informações inseridas em um registro prático, mas não é um contrato assinado, aconselhamento jurídico nem uma determinação de que o uso é legal. Peça às partes envolvidas e a um profissional jurídico qualificado que revisem e assinem um contrato adequado."
+            },
+            {
+              "q": "Quais termos de uso posso registrar?",
+              "a": "Você pode anotar o criador, o conteúdo ou material, o cliente ou licenciado, o uso permitido, os canais, o prazo, o território, o crédito ou atribuição e o valor ou remuneração. Inclua apenas termos que as partes tenham discutido ou acordado."
+            },
+            {
+              "q": "Os dados dos meus direitos são enviados ou salvos em uma conta Pratix?",
+              "a": "Não é necessária uma conta. O registro é montado no seu navegador; você pode copiá-lo ou baixar um arquivo JSON. A ferramenta não o envia à Pratix nem oferece armazenamento na nuvem."
+            },
+            {
+              "q": "Como compartilho o registro de direitos com um cliente?",
+              "a": "Copie o texto gerado ou baixe o arquivo JSON e compartilhe-o pelo canal que preferir. Esta ferramenta não cria um link hospedado, coleta assinaturas nem envia mensagens em seu nome."
+            },
+            {
+              "q": "Como devo documentar uma mudança nos termos acordados?",
+              "a": "Depois que as partes confirmarem a mudança, crie e exporte um registro atualizado. Se precisar manter um histórico, guarde as versões anteriores nos seus próprios arquivos. A ferramenta não controla revisões nem determina qual versão tem validade jurídica."
+            }
+          ]
+        },
+        "field-quote-builder": {
+          "title": "Medições e orçamento em campo",
+          "description": "Registre medidas e itens no local, calcule uma estimativa clara com impostos e imprima ou exporte pelo celular. Confira os dados antes de compartilhar o orçamento.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": "Nome do projeto ou cliente"
+          },
+          "faqs": [
+            {
+              "q": "Como a ferramenta de orçamento em campo calcula a estimativa?",
+              "a": "Ela multiplica a quantidade de cada item pelo preço unitário, soma os itens e aplica a porcentagem de imposto informada. O resultado é uma estimativa baseada apenas nos seus dados; confira as medidas e o escopo antes de compartilhá-la."
+            },
+            {
+              "q": "A ferramenta calcula o imposto correto para meu país ou região?",
+              "a": "Não. Ela aplica uma porcentagem básica informada por você; não consulta alíquotas, avalia isenções nem determina o tratamento tributário. Confira as regras aplicáveis à sua localização e à transação."
+            },
+            {
+              "q": "Posso adicionar vários itens de serviço e escolher uma moeda?",
+              "a": "Sim. Adicione ou remova itens, informe descrição, quantidade e preço unitário e escolha uma das moedas listadas. Confira se a moeda e as unidades correspondem ao que foi acordado com o cliente."
+            },
+            {
+              "q": "Posso salvar ou enviar a estimativa como documento?",
+              "a": "Use a opção de impressão do navegador para imprimir ou salvar um PDF, ou exporte os itens e totais em JSON. A ferramenta não envia o orçamento por e-mail nem o submete a um serviço de faturamento."
+            },
+            {
+              "q": "As medidas e os detalhes do orçamento ficam armazenados online?",
+              "a": "Não. O cálculo é feito no seu navegador e não é salvo em uma conta Pratix. Exporte o JSON ou imprima um PDF antes de sair se precisar guardar uma cópia."
+            }
+          ]
+        },
+        "multi-market-image-kit": {
+          "title": "Imagens de produto para vários marketplaces",
+          "description": "Redimensione uma foto de produto para 22 perfis de países e lojas, consulte notas de referência ou informe dimensões personalizadas para qualquer marketplace.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Como este kit de imagens para marketplaces difere de um editor de imagens geral?",
+              "a": "A ferramenta se concentra no tamanho da área da foto do produto para os perfis listados de países e marketplaces. Não é um editor geral de fotos: não oferece camadas, correção de cores, remoção de objetos nem controles amplos de edição criativa."
+            },
+            {
+              "q": "As dimensões de imagem para marketplaces têm aceitação garantida?",
+              "a": "Não. Os perfis incluem notas de fontes e podem distinguir requisitos verificados, recomendações, orientações contextuais ou uma predefinição de trabalho da Pratix. As políticas podem mudar; consulte a fonte vinculada e confirme os requisitos atuais antes de publicar."
+            },
+            {
+              "q": "Posso definir dimensões personalizadas em vez de escolher uma predefinição?",
+              "a": "Sim. Desative a opção de perfil automático e informe a largura e a altura desejadas em pixels. Uma área personalizada representa apenas o tamanho de saída escolhido por você; não significa endosso nem aprovação de um marketplace."
+            },
+            {
+              "q": "Minhas imagens de produto são enviadas à Pratix?",
+              "a": "Não. A seleção da imagem, a renderização da área e a exportação em PNG ou JPEG acontecem no seu navegador. A ferramenta não envia a imagem selecionada a um servidor da Pratix."
+            },
+            {
+              "q": "Qual é a diferença entre Ajustar e Preencher?",
+              "a": "Ajustar redimensiona a imagem inteira para caber na área selecionada sem cortar; podem restar margens vazias. Preencher (cover) amplia a imagem até cobrir a área e corta o excesso. Os dois modos mantêm as proporções da imagem."
+            }
+          ]
+        },
+        "offline-seller-pocket": {
+          "title": "Bolso do vendedor offline",
+          "description": "Organize tarefas simples, pedidos e notas de estoque neste dispositivo. Use sem conta e mantenha os registros armazenados localmente.",
+          "labels": {
+            "formTitle": "",
+            "inputLabel": "",
+            "inputPlaceholder": "",
+            "action": "",
+            "usagePlaceholder": "",
+            "channelsPlaceholder": "",
+            "termPlaceholder": "",
+            "territoryPlaceholder": "",
+            "feePlaceholder": "",
+            "projectPlaceholder": ""
+          },
+          "faqs": [
+            {
+              "q": "Onde os registros do Bolso do vendedor ficam armazenados?",
+              "a": "Os registros ficam neste navegador e dispositivo, não em uma conta Pratix. Limpar o armazenamento do navegador ou os dados do site pode removê-los; exporte um backup se essas informações forem importantes."
+            },
+            {
+              "q": "O Bolso do vendedor funciona sem conexão com a internet?",
+              "a": "Depois que a página for aberta online e os recursos offline forem armazenados em cache, o app poderá ser reaberto pelo cache do navegador. A disponibilidade offline depende de o dispositivo e o navegador manterem esses arquivos."
+            },
+            {
+              "q": "O que posso registrar no Bolso do vendedor?",
+              "a": "Crie uma tarefa breve, um pedido, um registro de estoque ou uma nota, adicione detalhes em texto livre e escolha uma data. É um bloco de notas simples, não um sistema de contabilidade, plataforma de gestão de pedidos ou serviço de sincronização de estoque."
+            },
+            {
+              "q": "Como faço backup ou restauro meus registros?",
+              "a": "Selecione Exportar backup para baixar um arquivo JSON. Para restaurá-lo, selecione esse arquivo no controle de importação. Guarde uma cópia separada em local seguro; a ferramenta não mantém um segundo backup na nuvem."
+            },
+            {
+              "q": "Meus registros são sincronizados entre dispositivos?",
+              "a": "Não. Os registros permanecem no armazenamento do navegador do dispositivo atual e não são sincronizados com outros celulares ou computadores. Você pode exportar um backup manualmente e importá-lo em outro dispositivo."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

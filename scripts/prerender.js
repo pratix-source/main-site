@@ -9,7 +9,7 @@ const source = fs.readFileSync(sourcePath, 'utf8');
 const languages = ['en', 'tr', 'de', 'fr', 'es', 'it', 'nl', 'sv', 'da', 'no', 'fi', 'zh', 'pt'];
 const siteOrigin = 'https://www.pratix.io';
 const newToolIds = ['creator-content-packager', 'ugc-ad-script-studio', 'creator-media-kit-generator'];
-const localToolIds = ["csv-privacy-cleaner", "image-metadata-cleaner", "quote-pdf-builder", "gps-area-measurer", "file-duplicate-renamer", "microphone-check", "text-diff-checker", "arduino-pin-checker", "hardware-input-test", "territory-csv-auditor"];
+const localToolIds = ["csv-privacy-cleaner", "image-metadata-cleaner", "quote-pdf-builder", "gps-area-measurer", "file-duplicate-renamer", "microphone-check", "text-diff-checker", "arduino-pin-checker", "hardware-input-test", "territory-csv-auditor", "qr-campaign-print-pack", "bilingual-invoice-receipt", "ai-answer-visibility-tracker", "image-resize-editor"];
 const { getSeoCopy } = require('./seo-copy');
 const { injectToolActions } = require('./tool-actions');
 const { getRouteMeta, applyRouteMeta } = require('../api/seo-route-meta');
@@ -316,7 +316,7 @@ for (const toolId of newToolIds) {
   }
 }
 
-// Prerender the ten newly integrated browser-only tools under their localized public routes.
+// Prerender the newly integrated browser-only tools under their localized public routes.
 for (const toolId of localToolIds) {
   for (const language of languages) {
     const slug = slugMap[toolId]?.[language];
