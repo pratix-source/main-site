@@ -4,6 +4,8 @@
   "version": "1.0.0",
   "scripts": {
     "build": "node scripts/generate-local-tools.js && node scripts/generate-next-apps.js && node scripts/generate-qr-campaign-print-pack.js && node scripts/generate-bilingual-invoice-receipt.js && node scripts/generate-ai-answer-visibility-tracker.js && node scripts/generate-image-resize-editor.js && node scripts/prerender.js",
-    "test": "npm run build && node scripts/verify-seo.js && node scripts/verify-new-tools.js && node scripts/verify-next-apps.js && node scripts/verify-qr-campaign-print-pack.js && node scripts/verify-bilingual-invoice-receipt.js && node scripts/verify-ai-answer-visibility-tracker.js && node scripts/verify-image-resize-editor.js && node scripts/verify-privacy-scope.js && node scripts/verify-ugc-tool.js && node scripts/verify-media-kit-tool.js && node scripts/verify-organization-schema.js && node scripts/verify-proxy-seo.js && node scripts/verify-pratix-branding.js && node scripts/verify-local-tools.js"
+    "test": "npm run build && node scripts/verify-seo.js && node scripts/verify-new-tools.js && node scripts/verify-next-apps.js && node scripts/verify-qr-campaign-print-pack.js && node scripts/verify-bilingual-invoice-receipt.js && node scripts/verify-ai-answer-visibility-tracker.js && node scripts/verify-image-resize-editor.js && node scripts/verify-privacy-scope.js && node scripts/verify-ugc-tool.js && node scripts/verify-media-kit-tool.js && node scripts/verify-organization-schema.js && node scripts/verify-proxy-seo.js && node scripts/verify-pratix-branding.js && node scripts/verify-local-tools.js",
+    "refresh:rates": "python3 scripts/refresh-marketplace-rates.py --render auto",
+    "check:rates": "python3 scripts/refresh-marketplace-rates.py --check"
   }
 }

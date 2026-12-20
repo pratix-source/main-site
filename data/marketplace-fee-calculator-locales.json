@@ -18,6 +18,7 @@
     "en": {
       "pageTitle": "Free Marketplace Commission & Profit Calculator",
       "metaDescription": "Estimate commission, fees, VAT and net profit for Amazon, Etsy, eBay, Trendyol and more. Compare marketplaces and export your margin sheet as CSV.",
+      "ratesUpdated": "Commission presets last updated on {date}. Always check the official fee schedule for your category and country.",
       "allTools": "All Pratix tools",
       "languageLabel": "Language",
       "heroKicker": "Free seller pricing tool",
@@ -103,6 +104,7 @@
     "tr": {
       "pageTitle": "Ücretsiz Pazaryeri Komisyon ve Kâr Hesaplayıcı",
       "metaDescription": "Amazon, Etsy, eBay ve Trendyol için komisyonu, ücretleri, KDV'yi ve net kârı hesaplayın. Pazaryerlerini karşılaştırın, marj tablosunu CSV indirin.",
+      "ratesUpdated": "Komisyon ön ayarları en son {date} tarihinde güncellendi. Kategoriniz ve ülkeniz için resmi ücret tarifesini her zaman kontrol edin.",
       "allTools": "Tüm Pratix araçları",
       "languageLabel": "Dil",
       "heroKicker": "Satıcılar için ücretsiz fiyatlandırma aracı",
@@ -188,6 +190,7 @@
     "de": {
       "pageTitle": "Marktplatz-Provisions- & Gewinnrechner",
       "metaDescription": "Provisionen, Gebühren, MwSt. und Nettogewinn für Amazon, Etsy, eBay, Trendyol & Co. schätzen. Marktplätze vergleichen und Margen als CSV exportieren.",
+      "ratesUpdated": "Die Provisionsvoreinstellungen wurden zuletzt am {date} aktualisiert. Prüfen Sie immer die offizielle Gebührenordnung für Ihre Kategorie und Ihr Land.",
       "allTools": "Alle Pratix-Tools",
       "languageLabel": "Sprache",
       "heroKicker": "Kostenloses Preistool für Verkäufer",
@@ -273,6 +276,7 @@
     "fr": {
       "pageTitle": "Calculateur de commissions et bénéfices",
       "metaDescription": "Estimez commissions, frais, TVA et bénéfice net sur Amazon, Etsy, eBay, Trendyol et d’autres. Comparez et exportez vos marges en CSV.",
+      "ratesUpdated": "Les tarifs prédéfinis des commissions ont été mis à jour le {date}. Vérifiez toujours le barème officiel des frais correspondant à votre catégorie et à votre pays.",
       "allTools": "Tous les outils Pratix",
       "languageLabel": "Langue",
       "heroKicker": "Outil gratuit de tarification pour vendeurs",
@@ -358,6 +362,7 @@
     "es": {
       "pageTitle": "Calculadora de comisiones y beneficios",
       "metaDescription": "Calcula comisiones, tarifas, IVA y beneficio neto en Amazon, Etsy, eBay, Trendyol y más. Compara marketplaces y exporta tus márgenes a CSV.",
+      "ratesUpdated": "Los ajustes preestablecidos de comisiones se actualizaron por última vez el {date}. Consulta siempre la tabla oficial de tarifas para tu categoría y país.",
       "allTools": "Todas las herramientas de Pratix",
       "languageLabel": "Idioma",
       "heroKicker": "Herramienta gratuita de precios para vendedores",
@@ -443,6 +448,7 @@
     "it": {
       "pageTitle": "Calcolatore gratuito di commissioni e profitti",
       "metaDescription": "Stima commissioni, costi, IVA e profitto netto per Amazon, Etsy, eBay, Trendyol e altri. Confronta i marketplace ed esporta il margine in CSV.",
+      "ratesUpdated": "I preset delle commissioni sono stati aggiornati l’ultima volta il {date}. Consulta sempre il tariffario ufficiale per la tua categoria e il tuo paese.",
       "allTools": "Tutti gli strumenti Pratix",
       "languageLabel": "Lingua",
       "heroKicker": "Strumento gratuito per i prezzi dei venditori",
@@ -528,6 +534,7 @@
     "nl": {
       "pageTitle": "Gratis calculator voor marketplacekosten en winst",
       "metaDescription": "Bereken commissie, kosten, btw en nettowinst voor Amazon, Etsy, eBay, Trendyol en meer. Vergelijk marketplaces en exporteer je margeoverzicht als CSV.",
+      "ratesUpdated": "Commissievoorinstellingen voor het laatst bijgewerkt op {date}. Controleer altijd de officiële tarieflijst voor jouw categorie en land.",
       "allTools": "Alle Pratix-tools",
       "languageLabel": "Taal",
       "heroKicker": "Gratis prijstool voor verkopers",
@@ -613,6 +620,7 @@
     "sv": {
       "pageTitle": "Kalkylator för provision och vinst på marknadsplatser",
       "metaDescription": "Beräkna provision, avgifter, moms och nettovinst på Amazon, Etsy, eBay med flera. Jämför marknadsplatser och exportera marginaler som CSV.",
+      "ratesUpdated": "Provisionsinställningarna uppdaterades senast den {date}. Kontrollera alltid den officiella avgiftsförteckningen för din kategori och ditt land.",
       "allTools": "Alla Pratix-verktyg",
       "languageLabel": "Språk",
       "heroKicker": "Gratis prisverktyg för säljare",
@@ -698,6 +706,7 @@
     "da": {
       "pageTitle": "Gratis beregner til markedspladsgebyrer og fortjeneste",
       "metaDescription": "Beregn provision, gebyrer, moms og nettofortjeneste for Amazon, Etsy, eBay, Trendyol m.fl. Sammenlign og eksportér din margenoversigt som CSV.",
+      "ratesUpdated": "Kommissionsforudindstillinger blev sidst opdateret den {date}. Tjek altid den officielle gebyroversigt for din kategori og dit land.",
       "allTools": "Alle Pratix-værktøjer",
       "languageLabel": "Sprog",
       "heroKicker": "Gratis prisværktøj til sælgere",
@@ -783,6 +792,7 @@
     "no": {
       "pageTitle": "Gratis kalkulator for provisjon og fortjeneste",
       "metaDescription": "Beregn provisjon, gebyrer, MVA og nettofortjeneste for Amazon, Etsy, eBay, Trendyol m.fl. Sammenlign markedsplasser og eksporter marginoversikten som CSV.",
+      "ratesUpdated": "Forhåndsinnstilte provisjoner sist oppdatert {date}. Sjekk alltid den offisielle gebyrlisten for kategorien og landet ditt.",
       "allTools": "Alle Pratix-verktøy",
       "languageLabel": "Språk",
       "heroKicker": "Gratis prisverktøy for selgere",
@@ -868,6 +878,7 @@
     "fi": {
       "pageTitle": "Markkinapaikkojen palkkio- ja voittolaskuri",
       "metaDescription": "Arvioi Amazonin, Etsyn, eBayn ja muiden markkinapaikkojen palkkiot, kulut, ALV ja nettovoitto. Vertaile katteita ja vie laskelma CSV-tiedostona.",
+      "ratesUpdated": "Palkkioiden oletusasetukset päivitettiin viimeksi {date}. Tarkista aina virallisesta hinnastosta omaa luokkaasi ja maatasi koskevat maksut.",
       "allTools": "Kaikki Pratix-työkalut",
       "languageLabel": "Kieli",
       "heroKicker": "Maksuton hinnoittelutyökalu myyjille",
@@ -953,6 +964,7 @@
     "zh": {
       "pageTitle": "电商平台佣金计算器",
       "metaDescription": "计算Amazon、Etsy、eBay等平台佣金、费用、增值税和净利润，可同时对比多个平台并导出CSV。",
+      "ratesUpdated": "佣金预设上次更新于 {date}。请务必查看适用于您所在类别和国家/地区的官方费用表。",
       "allTools": "Pratix所有工具",
       "languageLabel": "语言",
       "heroKicker": "免费卖家定价工具",
@@ -1038,6 +1050,7 @@
     "pt": {
       "pageTitle": "Calculadora gratuita de comissões e lucro em marketplaces",
       "metaDescription": "Estime comissões, taxas, IVA e lucro líquido na Amazon, Etsy, eBay, Trendyol e outros. Compare marketplaces e exporte a sua tabela de margens em CSV.",
+      "ratesUpdated": "As predefinições da comissão foram atualizadas pela última vez em {date}. Consulte sempre a tabela oficial de taxas aplicável à sua categoria e país.",
       "allTools": "Todas as ferramentas Pratix",
       "languageLabel": "Idioma",
       "heroKicker": "Ferramenta gratuita de preços para vendedores",

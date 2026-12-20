@@ -1,0 +1,112 @@
+name: Monthly marketplace fee refresh
+
+# Scans the official fee pages listed in data/marketplace-fees.yml, updates the
+# presets used by the Pratix.io marketplace fee calculator, runs the full test
+# suite and pushes straight to main so Vercel republishes the tool.
+on:
+  schedule:
+    - cron: "0 5 1 * *" # 05:00 UTC on the 1st of every month
+  workflow_dispatch:
+    inputs:
+      render:
+        description: "Browser rendering mode"
+        type: choice
+        options: [auto, never, always]
+        default: auto
+      dry_run:
+        description: "Scan and report only, do not commit"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: monthly-marketplace-fees-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: Scan official fee pages and refresh presets
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      RENDER: ${{ github.event.inputs.render || 'auto' }}
+      DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Cache Playwright browsers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('scripts/refresh-marketplace-rates.py') }}
+
+      - name: Install headless Chromium for JavaScript-rendered fee pages
+        run: |
+          pip install --quiet playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Validate the fee file
+        run: python3 scripts/refresh-marketplace-rates.py --check
+
+      - name: Scan official sources and update data/marketplace-fees.yml
+        id: scan
+        run: |
+          ARGS="--render $RENDER"
+          if [ "$DRY_RUN" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          python3 scripts/refresh-marketplace-rates.py $ARGS
+
+      - name: Build and run the full test suite
+        if: steps.scan.outputs.changed == 'true'
+        run: npm test
+
+      - name: Commit refreshed presets to main
+        if: steps.scan.outputs.changed == 'true'
+        run: |
+          git config user.name "pratix-rate-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/marketplace-fees.yml reports/marketplace-fees-refresh.md tools/local-tools/marketplace-fee-calculator
+          SUMMARY=$(git diff --cached -- data/marketplace-fees.yml | grep -E "^[-+]    commission:" | tr '\n' ' ')
+          git commit -m "chore: refresh marketplace fee presets from official pages" -m "$SUMMARY" -m "Automated by .github/workflows/monthly-marketplace-fees-refresh.yml"
+          for attempt in 1 2 3; do
+            git push origin HEAD:main && break
+            git pull --rebase origin main && npm test
+          done
+
+      - name: Open a review issue when a source needs a human look
+        if: steps.scan.outputs.review == 'true' && env.DRY_RUN != 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TITLE="Marketplace fee refresh: review needed ($(date +%Y-%m))"
+          if gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$TITLE\" in:title" --json title --jq '.[].title' | grep -Fqx "$TITLE"; then
+            echo "Review issue already open."
+            exit 0
+          fi
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" \
+            --body-file reports/marketplace-fees-refresh.md
+
+      - name: Summary
+        if: always()
+        run: |
+          {
+            echo "### Marketplace fee refresh"
+            echo ""
+            echo "- Changed: \`${{ steps.scan.outputs.changed }}\`"
+            echo "- Needs review: \`${{ steps.scan.outputs.review }}\`"
+          } >> "$GITHUB_STEP_SUMMARY"

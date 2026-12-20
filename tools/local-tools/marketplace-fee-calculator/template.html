@@ -26,6 +26,7 @@
     .line-row.total{border-top:1px solid var(--line);margin-top:4px;padding-top:9px;font-weight:800;color:var(--ink)}
     .profit-hero{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.profit-hero .stat strong{font-size:22px}
     .neg{color:var(--red)!important}.pos{color:var(--green)!important}
+    .rates-updated{margin:8px 2px 0;color:var(--muted);font-size:11.5px}
     .disclaimer{margin:14px 0 0;padding:10px 12px;border:1px solid #fde3a7;border-radius:11px;background:var(--amber-soft);color:#7a4b06;font-size:11.5px}
   </style>
 </head>
@@ -63,6 +64,7 @@
       <div class="card" style="margin:0 0 14px"><div class="card-head">__MAX_COST_TITLE__ <span id="targetBadge" class="badge info">–</span></div><div class="card-body"><div class="line-row"><span>__MAX_COST_LINE__</span><b id="maxCost">–</b></div><p class="small" style="margin:6px 0 0">__MAX_COST_HINT__</p></div></div>
       <div class="card"><div class="card-head">__COMPARE_RESULTS__</div><div class="result-box" style="border:0;border-radius:0;max-height:none" id="compare"></div></div>
       <p class="disclaimer">__DISCLAIMER__</p>
+      <p class="rates-updated">__RATES_UPDATED__</p>
     </div></article>
   </section>
   <section class="seo-section"><h2>__HOW_TITLE__</h2><p class="prose">__HOW_BODY__</p><h2>__PRIVACY_TITLE__</h2><p class="prose">__PRIVACY_BODY__</p><h2>__TIPS_TITLE__</h2><p class="prose">__TIPS_BODY__</p></section>
@@ -80,20 +82,8 @@
   const $=id=>document.getElementById(id);
   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const fill=(text,...values)=>{let i=0;return String(text).replace(/\{n\}/g,()=>values[i++]??'')};
-  const MARKETS=[
-    {id:'amazon',label:'mAmazon',commission:15,fixed:0},
-    {id:'etsy',label:'mEtsy',commission:9.5,fixed:0.45},
-    {id:'ebay',label:'mEbay',commission:13,fixed:0.35},
-    {id:'trendyol',label:'mTrendyol',commission:21,fixed:0},
-    {id:'hepsiburada',label:'mHepsiburada',commission:18,fixed:0},
-    {id:'n11',label:'mN11',commission:15,fixed:0},
-    {id:'shopify',label:'mShopify',commission:2.9,fixed:0.30},
-    {id:'own',label:'mOwn',commission:2.9,fixed:0.30},
-    {id:'walmart',label:'mWalmart',commission:12,fixed:0},
-    {id:'tiktokshop',label:'mTikTokShop',commission:8,fixed:0},
-    {id:'mercadolibre',label:'mMercadoLibre',commission:13,fixed:0},
-    {id:'allegro',label:'mAllegro',commission:10,fixed:0},
-  ];
+  // Presets are generated from data/marketplace-fees.yml (see scripts/lib/marketplace-fees.js).
+  const MARKETS=__MARKETS_JSON__;
   const CURRENCIES=[
     {code:'TRY',symbol:'₺'},{code:'USD',symbol:'$'},{code:'EUR',symbol:'€'},{code:'GBP',symbol:'£'},
     {code:'CHF',symbol:'CHF'},{code:'SEK',symbol:'kr'},{code:'DKK',symbol:'kr'},{code:'NOK',symbol:'kr'},

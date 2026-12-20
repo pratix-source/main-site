@@ -3,6 +3,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { TOOLS } = require('./local-tool-registry');
+const { loadFees, toMarketList } = require('./lib/marketplace-fees');
 
 const root = path.resolve(__dirname, '..');
 const LANGUAGES = ['en', 'tr', 'de', 'fr', 'es', 'it', 'nl', 'sv', 'da', 'no', 'fi', 'zh', 'pt'];
@@ -11,7 +12,7 @@ const LANGUAGE_NAMES = {
   nl: 'Nederlands', sv: 'Svenska', da: 'Dansk', no: 'Norsk', fi: 'Suomi', zh: '中文', pt: 'Português',
 };
 const BASE_URL = 'https://www.pratix.io';
-const RAW_TOKENS = new Set(['ALT_LINKS', 'CANONICAL', 'APP_SCHEMA', 'FAQ_SCHEMA', 'SITE_LANGUAGE_OPTIONS', 'FAQ_BLOCKS', 'COPY_JSON', 'ROUTES_JSON', 'TOOL_ID']);
+const RAW_TOKENS = new Set(['ALT_LINKS', 'CANONICAL', 'MARKETS_JSON', 'APP_SCHEMA', 'FAQ_SCHEMA', 'SITE_LANGUAGE_OPTIONS', 'FAQ_BLOCKS', 'COPY_JSON', 'ROUTES_JSON', 'TOOL_ID']);
 const FAQ_COUNT = 5;
 
 const escapeHtml = value => String(value ?? '')
@@ -65,7 +66,7 @@ function appSchema(tool, copy, language, route) {
   };
 }
 
-function pageFor(tool, template, copy, language) {
+function pageFor(tool, template, copy, language, fees) {
   const route = `${BASE_URL}/${language}/${tool.slugs[language]}`;
   const alternates = [
     ...LANGUAGES.map(lang => `<link rel="alternate" hreflang="${lang}" href="${BASE_URL}/${lang}/${tool.slugs[lang]}">`),
@@ -75,6 +76,8 @@ function pageFor(tool, template, copy, language) {
   Object.assign(values, {
     ALT_LINKS: alternates,
     CANONICAL: route,
+    MARKETS_JSON: scriptJson(toMarketList(fees)),
+    RATES_UPDATED: String(copy.ratesUpdated || '').replace('{date}', String(fees.updated || '')),
     APP_SCHEMA: `<script type="application/ld+json" data-seo-jsonld="true">${scriptJson(appSchema(tool, copy, language, route))}</script>`,
     FAQ_SCHEMA: `<script type="application/ld+json" data-faq-jsonld="true">${scriptJson(faqSchema(copy))}</script>`,
     SITE_LANGUAGE_OPTIONS: LANGUAGES.map(code =>
@@ -96,9 +99,10 @@ function pageFor(tool, template, copy, language) {
 
 function generate(tool) {
   const { data, template } = loadTool(tool);
+  const fees = loadFees(root);
   const outputDir = path.join(root, 'tools', 'local-tools', tool.id);
   for (const language of LANGUAGES) {
-    fs.writeFileSync(path.join(outputDir, `${language}.html`), pageFor(tool, template, data.locales[language], language));
+    fs.writeFileSync(path.join(outputDir, `${language}.html`), pageFor(tool, template, data.locales[language], language, fees));
   }
   console.log(`Generated ${LANGUAGES.length} localized pages for ${tool.id} (${Object.keys(data.locales.en).length} strings each).`);
 }

@@ -100,4 +100,33 @@ for (const tool of TOOLS) {
   assert.ok(entryBlock.includes('"name"') && entryBlock.includes('"desc"'), `${tool.id} catalogue metadata missing`);
   assert.ok(prerenderSource.includes(`"${tool.id}"`), `${tool.id} must be listed in prerender localToolIds`);
 }
+
+// Marketplace fee calculator: presets must come from data/marketplace-fees.yml.
+const { loadFees, toMarketList } = require('./lib/marketplace-fees');
+const fees = loadFees(root);
+const feeMarket = TOOLS.find(tool => tool.id === 'marketplace-fee-calculator');
+assert.ok(feeMarket, 'marketplace-fee-calculator registry entry missing');
+const feeTemplate = fs.readFileSync(path.join(root, 'tools', 'local-tools', feeMarket.id, 'template.html'), 'utf8');
+assert.ok(feeTemplate.includes('const MARKETS=__MARKETS_JSON__;'), 'marketplace template must inject MARKETS from data/marketplace-fees.yml');
+assert.doesNotMatch(feeTemplate, /commission:\d/, 'marketplace template must not hard-code commission values');
+assert.ok(feeTemplate.includes('__RATES_UPDATED__'), 'marketplace template must show the rates update date');
+assert.match(fees.updated, /^\d{4}-\d{2}-\d{2}$/, 'marketplace-fees.yml needs an ISO `updated` date');
+const refreshScript = fs.readFileSync(path.join(root, 'scripts', 'refresh-marketplace-rates.py'), 'utf8');
+assert.match(refreshScript, /marketplace-fees\.yml/, 'refresh script must write data/marketplace-fees.yml');
+const workflow = fs.readFileSync(path.join(root, '.github', 'workflows', 'monthly-marketplace-fees-refresh.yml'), 'utf8');
+assert.match(workflow, /cron:\s*"[^"]+"/, 'monthly fee refresh workflow needs a schedule');
+assert.match(workflow, /refresh-marketplace-rates\.py/, 'monthly fee refresh workflow must run the refresh script');
+assert.match(packageJson.scripts['refresh:rates'] || '', /refresh-marketplace-rates\.py/, 'package.json must expose npm run refresh:rates');
+for (const language of LANGUAGES) {
+  const copy = dataForMarketplace().locales[language];
+  assert.ok(copy.ratesUpdated && copy.ratesUpdated.includes('{date}'), `${language} ratesUpdated copy missing {date}`);
+  const html = fs.readFileSync(path.join(root, 'dist', language, feeMarket.slugs[language], 'index.html'), 'utf8');
+  assert.ok(html.includes(`<p class="rates-updated">${copy.ratesUpdated.replace('{date}', fees.updated)}</p>`), `${language} rates update line missing`);
+  const injected = html.match(/const MARKETS=(\[[\s\S]*?\]);/)?.[1];
+  assert.ok(injected, `${language} MARKETS preset missing`);
+  assert.deepEqual(JSON.parse(injected), toMarketList(fees), `${language} MARKETS must match data/marketplace-fees.yml`);
+}
+console.log(`Marketplace fee presets verified from data/marketplace-fees.yml (${fees.markets.length} markets, updated ${fees.updated}).`);
+
+function dataForMarketplace() { return loadTool(feeMarket).data; }
 console.log(`Browser tool suite verified: ${TOOLS.length} tools × ${LANGUAGES.length} routes, SEO/FAQ/schema/sitemap/rewrite/local-processing checks passed (${configuredRoutes}/2048 configured routes).`);

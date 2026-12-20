@@ -1,0 +1,194 @@
+# Marketplace commission presets for the Pratix.io marketplace fee calculator.
+# This YAML file is the single source of truth. scripts/generate-local-tools.js
+# injects it into tools/local-tools/marketplace-fee-calculator at build time.
+#
+# Updated automatically on the 1st of every month by
+# .github/workflows/monthly-marketplace-fees-refresh.yml using
+# scripts/refresh-marketplace-rates.py. You can also edit it by hand and run
+# `npm run build` afterwards.
+#
+# Per market:
+#   commission / fixed : values the calculator uses (percent, fixed fee per order)
+#   auto_update        : true = the monthly scan may change commission/fixed
+#   source / pattern   : official page and a regex with one capture group (percent)
+#   fixed_pattern      : optional second capture group for the fixed fee
+#   min / max          : sanity bounds; detected values outside them are reported, not applied
+#   status             : filled by the monthly scan (ok, changed, watch, blocked, unverified, pattern-missing, out-of-range)
+# Formatting note: keep this file to plain `key: value` pairs and `- ` list items
+# (no nested lists, no folded or multi-line strings) so the Node build can parse it
+# without extra dependencies.
+version: 2
+updated: '2026-12-20'
+max_change: 5
+review_interval_days: 120
+markets:
+  - id: 'amazon'
+    label: 'mAmazon'
+    commission: 15
+    fixed: 0
+    currency: 'USD'
+    auto_update: false
+    source: 'https://sell.amazon.com/pricing'
+    pattern: '(?i)for most categories[^%]{0,120}?(\d{1,2}(?:\.\d+)?)\s?%'
+    min: 5
+    max: 25
+    updated: '2026-12-20'
+    last_scan: '2026-12-20'
+    status: 'pattern-missing'
+    note: 'Referral fees are set per product category (most 8-15%). Value kept as a typical reference.'
+  - id: 'etsy'
+    label: 'mEtsy'
+    commission: 9.5
+    fixed: 0.45
+    currency: 'USD'
+    auto_update: false
+    source: 'https://www.etsy.com/legal/fees/'
+    pattern: '(?i)transaction fee of\s*(\d{1,2}(?:\.\d+)?)\s?%'
+    min: 3
+    max: 20
+    updated: '2026-12-20'
+    last_scan: '2026-12-20'
+    status: 'blocked'
+    note: 'Value combines the transaction fee with typical payment processing; the scan only reports the transaction fee.'
+  - id: 'ebay'
+    label: 'mEbay'
+    commission: 13.6
+    fixed: 0.35
+    currency: 'USD'
+    auto_update: true
+    source: 'https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4364'
+    pattern: '(\d{1,2}(?:\.\d+)?)% on total amount of the sale up to \$7,500'
+    min: 5
+    max: 25
+    updated: '2026-12-20'
+    last_scan: '2026-12-20'
+    status: 'ok'
+    note: 'Final value fee for most categories on the first USD 7,500 of each sale.'
+  - id: 'trendyol'
+    label: 'mTrendyol'
+    commission: 21
+    fixed: 0
+    currency: 'TRY'
+    auto_update: false
+    source: 'https://www.trendyol.com/satici/yardim/komisyon-oranlari'
+    pattern: '(?i)komisyon[^%]{0,160}?%\s?(\d{1,2}(?:[.,]\d{1,2})?)'
+    min: 3
+    max: 35
+    updated: '2026-12-20'
+    last_scan: '2026-12-20'
+    status: 'blocked'
+    note: 'Category-based rates in the seller panel; the public page is usually behind bot protection.'
+  - id: 'hepsiburada'
+    label: 'mHepsiburada'
+    commission: 18
+    fixed: 0
+    currency: 'TRY'
+    auto_update: false
+    source: 'https://www.hepsiburada.com/satici-ol'
+    pattern: '(?i)komisyon[^%]{0,160}?%\s?(\d{1,2}(?:[.,]\d{1,2})?)'
+    min: 3
+    max: 35
+    updated: '2026-12-20'
+    last_scan: '2026-12-20'
+    status: 'blocked'
+    note: 'Category-based rates in the seller panel.'
+  - id: 'n11'
+    label: 'mN11'
+    commission: 15
+    fixed: 0
+    currency: 'TRY'
+    auto_update: false
+    source: 'https://www.n11.com/satici-ol'
+    pattern: '(?i)komisyon[^%]{0,160}?%\s?(\d{1,2}(?:[.,]\d{1,2})?)'
+    min: 3
+    max: 35
+    updated: '2026-12-20'
+    last_scan: '2026-12-20'
+    status: 'blocked'
+    note: 'Category-based rates in the seller panel.'
+  - id: 'shopify'
+    label: 'mShopify'
+    commission: 2.9
+    fixed: 0.3
+    currency: 'USD'
+    auto_update: true
+    source: 'https://www.shopify.com/pricing'
+    pattern: '(?i)card rates from\s*(\d{1,2}(?:\.\d+)?)\s?%'
+    fixed_pattern: '(?i)card rates from\s*\d{1,2}(?:\.\d+)?\s?%\s*\+\s*(\d+(?:\.\d+)?)\s?¢'
+    min: 1
+    max: 8
+    updated: '2026-12-20'
+    last_scan: '2026-12-20'
+    status: 'ok'
+    note: 'Basic plan online card rate (USD).'
+  - id: 'own'
+    label: 'mOwn'
+    commission: 2.9
+    fixed: 0.3
+    currency: 'USD'
+    auto_update: true
+    source: 'https://www.shopify.com/pricing'
+    pattern: '(?i)card rates from\s*(\d{1,2}(?:\.\d+)?)\s?%'
+    fixed_pattern: '(?i)card rates from\s*\d{1,2}(?:\.\d+)?\s?%\s*\+\s*(\d+(?:\.\d+)?)\s?¢'
+    min: 1
+    max: 8
+    updated: '2026-12-20'
+    last_scan: '2026-12-20'
+    status: 'ok'
+    note: 'Default card fee for an own store; follows the Shopify Payments Basic online rate.'
+  - id: 'walmart'
+    label: 'mWalmart'
+    commission: 12
+    fixed: 0
+    currency: 'USD'
+    auto_update: true
+    source: 'https://marketplace.walmart.com/pricing'
+    pattern: '(?i)automotive & powersports\s+(\d{1,2}(?:\.\d+)?)\s?%'
+    min: 3
+    max: 25
+    updated: '2026-12-20'
+    last_scan: '2026-12-20'
+    status: 'ok'
+    note: 'Referral fee is category-based; the preset follows the Automotive & Powersports row as a reference.'
+  - id: 'tiktokshop'
+    label: 'mTikTokShop'
+    commission: 8
+    fixed: 0
+    currency: 'USD'
+    auto_update: false
+    source: 'https://seller-us.tiktok.com/university/essay?knowledge_id=10003772'
+    pattern: '(?i)referral fee[^%]{0,160}?(\d{1,2}(?:\.\d+)?)\s?%'
+    min: 1
+    max: 20
+    updated: '2026-12-20'
+    last_scan: '2026-12-20'
+    status: 'blocked'
+    note: 'Fee schedule lives in the seller center (login required).'
+  - id: 'mercadolibre'
+    label: 'mMercadoLibre'
+    commission: 13
+    fixed: 0
+    currency: 'BRL'
+    auto_update: false
+    source: 'https://www.mercadolibre.com.ar/ayuda/Costos-por-vender_6137'
+    pattern: '(?i)(?:comisi[oó]n|costos?)[^%]{0,160}?(\d{1,2}(?:[.,]\d{1,2})?)\s?%'
+    min: 3
+    max: 35
+    updated: '2026-12-20'
+    last_scan: '2026-12-20'
+    status: 'pattern-missing'
+    note: 'Listing-type based rates; currency and country change the fee.'
+  - id: 'allegro'
+    label: 'mAllegro'
+    commission: 10
+    fixed: 0
+    currency: 'PLN'
+    auto_update: false
+    source: 'https://allegro.pl/dla-sprzedajacych'
+    pattern: '(?i)prowizj[^%]{0,160}?(\d{1,2}(?:,\d{1,2})?)\s?%'
+    min: 3
+    max: 35
+    updated: '2026-12-20'
+    last_scan: '2026-12-20'
+    status: 'blocked'
+    note: 'Category-based rates; the public page is usually behind bot protection.'
