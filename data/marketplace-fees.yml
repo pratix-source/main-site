@@ -52,7 +52,7 @@ markets:
     note: 'Value combines the transaction fee with typical payment processing; the scan only reports the transaction fee.'
   - id: 'ebay'
     label: 'mEbay'
-    commission: 13.6
+    commission: 13
     fixed: 0.35
     currency: 'USD'
     auto_update: true
