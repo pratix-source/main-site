@@ -52,7 +52,7 @@ markets:
     note: 'Value combines the transaction fee with typical payment processing; the scan only reports the transaction fee.'
   - id: 'ebay'
     label: 'mEbay'
-    commission: 13
+    commission: 13.6
     fixed: 0.35
     currency: 'USD'
     auto_update: true
@@ -62,7 +62,7 @@ markets:
     max: 25
     updated: '2026-12-20'
     last_scan: '2026-12-20'
-    status: 'ok'
+    status: 'changed'
     note: 'Final value fee for most categories on the first USD 7,500 of each sale.'
   - id: 'trendyol'
     label: 'mTrendyol'

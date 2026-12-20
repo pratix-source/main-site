@@ -1,14 +1,14 @@
 # Marketplace fee refresh - 2026-12-20
 
-- Presets updated from official pages: **0**
-- Confirmed without change: **4**
+- Presets updated from official pages: **1**
+- Confirmed without change: **3**
 - Need a human look: **8**
 
 | Market | Result | Detail |
 | --- | --- | --- |
 | `amazon` | kept | Official page loaded but the fee pattern was not found (page layout changed?). |
 | `etsy` | kept | Source answered HTTP 403 (bot protection?); value kept. |
-| `ebay` | unchanged | Official value 13.6% matches the preset. |
+| `ebay` | updated | 13% -> 13.6% applied from the official page. |
 | `trendyol` | kept | Source answered HTTP 404 (bot protection?); value kept. |
 | `hepsiburada` | kept | Source answered HTTP 403 (bot protection?); value kept. |
 | `n11` | kept | Source answered HTTP 404 (bot protection?); value kept. |
