@@ -9,7 +9,7 @@ const source = fs.readFileSync(sourcePath, 'utf8');
 const languages = ['en', 'tr', 'de', 'fr', 'es', 'it', 'nl', 'sv', 'da', 'no', 'fi', 'zh', 'pt'];
 const siteOrigin = 'https://www.pratix.io';
 const newToolIds = ['creator-content-packager', 'ugc-ad-script-studio', 'creator-media-kit-generator'];
-const localToolIds = ["csv-privacy-cleaner", "image-metadata-cleaner", "quote-pdf-builder", "gps-area-measurer", "file-duplicate-renamer", "microphone-check", "text-diff-checker", "arduino-pin-checker", "hardware-input-test", "territory-csv-auditor", "qr-campaign-print-pack", "bilingual-invoice-receipt", "ai-answer-visibility-tracker", "image-resize-editor"];
+const localToolIds = ["csv-privacy-cleaner", "image-metadata-cleaner", "quote-pdf-builder", "gps-area-measurer", "file-duplicate-renamer", "microphone-check", "text-diff-checker", "arduino-pin-checker", "hardware-input-test", "territory-csv-auditor", "qr-campaign-print-pack", "bilingual-invoice-receipt", "ai-answer-visibility-tracker", "image-resize-editor", "utm-link-auditor", "social-preview-checker", "social-post-counter", "marketplace-fee-calculator", "email-signature-generator"];
 const { getSeoCopy } = require('./seo-copy');
 const { injectToolActions } = require('./tool-actions');
 const { getRouteMeta, applyRouteMeta } = require('../api/seo-route-meta');
@@ -238,7 +238,7 @@ writePage('index.html', 'en');
 for (const language of languages) writePage(`${language}/index.html`, language);
 // Tool routes belong to the external tool deployments. Do not emit local tool-path
 // index files here, or Vercel's filesystem can shadow the external rewrites.
-for (const staticFile of ['robots.txt', 'google6ddf2b84ffac0dd8.html', 'pratix-standard.css', 'pratix-theme.js', 'manifest.webmanifest', 'sw.js', 'favicon.svg', 'tool-actions.js', 'tools/local-tools/pratix-tool-theme.css', 'tools/qr-code-generator.html', 'tools/llms-txt-generator.html', 'tools/robots-txt-generator.html', 'seller-pocket-sw.js']) {
+for (const staticFile of ['robots.txt', 'google6ddf2b84ffac0dd8.html', 'pratix-standard.css', 'pratix-theme.js', 'manifest.webmanifest', 'sw.js', 'favicon.svg', 'tool-actions.js', 'tools/local-tools/pratix-tool-theme.css', 'tools/local-tools/pratix-tool-kit.css', 'tools/qr-code-generator.html', 'tools/llms-txt-generator.html', 'tools/robots-txt-generator.html', 'seller-pocket-sw.js']) {
   const staticSource = path.join(root, staticFile);
   if (fs.existsSync(staticSource)) {
     fs.mkdirSync(path.dirname(path.join(distPath, staticFile)), { recursive: true });

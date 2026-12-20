@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="Pratix.io">
+  <title>Auditor UTM gratuito – Controllo campagne in blocco</title>
+  <meta name="description" content="Controlla fino a 500 link UTM in una volta. Individua tag mancanti, valori maiuscoli, duplicati e medium insoliti, poi esporta i link corretti in CSV.">
+  <link rel="canonical" href="https://www.pratix.io/it/verifica-link-utm">
+  <link rel="alternate" hreflang="en" href="https://www.pratix.io/en/utm-link-auditor">
+  <link rel="alternate" hreflang="tr" href="https://www.pratix.io/tr/utm-link-denetleyici">
+  <link rel="alternate" hreflang="de" href="https://www.pratix.io/de/utm-link-pruefer">
+  <link rel="alternate" hreflang="fr" href="https://www.pratix.io/fr/audit-liens-utm">
+  <link rel="alternate" hreflang="es" href="https://www.pratix.io/es/auditor-enlaces-utm">
+  <link rel="alternate" hreflang="it" href="https://www.pratix.io/it/verifica-link-utm">
+  <link rel="alternate" hreflang="nl" href="https://www.pratix.io/nl/utm-link-auditor">
+  <link rel="alternate" hreflang="sv" href="https://www.pratix.io/sv/utm-lankgranskare">
+  <link rel="alternate" hreflang="da" href="https://www.pratix.io/da/utm-link-revisor">
+  <link rel="alternate" hreflang="no" href="https://www.pratix.io/no/utm-lenk-kontroll">
+  <link rel="alternate" hreflang="fi" href="https://www.pratix.io/fi/utm-linkki-tarkistin">
+  <link rel="alternate" hreflang="zh" href="https://www.pratix.io/zh/utm-lianjie-shencha">
+  <link rel="alternate" hreflang="pt" href="https://www.pratix.io/pt/auditor-links-utm">
+  <link rel="alternate" hreflang="x-default" href="https://www.pratix.io/en/utm-link-auditor">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pratix.io">
+  <meta property="og:title" content="Auditor UTM gratuito – Controllo campagne in blocco">
+  <meta property="og:description" content="Controlla fino a 500 link UTM in una volta. Individua tag mancanti, valori maiuscoli, duplicati e medium insoliti, poi esporta i link corretti in CSV.">
+  <meta property="og:url" content="https://www.pratix.io/it/verifica-link-utm">
+  <meta property="og:locale" content="it">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Auditor UTM gratuito – Controllo campagne in blocco">
+  <meta name="twitter:description" content="Controlla fino a 500 link UTM in una volta. Individua tag mancanti, valori maiuscoli, duplicati e medium insoliti, poi esporta i link corretti in CSV.">
+  <script type="application/ld+json" data-seo-jsonld="true">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Auditor di link UTM","description":"Controlla fino a 500 link UTM in una volta. Individua tag mancanti, valori maiuscoli, duplicati e medium insoliti, poi esporta i link corretti in CSV.","url":"https://www.pratix.io/it/verifica-link-utm","applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript. Requires HTML5.","inLanguage":"it","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Pratix.io","url":"https://www.pratix.io/"}}</script>
+  <script type="application/ld+json" data-faq-jsonld="true">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"A cosa serve un auditor di link UTM?","acceptedAnswer":{"@type":"Answer","text":"Lo strumento legge ogni URL di campagna nell'elenco e lo confronta con le regole UTM più comuni: verifica che siano presenti sorgente, medium e campagna, che i valori siano scritti in modo uniforme e che non ci siano duplicati o parametri vuoti. Otterrai un elenco chiaro dei problemi e un link corretto suggerito per ogni URL."}},{"@type":"Question","name":"Perché le maiuscole sono importanti nei tag UTM?","acceptedAnswer":{"@type":"Answer","text":"Gli strumenti di analisi in genere considerano i valori esattamente come sono scritti. Perciò “Google”, “google” e “GOOGLE” possono comparire come tre sorgenti diverse. Convertire tutti i valori in minuscolo consente di mantenere una sola sorgente, un solo medium e una sola campagna per canale nei report."}},{"@type":"Question","name":"Quali valori utm_medium sono consigliati?","acceptedAnswer":{"@type":"Answer","text":"Google Analytics suggerisce un insieme ristretto di valori, tra cui cpc, display, email, organic, referral, social, sms e qr. L'auditor segnala gli altri valori, così puoi decidere se sono intenzionali. I medium personalizzati funzionano comunque, ma sono più difficili da raggruppare nei report."}},{"@type":"Question","name":"Posso controllare link da un file CSV?","acceptedAnswer":{"@type":"Answer","text":"Sì. Incolla le righe oppure carica un file CSV o TXT fino a 2 MB. Se la prima riga contiene l'intestazione “url”, “link” o “final url”, viene controllata solo quella colonna. Il CSV esportato include il link originale, lo stato, i problemi e il link suggerito."}},{"@type":"Question","name":"I link delle mie campagne vengono caricati?","acceptedAnswer":{"@type":"Answer","text":"No. Il controllo avviene interamente nel browser. I link non escono mai da questa scheda e non vengono salvati in un account. Pratix.io utilizza solo le normali statistiche del sito per capire come vengono usate le pagine."}}]}</script>
+  <link rel="stylesheet" href="/tools/local-tools/pratix-tool-kit.css">
+</head>
+<body data-pratix-tool="utm-link-auditor">
+<header class="top"><div class="wrap topin"><a class="brand" href="/" aria-label="Pratix.io"><span class="brand-mark" aria-hidden="true">P</span><span>Pratix.io</span></a><nav class="nav"><a href="/">Tutti gli strumenti Pratix</a><label for="siteLanguage">Lingua</label><select id="siteLanguage" aria-label="Lingua"><option value="en">English (EN)</option><option value="tr">Türkçe (TR)</option><option value="de">Deutsch (DE)</option><option value="fr">Français (FR)</option><option value="es">Español (ES)</option><option value="it" selected>Italiano (IT)</option><option value="nl">Nederlands (NL)</option><option value="sv">Svenska (SV)</option><option value="da">Dansk (DA)</option><option value="no">Norsk (NO)</option><option value="fi">Suomi (FI)</option><option value="zh">中文 (ZH)</option><option value="pt">Português (PT)</option></select></nav></div></header>
+<main class="wrap">
+  <section class="hero"><div class="kicker">Controllo gratuito del tracciamento campagne</div><h1>Auditor di link UTM</h1><p>Incolla un elenco di link alle campagne per individuare tag UTM mancanti, valori incoerenti e duplicati. Per ogni URL riceverai un link corretto suggerito, tutto direttamente nel browser.</p></section>
+  <div class="ad-slot" aria-label="Spazio riservato a un annuncio discreto">Spazio riservato a un annuncio discreto</div>
+  <p class="local-note">I dati inseriti vengono elaborati in questa scheda del browser e non vengono caricati su Pratix.io. Pratix.io utilizza le normali statistiche del sito per capire come vengono usate le pagine.</p>
+  <section class="workspace">
+    <article class="panel"><div class="panel-head"><h2>Incolla i link delle campagne</h2></div><div class="panel-body">
+      <label class="field"><span class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">Incolla i link delle campagne</span><textarea id="links" spellcheck="false" placeholder="Un URL per riga oppure una colonna CSV con intestazione “url”…
+https://www.example.com/sale?utm_source=google&amp;utm_medium=cpc&amp;utm_campaign=spring-sale" aria-describedby="linksHint"></textarea><small id="linksHint">Fino a 500 link. Crea nuovi link con il generatore UTM gratuito di Pratix.io.</small></label>
+      <div class="actions"><button class="btn secondary" type="button" id="sampleBtn">Carica un esempio</button><button class="btn ghost" type="button" id="fileBtn">Carica file</button><button class="btn ghost" type="button" id="clearBtn">Cancella</button><input type="file" id="fileInput" accept=".csv,.txt,text/csv,text/plain" hidden></div>
+      <p class="small" style="margin-top:8px">File CSV o TXT fino a 2 MB. La colonna “url” viene rilevata automaticamente.</p>
+      <hr style="border:0;border-top:1px solid #e5e7eb;margin:14px 0">
+      <div class="field-label">Controlli da eseguire</div>
+      <label class="check"><input type="checkbox" id="optLowercase" checked><span>Correggi e converti in minuscolo i valori UTM</span></label>
+      <label class="check"><input type="checkbox" id="optMediums" checked><span>Segnala i valori utm_medium non standard</span></label>
+      <label class="check"><input type="checkbox" id="optOtherIds" checked><span>Segnala gli ID dei clic sugli annunci, come fbclid o gclid</span></label>
+      <div class="actions"><button class="btn" type="button" id="auditBtn">Controlla i link</button></div>
+      <p id="status" class="notice" role="status" aria-live="polite"></p>
+    </div></article>
+    <article class="panel"><div class="panel-head"><h2>Risultati del controllo</h2><div class="actions" style="margin:0"><button class="btn secondary" type="button" id="exportBtn" disabled>Esporta CSV</button><button class="btn ghost" type="button" id="copyFixed" disabled>Copia i link corretti</button></div></div><div class="panel-body">
+      <div class="stats"><div class="stat"><span>Link</span><strong id="statTotal">0</strong></div><div class="stat good"><span>Corretti</span><strong id="statClean">0</strong></div><div class="stat warn"><span>Avvisi</span><strong id="statWarn">0</strong></div><div class="stat bad"><span>Errori</span><strong id="statError">0</strong></div></div>
+      <div class="grid2" style="margin-bottom:14px"><div class="card"><div class="card-head">Medium unici</div><div class="card-body"><div id="mediumList" class="chips" style="margin:0"><span class="small">Nessun valore</span></div></div></div><div class="card"><div class="card-head">Sorgenti uniche</div><div class="card-body"><div id="sourceList" class="chips" style="margin:0"><span class="small">Nessun valore</span></div></div></div></div>
+      <div class="result-box" id="results"><div class="empty" style="margin:8px">Incolla almeno un link, poi avvia il controllo.</div></div>
+    </div></article>
+  </section>
+  <section class="seo-section"><h2>Cosa controlla l&#39;auditor</h2><p class="prose">Ogni link viene controllato per verificare che l&#39;indirizzo sia valido e includa i tre parametri UTM principali (utm_source, utm_medium e utm_campaign), oltre a individuare valori vuoti, lettere maiuscole, spazi, caratteri speciali, parametri ripetuti e nomi di medium insoliti. I link che contengono ID dei clic sugli annunci, come fbclid o gclid, vengono segnalati perché questi ID sono aggiunti dalla piattaforma pubblicitaria e possono essere rimossi quando si copiano i link.</p><h2>Come controllare i link UTM</h2><p class="prose">Incolla un link di campagna per riga oppure carica un file CSV esportato dal foglio delle campagne. Avvia il controllo e consulta la tabella: gli errori impediscono il funzionamento del link, mentre gli avvisi indicano problemi di denominazione che rendono i report più difficili da leggere. La colonna dei link suggeriti mostra una versione corretta con valori in minuscolo e compatibili con gli URL. Copia i link corretti nella piattaforma pubblicitaria, nello strumento email o nel foglio delle campagne.</p><h2>Privacy</h2><p class="prose">I link vengono analizzati in questa scheda del browser e non vengono caricati su Pratix.io. Non serve creare un account. Pratix.io utilizza le normali statistiche del sito per capire come vengono usate le pagine.</p><h2>Consigli per i nomi UTM</h2><p class="prose">Usa sempre le minuscole, mantieni una grafia uniforme per ogni sorgente e medium e non inserire spazi nei valori: è meglio usare un trattino. Concorda un criterio di denominazione con il team, ad esempio per sorgente, medium e campagna, e riutilizzalo per ogni canale, così i report di analisi restano confrontabili nel tempo.</p></section>
+  <section class="faq"><h2>Domande frequenti sull&#39;auditor di link UTM</h2><div>
+      <details><summary>A cosa serve un auditor di link UTM?</summary><p>Lo strumento legge ogni URL di campagna nell&#39;elenco e lo confronta con le regole UTM più comuni: verifica che siano presenti sorgente, medium e campagna, che i valori siano scritti in modo uniforme e che non ci siano duplicati o parametri vuoti. Otterrai un elenco chiaro dei problemi e un link corretto suggerito per ogni URL.</p></details>
+      <details><summary>Perché le maiuscole sono importanti nei tag UTM?</summary><p>Gli strumenti di analisi in genere considerano i valori esattamente come sono scritti. Perciò “Google”, “google” e “GOOGLE” possono comparire come tre sorgenti diverse. Convertire tutti i valori in minuscolo consente di mantenere una sola sorgente, un solo medium e una sola campagna per canale nei report.</p></details>
+      <details><summary>Quali valori utm_medium sono consigliati?</summary><p>Google Analytics suggerisce un insieme ristretto di valori, tra cui cpc, display, email, organic, referral, social, sms e qr. L&#39;auditor segnala gli altri valori, così puoi decidere se sono intenzionali. I medium personalizzati funzionano comunque, ma sono più difficili da raggruppare nei report.</p></details>
+      <details><summary>Posso controllare link da un file CSV?</summary><p>Sì. Incolla le righe oppure carica un file CSV o TXT fino a 2 MB. Se la prima riga contiene l&#39;intestazione “url”, “link” o “final url”, viene controllata solo quella colonna. Il CSV esportato include il link originale, lo stato, i problemi e il link suggerito.</p></details>
+      <details><summary>I link delle mie campagne vengono caricati?</summary><p>No. Il controllo avviene interamente nel browser. I link non escono mai da questa scheda e non vengono salvati in un account. Pratix.io utilizza solo le normali statistiche del sito per capire come vengono usate le pagine.</p></details>
+  </div></section>
+  <div class="ad-slot" aria-label="Spazio riservato a un annuncio discreto">Spazio riservato a un annuncio discreto</div>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/">Pratix.io</a><p>Strumento gratuito per browser di Pratix.io. I dati inseriti restano in questa scheda; le normali statistiche del sito possono registrare le visite alle pagine.</p></div></footer>
+<script type="application/json" id="toolCopy">{"pageTitle":"Auditor UTM gratuito – Controllo campagne in blocco","metaDescription":"Controlla fino a 500 link UTM in una volta. Individua tag mancanti, valori maiuscoli, duplicati e medium insoliti, poi esporta i link corretti in CSV.","allTools":"Tutti gli strumenti Pratix","languageLabel":"Lingua","heroKicker":"Controllo gratuito del tracciamento campagne","heroTitle":"Auditor di link UTM","heroDesc":"Incolla un elenco di link alle campagne per individuare tag UTM mancanti, valori incoerenti e duplicati. Per ogni URL riceverai un link corretto suggerito, tutto direttamente nel browser.","adLabel":"Spazio riservato a un annuncio discreto","localNotice":"I dati inseriti vengono elaborati in questa scheda del browser e non vengono caricati su Pratix.io. Pratix.io utilizza le normali statistiche del sito per capire come vengono usate le pagine.","inputTitle":"Incolla i link delle campagne","inputPlaceholder":"Un URL per riga oppure una colonna CSV con intestazione “url”…\nhttps://www.example.com/sale?utm_source=google\u0026utm_medium=cpc\u0026utm_campaign=spring-sale","inputHint":"Fino a 500 link. Crea nuovi link con il generatore UTM gratuito di Pratix.io.","sampleBtn":"Carica un esempio","fileBtn":"Carica file","clearBtn":"Cancella","fileHint":"File CSV o TXT fino a 2 MB. La colonna “url” viene rilevata automaticamente.","settingsTitle":"Controlli da eseguire","optLowercase":"Correggi e converti in minuscolo i valori UTM","optMediums":"Segnala i valori utm_medium non standard","optOtherIds":"Segnala gli ID dei clic sugli annunci, come fbclid o gclid","auditTitle":"Controlla i link","resultsTitle":"Risultati del controllo","exportCsv":"Esporta CSV","copyFixed":"Copia i link corretti","summaryTotal":"Link","summaryClean":"Corretti","summaryWarn":"Avvisi","summaryError":"Errori","uniqueMediums":"Medium unici","noneYet":"Nessun valore","uniqueSources":"Sorgenti uniche","noInput":"Incolla almeno un link, poi avvia il controllo.","rulesTitle":"Cosa controlla l'auditor","rulesBody":"Ogni link viene controllato per verificare che l'indirizzo sia valido e includa i tre parametri UTM principali (utm_source, utm_medium e utm_campaign), oltre a individuare valori vuoti, lettere maiuscole, spazi, caratteri speciali, parametri ripetuti e nomi di medium insoliti. I link che contengono ID dei clic sugli annunci, come fbclid o gclid, vengono segnalati perché questi ID sono aggiunti dalla piattaforma pubblicitaria e possono essere rimossi quando si copiano i link.","howTitle":"Come controllare i link UTM","howBody":"Incolla un link di campagna per riga oppure carica un file CSV esportato dal foglio delle campagne. Avvia il controllo e consulta la tabella: gli errori impediscono il funzionamento del link, mentre gli avvisi indicano problemi di denominazione che rendono i report più difficili da leggere. La colonna dei link suggeriti mostra una versione corretta con valori in minuscolo e compatibili con gli URL. Copia i link corretti nella piattaforma pubblicitaria, nello strumento email o nel foglio delle campagne.","privacyTitle":"Privacy","privacyBody":"I link vengono analizzati in questa scheda del browser e non vengono caricati su Pratix.io. Non serve creare un account. Pratix.io utilizza le normali statistiche del sito per capire come vengono usate le pagine.","tipsTitle":"Consigli per i nomi UTM","tipsBody":"Usa sempre le minuscole, mantieni una grafia uniforme per ogni sorgente e medium e non inserire spazi nei valori: è meglio usare un trattino. Concorda un criterio di denominazione con il team, ad esempio per sorgente, medium e campagna, e riutilizzalo per ogni canale, così i report di analisi restano confrontabili nel tempo.","faqTitle":"Domande frequenti sull'auditor di link UTM","footer":"Strumento gratuito per browser di Pratix.io. I dati inseriti restano in questa scheda; le normali statistiche del sito possono registrare le visite alle pagine.","noLinks":"Non ci sono ancora link da mostrare.","statusClean":"Corretto","statusWarn":"Avviso","statusError":"Errore","colLink":"Link","colStatus":"Stato","colIssues":"Problemi","colSuggestion":"Link suggerito","auditDoneIssues":"{n} link richiedono attenzione.","auditDoneClean":"Tutti i link sembrano corretti.","fileTooLarge":"Il file supera i 2 MB.","csvDone":"CSV esportato.","copyDone":"Link corretti copiati.","faqQ1":"A cosa serve un auditor di link UTM?","faqQ2":"Perché le maiuscole sono importanti nei tag UTM?","faqQ3":"Quali valori utm_medium sono consigliati?","faqQ4":"Posso controllare link da un file CSV?","faqQ5":"I link delle mie campagne vengono caricati?","faqA1":"Lo strumento legge ogni URL di campagna nell'elenco e lo confronta con le regole UTM più comuni: verifica che siano presenti sorgente, medium e campagna, che i valori siano scritti in modo uniforme e che non ci siano duplicati o parametri vuoti. Otterrai un elenco chiaro dei problemi e un link corretto suggerito per ogni URL.","faqA2":"Gli strumenti di analisi in genere considerano i valori esattamente come sono scritti. Perciò “Google”, “google” e “GOOGLE” possono comparire come tre sorgenti diverse. Convertire tutti i valori in minuscolo consente di mantenere una sola sorgente, un solo medium e una sola campagna per canale nei report.","faqA3":"Google Analytics suggerisce un insieme ristretto di valori, tra cui cpc, display, email, organic, referral, social, sms e qr. L'auditor segnala gli altri valori, così puoi decidere se sono intenzionali. I medium personalizzati funzionano comunque, ma sono più difficili da raggruppare nei report.","faqA4":"Sì. Incolla le righe oppure carica un file CSV o TXT fino a 2 MB. Se la prima riga contiene l'intestazione “url”, “link” o “final url”, viene controllata solo quella colonna. Il CSV esportato include il link originale, lo stato, i problemi e il link suggerito.","faqA5":"No. Il controllo avviene interamente nel browser. I link non escono mai da questa scheda e non vengono salvati in un account. Pratix.io utilizza solo le normali statistiche del sito per capire come vengono usate le pagine.","issueInvalidUrl":"URL non valido","issueNoUtm":"Nessun parametro UTM trovato","issueMissingSource":"Manca utm_source","issueMissingMedium":"Manca utm_medium","issueMissingCampaign":"Manca utm_campaign","issueEmptyValue":"Un parametro UTM è vuoto","issueUppercase":"Lettere maiuscole in un valore UTM","issueSpaces":"Spazi in un valore UTM","issueSpecialChars":"Caratteri speciali in un valore UTM","issueDuplicate":"Un parametro è presente più di una volta","issueNonStandardMedium":"utm_medium non è un valore comune","noteOtherIds":"Contiene ID dei clic sugli annunci (ad esempio fbclid)"}</script>
+<script>
+(()=>{
+  'use strict';
+  const T=JSON.parse(document.getElementById('toolCopy').textContent);
+  const $=id=>document.getElementById(id);
+  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const UTM_KEYS=['utm_source','utm_medium','utm_campaign','utm_term','utm_content','utm_id'];
+  const REQUIRED=[['utm_source','issueMissingSource'],['utm_medium','issueMissingMedium'],['utm_campaign','issueMissingCampaign']];
+  const OTHER_IDS=['fbclid','gclid','dclid','gbraid','wbraid','msclkid','ttclid','yclid','twclid','li_fat_id','igshid'];
+  const KNOWN_MEDIUMS=['cpc','ppc','paid','paid-search','paid-search-ads','paid-search-ppc','display','banner','retargeting','social','paid-social','social-paid','social-media','paid-organic-social','organic-social','video','influencer','affiliate','referral','email','newsletter','e-newsletter','sms','push','qr','print','offline','podcast','webinar','content','seo','cpm','cpa'];
+  const SAMPLE=['https://www.pratix.io/tr/utm-olusturucu?utm_source=Google&utm_medium=cpc&utm_campaign=Yaz-2026','https://www.pratix.io/pricing?utm_source=newsletter&utm_medium=email','https://www.pratix.io/blog/post?utm_source=instagram&utm_campaign=launch&utm_campaign=launch-2','https://www.pratix.io/shop?utm_source=facebook&utm_medium=paid+social&utm_campaign= &utm_content=hero','https://www.pratix.io/docs?utm_source=LinkedIn&utm_medium=Social&utm_campaign=docs_q3&fbclid=abc123','https://www.pratix.io/deals?utm_source=twitter&utm_medium=socmed&utm_campaign=deals!2026','www.pratix.io/help?utm_source=qr&utm_medium=offline&utm_campaign=fair'];
+  let report=[];
+
+  function say(message,kind=''){const node=$('status');node.textContent=message||'';node.className=`notice${kind?' '+kind:''}`}
+
+  function slugValue(value){return String(value).trim().toLowerCase().replace(/\s+/g,'-').replace(/[^\p{L}\p{N}_.~%-]+/gu,'-').replace(/-{2,}/g,'-').replace(/^-+|-+$/g,'')}
+
+  function parseLines(text){
+    return String(text||'').split(/\r?\n/).map(line=>line.trim()).filter(line=>line&&line!=='url');
+  }
+
+  function csvColumn(text){
+    const first=parseLines(text)[0]||'';
+    if(!first.includes(','))return 0;
+    const header=first.split(',').map(cell=>cell.replace(/^"|"$/g,'').trim().toLowerCase());
+    const index=header.findIndex(name=>name==='url'||name==='link'||name==='final url'||name==='website url');
+    return index>=0?index:-1;
+  }
+
+  function extractUrls(text){
+    const column=csvColumn(text);
+    if(column<0)return parseLines(text);
+    return String(text).split(/\r?\n/).slice(1).map(line=>{
+      const cell=(line.match(/("([^"]|"")*"|[^,]*)/g)||[])[column]||'';
+      return cell.replace(/^"|"$/g,'').replaceAll('""','"').trim();
+    }).filter(Boolean);
+  }
+
+  function auditOne(raw){
+    const issues=[];const level={error:false,warn:false};
+    const add=(key,kind)=>{issues.push(key);level[kind]=true};
+    let url;
+    try{url=new URL(/^https?:\/\//i.test(raw)?raw:`https://${raw}`)}catch{add('issueInvalidUrl','error');return {raw,url:null,issues,status:'error',suggestion:''}}
+    const entries=[...url.searchParams.entries()];
+    const counts={};entries.forEach(([key])=>counts[key]=(counts[key]||0)+1);
+    const hasUtm=entries.some(([key])=>key.startsWith('utm_'));
+    if(!hasUtm)add('issueNoUtm','warn');
+    for(const [key,keyName] of REQUIRED){
+      if(!entries.some(([k])=>k===key))add(keyName,'warn');
+    }
+    if(Object.values(counts).some(count=>count>1))add('issueDuplicate','warn');
+    const next=new URL(url.toString());
+    for(const [key,value] of entries){
+      if(!UTM_KEYS.includes(key))continue;
+      const trimmed=value.trim();
+      if(!trimmed){add('issueEmptyValue','warn');continue}
+      if(/[A-Z]/.test(value)&&value===trimmed)add('issueUppercase','warn');
+      if(/\s/.test(value))add('issueSpaces','warn');
+      if(/[^A-Za-z0-9._~%-]/.test(value))add('issueSpecialChars','warn');
+    }
+    const medium=url.searchParams.get('utm_medium');
+    if(medium&&$('optMediums').checked&&!KNOWN_MEDIUMS.includes(medium.trim().toLowerCase().replace(/\s+/g,'-')))add('issueNonStandardMedium','warn');
+    const otherIds=entries.map(([key])=>key).filter(key=>OTHER_IDS.includes(key.toLowerCase()));
+    if(otherIds.length&&$('optOtherIds').checked)add('noteOtherIds','warn');
+    const cleanKeys=[...new Set(UTM_KEYS.concat(entries.map(([key])=>key).filter(key=>key.startsWith('utm_')||OTHER_IDS.includes(key.toLowerCase())).sort()))];
+    const out=new URL(url.toString());
+    out.search='';
+    for(const key of cleanKeys){
+      const values=url.searchParams.getAll(key);
+      if(!values.length)continue;
+      let value=values[0];
+      if(UTM_KEYS.includes(key)){value=slugValue(value);if(!value)continue}
+      if($('optLowercase').checked&&UTM_KEYS.includes(key))value=value.toLowerCase();
+      out.searchParams.append(key,value);
+    }
+    const suggestion=out.toString();
+    const uniqueIssues=[...new Set(issues)];
+    const status=level.error?'error':(level.warn?'warn':'clean');
+    return {raw,url,issues:uniqueIssues,status,suggestion,otherIds};
+  }
+
+  function render(){
+    const box=$('results');
+    if(!report.length){box.innerHTML=`<div class="empty" style="margin:8px">${esc(T.noLinks)}</div>`;return}
+    const rows=report.map(item=>{
+      const badge=item.status==='clean'?`<span class="badge ok">${esc(T.statusClean)}</span>`:item.status==='warn'?`<span class="badge warn">${esc(T.statusWarn)}</span>`:`<span class="badge bad">${esc(T.statusError)}</span>`;
+      const issues=item.issues.length?`<ul class="issue-list">${item.issues.map(key=>`<li>${esc(T[key]||key)}</li>`).join('')}</ul>`:'—';
+      const suggestion=item.status==='clean'||!item.suggestion?'—':`<code>${esc(item.suggestion)}</code>`;
+      return `<tr><td><code>${esc(item.raw)}</code></td><td>${badge}</td><td>${issues}</td><td>${suggestion}</td></tr>`;
+    }).join('');
+    box.innerHTML=`<table class="data"><thead><tr><th>${esc(T.colLink)}</th><th>${esc(T.colStatus)}</th><th>${esc(T.colIssues)}</th><th>${esc(T.colSuggestion)}</th></tr></thead><tbody>${rows}</tbody></table>`;
+  }
+
+  function chips(values){const list=Object.entries(values).sort((a,b)=>b[1]-a[1]);return list.length?list.map(([value,count])=>`<span class="chip" style="cursor:default">${esc(value)} · ${count}</span>`).join(''):`<span class="small">${esc(T.noneYet)}</span>`}
+
+  function summarize(){
+    const clean=report.filter(item=>item.status==='clean').length;
+    const warn=report.filter(item=>item.status==='warn').length;
+    const error=report.filter(item=>item.status==='error').length;
+    $('statTotal').textContent=report.length;$('statClean').textContent=clean;$('statWarn').textContent=warn;$('statError').textContent=error;
+    const mediums={},sources={};
+    report.forEach(({url})=>{if(!url)return;const medium=url.searchParams.get('utm_medium')?.trim();const source=url.searchParams.get('utm_source')?.trim();if(medium)mediums[medium.toLowerCase()]=(mediums[medium.toLowerCase()]||0)+1;if(source)sources[source.toLowerCase()]=(sources[source.toLowerCase()]||0)+1});
+    $('mediumList').innerHTML=chips(mediums);$('sourceList').innerHTML=chips(sources);
+    $('exportBtn').disabled=!report.length;$('copyFixed').disabled=!report.some(item=>item.status!=='error');
+  }
+
+  function run(){
+    const lines=extractUrls($('links').value);
+    if(!lines.length){report=[];render();summarize();say(T.noInput,'error');return}
+    report=lines.slice(0,500).map(auditOne);
+    render();summarize();
+    const problems=report.filter(item=>item.status!=='clean').length;
+    say(problems?T.auditDoneIssues.replace('{n}',problems):T.auditDoneClean,'ok');
+  }
+
+  function csvCell(value){return `"${String(value).replaceAll('"','""')}"`}
+  function download(name,text,type){const blob=new Blob([text],{type});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500)}
+  async function copyText(text){try{await navigator.clipboard.writeText(text);return true}catch{const area=document.createElement('textarea');area.value=text;area.style.position='fixed';area.style.opacity='0';document.body.append(area);area.select();const ok=document.execCommand('copy');area.remove();return ok}}
+
+  $('auditBtn').addEventListener('click',run);
+  $('sampleBtn').addEventListener('click',()=>{$('links').value=SAMPLE.join('\n');run()});
+  $('clearBtn').addEventListener('click',()=>{$('links').value='';report=[];render();summarize();say('')});
+  $('fileBtn').addEventListener('click',()=>$('fileInput').click());
+  $('fileInput').addEventListener('change',async()=>{const file=$('fileInput').files[0];if(!file)return;if(file.size>2*1024*1024){say(T.fileTooLarge,'error');$('fileInput').value='';return}const text=await file.text();const lines=extractUrls(text);$('links').value=lines.join('\n');$('fileInput').value='';run()});
+  $('exportBtn').addEventListener('click',()=>{const header=['url','status','issues','suggested_url'];const rows=report.map(item=>[item.raw,item.status,item.issues.map(key=>T[key]||key).join(' | '),item.status==='clean'?'':item.suggestion]);const csv='\ufeff'+[header,...rows].map(row=>row.map(csvCell).join(',')).join('\r\n');download('pratix-utm-audit.csv',csv,'text/csv;charset=utf-8');say(T.csvDone,'ok')});
+  $('copyFixed').addEventListener('click',async()=>{const text=report.filter(item=>item.status!=='error').map(item=>item.status==='clean'?item.raw:item.suggestion).join('\n');if(await copyText(text))say(T.copyDone,'ok')});
+  ['optLowercase','optMediums','optOtherIds'].forEach(id=>$(id).addEventListener('change',()=>{if(report.length)run()}));
+  $('links').addEventListener('paste',()=>setTimeout(run,0));
+  render();
+})();
+</script>
+<script type="application/json" id="localizedRoutes">{"en":"utm-link-auditor","tr":"utm-link-denetleyici","de":"utm-link-pruefer","fr":"audit-liens-utm","es":"auditor-enlaces-utm","it":"verifica-link-utm","nl":"utm-link-auditor","sv":"utm-lankgranskare","da":"utm-link-revisor","no":"utm-lenk-kontroll","fi":"utm-linkki-tarkistin","zh":"utm-lianjie-shencha","pt":"auditor-links-utm"}</script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="__LANG__">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="Pratix.io">
+  <title>__PAGE_TITLE__</title>
+  <meta name="description" content="__META_DESCRIPTION__">
+  <link rel="canonical" href="__CANONICAL__">
+  __ALT_LINKS__
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pratix.io">
+  <meta property="og:title" content="__PAGE_TITLE__">
+  <meta property="og:description" content="__META_DESCRIPTION__">
+  <meta property="og:url" content="__CANONICAL__">
+  <meta property="og:locale" content="__LANG__">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="__PAGE_TITLE__">
+  <meta name="twitter:description" content="__META_DESCRIPTION__">
+  __APP_SCHEMA__
+  __FAQ_SCHEMA__
+  <link rel="stylesheet" href="/tools/local-tools/pratix-tool-kit.css">
+</head>
+<body data-pratix-tool="__TOOL_ID__">
+<header class="top"><div class="wrap topin"><a class="brand" href="/" aria-label="Pratix.io"><span class="brand-mark" aria-hidden="true">P</span><span>Pratix.io</span></a><nav class="nav"><a href="/">__ALL_TOOLS__</a><label for="siteLanguage">__LANGUAGE_LABEL__</label><select id="siteLanguage" aria-label="__LANGUAGE_LABEL__">__SITE_LANGUAGE_OPTIONS__</select></nav></div></header>
+<main class="wrap">
+  <section class="hero"><div class="kicker">__HERO_KICKER__</div><h1>__HERO_TITLE__</h1><p>__HERO_DESC__</p></section>
+  <div class="ad-slot" aria-label="__AD_LABEL__">__AD_LABEL__</div>
+  <p class="local-note">__LOCAL_NOTICE__</p>
+  <section class="workspace">
+    <article class="panel"><div class="panel-head"><h2>__INPUT_TITLE__</h2></div><div class="panel-body">
+      <label class="field"><span class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">__INPUT_TITLE__</span><textarea id="links" spellcheck="false" placeholder="__INPUT_PLACEHOLDER__" aria-describedby="linksHint"></textarea><small id="linksHint">__INPUT_HINT__</small></label>
+      <div class="actions"><button class="btn secondary" type="button" id="sampleBtn">__SAMPLE_BTN__</button><button class="btn ghost" type="button" id="fileBtn">__FILE_BTN__</button><button class="btn ghost" type="button" id="clearBtn">__CLEAR_BTN__</button><input type="file" id="fileInput" accept=".csv,.txt,text/csv,text/plain" hidden></div>
+      <p class="small" style="margin-top:8px">__FILE_HINT__</p>
+      <hr style="border:0;border-top:1px solid #e5e7eb;margin:14px 0">
+      <div class="field-label">__SETTINGS_TITLE__</div>
+      <label class="check"><input type="checkbox" id="optLowercase" checked><span>__OPT_LOWERCASE__</span></label>
+      <label class="check"><input type="checkbox" id="optMediums" checked><span>__OPT_MEDIUMS__</span></label>
+      <label class="check"><input type="checkbox" id="optOtherIds" checked><span>__OPT_OTHER_IDS__</span></label>
+      <div class="actions"><button class="btn" type="button" id="auditBtn">__AUDIT_TITLE__</button></div>
+      <p id="status" class="notice" role="status" aria-live="polite"></p>
+    </div></article>
+    <article class="panel"><div class="panel-head"><h2>__RESULTS_TITLE__</h2><div class="actions" style="margin:0"><button class="btn secondary" type="button" id="exportBtn" disabled>__EXPORT_CSV__</button><button class="btn ghost" type="button" id="copyFixed" disabled>__COPY_FIXED__</button></div></div><div class="panel-body">
+      <div class="stats"><div class="stat"><span>__SUMMARY_TOTAL__</span><strong id="statTotal">0</strong></div><div class="stat good"><span>__SUMMARY_CLEAN__</span><strong id="statClean">0</strong></div><div class="stat warn"><span>__SUMMARY_WARN__</span><strong id="statWarn">0</strong></div><div class="stat bad"><span>__SUMMARY_ERROR__</span><strong id="statError">0</strong></div></div>
+      <div class="grid2" style="margin-bottom:14px"><div class="card"><div class="card-head">__UNIQUE_MEDIUMS__</div><div class="card-body"><div id="mediumList" class="chips" style="margin:0"><span class="small">__NONE_YET__</span></div></div></div><div class="card"><div class="card-head">__UNIQUE_SOURCES__</div><div class="card-body"><div id="sourceList" class="chips" style="margin:0"><span class="small">__NONE_YET__</span></div></div></div></div>
+      <div class="result-box" id="results"><div class="empty" style="margin:8px">__NO_INPUT__</div></div>
+    </div></article>
+  </section>
+  <section class="seo-section"><h2>__RULES_TITLE__</h2><p class="prose">__RULES_BODY__</p><h2>__HOW_TITLE__</h2><p class="prose">__HOW_BODY__</p><h2>__PRIVACY_TITLE__</h2><p class="prose">__PRIVACY_BODY__</p><h2>__TIPS_TITLE__</h2><p class="prose">__TIPS_BODY__</p></section>
+  <section class="faq"><h2>__FAQ_TITLE__</h2><div>
+      __FAQ_BLOCKS__
+  </div></section>
+  <div class="ad-slot" aria-label="__AD_LABEL__">__AD_LABEL__</div>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/">Pratix.io</a><p>__FOOTER__</p></div></footer>
+<script type="application/json" id="toolCopy">__COPY_JSON__</script>
+<script>
+(()=>{
+  'use strict';
+  const T=JSON.parse(document.getElementById('toolCopy').textContent);
+  const $=id=>document.getElementById(id);
+  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const UTM_KEYS=['utm_source','utm_medium','utm_campaign','utm_term','utm_content','utm_id'];
+  const REQUIRED=[['utm_source','issueMissingSource'],['utm_medium','issueMissingMedium'],['utm_campaign','issueMissingCampaign']];
+  const OTHER_IDS=['fbclid','gclid','dclid','gbraid','wbraid','msclkid','ttclid','yclid','twclid','li_fat_id','igshid'];
+  const KNOWN_MEDIUMS=['cpc','ppc','paid','paid-search','paid-search-ads','paid-search-ppc','display','banner','retargeting','social','paid-social','social-paid','social-media','paid-organic-social','organic-social','video','influencer','affiliate','referral','email','newsletter','e-newsletter','sms','push','qr','print','offline','podcast','webinar','content','seo','cpm','cpa'];
+  const SAMPLE=['https://www.pratix.io/tr/utm-olusturucu?utm_source=Google&utm_medium=cpc&utm_campaign=Yaz-2026','https://www.pratix.io/pricing?utm_source=newsletter&utm_medium=email','https://www.pratix.io/blog/post?utm_source=instagram&utm_campaign=launch&utm_campaign=launch-2','https://www.pratix.io/shop?utm_source=facebook&utm_medium=paid+social&utm_campaign= &utm_content=hero','https://www.pratix.io/docs?utm_source=LinkedIn&utm_medium=Social&utm_campaign=docs_q3&fbclid=abc123','https://www.pratix.io/deals?utm_source=twitter&utm_medium=socmed&utm_campaign=deals!2026','www.pratix.io/help?utm_source=qr&utm_medium=offline&utm_campaign=fair'];
+  let report=[];
+
+  function say(message,kind=''){const node=$('status');node.textContent=message||'';node.className=`notice${kind?' '+kind:''}`}
+
+  function slugValue(value){return String(value).trim().toLowerCase().replace(/\s+/g,'-').replace(/[^\p{L}\p{N}_.~%-]+/gu,'-').replace(/-{2,}/g,'-').replace(/^-+|-+$/g,'')}
+
+  function parseLines(text){
+    return String(text||'').split(/\r?\n/).map(line=>line.trim()).filter(line=>line&&line!=='url');
+  }
+
+  function csvColumn(text){
+    const first=parseLines(text)[0]||'';
+    if(!first.includes(','))return 0;
+    const header=first.split(',').map(cell=>cell.replace(/^"|"$/g,'').trim().toLowerCase());
+    const index=header.findIndex(name=>name==='url'||name==='link'||name==='final url'||name==='website url');
+    return index>=0?index:-1;
+  }
+
+  function extractUrls(text){
+    const column=csvColumn(text);
+    if(column<0)return parseLines(text);
+    return String(text).split(/\r?\n/).slice(1).map(line=>{
+      const cell=(line.match(/("([^"]|"")*"|[^,]*)/g)||[])[column]||'';
+      return cell.replace(/^"|"$/g,'').replaceAll('""','"').trim();
+    }).filter(Boolean);
+  }
+
+  function auditOne(raw){
+    const issues=[];const level={error:false,warn:false};
+    const add=(key,kind)=>{issues.push(key);level[kind]=true};
+    let url;
+    try{url=new URL(/^https?:\/\//i.test(raw)?raw:`https://${raw}`)}catch{add('issueInvalidUrl','error');return {raw,url:null,issues,status:'error',suggestion:''}}
+    const entries=[...url.searchParams.entries()];
+    const counts={};entries.forEach(([key])=>counts[key]=(counts[key]||0)+1);
+    const hasUtm=entries.some(([key])=>key.startsWith('utm_'));
+    if(!hasUtm)add('issueNoUtm','warn');
+    for(const [key,keyName] of REQUIRED){
+      if(!entries.some(([k])=>k===key))add(keyName,'warn');
+    }
+    if(Object.values(counts).some(count=>count>1))add('issueDuplicate','warn');
+    const next=new URL(url.toString());
+    for(const [key,value] of entries){
+      if(!UTM_KEYS.includes(key))continue;
+      const trimmed=value.trim();
+      if(!trimmed){add('issueEmptyValue','warn');continue}
+      if(/[A-Z]/.test(value)&&value===trimmed)add('issueUppercase','warn');
+      if(/\s/.test(value))add('issueSpaces','warn');
+      if(/[^A-Za-z0-9._~%-]/.test(value))add('issueSpecialChars','warn');
+    }
+    const medium=url.searchParams.get('utm_medium');
+    if(medium&&$('optMediums').checked&&!KNOWN_MEDIUMS.includes(medium.trim().toLowerCase().replace(/\s+/g,'-')))add('issueNonStandardMedium','warn');
+    const otherIds=entries.map(([key])=>key).filter(key=>OTHER_IDS.includes(key.toLowerCase()));
+    if(otherIds.length&&$('optOtherIds').checked)add('noteOtherIds','warn');
+    const cleanKeys=[...new Set(UTM_KEYS.concat(entries.map(([key])=>key).filter(key=>key.startsWith('utm_')||OTHER_IDS.includes(key.toLowerCase())).sort()))];
+    const out=new URL(url.toString());
+    out.search='';
+    for(const key of cleanKeys){
+      const values=url.searchParams.getAll(key);
+      if(!values.length)continue;
+      let value=values[0];
+      if(UTM_KEYS.includes(key)){value=slugValue(value);if(!value)continue}
+      if($('optLowercase').checked&&UTM_KEYS.includes(key))value=value.toLowerCase();
+      out.searchParams.append(key,value);
+    }
+    const suggestion=out.toString();
+    const uniqueIssues=[...new Set(issues)];
+    const status=level.error?'error':(level.warn?'warn':'clean');
+    return {raw,url,issues:uniqueIssues,status,suggestion,otherIds};
+  }
+
+  function render(){
+    const box=$('results');
+    if(!report.length){box.innerHTML=`<div class="empty" style="margin:8px">${esc(T.noLinks)}</div>`;return}
+    const rows=report.map(item=>{
+      const badge=item.status==='clean'?`<span class="badge ok">${esc(T.statusClean)}</span>`:item.status==='warn'?`<span class="badge warn">${esc(T.statusWarn)}</span>`:`<span class="badge bad">${esc(T.statusError)}</span>`;
+      const issues=item.issues.length?`<ul class="issue-list">${item.issues.map(key=>`<li>${esc(T[key]||key)}</li>`).join('')}</ul>`:'—';
+      const suggestion=item.status==='clean'||!item.suggestion?'—':`<code>${esc(item.suggestion)}</code>`;
+      return `<tr><td><code>${esc(item.raw)}</code></td><td>${badge}</td><td>${issues}</td><td>${suggestion}</td></tr>`;
+    }).join('');
+    box.innerHTML=`<table class="data"><thead><tr><th>${esc(T.colLink)}</th><th>${esc(T.colStatus)}</th><th>${esc(T.colIssues)}</th><th>${esc(T.colSuggestion)}</th></tr></thead><tbody>${rows}</tbody></table>`;
+  }
+
+  function chips(values){const list=Object.entries(values).sort((a,b)=>b[1]-a[1]);return list.length?list.map(([value,count])=>`<span class="chip" style="cursor:default">${esc(value)} · ${count}</span>`).join(''):`<span class="small">${esc(T.noneYet)}</span>`}
+
+  function summarize(){
+    const clean=report.filter(item=>item.status==='clean').length;
+    const warn=report.filter(item=>item.status==='warn').length;
+    const error=report.filter(item=>item.status==='error').length;
+    $('statTotal').textContent=report.length;$('statClean').textContent=clean;$('statWarn').textContent=warn;$('statError').textContent=error;
+    const mediums={},sources={};
+    report.forEach(({url})=>{if(!url)return;const medium=url.searchParams.get('utm_medium')?.trim();const source=url.searchParams.get('utm_source')?.trim();if(medium)mediums[medium.toLowerCase()]=(mediums[medium.toLowerCase()]||0)+1;if(source)sources[source.toLowerCase()]=(sources[source.toLowerCase()]||0)+1});
+    $('mediumList').innerHTML=chips(mediums);$('sourceList').innerHTML=chips(sources);
+    $('exportBtn').disabled=!report.length;$('copyFixed').disabled=!report.some(item=>item.status!=='error');
+  }
+
+  function run(){
+    const lines=extractUrls($('links').value);
+    if(!lines.length){report=[];render();summarize();say(T.noInput,'error');return}
+    report=lines.slice(0,500).map(auditOne);
+    render();summarize();
+    const problems=report.filter(item=>item.status!=='clean').length;
+    say(problems?T.auditDoneIssues.replace('{n}',problems):T.auditDoneClean,'ok');
+  }
+
+  function csvCell(value){return `"${String(value).replaceAll('"','""')}"`}
+  function download(name,text,type){const blob=new Blob([text],{type});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500)}
+  async function copyText(text){try{await navigator.clipboard.writeText(text);return true}catch{const area=document.createElement('textarea');area.value=text;area.style.position='fixed';area.style.opacity='0';document.body.append(area);area.select();const ok=document.execCommand('copy');area.remove();return ok}}
+
+  $('auditBtn').addEventListener('click',run);
+  $('sampleBtn').addEventListener('click',()=>{$('links').value=SAMPLE.join('\n');run()});
+  $('clearBtn').addEventListener('click',()=>{$('links').value='';report=[];render();summarize();say('')});
+  $('fileBtn').addEventListener('click',()=>$('fileInput').click());
+  $('fileInput').addEventListener('change',async()=>{const file=$('fileInput').files[0];if(!file)return;if(file.size>2*1024*1024){say(T.fileTooLarge,'error');$('fileInput').value='';return}const text=await file.text();const lines=extractUrls(text);$('links').value=lines.join('\n');$('fileInput').value='';run()});
+  $('exportBtn').addEventListener('click',()=>{const header=['url','status','issues','suggested_url'];const rows=report.map(item=>[item.raw,item.status,item.issues.map(key=>T[key]||key).join(' | '),item.status==='clean'?'':item.suggestion]);const csv='\ufeff'+[header,...rows].map(row=>row.map(csvCell).join(',')).join('\r\n');download('pratix-utm-audit.csv',csv,'text/csv;charset=utf-8');say(T.csvDone,'ok')});
+  $('copyFixed').addEventListener('click',async()=>{const text=report.filter(item=>item.status!=='error').map(item=>item.status==='clean'?item.raw:item.suggestion).join('\n');if(await copyText(text))say(T.copyDone,'ok')});
+  ['optLowercase','optMediums','optOtherIds'].forEach(id=>$(id).addEventListener('change',()=>{if(report.length)run()}));
+  $('links').addEventListener('paste',()=>setTimeout(run,0));
+  render();
+})();
+</script>
+<script type="application/json" id="localizedRoutes">__ROUTES_JSON__</script>
+</body>
+</html>

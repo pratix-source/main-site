@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="Pratix.io">
+  <title>Free Link Preview &amp; Open Graph Checker</title>
+  <meta name="description" content="See how a page looks on Google, Facebook, X, LinkedIn, WhatsApp and Slack. Paste the page source or fill in the fields, audit Open Graph tags and fix them.">
+  <link rel="canonical" href="https://www.pratix.io/en/social-link-preview-checker">
+  <link rel="alternate" hreflang="en" href="https://www.pratix.io/en/social-link-preview-checker">
+  <link rel="alternate" hreflang="tr" href="https://www.pratix.io/tr/sosyal-link-onizleme-kontrolu">
+  <link rel="alternate" hreflang="de" href="https://www.pratix.io/de/social-link-vorschau-pruefer">
+  <link rel="alternate" hreflang="fr" href="https://www.pratix.io/fr/verificateur-apercu-liens-sociaux">
+  <link rel="alternate" hreflang="es" href="https://www.pratix.io/es/comprobador-vista-previa-enlaces-sociales">
+  <link rel="alternate" hreflang="it" href="https://www.pratix.io/it/verifica-anteprima-link-social">
+  <link rel="alternate" hreflang="nl" href="https://www.pratix.io/nl/social-link-voorbeeld-checker">
+  <link rel="alternate" hreflang="sv" href="https://www.pratix.io/sv/social-lankforhandsvisning-kontroll">
+  <link rel="alternate" hreflang="da" href="https://www.pratix.io/da/social-link-forhaandsvisning-kontrol">
+  <link rel="alternate" hreflang="no" href="https://www.pratix.io/no/sosial-lenk-forhandsvisning-kontroll">
+  <link rel="alternate" hreflang="fi" href="https://www.pratix.io/fi/sosiaalinen-linkin-esikatselu-tarkistin">
+  <link rel="alternate" hreflang="zh" href="https://www.pratix.io/zh/shejiao-lianjie-yulan-jiancha">
+  <link rel="alternate" hreflang="pt" href="https://www.pratix.io/pt/verificador-previa-links-sociais">
+  <link rel="alternate" hreflang="x-default" href="https://www.pratix.io/en/social-link-preview-checker">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pratix.io">
+  <meta property="og:title" content="Free Link Preview &amp; Open Graph Checker">
+  <meta property="og:description" content="See how a page looks on Google, Facebook, X, LinkedIn, WhatsApp and Slack. Paste the page source or fill in the fields, audit Open Graph tags and fix them.">
+  <meta property="og:url" content="https://www.pratix.io/en/social-link-preview-checker">
+  <meta property="og:locale" content="en">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Free Link Preview &amp; Open Graph Checker">
+  <meta name="twitter:description" content="See how a page looks on Google, Facebook, X, LinkedIn, WhatsApp and Slack. Paste the page source or fill in the fields, audit Open Graph tags and fix them.">
+  <script type="application/ld+json" data-seo-jsonld="true">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Social Link Preview Checker","description":"See how a page looks on Google, Facebook, X, LinkedIn, WhatsApp and Slack. Paste the page source or fill in the fields, audit Open Graph tags and fix them.","url":"https://www.pratix.io/en/social-link-preview-checker","applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript. Requires HTML5.","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Pratix.io","url":"https://www.pratix.io/"}}</script>
+  <script type="application/ld+json" data-faq-jsonld="true">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is an Open Graph preview?","acceptedAnswer":{"@type":"Answer","text":"When someone shares your link, platforms such as Facebook, LinkedIn, WhatsApp and Slack read the Open Graph tags in your page head to build a card with a title, description and image. X uses the Twitter card tags and falls back to Open Graph. If the tags are missing or empty, the card looks blank or generic."}},{"@type":"Question","name":"Does the checker visit my website?","acceptedAnswer":{"@type":"Answer","text":"No. Pratix.io does not fetch your page. You paste the head section yourself, and the checker parses it in the browser. This also means the preview shows the tags exactly as you pasted them, not what a crawler would see after redirects or logins."}},{"@type":"Question","name":"Why does my shared link still look old?","acceptedAnswer":{"@type":"Answer","text":"Social networks cache link cards, sometimes for days. After you change your tags, refresh the cache with the platform's debugger, such as the Facebook Sharing Debugger, the LinkedIn Post Inspector or the X Card validator. New links without a cache will use the latest tags."}},{"@type":"Question","name":"What size should my social image be?","acceptedAnswer":{"@type":"Answer","text":"A 1200 × 630 pixel image with a 1.91:1 ratio works well for Facebook, LinkedIn, X and WhatsApp. Keep important text and logos away from the edges, stay under a few hundred kilobytes, and always give the image descriptive alt text for accessibility."}},{"@type":"Question","name":"Do I need the full page source?","acceptedAnswer":{"@type":"Answer","text":"No. Only the head section with title and meta tags is needed, but a full page also works because the checker only reads the relevant tags. If you cannot open the source, use manual entry and type the URL, title, description and image URL."}}]}</script>
+  <link rel="stylesheet" href="/tools/local-tools/pratix-tool-kit.css">
+  <style>
+    .g-preview{padding:12px;font-family:Arial,sans-serif}.g-url{display:flex;align-items:center;gap:7px;font-size:12px;color:#4d5156}.g-fav{width:20px;height:20px;border-radius:50%;background:#e7efff;display:grid;place-items:center;color:#2255ce;font:800 10px/1 Arial}.g-title{color:#1a0dab;font-size:18px;line-height:1.3;margin:5px 0 2px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.g-desc{color:#4d5156;font-size:13px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .img-box{aspect-ratio:1.91/1;background:#eef1f5 repeating-conic-gradient(#eef1f5 0 25%,#f8fafc 0 50%) 50%/16px 16px;display:grid;place-items:center;color:#98a2b3;font-size:11px;text-align:center;padding:8px;overflow:hidden}.img-box img{width:100%;height:100%;object-fit:cover;display:block}
+    .fb-card{border:1px solid #e4e6eb;border-radius:8px;overflow:hidden;background:#f0f2f5}.fb-body{padding:10px 12px;background:#f0f2f5}.fb-domain{font-size:11px;color:#65676b;text-transform:uppercase;letter-spacing:.02em}.fb-title{font-size:15px;font-weight:700;color:#050505;margin:3px 0;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.fb-desc{font-size:12.5px;color:#65676b;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .x-card{border:1px solid #cfd9de;border-radius:16px;overflow:hidden}.x-body{padding:10px 12px}.x-domain{font-size:12px;color:#536471}.x-title{font-size:14.5px;font-weight:700;color:#0f1419;margin:2px 0;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.x-desc{font-size:13px;color:#536471;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .li-card{border:1px solid #d6dbe1;border-radius:8px;overflow:hidden;background:#f9fafb}.li-body{padding:10px 12px}.li-title{font-size:14px;font-weight:700;color:#000;margin:0 0 3px}.li-desc{font-size:12px;color:#666;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .wa-card{display:grid;grid-template-columns:76px 1fr;gap:10px;padding:8px;border:1px solid #e1e5ea;border-radius:8px;background:#fff}.wa-thumb{width:76px;height:76px;border-radius:6px;overflow:hidden;background:#eef1f5;display:grid;place-items:center;color:#98a2b3;font-size:9px;text-align:center}.wa-thumb img{width:100%;height:100%;object-fit:cover}.wa-title{font-size:13.5px;font-weight:650;color:#111b21;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.wa-desc{font-size:12px;color:#667781;margin-top:2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.wa-domain{font-size:11px;color:#8696a0;margin-top:3px}
+    .slack-card{display:grid;grid-template-columns:74px 1fr;gap:12px;padding:12px;border:1px solid #e0e0e0;border-left:4px solid #1d9bd1;border-radius:6px;background:#fff}.slack-thumb{width:74px;height:74px;border-radius:4px;overflow:hidden;background:#f3f4f6;display:grid;place-items:center;color:#98a2b3;font-size:9px;text-align:center}.slack-thumb img{width:100%;height:100%;object-fit:cover}.slack-site{font-size:13px;font-weight:800;color:#1d1c1d}.slack-title{font-size:13px;color:#1264a3;font-weight:700;margin:2px 0}.slack-desc{font-size:12.5px;color:#616061;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+    .score-row{display:flex;align-items:center;gap:12px;margin:0 0 14px}.score-ring{flex:0 0 62px;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;font-weight:850;font-size:18px;background:conic-gradient(var(--ring,#22c55e) calc(var(--p,0)*1%),#eef1f5 0)}
+    .score-ring i{width:50px;height:50px;border-radius:50%;background:#fff;display:grid;place-items:center;font-style:normal}
+    .toggle-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 0 0;flex-wrap:wrap}
+  </style>
+</head>
+<body data-pratix-tool="social-preview-checker">
+<header class="top"><div class="wrap topin"><a class="brand" href="/" aria-label="Pratix.io"><span class="brand-mark" aria-hidden="true">P</span><span>Pratix.io</span></a><nav class="nav"><a href="/">All Pratix tools</a><label for="siteLanguage">Language</label><select id="siteLanguage" aria-label="Language"><option value="en" selected>English (EN)</option><option value="tr">Türkçe (TR)</option><option value="de">Deutsch (DE)</option><option value="fr">Français (FR)</option><option value="es">Español (ES)</option><option value="it">Italiano (IT)</option><option value="nl">Nederlands (NL)</option><option value="sv">Svenska (SV)</option><option value="da">Dansk (DA)</option><option value="no">Norsk (NO)</option><option value="fi">Suomi (FI)</option><option value="zh">中文 (ZH)</option><option value="pt">Português (PT)</option></select></nav></div></header>
+<main class="wrap">
+  <section class="hero"><div class="kicker">Free social sharing QA</div><h1>Social Link Preview Checker</h1><p>Paste your page source or type the main fields to see how your link appears on Google, Facebook, X, LinkedIn, WhatsApp and Slack, with a clear Open Graph audit.</p></section>
+  <div class="ad-slot" aria-label="Reserved space for a discreet ad">Reserved space for a discreet ad</div>
+  <p class="local-note">Your inputs are processed in this browser tab and are not uploaded to Pratix.io. Pratix.io uses standard site analytics to understand page usage.</p>
+  <section class="workspace">
+    <article class="panel"><div class="panel-head"><h2>Page details</h2></div><div class="panel-body">
+      <div class="chips" role="tablist"><button class="chip" type="button" role="tab" id="tabSource" aria-pressed="true">Paste page source</button><button class="chip" type="button" role="tab" id="tabManual" aria-pressed="false">Enter details manually</button></div>
+      <div id="sourcePane">
+        <label class="field"><span>Page HTML (head section or full page)</span><textarea id="source" spellcheck="false" placeholder="&lt;head&gt;
+  &lt;title&gt;Spring sale – up to 40% off&lt;/title&gt;
+  &lt;meta name=&quot;description&quot; content=&quot;…&quot;&gt;
+  &lt;meta property=&quot;og:image&quot; content=&quot;https://example.com/image.jpg&quot;&gt;
+&lt;/head&gt;"></textarea><small>Open your page, view the page source (Ctrl+U) and copy the head section. Nothing is fetched from the network.</small></label>
+        <div class="actions"><button class="btn" type="button" id="parseBtn">Check preview</button><button class="btn secondary" type="button" id="sampleBtn">Load sample</button><button class="btn ghost" type="button" id="clearBtn">Clear</button></div>
+      </div>
+      <div id="manualPane" hidden>
+        <label class="field"><span>Page URL</span><input id="mUrl" type="url" inputmode="url" placeholder="https://www.example.com/page"></label>
+        <label class="field"><span>Title</span><input id="mTitle" maxlength="300"></label>
+        <label class="field"><span>Description</span><textarea id="mDesc" style="min-height:84px" maxlength="1000"></textarea></label>
+        <label class="field"><span>Social image URL</span><input id="mImage" type="url" inputmode="url" placeholder="https://www.example.com/og-image.jpg"></label>
+        <div class="two"><label class="field"><span>Image alt text</span><input id="mAlt"></label><label class="field"><span>Site name</span><input id="mSite"></label></div>
+        <div class="two"><label class="field"><span>og:type</span><select id="mType"><option value="">—</option><option>website</option><option>article</option><option>product</option><option>profile</option><option>video.other</option></select></label><label class="field"><span>Twitter card</span><select id="mCard"><option value="">—</option><option>summary_large_image</option><option>summary</option></select></label></div>
+      </div>
+      <p id="status" class="notice" role="status" aria-live="polite">Paste page source or fill the fields to see live previews and an Open Graph audit.</p>
+    </div></article>
+    <article class="panel"><div class="panel-head"><h2>Link previews</h2><div class="actions" style="margin:0"><button class="btn ghost" type="button" id="imgToggle" aria-pressed="false">Load image preview</button></div></div><div class="panel-body">
+      <div class="score-row"><div class="score-ring" id="ring" style="--p:0"><i id="score">–</i></div><div style="flex:1"><div class="meter-head" style="margin-bottom:6px"><span>Open Graph score</span><b><span id="passN">0</span> · <span id="warnN">0</span> · <span id="failN">0</span></b></div><div class="progress" id="scoreBar"><i></i></div><p class="small" style="margin:6px 0 0">Passed · warnings · failed</p></div></div>
+      <div class="grid2" id="previews">
+        <div class="card"><div class="card-head">Google</div><div class="card-body g-preview" data-pv="google"></div></div>
+        <div class="card"><div class="card-head">Facebook</div><div class="card-body" data-pv="facebook" style="padding:0"></div></div>
+        <div class="card"><div class="card-head">X (Twitter)</div><div class="card-body" data-pv="x" style="padding:0"></div></div>
+        <div class="card"><div class="card-head">LinkedIn</div><div class="card-body" data-pv="linkedin" style="padding:0"></div></div>
+        <div class="card"><div class="card-head">WhatsApp</div><div class="card-body" data-pv="whatsapp"></div></div>
+        <div class="card"><div class="card-head">Slack</div><div class="card-body" data-pv="slack"></div></div>
+      </div>
+      <p class="small" id="imgNote" style="margin:10px 0 0" hidden>Image previews load the image URL straight from your browser. That request goes to the image host, not to Pratix.io.</p>
+      <h3 style="margin:18px 0 8px;font-size:14px">Open Graph audit</h3>
+      <ul class="checklist" id="checks"></ul>
+      <div class="actions"><button class="btn secondary" type="button" id="copyReport">Copy report</button><button class="btn ghost" type="button" id="downloadReport">Download report</button></div>
+    </div></article>
+  </section>
+  <section class="seo-section"><h2>How to check a link preview</h2><p class="prose">Open the page you want to share, view its source with Ctrl+U and copy the head section into the textarea. The checker reads the title, description, Open Graph and Twitter tags, then shows the same fields in Google, Facebook, X, LinkedIn, WhatsApp and Slack layouts. If you do not have the source, choose manual entry and type the values. Fix warnings in your page template and share a debug link once in the social network&#39;s own validator.</p><h2>Privacy</h2><p class="prose">Pasted HTML is parsed in this browser tab and is not uploaded to Pratix.io. The checker never fetches your page. Image previews only load when you ask for them, and they go directly to the image host. Pratix.io uses standard site analytics to understand page usage.</p><h2>Open Graph tips</h2><p class="prose">Keep titles under 60 characters and descriptions under 155 so they are not cut off. Use a large, absolute https image of at least 1200 × 630 pixels, add og:image:alt, set og:url to the canonical address and choose summary_large_image for X. Give every page its own og:title and og:description instead of reusing the site defaults.</p></section>
+  <section class="faq"><h2>Link preview FAQ</h2><div>
+      <details><summary>What is an Open Graph preview?</summary><p>When someone shares your link, platforms such as Facebook, LinkedIn, WhatsApp and Slack read the Open Graph tags in your page head to build a card with a title, description and image. X uses the Twitter card tags and falls back to Open Graph. If the tags are missing or empty, the card looks blank or generic.</p></details>
+      <details><summary>Does the checker visit my website?</summary><p>No. Pratix.io does not fetch your page. You paste the head section yourself, and the checker parses it in the browser. This also means the preview shows the tags exactly as you pasted them, not what a crawler would see after redirects or logins.</p></details>
+      <details><summary>Why does my shared link still look old?</summary><p>Social networks cache link cards, sometimes for days. After you change your tags, refresh the cache with the platform&#39;s debugger, such as the Facebook Sharing Debugger, the LinkedIn Post Inspector or the X Card validator. New links without a cache will use the latest tags.</p></details>
+      <details><summary>What size should my social image be?</summary><p>A 1200 × 630 pixel image with a 1.91:1 ratio works well for Facebook, LinkedIn, X and WhatsApp. Keep important text and logos away from the edges, stay under a few hundred kilobytes, and always give the image descriptive alt text for accessibility.</p></details>
+      <details><summary>Do I need the full page source?</summary><p>No. Only the head section with title and meta tags is needed, but a full page also works because the checker only reads the relevant tags. If you cannot open the source, use manual entry and type the URL, title, description and image URL.</p></details>
+  </div></section>
+  <div class="ad-slot" aria-label="Reserved space for a discreet ad">Reserved space for a discreet ad</div>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/">Pratix.io</a><p>Free browser tool by Pratix.io. Your inputs stay in this tab; standard site analytics may record page visits.</p></div></footer>
+<script type="application/json" id="toolCopy">{"pageTitle":"Free Link Preview \u0026 Open Graph Checker","metaDescription":"See how a page looks on Google, Facebook, X, LinkedIn, WhatsApp and Slack. Paste the page source or fill in the fields, audit Open Graph tags and fix them.","allTools":"All Pratix tools","languageLabel":"Language","heroKicker":"Free social sharing QA","heroTitle":"Social Link Preview Checker","heroDesc":"Paste your page source or type the main fields to see how your link appears on Google, Facebook, X, LinkedIn, WhatsApp and Slack, with a clear Open Graph audit.","adLabel":"Reserved space for a discreet ad","localNotice":"Your inputs are processed in this browser tab and are not uploaded to Pratix.io. Pratix.io uses standard site analytics to understand page usage.","inputTitle":"Page details","modeSource":"Paste page source","modeManual":"Enter details manually","sourceTitle":"Page HTML (head section or full page)","sourcePlaceholder":"\u003chead\u003e\n  \u003ctitle\u003eSpring sale – up to 40% off\u003c/title\u003e\n  \u003cmeta name=\"description\" content=\"…\"\u003e\n  \u003cmeta property=\"og:image\" content=\"https://example.com/image.jpg\"\u003e\n\u003c/head\u003e","sourceHint":"Open your page, view the page source (Ctrl+U) and copy the head section. Nothing is fetched from the network.","parseBtn":"Check preview","sampleBtn":"Load sample","clearBtn":"Clear","urlLabel":"Page URL","titleLabel":"Title","descLabel":"Description","imageLabel":"Social image URL","imageAltLabel":"Image alt text","siteNameLabel":"Site name","typeLabel":"og:type","twitterCardLabel":"Twitter card","useOgHint":"Paste page source or fill the fields to see live previews and an Open Graph audit.","previewTitle":"Link previews","loadImage":"Load image preview","scoreLabel":"Open Graph score","passWarnFail":"Passed · warnings · failed","googlePreview":"Google","facebookPreview":"Facebook","xPreview":"X (Twitter)","linkedinPreview":"LinkedIn","whatsappPreview":"WhatsApp","slackPreview":"Slack","imageNetworkNote":"Image previews load the image URL straight from your browser. That request goes to the image host, not to Pratix.io.","auditTitle":"Open Graph audit","copyReport":"Copy report","downloadReport":"Download report","howTitle":"How to check a link preview","howBody":"Open the page you want to share, view its source with Ctrl+U and copy the head section into the textarea. The checker reads the title, description, Open Graph and Twitter tags, then shows the same fields in Google, Facebook, X, LinkedIn, WhatsApp and Slack layouts. If you do not have the source, choose manual entry and type the values. Fix warnings in your page template and share a debug link once in the social network's own validator.","privacyTitle":"Privacy","privacyBody":"Pasted HTML is parsed in this browser tab and is not uploaded to Pratix.io. The checker never fetches your page. Image previews only load when you ask for them, and they go directly to the image host. Pratix.io uses standard site analytics to understand page usage.","tipsTitle":"Open Graph tips","tipsBody":"Keep titles under 60 characters and descriptions under 155 so they are not cut off. Use a large, absolute https image of at least 1200 × 630 pixels, add og:image:alt, set og:url to the canonical address and choose summary_large_image for X. Give every page its own og:title and og:description instead of reusing the site defaults.","faqTitle":"Link preview FAQ","footer":"Free browser tool by Pratix.io. Your inputs stay in this tab; standard site analytics may record page visits.","parseEmpty":"Paste the page source first.","parseError":"The pasted text could not be parsed.","parseOk":"{n} key tags found.","parseNothing":"No title, description or social tags found.","noImage":"No image URL","noTitle":"No title","noDesc":"No description","detailMissing":"Not found","detailMax":"{n} characters – longer than recommended","detailOk":"{n} characters","detailOkPlain":"Looks good","detailAbsolute":"Absolute URL","detailRelative":"Use a full https:// URL","detailCardLarge":"summary_large_image shows bigger images","detailCardSmall":"summary – summary_large_image shows bigger images","detailFallback":"Missing – og:image will be used instead","detailMismatch":"Does not match the canonical URL","detailNoindex":"Page is set to noindex","hideImage":"Hide image preview","copiedReport":"Report copied.","faqQ1":"What is an Open Graph preview?","faqQ2":"Does the checker visit my website?","faqQ3":"Why does my shared link still look old?","faqQ4":"What size should my social image be?","faqQ5":"Do I need the full page source?","faqA1":"When someone shares your link, platforms such as Facebook, LinkedIn, WhatsApp and Slack read the Open Graph tags in your page head to build a card with a title, description and image. X uses the Twitter card tags and falls back to Open Graph. If the tags are missing or empty, the card looks blank or generic.","faqA2":"No. Pratix.io does not fetch your page. You paste the head section yourself, and the checker parses it in the browser. This also means the preview shows the tags exactly as you pasted them, not what a crawler would see after redirects or logins.","faqA3":"Social networks cache link cards, sometimes for days. After you change your tags, refresh the cache with the platform's debugger, such as the Facebook Sharing Debugger, the LinkedIn Post Inspector or the X Card validator. New links without a cache will use the latest tags.","faqA4":"A 1200 × 630 pixel image with a 1.91:1 ratio works well for Facebook, LinkedIn, X and WhatsApp. Keep important text and logos away from the edges, stay under a few hundred kilobytes, and always give the image descriptive alt text for accessibility.","faqA5":"No. Only the head section with title and meta tags is needed, but a full page also works because the checker only reads the relevant tags. If you cannot open the source, use manual entry and type the URL, title, description and image URL.","checkTitle":"Title tag","checkDesc":"Meta description","checkOgTitle":"og:title","checkOgDesc":"og:description","checkOgImage":"og:image","checkOgImageAlt":"og:image:alt","checkTwitterCard":"twitter:card","checkTwitterImage":"twitter:image","checkOgUrl":"og:url","checkCanonical":"Canonical URL","checkOgSiteName":"og:site_name","checkOgType":"og:type","checkIndexable":"Indexable page"}</script>
+<script>
+(()=>{
+  'use strict';
+  const T=JSON.parse(document.getElementById('toolCopy').textContent);
+  const $=id=>document.getElementById(id);
+  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const fill=(text,n)=>String(text).replace('{n}',n);
+  const SAMPLE=`<head>
+  <title>Spring Sale: Up to 40% off running shoes</title>
+  <meta name="description" content="Our seasonal running shoe sale is live. Find lightweight trainers, trail shoes and accessories for every distance.">
+  <link rel='canonical' href='https://www.example.com/spring-sale'>
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Spring Sale: Up to 40% off running shoes">
+  <meta property="og:description" content="Find lightweight trainers, trail shoes and accessories for every distance.">
+  <meta property="og:url" content="https://www.example.com/spring-sale">
+  <meta property="og:image" content="https://www.example.com/images/spring-sale.jpg">
+</head>`;
+  const state={url:'',title:'',desc:'',image:'',alt:'',site:'',type:'',card:'',canonical:'',robots:'',loadImage:false};
+  let hasData=false;
+
+  function say(message,kind=''){const node=$('status');node.textContent=message||'';node.className=`notice${kind?' '+kind:''}`}
+  function host(url){try{return new URL(url).hostname.replace(/^www\./,'')}catch{return ''}}
+  function short(text,max){const value=String(text||'').trim();return value.length>max?value.slice(0,max-1).trimEnd()+'…':value}
+
+  function setMode(mode){
+    const manual=mode==='manual';
+    $('manualPane').hidden=!manual;$('sourcePane').hidden=manual;
+    $('tabSource').setAttribute('aria-pressed',String(!manual));$('tabManual').setAttribute('aria-pressed',String(manual));
+    if(manual){$('mUrl').value=state.url;$('mTitle').value=state.title;$('mDesc').value=state.desc;$('mImage').value=state.image;$('mAlt').value=state.alt;$('mSite').value=state.site;$('mType').value=state.type;$('mCard').value=state.card;($('mTitle')).focus()}
+    else{($('source')).focus()}
+  }
+
+  function readManual(){
+    state.url=$('mUrl').value.trim();state.title=$('mTitle').value.trim();state.desc=$('mDesc').value.trim();
+    state.image=$('mImage').value.trim();state.alt=$('mAlt').value.trim();state.site=$('mSite').value.trim();
+    state.type=$('mType').value;state.card=$('mCard').value;state.canonical='';state.robots='';
+    hasData=!!(state.url||state.title||state.desc);render();
+  }
+
+  function parseSource(){
+    const raw=$('source').value;
+    if(!raw.trim()){say(T.parseEmpty,'error');return}
+    let doc;
+    try{doc=new DOMParser().parseFromString(raw,'text/html')}catch{say(T.parseError,'error');return}
+    const meta=key=>doc.querySelector(`meta[property="${key}" i]`)?.getAttribute('content')?.trim()||'';
+    const named=key=>doc.querySelector(`meta[name="${key}" i]`)?.getAttribute('content')?.trim()||'';
+    state.url=meta('og:url');state.title=doc.querySelector('title')?.textContent.trim()||meta('og:title');state.desc=named('description')||meta('og:description');
+    state.image=meta('og:image');state.alt=meta('og:image:alt')||named('twitter:image:alt');state.site=meta('og:site_name');
+    state.type=meta('og:type');state.card=named('twitter:card');state.canonical=doc.querySelector('link[rel~="canonical"]')?.getAttribute('href')?.trim()||'';state.robots=named('robots');
+    const found=['title','description','og:title','og:image','twitter:card'].filter(key=>key==='title'?state.title:key==='description'?state.desc:key==='og:title'?meta('og:title'):key==='og:image'?state.image:state.card);
+    hasData=true;render();
+    say(found.length?T.parseOk.replace('{n}',found.length):T.parseNothing,found.length?'ok':'error');
+  }
+
+  function imgBox(cls){return `<div class="${cls}">${state.loadImage&&state.image?`<img src="${esc(state.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:esc(T.noImage)}</div>`}
+
+  function renderPreviews(){
+    const domain=host(state.url)||host(state.canonical)||'example.com';
+    const fullUrl=(state.url||state.canonical||`https://${domain}`).replace(/^https?:\/\//,'');
+    const title=state.title;
+    const q=s=>document.querySelector(`[data-pv="${s}"]`);
+    q('google').innerHTML=`<div class="g-url"><span class="g-fav">${esc(domain.slice(0,1).toUpperCase())}</span><span>${esc(domain)} › …</span></div><div class="g-title">${esc(short(title||T.noTitle,60))}</div><div class="g-desc">${esc(short(state.desc||T.noDesc,155))}</div>`;
+    q('facebook').innerHTML=`<div class="fb-card">${imgBox('img-box')}<div class="fb-body"><div class="fb-domain">${esc(domain.toUpperCase())}</div><div class="fb-title">${esc(short(title||T.noTitle,90))}</div><div class="fb-desc">${esc(short(state.desc||T.noDesc,120))}</div></div></div>`;
+    q('x').innerHTML=`<div class="x-card">${imgBox('img-box')}<div class="x-body"><div class="x-domain">${esc(domain)}</div><div class="x-title">${esc(short(title||T.noTitle,70))}</div><div class="x-desc">${esc(short(state.desc||T.noDesc,150))}</div></div></div>`;
+    q('linkedin').innerHTML=`<div class="li-card">${imgBox('img-box')}<div class="li-body"><div class="li-title">${esc(short(title||T.noTitle,90))}</div><div class="li-desc">${esc(short(state.desc||T.noDesc,120))}</div><div class="small" style="margin-top:6px">${esc(domain)}</div></div></div>`;
+    q('whatsapp').innerHTML=`<div class="wa-card"><div class="wa-thumb">${state.loadImage&&state.image?`<img src="${esc(state.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:esc(T.noImage)}</div><div><div class="wa-title">${esc(short(title||T.noTitle,60))}</div><div class="wa-desc">${esc(short(state.desc||T.noDesc,80))}</div><div class="wa-domain">${esc(short(fullUrl,48))}</div></div></div>`;
+    q('slack').innerHTML=`<div class="slack-card"><div class="slack-thumb">${state.loadImage&&state.image?`<img src="${esc(state.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:esc(T.noImage)}</div><div><div class="slack-site">${esc(state.site||domain)}</div><div class="slack-title">${esc(short(title||T.noTitle,90))}</div><div class="slack-desc">${esc(short(state.desc||T.noDesc,250))}</div></div></div>`;
+  }
+
+  function absolute(value){try{return /^https?:\/\//i.test(new URL(value).href)}catch{return false}}
+
+  function buildChecks(){
+    const list=[];
+    const add=(key,status,detail)=>list.push({key,status,detail});
+    const titleLen=(state.title||'').length,descLen=(state.desc||'').length;
+    if(!state.title)add('checkTitle','fail',T.detailMissing);else if(titleLen>60)add('checkTitle','warn',fill(T.detailMax,titleLen));else add('checkTitle','ok',fill(T.detailOk,titleLen));
+    if(!state.desc)add('checkDesc','warn',T.detailMissing);else if(descLen>155)add('checkDesc','warn',fill(T.detailMax,descLen));else add('checkDesc','ok',fill(T.detailOk,descLen));
+    add('checkOgTitle',state.title?'ok':'warn',state.title?T.detailOkPlain:T.detailMissing);
+    add('checkOgDesc',state.desc?'ok':'warn',state.desc?T.detailOkPlain:T.detailMissing);
+    if(!state.image)add('checkOgImage','fail',T.detailMissing);else add('checkOgImage',absolute(state.image)?'ok':'fail',absolute(state.image)?T.detailAbsolute:T.detailRelative);
+    add('checkOgImageAlt',state.alt?'ok':'warn',state.alt?T.detailOkPlain:T.detailMissing);
+    add('checkTwitterCard',state.card==='summary_large_image'?'ok':'warn',state.card==='summary_large_image'?T.detailCardLarge:state.card==='summary'?T.detailCardSmall:T.detailMissing);
+    add('checkTwitterImage',state.image?'ok':'fail',state.image?T.detailFallback:T.detailMissing);
+    if(!state.url)add('checkOgUrl','warn',T.detailMissing);else if(state.canonical&&state.canonical.replace(/\/$/,'')!==state.url.replace(/\/$/,''))add('checkOgUrl','warn',T.detailMismatch);else add('checkOgUrl','ok',T.detailOkPlain);
+    add('checkCanonical',state.canonical?'ok':'warn',state.canonical?T.detailOkPlain:T.detailMissing);
+    add('checkOgSiteName',state.site?'ok':'warn',state.site?T.detailOkPlain:T.detailMissing);
+    add('checkOgType',state.type?'ok':'warn',state.type||T.detailMissing);
+    add('checkIndexable',/noindex/i.test(state.robots)?'fail':'ok',/noindex/i.test(state.robots)?T.detailNoindex:T.detailOkPlain);
+    return list;
+  }
+
+  let checks=[];
+  function render(){
+    renderPreviews();
+    checks=buildChecks();
+    const pass=checks.filter(c=>c.status==='ok').length,warn=checks.filter(c=>c.status==='warn').length,fail=checks.filter(c=>c.status==='fail').length;
+    const score=Math.round((pass+0.5*warn)/checks.length*100);
+    $('score').textContent=hasData?score:'–';$('ring').style.setProperty('--p',hasData?score:0);
+    $('ring').style.setProperty('--ring',fail?'#ef4444':warn?'#f59e0b':'#22c55e');
+    $('passN').textContent=pass;$('warnN').textContent=warn;$('failN').textContent=fail;
+    const bar=$('scoreBar');bar.className=`progress ${fail?'bad':warn?'warn':''}`;bar.firstElementChild.style.width=(hasData?score:0)+'%';
+    $('checks').innerHTML=checks.map(c=>`<li><span class="dot ${c.status}" aria-hidden="true">${c.status==='ok'?'✓':c.status==='warn'?'!':'×'}</span><div><b>${esc(T[c.key]||c.key)}</b><span class="small">${esc(c.detail)}</span></div></li>`).join('');
+    $('imgNote').hidden=!(state.loadImage&&state.image);
+  }
+
+  function reportText(){
+    const mark={ok:'✓',warn:'!',fail:'×'};
+    const head=[T.heroTitle, state.title||'', state.url||'', `${T.scoreLabel}: ${hasData?$('score').textContent:'-'}`];
+    return head.concat([''], checks.map(c=>`${mark[c.status]} ${T[c.key]||c.key} – ${c.detail}`)).join('\n');
+  }
+  async function copyText(text){try{await navigator.clipboard.writeText(text);return true}catch{const area=document.createElement('textarea');area.value=text;area.style.position='fixed';area.style.opacity='0';document.body.append(area);area.select();const ok=document.execCommand('copy');area.remove();return ok}}
+
+  $('tabSource').addEventListener('click',()=>setMode('source'));
+  $('tabManual').addEventListener('click',()=>setMode('manual'));
+  $('parseBtn').addEventListener('click',parseSource);
+  $('sampleBtn').addEventListener('click',()=>{$('source').value=SAMPLE;parseSource()});
+  $('clearBtn').addEventListener('click',()=>{$('source').value='';Object.assign(state,{url:'',title:'',desc:'',image:'',alt:'',site:'',type:'',card:'',canonical:'',robots:''});hasData=false;render();say(T.useOgHint)});
+  ['mUrl','mTitle','mDesc','mImage','mAlt','mSite'].forEach(id=>$(id).addEventListener('input',readManual));
+  ['mType','mCard'].forEach(id=>$(id).addEventListener('change',readManual));
+  $('imgToggle').addEventListener('click',()=>{state.loadImage=!state.loadImage;$('imgToggle').setAttribute('aria-pressed',String(state.loadImage));$('imgToggle').textContent=state.loadImage?T.hideImage:T.loadImage;render()});
+  $('copyReport').addEventListener('click',async()=>{if(!hasData){say(T.useOgHint,'error');return}if(await copyText(reportText()))say(T.copiedReport,'ok')});
+  $('downloadReport').addEventListener('click',()=>{if(!hasData){say(T.useOgHint,'error');return}const blob=new Blob([reportText()],{type:'text/plain'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='pratix-link-preview-report.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500)});
+  render();
+})();
+</script>
+<script type="application/json" id="localizedRoutes">{"en":"social-link-preview-checker","tr":"sosyal-link-onizleme-kontrolu","de":"social-link-vorschau-pruefer","fr":"verificateur-apercu-liens-sociaux","es":"comprobador-vista-previa-enlaces-sociales","it":"verifica-anteprima-link-social","nl":"social-link-voorbeeld-checker","sv":"social-lankforhandsvisning-kontroll","da":"social-link-forhaandsvisning-kontrol","no":"sosial-lenk-forhandsvisning-kontroll","fi":"sosiaalinen-linkin-esikatselu-tarkistin","zh":"shejiao-lianjie-yulan-jiancha","pt":"verificador-previa-links-sociais"}</script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="Pratix.io">
+  <title>Calcolatore gratuito di commissioni e profitti</title>
+  <meta name="description" content="Stima commissioni, costi, IVA e profitto netto per Amazon, Etsy, eBay, Trendyol e altri. Confronta i marketplace ed esporta il margine in CSV.">
+  <link rel="canonical" href="https://www.pratix.io/it/calcolatore-commissioni-marketplace">
+  <link rel="alternate" hreflang="en" href="https://www.pratix.io/en/marketplace-fee-calculator">
+  <link rel="alternate" hreflang="tr" href="https://www.pratix.io/tr/pazaryeri-komisyon-hesaplayici">
+  <link rel="alternate" hreflang="de" href="https://www.pratix.io/de/marketinggebuehren-rechner">
+  <link rel="alternate" hreflang="fr" href="https://www.pratix.io/fr/calculateur-commissions-plateformes">
+  <link rel="alternate" hreflang="es" href="https://www.pratix.io/es/calculadora-comisiones-marketplaces">
+  <link rel="alternate" hreflang="it" href="https://www.pratix.io/it/calcolatore-commissioni-marketplace">
+  <link rel="alternate" hreflang="nl" href="https://www.pratix.io/nl/marktplaats-kosten-calculator">
+  <link rel="alternate" hreflang="sv" href="https://www.pratix.io/sv/marknadsplatsavgift-kalkylator">
+  <link rel="alternate" hreflang="da" href="https://www.pratix.io/da/markedsplads-gebyr-beregner">
+  <link rel="alternate" hreflang="no" href="https://www.pratix.io/no/markedsplass-gebyr-kalkulator">
+  <link rel="alternate" hreflang="fi" href="https://www.pratix.io/fi/markkinapaikka-maksulaskuri">
+  <link rel="alternate" hreflang="zh" href="https://www.pratix.io/zh/pingtai-yongjin-jisuanqi">
+  <link rel="alternate" hreflang="pt" href="https://www.pratix.io/pt/calculadora-comissoes-marketplaces">
+  <link rel="alternate" hreflang="x-default" href="https://www.pratix.io/en/marketplace-fee-calculator">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pratix.io">
+  <meta property="og:title" content="Calcolatore gratuito di commissioni e profitti">
+  <meta property="og:description" content="Stima commissioni, costi, IVA e profitto netto per Amazon, Etsy, eBay, Trendyol e altri. Confronta i marketplace ed esporta il margine in CSV.">
+  <meta property="og:url" content="https://www.pratix.io/it/calcolatore-commissioni-marketplace">
+  <meta property="og:locale" content="it">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Calcolatore gratuito di commissioni e profitti">
+  <meta name="twitter:description" content="Stima commissioni, costi, IVA e profitto netto per Amazon, Etsy, eBay, Trendyol e altri. Confronta i marketplace ed esporta il margine in CSV.">
+  <script type="application/ld+json" data-seo-jsonld="true">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Calcolatore di commissioni e profitti dei marketplace","description":"Stima commissioni, costi, IVA e profitto netto per Amazon, Etsy, eBay, Trendyol e altri. Confronta i marketplace ed esporta il margine in CSV.","url":"https://www.pratix.io/it/calcolatore-commissioni-marketplace","applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript. Requires HTML5.","inLanguage":"it","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Pratix.io","url":"https://www.pratix.io/"}}</script>
+  <script type="application/ld+json" data-faq-jsonld="true">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Come si calcola la commissione del marketplace?","acceptedAnswer":{"@type":"Answer","text":"La maggior parte dei marketplace trattiene una percentuale sul prezzo richiesto e alcuni aggiungono un piccolo costo fisso per ordine. Questo calcolatore applica la percentuale al prezzo IVA esclusa, come fanno la maggior parte delle piattaforme, poi sottrae il costo fisso, il costo del prodotto, la spedizione e gli altri costi per mostrare il profitto netto per vendita."}},{"@type":"Question","name":"Perché i ricavi sono mostrati al netto dell'IVA?","acceptedAnswer":{"@type":"Answer","text":"Se sei registrato ai fini IVA, l'IVA che addebiti ai clienti viene versata all'erario e non costituisce un tuo ricavo. Escluderla prima consente di vedere l'importo effettivamente disponibile per costi, commissioni e profitto. Se non sei registrato ai fini IVA, imposta l'aliquota allo 0."}},{"@type":"Question","name":"Che cos'è il prezzo di pareggio?","acceptedAnswer":{"@type":"Answer","text":"È il prezzo minimo che copre tutti i costi, commissioni incluse, senza generare né utili né perdite. Al di sotto, ogni vendita comporta una perdita. È utile per pianificare promozioni e sconti, perché il prezzo promozionale deve restare al di sopra di questa soglia per essere redditizio."}},{"@type":"Question","name":"Le commissioni sono aggiornate?","acceptedAnswer":{"@type":"Answer","text":"Sono valori iniziali tipici per la pianificazione e puoi modificarli liberamente. Le tariffe effettive dipendono da categoria, paese, piano dell'account e promozioni, e le piattaforme le aggiornano regolarmente. Prima di definire i prezzi, verifica sempre i costi aggiornati nel pannello venditore o nel centro assistenza di ciascun marketplace."}},{"@type":"Question","name":"Posso confrontare più marketplace contemporaneamente?","acceptedAnswer":{"@type":"Answer","text":"Sì. Seleziona fino a quattro marketplace nell'elenco di confronto: la tabella mostra costi, profitto, margine e prezzo di pareggio per ciascuno. Tutti usano gli stessi costi del prodotto e lo stesso prezzo, così puoi confrontare quanto rende lo stesso prodotto su ognuno."}}]}</script>
+  <link rel="stylesheet" href="/tools/local-tools/pratix-tool-kit.css">
+  <style>
+    .line-row{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid #f1f3f7;font-size:12.5px;color:#475467}.line-row:last-child{border-bottom:0}.line-row b{color:var(--ink);font-variant-numeric:tabular-nums}
+    .line-row.total{border-top:1px solid var(--line);margin-top:4px;padding-top:9px;font-weight:800;color:var(--ink)}
+    .profit-hero{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}.profit-hero .stat strong{font-size:22px}
+    .neg{color:var(--red)!important}.pos{color:var(--green)!important}
+    .disclaimer{margin:14px 0 0;padding:10px 12px;border:1px solid #fde3a7;border-radius:11px;background:var(--amber-soft);color:#7a4b06;font-size:11.5px}
+  </style>
+</head>
+<body data-pratix-tool="marketplace-fee-calculator">
+<header class="top"><div class="wrap topin"><a class="brand" href="/" aria-label="Pratix.io"><span class="brand-mark" aria-hidden="true">P</span><span>Pratix.io</span></a><nav class="nav"><a href="/">Tutti gli strumenti Pratix</a><label for="siteLanguage">Lingua</label><select id="siteLanguage" aria-label="Lingua"><option value="en">English (EN)</option><option value="tr">Türkçe (TR)</option><option value="de">Deutsch (DE)</option><option value="fr">Français (FR)</option><option value="es">Español (ES)</option><option value="it" selected>Italiano (IT)</option><option value="nl">Nederlands (NL)</option><option value="sv">Svenska (SV)</option><option value="da">Dansk (DA)</option><option value="no">Norsk (NO)</option><option value="fi">Suomi (FI)</option><option value="zh">中文 (ZH)</option><option value="pt">Português (PT)</option></select></nav></div></header>
+<main class="wrap">
+  <section class="hero"><div class="kicker">Strumento gratuito per i prezzi dei venditori</div><h1>Calcolatore di commissioni e profitti dei marketplace</h1><p>Scopri quanto guadagni davvero per ogni vendita, al netto di commissioni, costi fissi, IVA, spedizione e pubblicità. Confronta i marketplace e trova il prezzo di pareggio.</p></section>
+  <div class="ad-slot" aria-label="Spazio riservato a un annuncio discreto">Spazio riservato a un annuncio discreto</div>
+  <p class="local-note">I dati inseriti vengono elaborati in questa scheda del browser e non vengono caricati su Pratix.io. Pratix.io utilizza strumenti di analisi standard per comprendere l&#39;utilizzo della pagina.</p>
+  <section class="workspace">
+    <article class="panel"><div class="panel-head"><h2>Prodotto e costi</h2></div><div class="panel-body">
+      <div class="field-label">Impostazioni predefinite del marketplace</div>
+      <div class="chips" id="presets"></div>
+      <label class="field"><span>Valuta</span><select id="currency"></select></label>
+      <div class="two"><label class="field"><span>Prezzo di vendita (IVA incl.)</span><input id="price" type="number" min="0" step="0.01" value="100" inputmode="decimal"></label><label class="field"><span>IVA %</span><input id="vat" type="number" min="0" max="40" step="0.1" value="20" inputmode="decimal"></label></div>
+      <div class="two"><label class="field"><span>Commissione %</span><input id="commission" type="number" min="0" max="80" step="0.1" value="15" inputmode="decimal"></label><label class="field"><span>Costo fisso per ordine</span><input id="fixed" type="number" min="0" step="0.01" value="0" inputmode="decimal"></label></div>
+      <div class="two"><label class="field"><span>Costo del prodotto (IVA escl.)</span><input id="cost" type="number" min="0" step="0.01" value="35" inputmode="decimal"></label><label class="field"><span>Spedizione (IVA escl.)</span><input id="shipping" type="number" min="0" step="0.01" value="6" inputmode="decimal"></label></div>
+      <div class="two"><label class="field"><span>Altri costi (IVA escl.)</span><input id="extra" type="number" min="0" step="0.01" value="3" inputmode="decimal"></label><label class="field"><span>Margine obiettivo %</span><input id="target" type="number" min="-100" max="95" step="0.5" value="20" inputmode="decimal"></label></div>
+      <div class="field-label">Confronta i marketplace <span class="small" style="font-weight:600">(fino a 4)</span></div>
+      <div class="chips" id="compareChips"></div>
+      <p id="status" class="notice" role="status" aria-live="polite"></p>
+    </div></article>
+    <article class="panel"><div class="panel-head"><h2>Stima del profitto</h2><div class="actions" style="margin:0"><button class="btn secondary" type="button" id="exportBtn">Esporta CSV</button></div></div><div class="panel-body">
+      <div class="profit-hero"><div class="stat" id="profitCard"><span>Profitto netto per vendita</span><strong id="profit">–</strong></div><div class="stat"><span>Margine</span><strong id="margin">–</strong></div></div>
+      <div class="card" style="margin:0 0 14px"><div class="card-head">Dettaglio dei costi <span id="activeMarket">–</span></div><div class="card-body">
+        <div class="line-row"><span>Ricavi IVA escl.</span><b id="revEx">–</b></div>
+        <div class="line-row"><span>Commissione del marketplace</span><b id="commissionAmt">–</b></div>
+        <div class="line-row"><span>Costo fisso</span><b id="fixedAmt">–</b></div>
+        <div class="line-row"><span>Costo del prodotto</span><b id="costAmt">–</b></div>
+        <div class="line-row"><span>Spedizione</span><b id="shipAmt">–</b></div>
+        <div class="line-row"><span>Altri costi</span><b id="extraAmt">–</b></div>
+        <div class="line-row total"><span>Profitto netto</span><b id="profitLine">–</b></div>
+      </div></div>
+      <div class="grid2" style="margin:0 0 14px"><div class="stat"><span>Rendimento sui costi</span><strong id="roi">–</strong></div><div class="stat"><span>Prezzo di pareggio (IVA incl.)</span><strong id="breakEven">–</strong></div></div>
+      <div class="card" style="margin:0 0 14px"><div class="card-head">Costo massimo del prodotto <span id="targetBadge" class="badge info">–</span></div><div class="card-body"><div class="line-row"><span>Per raggiungere il margine obiettivo</span><b id="maxCost">–</b></div><p class="small" style="margin:6px 0 0">Il prezzo massimo che puoi pagare per un&#39;unità a questo prezzo di vendita e raggiungere comunque il margine obiettivo, dopo i costi.</p></div></div>
+      <div class="card"><div class="card-head">Confronto tra marketplace</div><div class="result-box" style="border:0;border-radius:0;max-height:none" id="compare"></div></div>
+      <p class="disclaimer">Le commissioni e i costi fissi sono stime modificabili, utili solo per la pianificazione. I costi effettivi variano in base a categoria, paese e tipo di account: consulta sempre il tariffario aggiornato di ogni marketplace.</p>
+    </div></article>
+  </section>
+  <section class="seo-section"><h2>Come calcolare il profitto sui marketplace</h2><p class="prose">Inserisci il prezzo pagato dai clienti, IVA inclusa, l&#39;aliquota IVA e i costi del prodotto, di spedizione e gli altri costi, IVA esclusa. Scegli un marketplace per caricare una commissione iniziale, adattala alla tua categoria e consulta il profitto per vendita. La tabella confronta lo stesso prodotto su un massimo di quattro marketplace, così puoi vedere dove i costi lasciano il margine più alto. Esporta la tabella in CSV per il tuo listino prezzi.</p><h2>Privacy</h2><p class="prose">Prezzi e costi vengono calcolati in questa scheda del browser e non vengono caricati su Pratix.io. Non serve un account e i dati non vengono salvati sui nostri server. Pratix.io utilizza strumenti di analisi standard per comprendere l&#39;utilizzo della pagina.</p><h2>Consigli sui prezzi per i venditori</h2><p class="prose">Fai i calcoli considerando i costi più alti realistici: promozioni, piani di pagamento e posizionamenti pubblicitari spesso comportano spese aggiuntive. Prevedi un margine per resi e variazioni dell&#39;IVA. Usa il prezzo di pareggio per individuare il prezzo minimo sicuro e il costo massimo del prodotto per negoziare con i fornitori, una volta definito il margine obiettivo.</p></section>
+  <section class="faq"><h2>Domande frequenti sulle commissioni dei marketplace</h2><div>
+      <details><summary>Come si calcola la commissione del marketplace?</summary><p>La maggior parte dei marketplace trattiene una percentuale sul prezzo richiesto e alcuni aggiungono un piccolo costo fisso per ordine. Questo calcolatore applica la percentuale al prezzo IVA esclusa, come fanno la maggior parte delle piattaforme, poi sottrae il costo fisso, il costo del prodotto, la spedizione e gli altri costi per mostrare il profitto netto per vendita.</p></details>
+      <details><summary>Perché i ricavi sono mostrati al netto dell&#39;IVA?</summary><p>Se sei registrato ai fini IVA, l&#39;IVA che addebiti ai clienti viene versata all&#39;erario e non costituisce un tuo ricavo. Escluderla prima consente di vedere l&#39;importo effettivamente disponibile per costi, commissioni e profitto. Se non sei registrato ai fini IVA, imposta l&#39;aliquota allo 0.</p></details>
+      <details><summary>Che cos&#39;è il prezzo di pareggio?</summary><p>È il prezzo minimo che copre tutti i costi, commissioni incluse, senza generare né utili né perdite. Al di sotto, ogni vendita comporta una perdita. È utile per pianificare promozioni e sconti, perché il prezzo promozionale deve restare al di sopra di questa soglia per essere redditizio.</p></details>
+      <details><summary>Le commissioni sono aggiornate?</summary><p>Sono valori iniziali tipici per la pianificazione e puoi modificarli liberamente. Le tariffe effettive dipendono da categoria, paese, piano dell&#39;account e promozioni, e le piattaforme le aggiornano regolarmente. Prima di definire i prezzi, verifica sempre i costi aggiornati nel pannello venditore o nel centro assistenza di ciascun marketplace.</p></details>
+      <details><summary>Posso confrontare più marketplace contemporaneamente?</summary><p>Sì. Seleziona fino a quattro marketplace nell&#39;elenco di confronto: la tabella mostra costi, profitto, margine e prezzo di pareggio per ciascuno. Tutti usano gli stessi costi del prodotto e lo stesso prezzo, così puoi confrontare quanto rende lo stesso prodotto su ognuno.</p></details>
+  </div></section>
+  <div class="ad-slot" aria-label="Spazio riservato a un annuncio discreto">Spazio riservato a un annuncio discreto</div>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/">Pratix.io</a><p>Strumento gratuito per browser di Pratix.io. I dati inseriti restano in questa scheda; le analisi standard possono registrare le visite alla pagina.</p></div></footer>
+<script type="application/json" id="toolCopy">{"pageTitle":"Calcolatore gratuito di commissioni e profitti","metaDescription":"Stima commissioni, costi, IVA e profitto netto per Amazon, Etsy, eBay, Trendyol e altri. Confronta i marketplace ed esporta il margine in CSV.","allTools":"Tutti gli strumenti Pratix","languageLabel":"Lingua","heroKicker":"Strumento gratuito per i prezzi dei venditori","heroTitle":"Calcolatore di commissioni e profitti dei marketplace","heroDesc":"Scopri quanto guadagni davvero per ogni vendita, al netto di commissioni, costi fissi, IVA, spedizione e pubblicità. Confronta i marketplace e trova il prezzo di pareggio.","adLabel":"Spazio riservato a un annuncio discreto","localNotice":"I dati inseriti vengono elaborati in questa scheda del browser e non vengono caricati su Pratix.io. Pratix.io utilizza strumenti di analisi standard per comprendere l'utilizzo della pagina.","inputTitle":"Prodotto e costi","presetTitle":"Impostazioni predefinite del marketplace","currencyLabel":"Valuta","priceLabel":"Prezzo di vendita (IVA incl.)","vatLabel":"IVA %","commissionLabel":"Commissione %","fixedLabel":"Costo fisso per ordine","costLabel":"Costo del prodotto (IVA escl.)","shippingLabel":"Spedizione (IVA escl.)","extraLabel":"Altri costi (IVA escl.)","targetLabel":"Margine obiettivo %","compareTitle":"Confronta i marketplace","compareHint":"(fino a 4)","resultsTitle":"Stima del profitto","exportCsv":"Esporta CSV","netProfit":"Profitto netto per vendita","margin":"Margine","breakdownTitle":"Dettaglio dei costi","revenueExVat":"Ricavi IVA escl.","lineCommission":"Commissione del marketplace","lineFixed":"Costo fisso","lineCost":"Costo del prodotto","lineShipping":"Spedizione","lineExtra":"Altri costi","lineProfit":"Profitto netto","roi":"Rendimento sui costi","breakEven":"Prezzo di pareggio (IVA incl.)","maxCostTitle":"Costo massimo del prodotto","maxCostLine":"Per raggiungere il margine obiettivo","maxCostHint":"Il prezzo massimo che puoi pagare per un'unità a questo prezzo di vendita e raggiungere comunque il margine obiettivo, dopo i costi.","compareResults":"Confronto tra marketplace","disclaimer":"Le commissioni e i costi fissi sono stime modificabili, utili solo per la pianificazione. I costi effettivi variano in base a categoria, paese e tipo di account: consulta sempre il tariffario aggiornato di ogni marketplace.","howTitle":"Come calcolare il profitto sui marketplace","howBody":"Inserisci il prezzo pagato dai clienti, IVA inclusa, l'aliquota IVA e i costi del prodotto, di spedizione e gli altri costi, IVA esclusa. Scegli un marketplace per caricare una commissione iniziale, adattala alla tua categoria e consulta il profitto per vendita. La tabella confronta lo stesso prodotto su un massimo di quattro marketplace, così puoi vedere dove i costi lasciano il margine più alto. Esporta la tabella in CSV per il tuo listino prezzi.","privacyTitle":"Privacy","privacyBody":"Prezzi e costi vengono calcolati in questa scheda del browser e non vengono caricati su Pratix.io. Non serve un account e i dati non vengono salvati sui nostri server. Pratix.io utilizza strumenti di analisi standard per comprendere l'utilizzo della pagina.","tipsTitle":"Consigli sui prezzi per i venditori","tipsBody":"Fai i calcoli considerando i costi più alti realistici: promozioni, piani di pagamento e posizionamenti pubblicitari spesso comportano spese aggiuntive. Prevedi un margine per resi e variazioni dell'IVA. Usa il prezzo di pareggio per individuare il prezzo minimo sicuro e il costo massimo del prodotto per negoziare con i fornitori, una volta definito il margine obiettivo.","faqTitle":"Domande frequenti sulle commissioni dei marketplace","footer":"Strumento gratuito per browser di Pratix.io. I dati inseriti restano in questa scheda; le analisi standard possono registrare le visite alla pagina.","mCustom":"Personalizzato","targetBadge":"Obiettivo {n}%","colMarket":"Marketplace","colFees":"Costi","colProfit":"Profitto","colMargin":"Margine","colBreakEven":"Pareggio","noCompare":"Seleziona almeno un marketplace da confrontare.","lossWarning":"A questo prezzo perdi denaro su ogni vendita.","belowTarget":"Con questo prezzo non raggiungi il margine obiettivo.","goodMargin":"Con questo prezzo raggiungi il margine obiettivo.","csvDone":"CSV esportato.","mAmazon":"Amazon","mEtsy":"Etsy","mEbay":"eBay","mTrendyol":"Trendyol","mHepsiburada":"Hepsiburada","mN11":"n11","mShopify":"Shopify Payments","mOwn":"Commissione carta del negozio proprietario","mWalmart":"Walmart","mTikTokShop":"TikTok Shop","mMercadoLibre":"Mercado Libre","mAllegro":"Allegro","faqQ1":"Come si calcola la commissione del marketplace?","faqQ2":"Perché i ricavi sono mostrati al netto dell'IVA?","faqQ3":"Che cos'è il prezzo di pareggio?","faqQ4":"Le commissioni sono aggiornate?","faqQ5":"Posso confrontare più marketplace contemporaneamente?","faqA1":"La maggior parte dei marketplace trattiene una percentuale sul prezzo richiesto e alcuni aggiungono un piccolo costo fisso per ordine. Questo calcolatore applica la percentuale al prezzo IVA esclusa, come fanno la maggior parte delle piattaforme, poi sottrae il costo fisso, il costo del prodotto, la spedizione e gli altri costi per mostrare il profitto netto per vendita.","faqA2":"Se sei registrato ai fini IVA, l'IVA che addebiti ai clienti viene versata all'erario e non costituisce un tuo ricavo. Escluderla prima consente di vedere l'importo effettivamente disponibile per costi, commissioni e profitto. Se non sei registrato ai fini IVA, imposta l'aliquota allo 0.","faqA3":"È il prezzo minimo che copre tutti i costi, commissioni incluse, senza generare né utili né perdite. Al di sotto, ogni vendita comporta una perdita. È utile per pianificare promozioni e sconti, perché il prezzo promozionale deve restare al di sopra di questa soglia per essere redditizio.","faqA4":"Sono valori iniziali tipici per la pianificazione e puoi modificarli liberamente. Le tariffe effettive dipendono da categoria, paese, piano dell'account e promozioni, e le piattaforme le aggiornano regolarmente. Prima di definire i prezzi, verifica sempre i costi aggiornati nel pannello venditore o nel centro assistenza di ciascun marketplace.","faqA5":"Sì. Seleziona fino a quattro marketplace nell'elenco di confronto: la tabella mostra costi, profitto, margine e prezzo di pareggio per ciascuno. Tutti usano gli stessi costi del prodotto e lo stesso prezzo, così puoi confrontare quanto rende lo stesso prodotto su ognuno."}</script>
+<script>
+(()=>{
+  'use strict';
+  const T=JSON.parse(document.getElementById('toolCopy').textContent);
+  const $=id=>document.getElementById(id);
+  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const fill=(text,...values)=>{let i=0;return String(text).replace(/\{n\}/g,()=>values[i++]??'')};
+  const MARKETS=[
+    {id:'amazon',label:'mAmazon',commission:15,fixed:0},
+    {id:'etsy',label:'mEtsy',commission:9.5,fixed:0.45},
+    {id:'ebay',label:'mEbay',commission:13,fixed:0.35},
+    {id:'trendyol',label:'mTrendyol',commission:21,fixed:0},
+    {id:'hepsiburada',label:'mHepsiburada',commission:18,fixed:0},
+    {id:'n11',label:'mN11',commission:15,fixed:0},
+    {id:'shopify',label:'mShopify',commission:2.9,fixed:0.30},
+    {id:'own',label:'mOwn',commission:2.9,fixed:0.30},
+    {id:'walmart',label:'mWalmart',commission:12,fixed:0},
+    {id:'tiktokshop',label:'mTikTokShop',commission:8,fixed:0},
+    {id:'mercadolibre',label:'mMercadoLibre',commission:13,fixed:0},
+    {id:'allegro',label:'mAllegro',commission:10,fixed:0},
+  ];
+  const CURRENCIES=[
+    {code:'TRY',symbol:'₺'},{code:'USD',symbol:'$'},{code:'EUR',symbol:'€'},{code:'GBP',symbol:'£'},
+    {code:'CHF',symbol:'CHF'},{code:'SEK',symbol:'kr'},{code:'DKK',symbol:'kr'},{code:'NOK',symbol:'kr'},
+    {code:'PLN',symbol:'zł'},{code:'CNY',symbol:'¥'},{code:'BRL',symbol:'R$'},
+  ];
+  const NUMBER_LOCALES={en:'en-US',tr:'tr-TR',de:'de-DE',fr:'fr-FR',es:'es-ES',it:'it-IT',nl:'nl-NL',sv:'sv-SE',da:'da-DK',no:'nb-NO',fi:'fi-FI',zh:'zh-CN',pt:'pt-PT'};
+  const LANG='it';
+  const fmt=n=>{if(!Number.isFinite(n))return '–';try{return new Intl.NumberFormat(NUMBER_LOCALES[LANG]||'en-US',{minimumFractionDigits:2,maximumFractionDigits:2}).format(n)}catch{return n.toFixed(2)}};
+  const money=n=>{if(!Number.isFinite(n))return '–';const c=currency();return `${fmt(n)} ${c.symbol}`};
+  const pct=n=>Number.isFinite(n)?`${fmt(n*100).replace(/\.00$/,'')}%`:'–';
+  let activeMarket='custom';
+  const compare=new Set(['amazon','etsy','ebay']);
+
+  function currency(){return CURRENCIES.find(c=>c.code===$('currency').value)||CURRENCIES[0]}
+  function num(id,fallback=0){const value=Number(String($(id).value).replace(',','.'));return Number.isFinite(value)&&value>=0?value:(fallback)}
+  function say(message,kind=''){const node=$('status');node.textContent=message||'';node.className=`notice${kind?' '+kind:''}`}
+
+  function input(){const target=num('target')/100;const price=num('price'),vat=num('vat');const revenue=price/(1+vat/100);const commissionPct=num('commission')/100;const fixed=num('fixed');const cost=num('cost'),shipping=num('shipping'),extra=num('extra');
+    const commission=revenue*commissionPct;const profit=revenue-commission-fixed-cost-shipping-extra;const investment=cost+shipping+extra;
+    return {target,price,vat,revenue,commissionPct,commission,fixed,cost,shipping,extra,profit,margin:revenue>0?profit/revenue:0,roi:investment>0?profit/investment:NaN,
+      breakEvenEx:(1-commissionPct)>0?(cost+shipping+extra+fixed)/(1-commissionPct):NaN,maxCost:revenue*(1-target)-shipping-extra-commission-fixed};}
+  const breakEvenGross=r=>r.breakEvenEx*(1+r.vat/100);
+
+  function renderChips(){
+    $('presets').innerHTML=MARKETS.map(m=>`<button class="chip" type="button" data-market="${m.id}" aria-pressed="${activeMarket===m.id}">${esc(T[m.label])}</button>`).join('')+`<button class="chip" type="button" data-market="custom" aria-pressed="${activeMarket==='custom'}">${esc(T.mCustom)}</button>`;
+    $('compareChips').innerHTML=MARKETS.map(m=>`<button class="chip" type="button" data-compare="${m.id}" aria-pressed="${compare.has(m.id)}">${esc(T[m.label])}</button>`).join('');
+  }
+
+  function render(){
+    const r=input();
+    $('activeMarket').textContent=activeMarket==='custom'?T.mCustom:T[MARKETS.find(m=>m.id===activeMarket).label];
+    $('revEx').textContent=money(r.revenue);$('commissionAmt').textContent=`− ${money(r.commission)}`;$('fixedAmt').textContent=`− ${money(r.fixed)}`;
+    $('costAmt').textContent=`− ${money(r.cost)}`;$('shipAmt').textContent=`− ${money(r.shipping)}`;$('extraAmt').textContent=`− ${money(r.extra)}`;
+    $('profitLine').textContent=money(r.profit);$('profitLine').className=r.profit<0?'neg':'pos';
+    $('profit').textContent=money(r.profit);$('profit').className=r.profit<0?'neg':'pos';$('profitCard').className=`stat ${r.profit<0?'bad':'good'}`;
+    $('margin').textContent=pct(r.margin);$('margin').className=r.margin<0?'neg':'';$('roi').textContent=Number.isFinite(r.roi)?pct(r.roi):'–';
+    $('breakEven').textContent=Number.isFinite(r.breakEvenEx)?money(breakEvenGross(r)):'–';
+    $('maxCost').textContent=money(r.maxCost);$('targetBadge').textContent=fill(T.targetBadge,r.target*100);
+    const list=MARKETS.filter(m=>compare.has(m.id));
+    $('compare').innerHTML=list.length?`<table class="data"><thead><tr><th>${esc(T.colMarket)}</th><th>${esc(T.colFees)}</th><th>${esc(T.colProfit)}</th><th>${esc(T.colMargin)}</th><th>${esc(T.colBreakEven)}</th></tr></thead><tbody>${list.map(m=>{const c=r.revenue*m.commission/100;const profit=r.revenue-c-m.fixed-r.cost-r.shipping-r.extra;const margin=r.revenue>0?profit/r.revenue:0;const be=(1-m.commission/100)>0?(r.cost+r.shipping+r.extra+m.fixed)/(1-m.commission/100)*(1+r.vat/100):NaN;const badge=margin<0?'bad':margin<r.target?'warn':'ok';return `<tr><td>${esc(T[m.label])}<br><span class="small">${m.commission}% + ${fmt(m.fixed)}</span></td><td>${money(c+m.fixed)}</td><td class="${profit<0?'neg':'pos'}">${money(profit)}</td><td><span class="badge ${badge}">${pct(margin)}</span></td><td>${money(be)}</td></tr>`}).join('')}</tbody></table>`:`<div class="empty" style="margin:8px">${esc(T.noCompare)}</div>`;
+    if(r.profit<0)say(T.lossWarning,'error');else if(r.margin<r.target)say(T.belowTarget,'');else say(T.goodMargin,'ok');
+  }
+
+  $('presets').addEventListener('click',event=>{const button=event.target.closest('[data-market]');if(!button)return;activeMarket=button.dataset.market;const m=MARKETS.find(x=>x.id===activeMarket);if(m){$('commission').value=m.commission;$('fixed').value=m.fixed}renderChips();render()});
+  $('compareChips').addEventListener('click',event=>{const button=event.target.closest('[data-compare]');if(!button)return;const id=button.dataset.compare;if(compare.has(id))compare.delete(id);else{compare.add(id);if(compare.size>4){const first=compare.values().next().value;compare.delete(first)}}renderChips();render()});
+  ['price','vat','commission','fixed','cost','shipping','extra','target'].forEach(id=>$(id).addEventListener('input',()=>{if(['commission','fixed'].includes(id)){activeMarket='custom';renderChips()}render()}));
+  $('currency').addEventListener('change',render);
+  $('exportBtn').addEventListener('click',()=>{const r=input();const rows=[[T.colMarket,'commission_pct','fixed_fee','fees','profit','margin_pct','break_even']];rows.push([T.mCustom,r.commissionPct*100,r.fixed,r.commission+r.fixed,r.profit,r.margin*100,breakEvenGross(r)].map(x=>Number.isFinite(x)?(typeof x==='number'?x.toFixed(2):x):''));MARKETS.filter(m=>compare.has(m.id)).forEach(m=>{const c=r.revenue*m.commission/100;const profit=r.revenue-c-m.fixed-r.cost-r.shipping-r.extra;rows.push([T[m.label],m.commission,m.fixed,c+m.fixed,profit,r.revenue>0?profit/r.revenue*100:0,(1-m.commission/100)>0?(r.cost+r.shipping+r.extra+m.fixed)/(1-m.commission/100)*(1+r.vat/100):''].map(x=>typeof x==='number'?x.toFixed(2):x))});
+    const csv='\ufeff'+rows.map(row=>row.map(cell=>`"${String(cell).replaceAll('"','""')}"`).join(',')).join('\r\n');const blob=new Blob([csv],{type:'text/csv;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=`pratix-marketplace-margin-${currency().code}.csv`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);say(T.csvDone,'ok')});
+
+  $('currency').innerHTML=CURRENCIES.map(c=>`<option value="${c.code}">${c.code} (${esc(c.symbol)})</option>`).join('');
+  renderChips();render();
+})();
+</script>
+<script type="application/json" id="localizedRoutes">{"en":"marketplace-fee-calculator","tr":"pazaryeri-komisyon-hesaplayici","de":"marketinggebuehren-rechner","fr":"calculateur-commissions-plateformes","es":"calculadora-comisiones-marketplaces","it":"calcolatore-commissioni-marketplace","nl":"marktplaats-kosten-calculator","sv":"marknadsplatsavgift-kalkylator","da":"markedsplads-gebyr-beregner","no":"markedsplass-gebyr-kalkulator","fi":"markkinapaikka-maksulaskuri","zh":"pingtai-yongjin-jisuanqi","pt":"calculadora-comissoes-marketplaces"}</script>
+</body>
+</html>

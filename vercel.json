@@ -5171,6 +5171,526 @@
     {
       "source": "/pt/redimensionador-editor-imagens/",
       "destination": "/pt/redimensionador-editor-imagens/index.html"
+    },
+    {
+      "source": "/en/utm-link-auditor",
+      "destination": "/en/utm-link-auditor/index.html"
+    },
+    {
+      "source": "/en/utm-link-auditor/",
+      "destination": "/en/utm-link-auditor/index.html"
+    },
+    {
+      "source": "/tr/utm-link-denetleyici",
+      "destination": "/tr/utm-link-denetleyici/index.html"
+    },
+    {
+      "source": "/tr/utm-link-denetleyici/",
+      "destination": "/tr/utm-link-denetleyici/index.html"
+    },
+    {
+      "source": "/de/utm-link-pruefer",
+      "destination": "/de/utm-link-pruefer/index.html"
+    },
+    {
+      "source": "/de/utm-link-pruefer/",
+      "destination": "/de/utm-link-pruefer/index.html"
+    },
+    {
+      "source": "/fr/audit-liens-utm",
+      "destination": "/fr/audit-liens-utm/index.html"
+    },
+    {
+      "source": "/fr/audit-liens-utm/",
+      "destination": "/fr/audit-liens-utm/index.html"
+    },
+    {
+      "source": "/es/auditor-enlaces-utm",
+      "destination": "/es/auditor-enlaces-utm/index.html"
+    },
+    {
+      "source": "/es/auditor-enlaces-utm/",
+      "destination": "/es/auditor-enlaces-utm/index.html"
+    },
+    {
+      "source": "/it/verifica-link-utm",
+      "destination": "/it/verifica-link-utm/index.html"
+    },
+    {
+      "source": "/it/verifica-link-utm/",
+      "destination": "/it/verifica-link-utm/index.html"
+    },
+    {
+      "source": "/nl/utm-link-auditor",
+      "destination": "/nl/utm-link-auditor/index.html"
+    },
+    {
+      "source": "/nl/utm-link-auditor/",
+      "destination": "/nl/utm-link-auditor/index.html"
+    },
+    {
+      "source": "/sv/utm-lankgranskare",
+      "destination": "/sv/utm-lankgranskare/index.html"
+    },
+    {
+      "source": "/sv/utm-lankgranskare/",
+      "destination": "/sv/utm-lankgranskare/index.html"
+    },
+    {
+      "source": "/da/utm-link-revisor",
+      "destination": "/da/utm-link-revisor/index.html"
+    },
+    {
+      "source": "/da/utm-link-revisor/",
+      "destination": "/da/utm-link-revisor/index.html"
+    },
+    {
+      "source": "/no/utm-lenk-kontroll",
+      "destination": "/no/utm-lenk-kontroll/index.html"
+    },
+    {
+      "source": "/no/utm-lenk-kontroll/",
+      "destination": "/no/utm-lenk-kontroll/index.html"
+    },
+    {
+      "source": "/fi/utm-linkki-tarkistin",
+      "destination": "/fi/utm-linkki-tarkistin/index.html"
+    },
+    {
+      "source": "/fi/utm-linkki-tarkistin/",
+      "destination": "/fi/utm-linkki-tarkistin/index.html"
+    },
+    {
+      "source": "/zh/utm-lianjie-shencha",
+      "destination": "/zh/utm-lianjie-shencha/index.html"
+    },
+    {
+      "source": "/zh/utm-lianjie-shencha/",
+      "destination": "/zh/utm-lianjie-shencha/index.html"
+    },
+    {
+      "source": "/pt/auditor-links-utm",
+      "destination": "/pt/auditor-links-utm/index.html"
+    },
+    {
+      "source": "/pt/auditor-links-utm/",
+      "destination": "/pt/auditor-links-utm/index.html"
+    },
+    {
+      "source": "/en/social-link-preview-checker",
+      "destination": "/en/social-link-preview-checker/index.html"
+    },
+    {
+      "source": "/en/social-link-preview-checker/",
+      "destination": "/en/social-link-preview-checker/index.html"
+    },
+    {
+      "source": "/tr/sosyal-link-onizleme-kontrolu",
+      "destination": "/tr/sosyal-link-onizleme-kontrolu/index.html"
+    },
+    {
+      "source": "/tr/sosyal-link-onizleme-kontrolu/",
+      "destination": "/tr/sosyal-link-onizleme-kontrolu/index.html"
+    },
+    {
+      "source": "/de/social-link-vorschau-pruefer",
+      "destination": "/de/social-link-vorschau-pruefer/index.html"
+    },
+    {
+      "source": "/de/social-link-vorschau-pruefer/",
+      "destination": "/de/social-link-vorschau-pruefer/index.html"
+    },
+    {
+      "source": "/fr/verificateur-apercu-liens-sociaux",
+      "destination": "/fr/verificateur-apercu-liens-sociaux/index.html"
+    },
+    {
+      "source": "/fr/verificateur-apercu-liens-sociaux/",
+      "destination": "/fr/verificateur-apercu-liens-sociaux/index.html"
+    },
+    {
+      "source": "/es/comprobador-vista-previa-enlaces-sociales",
+      "destination": "/es/comprobador-vista-previa-enlaces-sociales/index.html"
+    },
+    {
+      "source": "/es/comprobador-vista-previa-enlaces-sociales/",
+      "destination": "/es/comprobador-vista-previa-enlaces-sociales/index.html"
+    },
+    {
+      "source": "/it/verifica-anteprima-link-social",
+      "destination": "/it/verifica-anteprima-link-social/index.html"
+    },
+    {
+      "source": "/it/verifica-anteprima-link-social/",
+      "destination": "/it/verifica-anteprima-link-social/index.html"
+    },
+    {
+      "source": "/nl/social-link-voorbeeld-checker",
+      "destination": "/nl/social-link-voorbeeld-checker/index.html"
+    },
+    {
+      "source": "/nl/social-link-voorbeeld-checker/",
+      "destination": "/nl/social-link-voorbeeld-checker/index.html"
+    },
+    {
+      "source": "/sv/social-lankforhandsvisning-kontroll",
+      "destination": "/sv/social-lankforhandsvisning-kontroll/index.html"
+    },
+    {
+      "source": "/sv/social-lankforhandsvisning-kontroll/",
+      "destination": "/sv/social-lankforhandsvisning-kontroll/index.html"
+    },
+    {
+      "source": "/da/social-link-forhaandsvisning-kontrol",
+      "destination": "/da/social-link-forhaandsvisning-kontrol/index.html"
+    },
+    {
+      "source": "/da/social-link-forhaandsvisning-kontrol/",
+      "destination": "/da/social-link-forhaandsvisning-kontrol/index.html"
+    },
+    {
+      "source": "/no/sosial-lenk-forhandsvisning-kontroll",
+      "destination": "/no/sosial-lenk-forhandsvisning-kontroll/index.html"
+    },
+    {
+      "source": "/no/sosial-lenk-forhandsvisning-kontroll/",
+      "destination": "/no/sosial-lenk-forhandsvisning-kontroll/index.html"
+    },
+    {
+      "source": "/fi/sosiaalinen-linkin-esikatselu-tarkistin",
+      "destination": "/fi/sosiaalinen-linkin-esikatselu-tarkistin/index.html"
+    },
+    {
+      "source": "/fi/sosiaalinen-linkin-esikatselu-tarkistin/",
+      "destination": "/fi/sosiaalinen-linkin-esikatselu-tarkistin/index.html"
+    },
+    {
+      "source": "/zh/shejiao-lianjie-yulan-jiancha",
+      "destination": "/zh/shejiao-lianjie-yulan-jiancha/index.html"
+    },
+    {
+      "source": "/zh/shejiao-lianjie-yulan-jiancha/",
+      "destination": "/zh/shejiao-lianjie-yulan-jiancha/index.html"
+    },
+    {
+      "source": "/pt/verificador-previa-links-sociais",
+      "destination": "/pt/verificador-previa-links-sociais/index.html"
+    },
+    {
+      "source": "/pt/verificador-previa-links-sociais/",
+      "destination": "/pt/verificador-previa-links-sociais/index.html"
+    },
+    {
+      "source": "/en/social-post-character-counter",
+      "destination": "/en/social-post-character-counter/index.html"
+    },
+    {
+      "source": "/en/social-post-character-counter/",
+      "destination": "/en/social-post-character-counter/index.html"
+    },
+    {
+      "source": "/tr/sosyal-medya-karakter-sayaci",
+      "destination": "/tr/sosyal-medya-karakter-sayaci/index.html"
+    },
+    {
+      "source": "/tr/sosyal-medya-karakter-sayaci/",
+      "destination": "/tr/sosyal-medya-karakter-sayaci/index.html"
+    },
+    {
+      "source": "/de/social-post-zeichenzaehler",
+      "destination": "/de/social-post-zeichenzaehler/index.html"
+    },
+    {
+      "source": "/de/social-post-zeichenzaehler/",
+      "destination": "/de/social-post-zeichenzaehler/index.html"
+    },
+    {
+      "source": "/fr/compteur-caracteres-publications",
+      "destination": "/fr/compteur-caracteres-publications/index.html"
+    },
+    {
+      "source": "/fr/compteur-caracteres-publications/",
+      "destination": "/fr/compteur-caracteres-publications/index.html"
+    },
+    {
+      "source": "/es/contador-caracteres-publicaciones",
+      "destination": "/es/contador-caracteres-publicaciones/index.html"
+    },
+    {
+      "source": "/es/contador-caracteres-publicaciones/",
+      "destination": "/es/contador-caracteres-publicaciones/index.html"
+    },
+    {
+      "source": "/it/contatore-caratteri-post",
+      "destination": "/it/contatore-caratteri-post/index.html"
+    },
+    {
+      "source": "/it/contatore-caratteri-post/",
+      "destination": "/it/contatore-caratteri-post/index.html"
+    },
+    {
+      "source": "/nl/social-post-karakterteller",
+      "destination": "/nl/social-post-karakterteller/index.html"
+    },
+    {
+      "source": "/nl/social-post-karakterteller/",
+      "destination": "/nl/social-post-karakterteller/index.html"
+    },
+    {
+      "source": "/sv/teckenraknare-sociala-inlagg",
+      "destination": "/sv/teckenraknare-sociala-inlagg/index.html"
+    },
+    {
+      "source": "/sv/teckenraknare-sociala-inlagg/",
+      "destination": "/sv/teckenraknare-sociala-inlagg/index.html"
+    },
+    {
+      "source": "/da/tegentaeller-sociale-opslag",
+      "destination": "/da/tegentaeller-sociale-opslag/index.html"
+    },
+    {
+      "source": "/da/tegentaeller-sociale-opslag/",
+      "destination": "/da/tegentaeller-sociale-opslag/index.html"
+    },
+    {
+      "source": "/no/tegnteller-sosiale-innlegg",
+      "destination": "/no/tegnteller-sosiale-innlegg/index.html"
+    },
+    {
+      "source": "/no/tegnteller-sosiale-innlegg/",
+      "destination": "/no/tegnteller-sosiale-innlegg/index.html"
+    },
+    {
+      "source": "/fi/merkkilaskuri-julkaisuille",
+      "destination": "/fi/merkkilaskuri-julkaisuille/index.html"
+    },
+    {
+      "source": "/fi/merkkilaskuri-julkaisuille/",
+      "destination": "/fi/merkkilaskuri-julkaisuille/index.html"
+    },
+    {
+      "source": "/zh/shejiao-tie-wenzi-jishuqi",
+      "destination": "/zh/shejiao-tie-wenzi-jishuqi/index.html"
+    },
+    {
+      "source": "/zh/shejiao-tie-wenzi-jishuqi/",
+      "destination": "/zh/shejiao-tie-wenzi-jishuqi/index.html"
+    },
+    {
+      "source": "/pt/contador-caracteres-publicacoes",
+      "destination": "/pt/contador-caracteres-publicacoes/index.html"
+    },
+    {
+      "source": "/pt/contador-caracteres-publicacoes/",
+      "destination": "/pt/contador-caracteres-publicacoes/index.html"
+    },
+    {
+      "source": "/en/marketplace-fee-calculator",
+      "destination": "/en/marketplace-fee-calculator/index.html"
+    },
+    {
+      "source": "/en/marketplace-fee-calculator/",
+      "destination": "/en/marketplace-fee-calculator/index.html"
+    },
+    {
+      "source": "/tr/pazaryeri-komisyon-hesaplayici",
+      "destination": "/tr/pazaryeri-komisyon-hesaplayici/index.html"
+    },
+    {
+      "source": "/tr/pazaryeri-komisyon-hesaplayici/",
+      "destination": "/tr/pazaryeri-komisyon-hesaplayici/index.html"
+    },
+    {
+      "source": "/de/marketinggebuehren-rechner",
+      "destination": "/de/marketinggebuehren-rechner/index.html"
+    },
+    {
+      "source": "/de/marketinggebuehren-rechner/",
+      "destination": "/de/marketinggebuehren-rechner/index.html"
+    },
+    {
+      "source": "/fr/calculateur-commissions-plateformes",
+      "destination": "/fr/calculateur-commissions-plateformes/index.html"
+    },
+    {
+      "source": "/fr/calculateur-commissions-plateformes/",
+      "destination": "/fr/calculateur-commissions-plateformes/index.html"
+    },
+    {
+      "source": "/es/calculadora-comisiones-marketplaces",
+      "destination": "/es/calculadora-comisiones-marketplaces/index.html"
+    },
+    {
+      "source": "/es/calculadora-comisiones-marketplaces/",
+      "destination": "/es/calculadora-comisiones-marketplaces/index.html"
+    },
+    {
+      "source": "/it/calcolatore-commissioni-marketplace",
+      "destination": "/it/calcolatore-commissioni-marketplace/index.html"
+    },
+    {
+      "source": "/it/calcolatore-commissioni-marketplace/",
+      "destination": "/it/calcolatore-commissioni-marketplace/index.html"
+    },
+    {
+      "source": "/nl/marktplaats-kosten-calculator",
+      "destination": "/nl/marktplaats-kosten-calculator/index.html"
+    },
+    {
+      "source": "/nl/marktplaats-kosten-calculator/",
+      "destination": "/nl/marktplaats-kosten-calculator/index.html"
+    },
+    {
+      "source": "/sv/marknadsplatsavgift-kalkylator",
+      "destination": "/sv/marknadsplatsavgift-kalkylator/index.html"
+    },
+    {
+      "source": "/sv/marknadsplatsavgift-kalkylator/",
+      "destination": "/sv/marknadsplatsavgift-kalkylator/index.html"
+    },
+    {
+      "source": "/da/markedsplads-gebyr-beregner",
+      "destination": "/da/markedsplads-gebyr-beregner/index.html"
+    },
+    {
+      "source": "/da/markedsplads-gebyr-beregner/",
+      "destination": "/da/markedsplads-gebyr-beregner/index.html"
+    },
+    {
+      "source": "/no/markedsplass-gebyr-kalkulator",
+      "destination": "/no/markedsplass-gebyr-kalkulator/index.html"
+    },
+    {
+      "source": "/no/markedsplass-gebyr-kalkulator/",
+      "destination": "/no/markedsplass-gebyr-kalkulator/index.html"
+    },
+    {
+      "source": "/fi/markkinapaikka-maksulaskuri",
+      "destination": "/fi/markkinapaikka-maksulaskuri/index.html"
+    },
+    {
+      "source": "/fi/markkinapaikka-maksulaskuri/",
+      "destination": "/fi/markkinapaikka-maksulaskuri/index.html"
+    },
+    {
+      "source": "/zh/pingtai-yongjin-jisuanqi",
+      "destination": "/zh/pingtai-yongjin-jisuanqi/index.html"
+    },
+    {
+      "source": "/zh/pingtai-yongjin-jisuanqi/",
+      "destination": "/zh/pingtai-yongjin-jisuanqi/index.html"
+    },
+    {
+      "source": "/pt/calculadora-comissoes-marketplaces",
+      "destination": "/pt/calculadora-comissoes-marketplaces/index.html"
+    },
+    {
+      "source": "/pt/calculadora-comissoes-marketplaces/",
+      "destination": "/pt/calculadora-comissoes-marketplaces/index.html"
+    },
+    {
+      "source": "/en/email-signature-generator",
+      "destination": "/en/email-signature-generator/index.html"
+    },
+    {
+      "source": "/en/email-signature-generator/",
+      "destination": "/en/email-signature-generator/index.html"
+    },
+    {
+      "source": "/tr/e-posta-imza-olusturucu",
+      "destination": "/tr/e-posta-imza-olusturucu/index.html"
+    },
+    {
+      "source": "/tr/e-posta-imza-olusturucu/",
+      "destination": "/tr/e-posta-imza-olusturucu/index.html"
+    },
+    {
+      "source": "/de/email-signatur-generator",
+      "destination": "/de/email-signatur-generator/index.html"
+    },
+    {
+      "source": "/de/email-signatur-generator/",
+      "destination": "/de/email-signatur-generator/index.html"
+    },
+    {
+      "source": "/fr/generateur-signature-email",
+      "destination": "/fr/generateur-signature-email/index.html"
+    },
+    {
+      "source": "/fr/generateur-signature-email/",
+      "destination": "/fr/generateur-signature-email/index.html"
+    },
+    {
+      "source": "/es/generador-firma-correo",
+      "destination": "/es/generador-firma-correo/index.html"
+    },
+    {
+      "source": "/es/generador-firma-correo/",
+      "destination": "/es/generador-firma-correo/index.html"
+    },
+    {
+      "source": "/it/generatore-firma-email",
+      "destination": "/it/generatore-firma-email/index.html"
+    },
+    {
+      "source": "/it/generatore-firma-email/",
+      "destination": "/it/generatore-firma-email/index.html"
+    },
+    {
+      "source": "/nl/e-mailhandtekening-generator",
+      "destination": "/nl/e-mailhandtekening-generator/index.html"
+    },
+    {
+      "source": "/nl/e-mailhandtekening-generator/",
+      "destination": "/nl/e-mailhandtekening-generator/index.html"
+    },
+    {
+      "source": "/sv/e-postsignatur-generator",
+      "destination": "/sv/e-postsignatur-generator/index.html"
+    },
+    {
+      "source": "/sv/e-postsignatur-generator/",
+      "destination": "/sv/e-postsignatur-generator/index.html"
+    },
+    {
+      "source": "/da/email-signatur-generator",
+      "destination": "/da/email-signatur-generator/index.html"
+    },
+    {
+      "source": "/da/email-signatur-generator/",
+      "destination": "/da/email-signatur-generator/index.html"
+    },
+    {
+      "source": "/no/e-postsignatur-generator",
+      "destination": "/no/e-postsignatur-generator/index.html"
+    },
+    {
+      "source": "/no/e-postsignatur-generator/",
+      "destination": "/no/e-postsignatur-generator/index.html"
+    },
+    {
+      "source": "/fi/sahkopostiallekirjoitus",
+      "destination": "/fi/sahkopostiallekirjoitus/index.html"
+    },
+    {
+      "source": "/fi/sahkopostiallekirjoitus/",
+      "destination": "/fi/sahkopostiallekirjoitus/index.html"
+    },
+    {
+      "source": "/zh/youxiang-qianming-shengchengqi",
+      "destination": "/zh/youxiang-qianming-shengchengqi/index.html"
+    },
+    {
+      "source": "/zh/youxiang-qianming-shengchengqi/",
+      "destination": "/zh/youxiang-qianming-shengchengqi/index.html"
+    },
+    {
+      "source": "/pt/gerador-assinatura-email",
+      "destination": "/pt/gerador-assinatura-email/index.html"
+    },
+    {
+      "source": "/pt/gerador-assinatura-email/",
+      "destination": "/pt/gerador-assinatura-email/index.html"
     }
   ],
   "redirects": [

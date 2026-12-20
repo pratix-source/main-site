@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="Pratix.io">
+  <title>Free Social Post Character Counter &amp; Splitter</title>
+  <meta name="description" content="Count characters for X, LinkedIn, Instagram, TikTok, YouTube, Meta and Google Ads limits. Split long posts into numbered threads, all in your browser.">
+  <link rel="canonical" href="https://www.pratix.io/en/social-post-character-counter">
+  <link rel="alternate" hreflang="en" href="https://www.pratix.io/en/social-post-character-counter">
+  <link rel="alternate" hreflang="tr" href="https://www.pratix.io/tr/sosyal-medya-karakter-sayaci">
+  <link rel="alternate" hreflang="de" href="https://www.pratix.io/de/social-post-zeichenzaehler">
+  <link rel="alternate" hreflang="fr" href="https://www.pratix.io/fr/compteur-caracteres-publications">
+  <link rel="alternate" hreflang="es" href="https://www.pratix.io/es/contador-caracteres-publicaciones">
+  <link rel="alternate" hreflang="it" href="https://www.pratix.io/it/contatore-caratteri-post">
+  <link rel="alternate" hreflang="nl" href="https://www.pratix.io/nl/social-post-karakterteller">
+  <link rel="alternate" hreflang="sv" href="https://www.pratix.io/sv/teckenraknare-sociala-inlagg">
+  <link rel="alternate" hreflang="da" href="https://www.pratix.io/da/tegentaeller-sociale-opslag">
+  <link rel="alternate" hreflang="no" href="https://www.pratix.io/no/tegnteller-sosiale-innlegg">
+  <link rel="alternate" hreflang="fi" href="https://www.pratix.io/fi/merkkilaskuri-julkaisuille">
+  <link rel="alternate" hreflang="zh" href="https://www.pratix.io/zh/shejiao-tie-wenzi-jishuqi">
+  <link rel="alternate" hreflang="pt" href="https://www.pratix.io/pt/contador-caracteres-publicacoes">
+  <link rel="alternate" hreflang="x-default" href="https://www.pratix.io/en/social-post-character-counter">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pratix.io">
+  <meta property="og:title" content="Free Social Post Character Counter &amp; Splitter">
+  <meta property="og:description" content="Count characters for X, LinkedIn, Instagram, TikTok, YouTube, Meta and Google Ads limits. Split long posts into numbered threads, all in your browser.">
+  <meta property="og:url" content="https://www.pratix.io/en/social-post-character-counter">
+  <meta property="og:locale" content="en">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Free Social Post Character Counter &amp; Splitter">
+  <meta name="twitter:description" content="Count characters for X, LinkedIn, Instagram, TikTok, YouTube, Meta and Google Ads limits. Split long posts into numbered threads, all in your browser.">
+  <script type="application/ld+json" data-seo-jsonld="true">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Social Post Character Counter","description":"Count characters for X, LinkedIn, Instagram, TikTok, YouTube, Meta and Google Ads limits. Split long posts into numbered threads, all in your browser.","url":"https://www.pratix.io/en/social-post-character-counter","applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript. Requires HTML5.","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Pratix.io","url":"https://www.pratix.io/"}}</script>
+  <script type="application/ld+json" data-faq-jsonld="true">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the character limit for X posts?","acceptedAnswer":{"@type":"Answer","text":"Standard X posts allow 280 characters for most accounts. X Premium accounts can post up to 25,000 characters. X counts each link as 23 characters, even if the address is longer, and counts many CJK characters and emoji as two."}},{"@type":"Question","name":"How long can an Instagram caption be?","acceptedAnswer":{"@type":"Answer","text":"Instagram captions allow up to 2,200 characters, and only the first line or so is shown before “more”. Start with a short, clear first line and keep hashtags together at the end so they are easy to remove or reuse."}},{"@type":"Question","name":"Why do ad text limits differ from post limits?","acceptedAnswer":{"@type":"Answer","text":"Ad fields such as headlines and descriptions are short by design so they fit in search and feed layouts. Meta shows only the first part of the primary text, and Google Ads headlines are limited to 30 characters. Longer text is usually truncated, so check every field."}},{"@type":"Question","name":"How does the thread splitter work?","acceptedAnswer":{"@type":"Answer","text":"It fills each part until the next paragraph, sentence or word would exceed the limit for the selected platform. Long single words are cut as a last resort. Every part shows its own character count, and you can copy parts individually or all at once."}},{"@type":"Question","name":"Are my posts stored anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. The text stays in the page while it is open. Nothing is sent to Pratix.io, and refreshing or closing the page removes it. Pratix.io uses standard site analytics to understand page usage."}}]}</script>
+  <link rel="stylesheet" href="/tools/local-tools/pratix-tool-kit.css">
+  <style>
+    .meter-row{display:grid;grid-template-columns:120px 1fr 84px;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid #f1f3f7;font-size:12px}.meter-row:last-child{border-bottom:0}.meter-row b{color:#344054;font-weight:750}.meter-row .num{text-align:right;font-variant-numeric:tabular-nums;color:#475467;font-size:11.5px;font-weight:700}.meter-row.over .num{color:var(--red)}
+    .thread-part{border:1px solid var(--line);border-radius:12px;padding:11px 12px;background:#fff;margin:0 0 9px}.thread-part header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 6px;font-size:11px;color:var(--muted);font-weight:750}.thread-part p{margin:0;white-space:pre-wrap;word-break:break-word;font-size:13px;color:#344054}
+    @media(max-width:560px){.meter-row{grid-template-columns:92px 1fr 70px}}
+  </style>
+</head>
+<body data-pratix-tool="social-post-counter">
+<header class="top"><div class="wrap topin"><a class="brand" href="/" aria-label="Pratix.io"><span class="brand-mark" aria-hidden="true">P</span><span>Pratix.io</span></a><nav class="nav"><a href="/">All Pratix tools</a><label for="siteLanguage">Language</label><select id="siteLanguage" aria-label="Language"><option value="en" selected>English (EN)</option><option value="tr">Türkçe (TR)</option><option value="de">Deutsch (DE)</option><option value="fr">Français (FR)</option><option value="es">Español (ES)</option><option value="it">Italiano (IT)</option><option value="nl">Nederlands (NL)</option><option value="sv">Svenska (SV)</option><option value="da">Dansk (DA)</option><option value="no">Norsk (NO)</option><option value="fi">Suomi (FI)</option><option value="zh">中文 (ZH)</option><option value="pt">Português (PT)</option></select></nav></div></header>
+<main class="wrap">
+  <section class="hero"><div class="kicker">Free social writing helper</div><h1>Social Post Character Counter</h1><p>Write once and see how your text fits on X, LinkedIn, Instagram, TikTok, YouTube, Meta Ads, Google Ads and more. Split long posts into numbered parts in seconds.</p></section>
+  <div class="ad-slot" aria-label="Reserved space for a discreet ad">Reserved space for a discreet ad</div>
+  <p class="local-note">Your inputs are processed in this browser tab and are not uploaded to Pratix.io. Pratix.io uses standard site analytics to understand page usage.</p>
+  <section class="workspace">
+    <article class="panel"><div class="panel-head"><h2>Your post</h2><div class="actions" style="margin:0"><button class="btn secondary" type="button" id="sampleBtn">Load sample</button><button class="btn ghost" type="button" id="clearBtn">Clear</button></div></div><div class="panel-body">
+      <label class="field"><span class="field-label">Your post</span><textarea id="post" placeholder="Write or paste your post here…"></textarea><small>Counts update as you type. Pick a platform to see its limit and split long text automatically.</small></label>
+      <label class="field"><span>Split posts for</span><select id="mainPlatform"></select></label>
+      <div class="field-label">Compare with</div>
+      <div class="chips" id="compareChips"></div>
+      <div class="field-label" style="margin-top:10px">Text stats</div>
+      <div class="stats" style="grid-template-columns:repeat(auto-fit,minmax(96px,1fr))">
+        <div class="stat"><span>Characters</span><strong id="stChars">0</strong></div><div class="stat"><span>No spaces</span><strong id="stNoSpaces">0</strong></div><div class="stat"><span>Words</span><strong id="stWords">0</strong></div><div class="stat"><span>Hashtags</span><strong id="stTags">0</strong></div><div class="stat"><span>Mentions</span><strong id="stMentions">0</strong></div><div class="stat"><span>Links</span><strong id="stLinks">0</strong></div><div class="stat"><span>Emoji</span><strong id="stEmojis">0</strong></div><div class="stat"><span>Lines</span><strong id="stLines">0</strong></div>
+      </div>
+      <p class="small" id="xNote" hidden>X counts every link as 23 characters, even a short one, and many CJK characters and emoji as 2. The X counters follow those rules.</p>
+    </div></article>
+    <article class="panel"><div class="panel-head"><h2>Character limits</h2></div><div class="panel-body">
+      <div id="meters"><div class="empty">Start typing to see the limits.</div></div>
+      <p id="status" class="notice" role="status" aria-live="polite"></p>
+      <h3 style="margin:18px 0 4px;font-size:15px">Split into parts <span class="small" style="font-weight:600" id="splitInfo"></span></h3>
+      <p class="small" style="margin:0 0 10px">Long text is split at paragraphs, sentences and words so that every part fits the selected limit. Copy each part and post them in order.</p>
+      <div class="actions" style="margin:0 0 10px"><button class="btn" type="button" id="copyAll" disabled>Copy all parts</button></div>
+      <div id="thread"></div>
+    </div></article>
+  </section>
+  <section class="seo-section"><h2>How to count characters for social posts</h2><p class="prose">Type or paste your text and pick the platform you are writing for. Each meter shows how many characters the platform will count and how many are left. When the text is longer than the limit, the splitter cuts it at natural breaks and numbers every part, so you can copy them one by one into a thread or a carousel.</p><h2>Privacy</h2><p class="prose">Your text is counted in this browser tab and is not uploaded to Pratix.io. Nothing is saved to an account or to a database. Pratix.io uses standard site analytics to understand page usage.</p><h2>Writing within limits</h2><p class="prose">Put the most important sentence first, because previews are often cut off. Use short paragraphs, one hashtag or two, and a clear call to action. Write the long version once, then trim it for each platform with the meters instead of counting by hand. Emoji take visual space, so use them sparingly.</p></section>
+  <section class="faq"><h2>Character counter FAQ</h2><div>
+      <details><summary>What is the character limit for X posts?</summary><p>Standard X posts allow 280 characters for most accounts. X Premium accounts can post up to 25,000 characters. X counts each link as 23 characters, even if the address is longer, and counts many CJK characters and emoji as two.</p></details>
+      <details><summary>How long can an Instagram caption be?</summary><p>Instagram captions allow up to 2,200 characters, and only the first line or so is shown before “more”. Start with a short, clear first line and keep hashtags together at the end so they are easy to remove or reuse.</p></details>
+      <details><summary>Why do ad text limits differ from post limits?</summary><p>Ad fields such as headlines and descriptions are short by design so they fit in search and feed layouts. Meta shows only the first part of the primary text, and Google Ads headlines are limited to 30 characters. Longer text is usually truncated, so check every field.</p></details>
+      <details><summary>How does the thread splitter work?</summary><p>It fills each part until the next paragraph, sentence or word would exceed the limit for the selected platform. Long single words are cut as a last resort. Every part shows its own character count, and you can copy parts individually or all at once.</p></details>
+      <details><summary>Are my posts stored anywhere?</summary><p>No. The text stays in the page while it is open. Nothing is sent to Pratix.io, and refreshing or closing the page removes it. Pratix.io uses standard site analytics to understand page usage.</p></details>
+  </div></section>
+  <div class="ad-slot" aria-label="Reserved space for a discreet ad">Reserved space for a discreet ad</div>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/">Pratix.io</a><p>Free browser tool by Pratix.io. Your inputs stay in this tab; standard site analytics may record page visits.</p></div></footer>
+<script type="application/json" id="toolCopy">{"pageTitle":"Free Social Post Character Counter \u0026 Splitter","metaDescription":"Count characters for X, LinkedIn, Instagram, TikTok, YouTube, Meta and Google Ads limits. Split long posts into numbered threads, all in your browser.","allTools":"All Pratix tools","languageLabel":"Language","heroKicker":"Free social writing helper","heroTitle":"Social Post Character Counter","heroDesc":"Write once and see how your text fits on X, LinkedIn, Instagram, TikTok, YouTube, Meta Ads, Google Ads and more. Split long posts into numbered parts in seconds.","adLabel":"Reserved space for a discreet ad","localNotice":"Your inputs are processed in this browser tab and are not uploaded to Pratix.io. Pratix.io uses standard site analytics to understand page usage.","editorTitle":"Your post","sampleBtn":"Load sample","clearBtn":"Clear","placeholder":"Write or paste your post here…","editorHint":"Counts update as you type. Pick a platform to see its limit and split long text automatically.","mainPlatform":"Split posts for","compareTitle":"Compare with","statsTitle":"Text stats","statChars":"Characters","statNoSpaces":"No spaces","statWords":"Words","statHashtags":"Hashtags","statMentions":"Mentions","statLinks":"Links","statEmojis":"Emoji","statLines":"Lines","xNote":"X counts every link as 23 characters, even a short one, and many CJK characters and emoji as 2. The X counters follow those rules.","metersTitle":"Character limits","noText":"Start typing to see the limits.","splitTitle":"Split into parts","splitHint":"Long text is split at paragraphs, sentences and words so that every part fits the selected limit. Copy each part and post them in order.","copyAll":"Copy all parts","howTitle":"How to count characters for social posts","howBody":"Type or paste your text and pick the platform you are writing for. Each meter shows how many characters the platform will count and how many are left. When the text is longer than the limit, the splitter cuts it at natural breaks and numbers every part, so you can copy them one by one into a thread or a carousel.","privacyTitle":"Privacy","privacyBody":"Your text is counted in this browser tab and is not uploaded to Pratix.io. Nothing is saved to an account or to a database. Pratix.io uses standard site analytics to understand page usage.","tipsTitle":"Writing within limits","tipsBody":"Put the most important sentence first, because previews are often cut off. Use short paragraphs, one hashtag or two, and a clear call to action. Write the long version once, then trim it for each platform with the meters instead of counting by hand. Emoji take visual space, so use them sparingly.","faqTitle":"Character counter FAQ","footer":"Free browser tool by Pratix.io. Your inputs stay in this tab; standard site analytics may record page visits.","sampleText":"We just launched version 2 of our planning toolkit, and it is now faster, clearer and works offline on phones. What changed: instant drafts, a cleaner export, shared templates and better keyboard shortcuts.\n\nWhy we rebuilt it: our team was losing time on repeated formatting and copy-paste work. Every feature comes from real feedback we collected over the last six months.\n\nTry it this week and tell us what you think. Every reply helps us decide what comes next, and the next update is already in progress.","overBy":"{n} over","remaining":"{n} left","underLimit":"Fits within the limit with {n} characters left. No split needed.","splitParts":"parts","partLabel":"Part","copyPart":"Copy","copied":"Copied.","pX":"X (Twitter)","pXPremium":"X Premium","pLinkedIn":"LinkedIn post","pLinkedInHeadline":"LinkedIn headline","pInstagram":"Instagram caption","pThreads":"Threads","pTikTok":"TikTok caption","pYouTubeTitle":"YouTube title","pYouTubeDesc":"YouTube description","pFacebook":"Facebook post","pMetaPrimary":"Meta ad primary text","pMetaHeadline":"Meta ad headline","pMetaDesc":"Meta ad description","pGoogleHeadline":"Google Ads headline","pGoogleDesc":"Google Ads description","pGoogleBusiness":"Google Business post","pPinterest":"Pinterest description","pMetaDescription":"Search meta description","pSms":"SMS (one segment)","faqQ1":"What is the character limit for X posts?","faqQ2":"How long can an Instagram caption be?","faqQ3":"Why do ad text limits differ from post limits?","faqQ4":"How does the thread splitter work?","faqQ5":"Are my posts stored anywhere?","faqA1":"Standard X posts allow 280 characters for most accounts. X Premium accounts can post up to 25,000 characters. X counts each link as 23 characters, even if the address is longer, and counts many CJK characters and emoji as two.","faqA2":"Instagram captions allow up to 2,200 characters, and only the first line or so is shown before “more”. Start with a short, clear first line and keep hashtags together at the end so they are easy to remove or reuse.","faqA3":"Ad fields such as headlines and descriptions are short by design so they fit in search and feed layouts. Meta shows only the first part of the primary text, and Google Ads headlines are limited to 30 characters. Longer text is usually truncated, so check every field.","faqA4":"It fills each part until the next paragraph, sentence or word would exceed the limit for the selected platform. Long single words are cut as a last resort. Every part shows its own character count, and you can copy parts individually or all at once.","faqA5":"No. The text stays in the page while it is open. Nothing is sent to Pratix.io, and refreshing or closing the page removes it. Pratix.io uses standard site analytics to understand page usage."}</script>
+<script>
+(()=>{
+  'use strict';
+  const T=JSON.parse(document.getElementById('toolCopy').textContent);
+  const $=id=>document.getElementById(id);
+  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const fill=(text,n)=>String(text).replace('{n}',n);
+  const PLATFORMS=[
+    {id:'x',label:'pX',limit:280,weighted:true,compare:true},
+    {id:'xpremium',label:'pXPremium',limit:25000,weighted:true,compare:true},
+    {id:'linkedin',label:'pLinkedIn',limit:3000,compare:true},
+    {id:'linkedinHeadline',label:'pLinkedInHeadline',limit:220,recommended:true,compare:true},
+    {id:'instagram',label:'pInstagram',limit:2200,compare:true},
+    {id:'threads',label:'pThreads',limit:500,compare:true},
+    {id:'tiktok',label:'pTikTok',limit:2200,compare:true},
+    {id:'youtubeTitle',label:'pYouTubeTitle',limit:100,recommended:true,compare:true},
+    {id:'youtubeDesc',label:'pYouTubeDesc',limit:5000,compare:false},
+    {id:'facebook',label:'pFacebook',limit:63206,compare:false},
+    {id:'metaPrimary',label:'pMetaPrimary',limit:125,recommended:true,compare:true},
+    {id:'metaHeadline',label:'pMetaHeadline',limit:40,recommended:true,compare:true},
+    {id:'metaDesc',label:'pMetaDesc',limit:30,recommended:true,compare:false},
+    {id:'googleHeadline',label:'pGoogleHeadline',limit:30,recommended:true,compare:true},
+    {id:'googleDesc',label:'pGoogleDesc',limit:90,recommended:true,compare:true},
+    {id:'googleBusiness',label:'pGoogleBusiness',limit:1500,compare:false},
+    {id:'pinterest',label:'pPinterest',limit:500,compare:false},
+    {id:'metaDescription',label:'pMetaDescription',limit:155,recommended:true,compare:true},
+    {id:'sms',label:'pSms',limit:160,recommended:true,compare:false},
+  ];
+  const SAMPLE=T.sampleText;
+  const compare=new Set(['instagram','linkedin','tiktok','metaPrimary']);
+  const URL_RE=/https?:\/\/[^\s]+/g;
+  const CJK_RE=/[\u1100-\u11ff\u2e80-\u303f\u3040-\u30ff\u3100-\u31ff\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7af\uf900-\ufaff\uff00-\uffef\u3000-\u303f]/g;
+  const EMOJI_RE=/\p{Extended_Pictographic}(\uFE0F|\u200D\p{Extended_Pictographic}|\p{Emoji_Modifier})*/gu;
+
+  function plainCount(text){return [...String(text)].length}
+  function xWeight(text){let value=String(text).replace(URL_RE,''.padEnd(23,'x'));value=value.replace(EMOJI_RE,''.padEnd(2,'x')).replace(CJK_RE,''.padEnd(2,'x'));return [...value].length}
+  function countFor(platform,text){return platform.weighted?xWeight(text):plainCount(text)}
+
+  function stats(text){
+    return {chars:plainCount(text),noSpaces:plainCount(String(text).replace(/\s/g,'')),words:(text.trim().match(/\S+/g)||[]).length,
+      tags:(text.match(/(^|\s)#[\p{L}\p{N}_]+/gu)||[]).length,mentions:(text.match(/(^|\s)@[\p{L}\p{N}_.]+/gu)||[]).length,
+      links:(text.match(URL_RE)||[]).length,emojis:(text.match(EMOJI_RE)||[]).length,lines:text?text.split(/\n/).length:0};
+  }
+
+  function splitText(text,limit,platform){
+    const weight=value=>countFor(platform,value);
+    const parts=[];let current='';
+    const push=()=>{const value=current.trim();if(value)parts.push(value);current=''};
+    const blocks=String(text).replace(/\r/g,'').split(/\n{2,}/);
+    for(const block of blocks){
+      const sentences=block.split(/(?<=[.!?。！？；;:])\s+|\n/).filter(Boolean);
+      for(const sentence of sentences){
+        const candidate=current?`${current} ${sentence}`:sentence;
+        if(weight(candidate)<=limit){current=candidate;continue}
+        push();
+        if(weight(sentence)<=limit){current=sentence;continue}
+        for(const word of sentence.split(/\s+/).filter(Boolean)){
+          const joined=current?`${current} ${word}`:word;
+          if(weight(joined)<=limit){current=joined;continue}
+          push();
+          if(weight(word)<=limit){current=word;continue}
+          let chunk='';for(const char of word){if(weight(chunk+char)>limit){parts.push(chunk);chunk=''}chunk+=char}current=chunk;
+        }
+      }
+      if(current)current+='\n\n';
+    }
+    push();
+    return parts;
+  }
+
+  async function copyText(text){try{await navigator.clipboard.writeText(text);return true}catch{const area=document.createElement('textarea');area.value=text;area.style.position='fixed';area.style.opacity='0';document.body.append(area);area.select();const ok=document.execCommand('copy');area.remove();return ok}}
+  function say(message,kind=''){const node=$('status');node.textContent=message||'';node.className=`notice${kind?' '+kind:''}`}
+
+  let parts=[];
+  function platformById(id){return PLATFORMS.find(p=>p.id===id)}
+
+  function renderMeters(text){
+    const ids=new Set([$('mainPlatform').value,...compare]);
+    const list=PLATFORMS.filter(p=>ids.has(p.id));
+    $('meters').innerHTML=list.length?list.map(p=>{
+      const used=countFor(p,text),limit=p.limit,ratio=Math.min(1,used/limit);
+      const over=used>limit;
+      const label=over?fill(T.overBy,used-limit):fill(T.remaining,limit-used);
+      return `<div class="meter-row${over?' over':''}"><b>${esc(T[p.label])}</b><div class="progress ${over?'bad':ratio>0.9?'warn':''}" title="${esc(label)}"><i style="width:${(ratio*100).toFixed(1)}%"></i></div><span class="num">${used} / ${limit}</span></div>`;
+    }).join(''):`<div class="empty">${esc(T.noText)}</div>`;
+  }
+
+  function renderThread(text){
+    const platform=platformById($('mainPlatform').value);
+    const total=countFor(platform,text);
+    if(!text.trim()){parts=[];$('thread').innerHTML=`<div class="empty">${esc(T.noText)}</div>`;$('copyAll').disabled=true;$('splitInfo').textContent='';return}
+    if(total<=platform.limit){parts=[];$('thread').innerHTML=`<div class="empty" style="border-color:#b9e4d1;background:#effaf4;color:#155d40">${esc(fill(T.underLimit,platform.limit-total))}</div>`;$('copyAll').disabled=true;$('splitInfo').textContent=`0 · ${T.splitParts}`;return}
+    parts=splitText(text,platform.limit,platform);
+    $('splitInfo').textContent=`${parts.length} · ${T.splitParts}`;
+    $('thread').innerHTML=parts.map((part,index)=>`<div class="thread-part"><header><span>${esc(T.partLabel)} ${index+1}/${parts.length}</span><button class="btn ghost" style="min-height:30px;padding:4px 9px" type="button" data-copy="${index}">${esc(T.copyPart)}</button></header><p>${esc(part)}</p><span class="small">${countFor(platform,part)} / ${platform.limit}</span></div>`).join('');
+    $('thread').querySelectorAll('[data-copy]').forEach(button=>button.addEventListener('click',async()=>{if(await copyText(parts[+button.dataset.copy]))say(T.copied,'ok')}));
+    $('copyAll').disabled=false;
+  }
+
+  function render(){
+    const text=$('post').value;const s=stats(text);
+    $('stChars').textContent=s.chars;$('stNoSpaces').textContent=s.noSpaces;$('stWords').textContent=s.words;$('stTags').textContent=s.tags;$('stMentions').textContent=s.mentions;$('stLinks').textContent=s.links;$('stEmojis').textContent=s.emojis;$('stLines').textContent=s.lines;
+    $('xNote').hidden=!platformById($('mainPlatform').value).weighted;
+    renderMeters(text);renderThread(text);
+  }
+
+  function init(){
+    $('mainPlatform').innerHTML=PLATFORMS.map(p=>`<option value="${p.id}">${esc(T[p.label])} · ${p.limit}</option>`).join('');
+    $('mainPlatform').value='x';
+    $('compareChips').innerHTML=PLATFORMS.filter(p=>p.compare).map(p=>`<button class="chip" type="button" data-id="${p.id}" aria-pressed="${compare.has(p.id)}">${esc(T[p.label])}</button>`).join('');
+    $('compareChips').addEventListener('click',event=>{const button=event.target.closest('[data-id]');if(!button)return;const id=button.dataset.id;if(compare.has(id))compare.delete(id);else compare.add(id);button.setAttribute('aria-pressed',String(compare.has(id)));render()});
+    $('post').addEventListener('input',render);
+    $('mainPlatform').addEventListener('change',render);
+    $('sampleBtn').addEventListener('click',()=>{$('post').value=SAMPLE;render()});
+    $('clearBtn').addEventListener('click',()=>{$('post').value='';render();say('')});
+    $('copyAll').addEventListener('click',async()=>{if(!parts.length)return;const text=parts.map((part,index)=>`${index+1}/${parts.length}\n${part}`).join('\n\n');if(await copyText(text))say(T.copied,'ok')});
+    render();
+  }
+  init();
+})();
+</script>
+<script type="application/json" id="localizedRoutes">{"en":"social-post-character-counter","tr":"sosyal-medya-karakter-sayaci","de":"social-post-zeichenzaehler","fr":"compteur-caracteres-publications","es":"contador-caracteres-publicaciones","it":"contatore-caratteri-post","nl":"social-post-karakterteller","sv":"teckenraknare-sociala-inlagg","da":"tegentaeller-sociale-opslag","no":"tegnteller-sosiale-innlegg","fi":"merkkilaskuri-julkaisuille","zh":"shejiao-tie-wenzi-jishuqi","pt":"contador-caracteres-publicacoes"}</script>
+</body>
+</html>
