@@ -7,7 +7,7 @@ const LANGUAGES = ['en', 'tr', 'de', 'fr', 'es', 'it', 'nl', 'sv', 'da', 'no', '
 const CV_LANGUAGES = ['en', 'tr', 'de', 'fr', 'es', 'it', 'nl', 'pt', 'pl', 'ru', 'ar', 'ja', 'ko'];
 const ROUTE_LANGUAGES = [...new Set([...LANGUAGES, 'pl', 'ru', 'ar', 'ja', 'ko'])];
 const siteOrigin = 'https://www.pratix.io';
-const unavailableLocalizedRoutes = new Set(['plan-measurement:pt', 'pocket-whiteboard:pt', 'smart-level:pt']);
+const unavailableLocalizedRoutes = new Set([]);
 const slugBlock = source.match(/const LOCALIZED_SLUGS = \{([\s\S]*?)\n    \};/)?.[1] || '';
 const slugs = {};
 for (const entry of slugBlock.matchAll(/'([^']+)': \{([^}]+)\}/g)) {

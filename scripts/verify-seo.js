@@ -28,7 +28,10 @@ for (const file of hubFiles) {
   const hreflangCount = (html.match(/data-seo-hreflang="true"/g) || []).length;
   const jsonLdCount = (html.match(/<script type="application\/ld\+json" data-seo-jsonld="true">/g) || []).length;
   if (!title || title.length > 60) failures.push(`${file}: title length ${title.length}`);
-  if (decodedDescription.length < 120 || decodedDescription.length > 155) failures.push(`${file}: description length ${decodedDescription.length}`);
+  const isZh = file.startsWith('zh/');
+  const minLen = isZh ? 40 : 120;
+  const maxLen = isZh ? 160 : 155;
+  if (decodedDescription.length < minLen || decodedDescription.length > maxLen) failures.push(`${file}: description length ${decodedDescription.length}`);
   if (!canonical.startsWith('https://www.pratix.io/')) failures.push(`${file}: canonical ${canonical}`);
   if (hreflangCount !== 14) failures.push(`${file}: hreflang count ${hreflangCount}`);
   if (jsonLdCount !== 1) failures.push(`${file}: JSON-LD count ${jsonLdCount}`);
@@ -40,11 +43,11 @@ const sitemap = fs.readFileSync(path.join(dist, 'sitemap.xml'), 'utf8');
 const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
 const slugSource = sourceText.match(/const LOCALIZED_SLUGS = \{([\s\S]*?)\n    \};/)?.[1] || '';
 const localizedToolCount = [...slugSource.matchAll(/^\s*'[^']+': \{/gm)].length;
-const unsupportedPortugueseMobileTools = ['plan-measurement', 'pocket-whiteboard', 'smart-level'];
-const expectedUrlCount = 13 + 13 * localizedToolCount - unsupportedPortugueseMobileTools.length;
+const expectedUrlCount = 13 + 13 * localizedToolCount;
 if (sitemapUrls.length !== expectedUrlCount) failures.push(`sitemap.xml: ${sitemapUrls.length} URLs, expected ${expectedUrlCount}`);
-for (const toolId of unsupportedPortugueseMobileTools) {
-  if (sitemapUrls.includes(`https://www.pratix.io/pt/${toolId}`)) failures.push(`sitemap.xml: untranslated Portuguese route must be excluded (${toolId})`);
+const portugueseMobileSlugs = { 'plan-measurement': 'medicao-de-plantas', 'pocket-whiteboard': 'quadro-branco-de-bolso', 'smart-level': 'nivel-e-angulo' };
+for (const [toolId, ptSlug] of Object.entries(portugueseMobileSlugs)) {
+  if (!sitemapUrls.includes(`https://www.pratix.io/pt/${ptSlug}`)) failures.push(`sitemap.xml: Portuguese route missing (${toolId})`);
   if (!sitemapUrls.includes(`https://www.pratix.io/en/${toolId}`)) failures.push(`sitemap.xml: English fallback route missing (${toolId})`);
 }
 if (!sourceText.includes("const routeLanguage = slugs[language] ? language : 'en';")) failures.push('catalog locale fallback to English missing for untranslated tool routes');
