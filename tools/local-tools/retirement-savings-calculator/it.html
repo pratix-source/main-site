@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="Pratix.io">
+  <title>Calcolatore gratuito per il risparmio previdenziale</title>
+  <meta name="description" content="Stima il capitale per la pensione corretto per l’inflazione e la rendita mensile possibile. Confronta scenari di risparmio nel browser.">
+  <link rel="canonical" href="https://www.pratix.io/it/calcolatore-risparmio-pensione">
+  <link rel="alternate" hreflang="en" href="https://www.pratix.io/en/retirement-savings-calculator">
+  <link rel="alternate" hreflang="tr" href="https://www.pratix.io/tr/emeklilik-tasarrufu-hesaplayici">
+  <link rel="alternate" hreflang="de" href="https://www.pratix.io/de/altersvorsorge-rechner">
+  <link rel="alternate" hreflang="fr" href="https://www.pratix.io/fr/calculateur-epargne-retraite">
+  <link rel="alternate" hreflang="es" href="https://www.pratix.io/es/calculadora-ahorro-jubilacion">
+  <link rel="alternate" hreflang="it" href="https://www.pratix.io/it/calcolatore-risparmio-pensione">
+  <link rel="alternate" hreflang="nl" href="https://www.pratix.io/nl/pensioenspaar-calculator">
+  <link rel="alternate" hreflang="sv" href="https://www.pratix.io/sv/pensionsspar-kalkylator">
+  <link rel="alternate" hreflang="da" href="https://www.pratix.io/da/pensionsopsparing-beregner">
+  <link rel="alternate" hreflang="no" href="https://www.pratix.io/no/pensjonssparing-kalkulator">
+  <link rel="alternate" hreflang="fi" href="https://www.pratix.io/fi/elakesaastolaskuri">
+  <link rel="alternate" hreflang="zh" href="https://www.pratix.io/zh/tuixiu-chuxu-jisuanqi">
+  <link rel="alternate" hreflang="pt" href="https://www.pratix.io/pt/calculadora-poupanca-reforma">
+  <link rel="alternate" hreflang="x-default" href="https://www.pratix.io/en/retirement-savings-calculator">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pratix.io">
+  <meta property="og:title" content="Calcolatore gratuito per il risparmio previdenziale">
+  <meta property="og:description" content="Stima il capitale per la pensione corretto per l’inflazione e la rendita mensile possibile. Confronta scenari di risparmio nel browser.">
+  <meta property="og:url" content="https://www.pratix.io/it/calcolatore-risparmio-pensione">
+  <meta property="og:locale" content="it">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Calcolatore gratuito per il risparmio previdenziale">
+  <meta name="twitter:description" content="Stima il capitale per la pensione corretto per l’inflazione e la rendita mensile possibile. Confronta scenari di risparmio nel browser.">
+  <script type="application/ld+json" data-seo-jsonld="true">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Calcolatore di risparmio per la pensione","description":"Stima il capitale per la pensione corretto per l’inflazione e la rendita mensile possibile. Confronta scenari di risparmio nel browser.","url":"https://www.pratix.io/it/calcolatore-risparmio-pensione","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript. Requires HTML5.","inLanguage":"it","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Pratix.io","url":"https://www.pratix.io/"}}</script>
+  <script type="application/ld+json" data-faq-jsonld="true">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quale rendimento devo inserire?","acceptedAnswer":{"@type":"Answer","text":"Nessun rendimento è garantito. Per un’illustrazione di lungo periodo, prova diversi tassi sopra e sotto quello che stai considerando. Lo strumento applica il rendimento annuo ogni mese: il 6% equivale a circa lo 0,5% mensile prima dei versamenti. I rendimenti storici non sono una previsione."}},{"@type":"Question","name":"Perché il patrimonio corretto per l’inflazione è inferiore?","acceptedAnswer":{"@type":"Answer","text":"L’inflazione riduce ciò che un saldo futuro potrà acquistare. Un euro oggi e un euro alla pensione non hanno lo stesso valore. Dividiamo il patrimonio previsto per (1 + inflazione)^anni per esprimerlo in potere d’acquisto attuale. L’inflazione reale può variare."}},{"@type":"Question","name":"Che cosa significa la regola di prelievo del 4%?","acceptedAnswer":{"@type":"Answer","text":"Un esempio comune ipotizza di prelevare il 4% del patrimonio nel primo anno di pensione. Qui tale importo annuo viene diviso per 12. Il tasso è modificabile, ma non offre garanzie per qualsiasi durata di pensione, portafoglio o situazione fiscale. Tasse, spese sanitarie e pensioni pubbliche non sono incluse."}},{"@type":"Question","name":"Come si calcola il reddito mensile?","acceptedAnswer":{"@type":"Answer","text":"Moltiplica il patrimonio nominale alla pensione per il tasso annuo di prelievo e dividi per 12. Un patrimonio di 500.000 $ al 4% consente ad esempio un prelievo di 20.000 $ all’anno, cioè circa 1.667 $ al mese prima delle tasse. Il reddito in denaro di oggi applica lo stesso calcolo al patrimonio corretto per l’inflazione."}},{"@type":"Question","name":"Che cosa succede se l’età pensionabile coincide con quella attuale?","acceptedAnswer":{"@type":"Answer","text":"Lo strumento mostra i risparmi attuali, senza ulteriori anni di crescita o versamenti mensili. Il reddito mensile applica il tasso di prelievo a quel saldo iniziale. Inserisci un’età pensionabile più alta per includere versamenti e crescita; entrambe le età devono rientrare nei limiti indicati."}}]}</script>
+  <link rel="stylesheet" href="/tools/local-tools/pratix-tool-kit.css">
+  <style>
+    .field input[type="number"]{font-variant-numeric:tabular-nums}.summary{white-space:pre-wrap;word-break:break-word;font:12px/1.65 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#344054;margin:0}.chart{display:block;width:100%;height:auto;background:#fbfcfe}.legend{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 0;font-size:11px;color:#475467}.legend i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:5px}.interpretation{font-size:13px;color:#344054;background:#eff6ff;padding:12px;border-radius:11px;border:1px solid #dbe7ff;margin:14px 0}.disclaimer{font-size:11px;color:#667085;margin:12px 0 0}.disclaimer b{color:#475467}.result-box table th:nth-child(n+3),.result-box table td:nth-child(n+3){text-align:right;white-space:nowrap}.result-box summary{cursor:pointer;font-size:12px;font-weight:750;padding:10px 12px}.result-box details[open] summary{border-bottom:1px solid var(--line)}.result-box .table-wrap{overflow:auto;max-height:420px}.result-box table{margin:0}.stats strong{overflow-wrap:anywhere;font-size:16px}@media(max-width:560px){.legend{gap:8px}}
+  </style>
+</head>
+<body data-pratix-tool="retirement-savings-calculator">
+<header class="top"><div class="wrap topin"><a class="brand" href="/" aria-label="Pratix.io"><span class="brand-mark" aria-hidden="true">P</span><span>Pratix.io</span></a><nav class="nav"><a href="/">Tutti gli strumenti Pratix</a><label for="siteLanguage">Lingua</label><select id="siteLanguage" aria-label="Lingua"><option value="en">English (EN)</option><option value="tr">Türkçe (TR)</option><option value="de">Deutsch (DE)</option><option value="fr">Français (FR)</option><option value="es">Español (ES)</option><option value="it" selected>Italiano (IT)</option><option value="nl">Nederlands (NL)</option><option value="sv">Svenska (SV)</option><option value="da">Dansk (DA)</option><option value="no">Norsk (NO)</option><option value="fi">Suomi (FI)</option><option value="zh">中文 (ZH)</option><option value="pt">Português (PT)</option></select></nav></div></header>
+<main class="wrap">
+  <section class="hero"><div class="kicker">Assistente gratuito per pianificare la pensione</div><h1>Calcolatore di risparmio per la pensione</h1><p>Scopri come potrebbero crescere i tuoi risparmi e i versamenti mensili fino alla pensione. Confronta il valore del denaro di oggi con il suo potere d’acquisto futuro e stima un possibile reddito mensile.</p></section>
+  <div class="ad-slot" aria-label="Spazio riservato a un annuncio discreto">Spazio riservato a un annuncio discreto</div>
+  <p class="local-note">I dati inseriti vengono elaborati in questa scheda del browser e non vengono caricati su Pratix.io. Pratix.io utilizza strumenti di analisi standard per capire come viene usata la pagina.</p>
+  <section class="workspace">
+    <article class="panel"><div class="panel-head"><h2>Il tuo piano pensionistico</h2><div class="actions" style="margin:0"><button class="btn secondary" type="button" id="sampleBtn">Carica un esempio</button><button class="btn ghost" type="button" id="resetBtn">Ripristina</button></div></div><div class="panel-body">
+      <div class="two">
+        <label class="field"><span for="currentAge">Età attuale</span><input id="currentAge" type="number" value="30" min="0" max="130" step="1" required inputmode="numeric"></label>
+        <label class="field"><span for="retirementAge">Età pensionabile</span><input id="retirementAge" type="number" value="65" min="0" max="130" step="1" required inputmode="numeric"></label>
+      </div>
+      <label class="field"><span for="currency">Valuta</span><select id="currency"><option value="USD">USD — US Dollar</option><option value="EUR">EUR — Euro</option><option value="GBP">GBP — British Pound</option><option value="TRY">TRY — Turkish Lira</option><option value="CAD">CAD — Canadian Dollar</option><option value="AUD">AUD — Australian Dollar</option><option value="JPY">JPY — Japanese Yen</option><option value="CHF">CHF — Swiss Franc</option></select></label>
+      <label class="field"><span for="currentSavings">Risparmi attuali</span><input id="currentSavings" type="number" value="0" min="0" step="any" required inputmode="decimal"></label>
+      <label class="field"><span for="monthlyContribution">Versamento mensile</span><input id="monthlyContribution" type="number" value="300" min="0" step="any" required inputmode="decimal"></label>
+      <div class="two">
+        <label class="field"><span for="annualReturn">Rendimento annuo atteso (%)</span><input id="annualReturn" type="number" value="6" min="-20" max="20" step="any" required inputmode="decimal"></label>
+        <label class="field"><span for="inflationRate">Tasso di inflazione (%)</span><input id="inflationRate" type="number" value="2" min="-10" max="30" step="any" required inputmode="decimal"></label>
+      </div>
+      <label class="field"><span for="withdrawalRate">Tasso annuo di prelievo (%)</span><input id="withdrawalRate" type="number" value="4" min="0.1" max="20" step="any" required inputmode="decimal"><small>Modifica il valore iniziale del 4% per confrontare diverse regole di spesa.</small></label>
+      <p id="status" class="notice error" role="status" aria-live="polite"></p>
+      <p class="disclaimer"><b>Solo stime, non consulenza finanziaria. Tasse e pensioni pubbliche non sono incluse.</b> Solo stime, non consulenza finanziaria. Tasse e pensioni pubbliche non sono incluse.</p>
+    </div></article>
+    <article class="panel"><div class="panel-head"><h2>Il tuo patrimonio pensionistico stimato</h2><button class="btn" type="button" id="copyBtn" disabled>Copia il riepilogo</button></div><div class="panel-body">
+      <div class="stats">
+        <div class="stat"><span>Anni alla pensione</span><strong id="stYears">—</strong></div>
+        <div class="stat good"><span>Patrimonio alla pensione</span><strong id="stNominal">—</strong></div>
+        <div class="stat"><span>In denaro di oggi</span><strong id="stReal">—</strong></div>
+        <div class="stat"><span id="incomeLabel">Reddito mensile (regola del {rate}%)</span><strong id="stIncome">—</strong></div>
+        <div class="stat"><span>Reddito in potere d’acquisto attuale</span><strong id="stRealIncome">—</strong></div>
+      </div>
+      <p class="small">Il reddito mensile si riferisce al primo anno di pensione. Entrambi i patrimoni usano la stessa base di potere d’acquisto: gli importi di oggi sono già corretti per l’inflazione.</p>
+      <p id="interpretation" class="interpretation" aria-live="polite"></p>
+      <h3 style="font-size:13px;margin:16px 0 8px">Crescita del patrimonio</h3>
+      <p class="small">Passa il mouse su un punto della linea blu o toccalo per vedere età e valori.</p>
+      <div id="chart" role="img"></div>
+      <div class="legend"><span><i style="background:#2563eb"></i>Patrimonio alla pensione</span><span><i style="background:#087443;border-top:2px dashed #087443"></i>In denaro di oggi</span></div>
+      <div class="result-box" style="margin-top:14px"><details id="yearDetails"><summary id="tableToggle">Mostra la crescita annuale fino a {age} anni</summary><div class="table-wrap"><table class="data"><thead><tr><th>Anno</th><th>Età</th><th>Versamenti cumulati</th><th>Guadagni dell’investimento</th><th>Patrimonio a fine anno</th><th>A fine anno, in denaro di oggi</th></tr></thead><tbody id="scheduleBody"></tbody></table></div></details></div>
+    </div></article>
+  </section>
+  <section class="seo-section"><h2>Come si calcola il risparmio per la pensione</h2><p class="prose">Indica età e risparmi, aggiungi i versamenti mensili e applica il rendimento atteso ogni mese. I versamenti vengono aggiunti a fine mese. Con l’interesse composto, anche i guadagni producono nuovi rendimenti. Il «patrimonio alla pensione» è il valore nominale futuro. «In denaro di oggi» divide quel saldo per l’inflazione cumulata e mostra quanto permetterebbe di acquistare ai prezzi attuali. Il reddito mensile si ottiene moltiplicando il patrimonio per il tasso di prelievo e dividendo per 12. La regola del 4% è un punto di partenza, non una garanzia.</p><h2>Esempi di scenari di risparmio previdenziale</h2><p class="prose">Ipotesi: nessun risparmio iniziale, pensione a 65 anni, rendimento annuo del 6%, inflazione del 2% e interesse composto mensile. Sono confronti ipotetici, non garanzie di rendimento.</p>
+    <div class="result-box" style="max-height:none"><table class="data"><thead><tr><th>Età di inizio</th><th>Versamento mensile</th><th>Patrimonio a 65 anni</th><th>A 65 anni, in denaro di oggi</th></tr></thead><tbody id="exampleBody"></tbody></table></div>
+    <h2>Privacy</h2><p class="prose">Tutti i calcoli avvengono in questa scheda del browser. Età, saldi e versamenti non vengono caricati su Pratix.io né salvati in un account o database. Aggiornando o chiudendo la pagina i dati vengono cancellati. Pratix.io utilizza strumenti di analisi standard per capire come viene usata la pagina.</p><h2>Rendere più solido il tuo piano previdenziale</h2><p class="prose">Inizia presto: più anni di interesse composto possono aiutare a far crescere anche i versamenti piccoli. Se il datore di lavoro aggiunge contributi al tuo risparmio, versa almeno la quota necessaria per ottenere l’intero importo. Mantieni basse le commissioni e scegli una combinazione di investimenti adatta ai tuoi obiettivi, senza inseguire soltanto il rendimento più alto promesso. Controlla periodicamente il piano e crea un fondo per le emergenze prima di aumentare i versamenti.</p></section>
+  <section class="faq"><h2>Domande frequenti sul risparmio per la pensione</h2><div>
+      <details><summary>Quale rendimento devo inserire?</summary><p>Nessun rendimento è garantito. Per un’illustrazione di lungo periodo, prova diversi tassi sopra e sotto quello che stai considerando. Lo strumento applica il rendimento annuo ogni mese: il 6% equivale a circa lo 0,5% mensile prima dei versamenti. I rendimenti storici non sono una previsione.</p></details>
+      <details><summary>Perché il patrimonio corretto per l’inflazione è inferiore?</summary><p>L’inflazione riduce ciò che un saldo futuro potrà acquistare. Un euro oggi e un euro alla pensione non hanno lo stesso valore. Dividiamo il patrimonio previsto per (1 + inflazione)^anni per esprimerlo in potere d’acquisto attuale. L’inflazione reale può variare.</p></details>
+      <details><summary>Che cosa significa la regola di prelievo del 4%?</summary><p>Un esempio comune ipotizza di prelevare il 4% del patrimonio nel primo anno di pensione. Qui tale importo annuo viene diviso per 12. Il tasso è modificabile, ma non offre garanzie per qualsiasi durata di pensione, portafoglio o situazione fiscale. Tasse, spese sanitarie e pensioni pubbliche non sono incluse.</p></details>
+      <details><summary>Come si calcola il reddito mensile?</summary><p>Moltiplica il patrimonio nominale alla pensione per il tasso annuo di prelievo e dividi per 12. Un patrimonio di 500.000 $ al 4% consente ad esempio un prelievo di 20.000 $ all’anno, cioè circa 1.667 $ al mese prima delle tasse. Il reddito in denaro di oggi applica lo stesso calcolo al patrimonio corretto per l’inflazione.</p></details>
+      <details><summary>Che cosa succede se l’età pensionabile coincide con quella attuale?</summary><p>Lo strumento mostra i risparmi attuali, senza ulteriori anni di crescita o versamenti mensili. Il reddito mensile applica il tasso di prelievo a quel saldo iniziale. Inserisci un’età pensionabile più alta per includere versamenti e crescita; entrambe le età devono rientrare nei limiti indicati.</p></details>
+  </div></section>
+  <div class="ad-slot" aria-label="Spazio riservato a un annuncio discreto">Spazio riservato a un annuncio discreto</div>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/">Pratix.io</a><p>Strumento gratuito per browser di Pratix.io. I dati inseriti restano in questa scheda; gli strumenti di analisi standard potrebbero registrare le visite alla pagina.</p></div></footer>
+<script type="application/json" id="toolCopy">{"pageTitle":"Calcolatore gratuito per il risparmio previdenziale","metaDescription":"Stima il capitale per la pensione corretto per l’inflazione e la rendita mensile possibile. Confronta scenari di risparmio nel browser.","allTools":"Tutti gli strumenti Pratix","languageLabel":"Lingua","heroKicker":"Assistente gratuito per pianificare la pensione","heroTitle":"Calcolatore di risparmio per la pensione","heroDesc":"Scopri come potrebbero crescere i tuoi risparmi e i versamenti mensili fino alla pensione. Confronta il valore del denaro di oggi con il suo potere d’acquisto futuro e stima un possibile reddito mensile.","adLabel":"Spazio riservato a un annuncio discreto","localNotice":"I dati inseriti vengono elaborati in questa scheda del browser e non vengono caricati su Pratix.io. Pratix.io utilizza strumenti di analisi standard per capire come viene usata la pagina.","calculatorTitle":"Il tuo piano pensionistico","sampleBtn":"Carica un esempio","resetBtn":"Ripristina","currentAge":"Età attuale","retirementAge":"Età pensionabile","currencyLabel":"Valuta","currentSavings":"Risparmi attuali","monthlyContribution":"Versamento mensile","annualReturn":"Rendimento annuo atteso (%)","inflationRate":"Tasso di inflazione (%)","withdrawalRate":"Tasso annuo di prelievo (%)","withdrawalHint":"Modifica il valore iniziale del 4% per confrontare diverse regole di spesa.","disclaimerLabel":"Solo stime, non consulenza finanziaria. Tasse e pensioni pubbliche non sono incluse.","disclaimer":"Solo stime, non consulenza finanziaria. Tasse e pensioni pubbliche non sono incluse.","resultsTitle":"Il tuo patrimonio pensionistico stimato","copyBtn":"Copia il riepilogo","yearsToRetirement":"Anni alla pensione","nominalBalance":"Patrimonio alla pensione","todayMoney":"In denaro di oggi","monthlyIncome":"Reddito mensile (regola del {rate}%)","realMonthlyIncome":"Reddito in potere d’acquisto attuale","monthlyNote":"Il reddito mensile si riferisce al primo anno di pensione. Entrambi i patrimoni usano la stessa base di potere d’acquisto: gli importi di oggi sono già corretti per l’inflazione.","chartTitle":"Crescita del patrimonio","chartHint":"Passa il mouse su un punto della linea blu o toccalo per vedere età e valori.","tableToggle":"Mostra la crescita annuale fino a {age} anni","year":"Anno","age":"Età","contributions":"Versamenti cumulati","growth":"Guadagni dell’investimento","endingNominal":"Patrimonio a fine anno","endingReal":"A fine anno, in denaro di oggi","howTitle":"Come si calcola il risparmio per la pensione","howBody":"Indica età e risparmi, aggiungi i versamenti mensili e applica il rendimento atteso ogni mese. I versamenti vengono aggiunti a fine mese. Con l’interesse composto, anche i guadagni producono nuovi rendimenti. Il «patrimonio alla pensione» è il valore nominale futuro. «In denaro di oggi» divide quel saldo per l’inflazione cumulata e mostra quanto permetterebbe di acquistare ai prezzi attuali. Il reddito mensile si ottiene moltiplicando il patrimonio per il tasso di prelievo e dividendo per 12. La regola del 4% è un punto di partenza, non una garanzia.","exampleTitle":"Esempi di scenari di risparmio previdenziale","exampleIntro":"Ipotesi: nessun risparmio iniziale, pensione a 65 anni, rendimento annuo del 6%, inflazione del 2% e interesse composto mensile. Sono confronti ipotetici, non garanzie di rendimento.","exampleColumnAge":"Età di inizio","exampleColumnMonthly":"Versamento mensile","exampleColumnNominal":"Patrimonio a 65 anni","exampleColumnToday":"A 65 anni, in denaro di oggi","example1Age":"30 anni","example1Monthly":"100 $ al mese","example2Age":"40 anni","example2Monthly":"300 $ al mese","example3Age":"50 anni","example3Monthly":"600 $ al mese","privacyTitle":"Privacy","privacyBody":"Tutti i calcoli avvengono in questa scheda del browser. Età, saldi e versamenti non vengono caricati su Pratix.io né salvati in un account o database. Aggiornando o chiudendo la pagina i dati vengono cancellati. Pratix.io utilizza strumenti di analisi standard per capire come viene usata la pagina.","tipsTitle":"Rendere più solido il tuo piano previdenziale","tipsBody":"Inizia presto: più anni di interesse composto possono aiutare a far crescere anche i versamenti piccoli. Se il datore di lavoro aggiunge contributi al tuo risparmio, versa almeno la quota necessaria per ottenere l’intero importo. Mantieni basse le commissioni e scegli una combinazione di investimenti adatta ai tuoi obiettivi, senza inseguire soltanto il rendimento più alto promesso. Controlla periodicamente il piano e crea un fondo per le emergenze prima di aumentare i versamenti.","faqTitle":"Domande frequenti sul risparmio per la pensione","footer":"Strumento gratuito per browser di Pratix.io. I dati inseriti restano in questa scheda; gli strumenti di analisi standard potrebbero registrare le visite alla pagina.","invalidNumber":"Inserisci un numero entro l’intervallo consentito.","retirementAgeInvalid":"L’età pensionabile deve essere uguale o maggiore della tua età attuale.","interpretation":"A {age} anni potresti avere {nominal} come valore futuro, pari a {today} in denaro di oggi. Una regola di prelievo annuo del {rate}% indicherebbe circa {income} al mese come valore futuro, oppure {realIncome} al mese in potere d’acquisto attuale.","copied":"Riepilogo copiato.","chartPoint":"A {age} anni: {amount} come valore futuro, pari a {today} in denaro di oggi.","faqQ1":"Quale rendimento devo inserire?","faqA1":"Nessun rendimento è garantito. Per un’illustrazione di lungo periodo, prova diversi tassi sopra e sotto quello che stai considerando. Lo strumento applica il rendimento annuo ogni mese: il 6% equivale a circa lo 0,5% mensile prima dei versamenti. I rendimenti storici non sono una previsione.","faqQ2":"Perché il patrimonio corretto per l’inflazione è inferiore?","faqA2":"L’inflazione riduce ciò che un saldo futuro potrà acquistare. Un euro oggi e un euro alla pensione non hanno lo stesso valore. Dividiamo il patrimonio previsto per (1 + inflazione)^anni per esprimerlo in potere d’acquisto attuale. L’inflazione reale può variare.","faqQ3":"Che cosa significa la regola di prelievo del 4%?","faqA3":"Un esempio comune ipotizza di prelevare il 4% del patrimonio nel primo anno di pensione. Qui tale importo annuo viene diviso per 12. Il tasso è modificabile, ma non offre garanzie per qualsiasi durata di pensione, portafoglio o situazione fiscale. Tasse, spese sanitarie e pensioni pubbliche non sono incluse.","faqQ4":"Come si calcola il reddito mensile?","faqA4":"Moltiplica il patrimonio nominale alla pensione per il tasso annuo di prelievo e dividi per 12. Un patrimonio di 500.000 $ al 4% consente ad esempio un prelievo di 20.000 $ all’anno, cioè circa 1.667 $ al mese prima delle tasse. Il reddito in denaro di oggi applica lo stesso calcolo al patrimonio corretto per l’inflazione.","faqQ5":"Che cosa succede se l’età pensionabile coincide con quella attuale?","faqA5":"Lo strumento mostra i risparmi attuali, senza ulteriori anni di crescita o versamenti mensili. Il reddito mensile applica il tasso di prelievo a quel saldo iniziale. Inserisci un’età pensionabile più alta per includere versamenti e crescita; entrambe le età devono rientrare nei limiti indicati.","summary":"Stima del risparmio per la pensione\nEtà: {age}\nAnni alla pensione: {years}\nVersamento mensile: {contribution}\nRendimento annuo atteso: {returnRate}%\nInflazione: {inflation}%\nPatrimonio alla pensione: {nominal}\nPatrimonio in potere d’acquisto attuale: {today}\nTasso di prelievo: {rate}% annuo\nReddito mensile: {income}\nReddito mensile in potere d’acquisto attuale: {realIncome}\nValuta: {currency}"}</script>
+<script>
+(()=>{
+  'use strict';
+  const T=JSON.parse(document.getElementById('toolCopy').textContent);
+  const $=id=>document.getElementById(id);
+  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const fields=['currentAge','retirementAge','currentSavings','monthlyContribution','annualReturn','inflationRate','withdrawalRate'];
+  const defaults={currentAge:30,retirementAge:65,currentSavings:0,monthlyContribution:300,annualReturn:6,inflationRate:2,withdrawalRate:4,currency:'USD'};
+  const numberFormat=new Intl.NumberFormat(document.documentElement.lang,{maximumFractionDigits:0});
+  const decimalFormat=new Intl.NumberFormat(document.documentElement.lang,{maximumFractionDigits:1});
+  const compactFormat=new Intl.NumberFormat(document.documentElement.lang,{notation:'compact',maximumFractionDigits:1});
+  let formatter;
+  try{formatter=new Intl.NumberFormat(document.documentElement.lang,{style:'currency',currency:defaults.currency,maximumFractionDigits:2})}catch{formatter=new Intl.NumberFormat('en',{style:'currency',currency:'USD'})}
+  const money=v=>esc(formatter.format(v));
+  const compact=v=>esc(compactFormat.format(v));
+  const whole=v=>esc(numberFormat.format(v));
+  const fill=(text,values)=>Object.entries(values).reduce((result,[key,value])=>result.replaceAll(`{${key}}`,String(value)),text);
+  const pt=(v,scale)=>`${(v*scale).toFixed(2)},${(240-v*scale).toFixed(2)}`;
+
+  function calculate(values){
+    const annual=values.annualReturn/100,inflation=values.inflationRate/100,monthlyRate=annual/12;
+    const months=Math.round((values.retirementAge-values.currentAge)*12);
+    const rows=[{month:0,age:values.currentAge,nominal:values.currentSavings,real:values.currentSavings,contributions:values.currentSavings,growth:0}];
+    let nominal=values.currentSavings,contributions=values.currentSavings;
+    for(let month=1;month<=months;month++){
+      nominal=nominal*(1+monthlyRate)+values.monthlyContribution;
+      contributions+=values.monthlyContribution;
+      if(month%12===0||month===months){
+        const elapsed=month/12;
+        rows.push({month,age:values.currentAge+elapsed,nominal,real:nominal/((1+inflation)**elapsed),contributions,growth:nominal-contributions});
+      }
+    }
+    const annualIncome=nominal*values.withdrawalRate/100;
+    const inflationFactor=(1+inflation)**(months/12);
+    return {months,rows,contributions,nominal,real:nominal/inflationFactor,annualIncome,income:annualIncome/12,realIncome:annualIncome/12/inflationFactor};
+  }
+
+  function readValues(){
+    const values={currency:$('currency').value};
+    for(const id of fields){
+      const raw=String($(id).value).trim(),value=Number(raw);
+      if(!raw||!Number.isFinite(value))return {error:T.invalidNumber};
+      values[id]=value;
+      $(id).setAttribute('aria-invalid','false');
+    }
+    const error=(id,message)=>{$(id).setAttribute('aria-invalid','true');return {error:message}};
+    if(values.currentAge<0||values.currentAge>130)return error('currentAge',T.invalidNumber);
+    if(values.retirementAge>130)return error('retirementAge',T.invalidNumber);
+    if(values.retirementAge<values.currentAge)return error('retirementAge',T.retirementAgeInvalid);
+    if(values.currentSavings<0||values.monthlyContribution<0)return error(values.currentSavings<0?'currentSavings':'monthlyContribution',T.invalidNumber);
+    if(values.currentSavings>1e12||values.monthlyContribution>1e12)return error('monthlyContribution',T.invalidNumber);
+    if(values.annualReturn<-20||values.annualReturn>20)return error('annualReturn',T.invalidNumber);
+    if(values.inflationRate<-10||values.inflationRate>30)return error('inflationRate',T.invalidNumber);
+    if(values.withdrawalRate<0.1||values.withdrawalRate>20)return error('withdrawalRate',T.invalidNumber);
+    return {values};
+  }
+
+  function chart(result,values){
+    const width=640,height=250,left=62,right=16,top=16,bottom=32;
+    const maximum=Math.max(...result.rows.map(row=>row.nominal),0);
+    const yMax=maximum>0?maximum:1;
+    const x=month=>left+(width-left-right)*(result.months?month/result.months:0);
+    const y=value=>top+(height-top-bottom)*(1-value/yMax);
+    const line=key=>result.rows.map(row=>`${x(row.month)},${y(row[key])}`).join(' ');
+    let marks='';
+    for(let i=0;i<=4;i++){
+      const value=yMax*(1-i/4),cy=y(value);
+      marks+=`<line x1="${left}" y1="${cy}" x2="${width-right}" y2="${cy}" stroke="#e5e7eb" stroke-width="1"/><text x="${left-8}" y="${cy+4}" text-anchor="end" font-size="10" fill="#667085">${compact(value)}</text>`;
+    }
+    const xTicks=result.months?[...new Set([0,Math.round(result.months/2),result.months])]:[0];
+    const axis=xTicks.map(month=>`<text x="${x(month)}" y="${height-9}" text-anchor="${month===0?'start':'middle'}" font-size="10" fill="#667085">${whole(values.currentAge+month/12)}</text>`).join('');
+    const points=result.rows.map(row=>`<circle cx="${x(row.month)}" cy="${y(row.nominal)}" r="2.5" fill="#2563eb"><title>${esc(fill(T.chartPoint,{age:whole(row.age),amount:formatter.format(row.nominal),today:formatter.format(row.real)}))}</title></circle>`).join('');
+    $('chart').innerHTML=`<svg class="chart" viewBox="0 0 ${width} ${height}" aria-label="${esc(T.chartTitle)}"><polyline points="${line('real')}" fill="none" stroke="#087443" stroke-width="2" stroke-dasharray="6 5"/><polyline points="${line('nominal')}" fill="none" stroke="#2563eb" stroke-width="3"/>${points}${marks}${axis}<line x1="${left}" y1="${top}" x2="${left}" y2="${height-bottom}" stroke="#98a2b3"/><line x1="${left}" y1="${height-bottom}" x2="${width-right}" y2="${height-bottom}" stroke="#98a2b3"/></svg>`;
+  }
+
+  function render(){
+    const parsed=readValues();
+    if(parsed.error){$('status').textContent=parsed.error;$('copyBtn').disabled=true;$('interpretation').textContent='';for(const id of ['stYears','stNominal','stReal','stIncome','stRealIncome'])$(id).textContent='—';$('chart').innerHTML='';$('scheduleBody').innerHTML='';$('tableToggle').textContent=T.tableToggle;return}
+    const values=parsed.values;
+    $('status').textContent='';
+    try{formatter=new Intl.NumberFormat(document.documentElement.lang,{style:'currency',currency:values.currency,maximumFractionDigits:2})}catch{formatter=new Intl.NumberFormat('en',{style:'currency',currency:'USD'})}
+    const result=calculate(values);
+    $('stYears').textContent=whole(result.months/12);
+    $('stNominal').textContent=money(result.nominal);
+    $('stReal').textContent=money(result.real);
+    $('stIncome').textContent=money(result.income);
+    $('stRealIncome').textContent=money(result.realIncome);
+    $('incomeLabel').textContent=fill(T.monthlyIncome,{rate:decimalFormat.format(values.withdrawalRate)});
+    $('interpretation').textContent=fill(T.interpretation,{age:whole(values.retirementAge),nominal:formatter.format(result.nominal),today:formatter.format(result.real),income:formatter.format(result.income),realIncome:formatter.format(result.realIncome),rate:decimalFormat.format(values.withdrawalRate)});
+    $('tableToggle').textContent=fill(T.tableToggle,{age:whole(values.retirementAge)});
+    $('scheduleBody').innerHTML=result.rows.map(row=>`<tr><td>${whole(2027+row.month/12)}</td><td>${whole(row.age)}</td><td>${money(row.contributions)}</td><td>${money(row.growth)}</td><td>${money(row.nominal)}</td><td>${money(row.real)}</td></tr>`).join('');
+    chart(result,values);
+    $('copyBtn').disabled=false;
+    $('copyBtn').onclick=async()=>{
+      const summary=fill(T.summary,{currency:values.currency,age:whole(values.retirementAge),years:whole(result.months/12),contribution:formatter.format(values.monthlyContribution),returnRate:decimalFormat.format(values.annualReturn),inflation:decimalFormat.format(values.inflationRate),nominal:formatter.format(result.nominal),today:formatter.format(result.real),rate:decimalFormat.format(values.withdrawalRate),income:formatter.format(result.income),realIncome:formatter.format(result.realIncome)});
+      if(await copyText(`${summary}\n\n${T.disclaimer}`))$('status').textContent=T.copied;
+    };
+  }
+
+  async function copyText(text){
+    try{await navigator.clipboard.writeText(text);return true}
+    catch{const area=document.createElement('textarea');area.value=text;area.style.position='fixed';area.style.opacity='0';document.body.append(area);area.select();const ok=document.execCommand('copy');area.remove();return ok}
+  }
+
+  function examples(){
+    $('exampleBody').innerHTML=[[T.example1Age,30,T.example1Monthly,100],[T.example2Age,40,T.example2Monthly,300],[T.example3Age,50,T.example3Monthly,600]].map(([age,current,monthly,amount])=>{
+      const result=calculate({currentAge:current,retirementAge:65,currentSavings:0,monthlyContribution:amount,annualReturn:6,inflationRate:2,withdrawalRate:4});
+      return `<tr><td>${esc(age)}</td><td>${esc(monthly)}</td><td>${money(result.nominal)}</td><td>${money(result.real)}</td></tr>`;
+    }).join('');
+  }
+
+  function init(){
+    for(const id of fields)$(id).addEventListener('input',render);
+    $('currency').addEventListener('change',render);
+    $('resetBtn').addEventListener('click',()=>{for(const [id,value] of Object.entries(defaults))$(id).value=value;render()});
+    $('sampleBtn').addEventListener('click',()=>{for(const [id,value] of Object.entries(defaults))$(id).value=value;render()});
+    examples();render();
+  }
+  init();
+})();
+</script>
+<script type="application/json" id="localizedRoutes">{"en":"retirement-savings-calculator","tr":"emeklilik-tasarrufu-hesaplayici","de":"altersvorsorge-rechner","fr":"calculateur-epargne-retraite","es":"calculadora-ahorro-jubilacion","it":"calcolatore-risparmio-pensione","nl":"pensioenspaar-calculator","sv":"pensionsspar-kalkylator","da":"pensionsopsparing-beregner","no":"pensjonssparing-kalkulator","fi":"elakesaastolaskuri","zh":"tuixiu-chuxu-jisuanqi","pt":"calculadora-poupanca-reforma"}</script>
+</body>
+</html>

@@ -3109,30 +3109,6 @@
       "destination": "/api/tool-proxy?target=https%3A%2F%2Fcreator-studio-seven-murex.vercel.app%2F&route=%2Fcreator-studio%2F"
     },
     {
-      "source": "/loancalculator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Floancalculator"
-    },
-    {
-      "source": "/loancalculator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Floan-calculator-eight-mu.vercel.app%2F&route=%2Floancalculator%2F"
-    },
-    {
-      "source": "/loancalculator/:path*",
-      "destination": "https://loan-calculator-eight-mu.vercel.app/:path*"
-    },
-    {
-      "source": "/autoloancalculator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fauto-loan-calculator-flame.vercel.app%2Ftools%2Fauto-loan-calculator.html&route=%2Fautoloancalculator"
-    },
-    {
-      "source": "/autoloancalculator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fauto-loan-calculator-flame.vercel.app%2Ftools%2Fauto-loan-calculator.html&route=%2Fautoloancalculator%2F"
-    },
-    {
-      "source": "/autoloancalculator/:path*",
-      "destination": "https://auto-loan-calculator-flame.vercel.app/:path*"
-    },
-    {
       "source": "/deptpayoffcalculator",
       "destination": "/api/tool-proxy?target=https%3A%2F%2Fdept-payoff-calculator.vercel.app%2F&route=%2Fdeptpayoffcalculator"
     },
@@ -3155,30 +3131,6 @@
     {
       "source": "/networthcalculator/:path*",
       "destination": "https://net-worth-calculator-one.vercel.app/:path*"
-    },
-    {
-      "source": "/vatcalculator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fvat-calculator-seven.vercel.app%2Ftools%2Fvat-calculator&route=%2Fvatcalculator"
-    },
-    {
-      "source": "/vatcalculator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fvat-calculator-seven.vercel.app%2Ftools%2Fvat-calculator&route=%2Fvatcalculator%2F"
-    },
-    {
-      "source": "/vatcalculator/:path*",
-      "destination": "https://vat-calculator-seven.vercel.app/:path*"
-    },
-    {
-      "source": "/retirementsavingscalculator",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fretirement-savings-calculator-cyan.vercel.app%2Ftools%2Fretirement-savings-calculator&route=%2Fretirementsavingscalculator"
-    },
-    {
-      "source": "/retirementsavingscalculator/",
-      "destination": "/api/tool-proxy?target=https%3A%2F%2Fretirement-savings-calculator-cyan.vercel.app%2Ftools%2Fretirement-savings-calculator&route=%2Fretirementsavingscalculator%2F"
-    },
-    {
-      "source": "/retirementsavingscalculator/:path*",
-      "destination": "https://retirement-savings-calculator-cyan.vercel.app/:path*"
     },
     {
       "source": "/en/qr-code-generator",
@@ -5691,6 +5643,422 @@
     {
       "source": "/pt/gerador-assinatura-email/",
       "destination": "/pt/gerador-assinatura-email/index.html"
+    },
+    {
+      "source": "/en/auto-loan-calculator",
+      "destination": "/en/auto-loan-calculator/index.html"
+    },
+    {
+      "source": "/en/auto-loan-calculator/",
+      "destination": "/en/auto-loan-calculator/index.html"
+    },
+    {
+      "source": "/tr/arac-kredisi-hesaplayici",
+      "destination": "/tr/arac-kredisi-hesaplayici/index.html"
+    },
+    {
+      "source": "/tr/arac-kredisi-hesaplayici/",
+      "destination": "/tr/arac-kredisi-hesaplayici/index.html"
+    },
+    {
+      "source": "/de/autokredit-rechner",
+      "destination": "/de/autokredit-rechner/index.html"
+    },
+    {
+      "source": "/de/autokredit-rechner/",
+      "destination": "/de/autokredit-rechner/index.html"
+    },
+    {
+      "source": "/fr/calculateur-pret-auto",
+      "destination": "/fr/calculateur-pret-auto/index.html"
+    },
+    {
+      "source": "/fr/calculateur-pret-auto/",
+      "destination": "/fr/calculateur-pret-auto/index.html"
+    },
+    {
+      "source": "/es/calculadora-prestamo-auto",
+      "destination": "/es/calculadora-prestamo-auto/index.html"
+    },
+    {
+      "source": "/es/calculadora-prestamo-auto/",
+      "destination": "/es/calculadora-prestamo-auto/index.html"
+    },
+    {
+      "source": "/it/calcolatore-prestito-auto",
+      "destination": "/it/calcolatore-prestito-auto/index.html"
+    },
+    {
+      "source": "/it/calcolatore-prestito-auto/",
+      "destination": "/it/calcolatore-prestito-auto/index.html"
+    },
+    {
+      "source": "/nl/autolening-calculator",
+      "destination": "/nl/autolening-calculator/index.html"
+    },
+    {
+      "source": "/nl/autolening-calculator/",
+      "destination": "/nl/autolening-calculator/index.html"
+    },
+    {
+      "source": "/sv/billanskalkylator",
+      "destination": "/sv/billanskalkylator/index.html"
+    },
+    {
+      "source": "/sv/billanskalkylator/",
+      "destination": "/sv/billanskalkylator/index.html"
+    },
+    {
+      "source": "/da/billaansberegner",
+      "destination": "/da/billaansberegner/index.html"
+    },
+    {
+      "source": "/da/billaansberegner/",
+      "destination": "/da/billaansberegner/index.html"
+    },
+    {
+      "source": "/no/billanskalkulator",
+      "destination": "/no/billanskalkulator/index.html"
+    },
+    {
+      "source": "/no/billanskalkulator/",
+      "destination": "/no/billanskalkulator/index.html"
+    },
+    {
+      "source": "/fi/autolainalaskuri",
+      "destination": "/fi/autolainalaskuri/index.html"
+    },
+    {
+      "source": "/fi/autolainalaskuri/",
+      "destination": "/fi/autolainalaskuri/index.html"
+    },
+    {
+      "source": "/zh/qiche-daikuan-jisuanqi",
+      "destination": "/zh/qiche-daikuan-jisuanqi/index.html"
+    },
+    {
+      "source": "/zh/qiche-daikuan-jisuanqi/",
+      "destination": "/zh/qiche-daikuan-jisuanqi/index.html"
+    },
+    {
+      "source": "/pt/calculadora-credito-auto",
+      "destination": "/pt/calculadora-credito-auto/index.html"
+    },
+    {
+      "source": "/pt/calculadora-credito-auto/",
+      "destination": "/pt/calculadora-credito-auto/index.html"
+    },
+    {
+      "source": "/en/retirement-savings-calculator",
+      "destination": "/en/retirement-savings-calculator/index.html"
+    },
+    {
+      "source": "/en/retirement-savings-calculator/",
+      "destination": "/en/retirement-savings-calculator/index.html"
+    },
+    {
+      "source": "/tr/emeklilik-tasarrufu-hesaplayici",
+      "destination": "/tr/emeklilik-tasarrufu-hesaplayici/index.html"
+    },
+    {
+      "source": "/tr/emeklilik-tasarrufu-hesaplayici/",
+      "destination": "/tr/emeklilik-tasarrufu-hesaplayici/index.html"
+    },
+    {
+      "source": "/de/altersvorsorge-rechner",
+      "destination": "/de/altersvorsorge-rechner/index.html"
+    },
+    {
+      "source": "/de/altersvorsorge-rechner/",
+      "destination": "/de/altersvorsorge-rechner/index.html"
+    },
+    {
+      "source": "/fr/calculateur-epargne-retraite",
+      "destination": "/fr/calculateur-epargne-retraite/index.html"
+    },
+    {
+      "source": "/fr/calculateur-epargne-retraite/",
+      "destination": "/fr/calculateur-epargne-retraite/index.html"
+    },
+    {
+      "source": "/es/calculadora-ahorro-jubilacion",
+      "destination": "/es/calculadora-ahorro-jubilacion/index.html"
+    },
+    {
+      "source": "/es/calculadora-ahorro-jubilacion/",
+      "destination": "/es/calculadora-ahorro-jubilacion/index.html"
+    },
+    {
+      "source": "/it/calcolatore-risparmio-pensione",
+      "destination": "/it/calcolatore-risparmio-pensione/index.html"
+    },
+    {
+      "source": "/it/calcolatore-risparmio-pensione/",
+      "destination": "/it/calcolatore-risparmio-pensione/index.html"
+    },
+    {
+      "source": "/nl/pensioenspaar-calculator",
+      "destination": "/nl/pensioenspaar-calculator/index.html"
+    },
+    {
+      "source": "/nl/pensioenspaar-calculator/",
+      "destination": "/nl/pensioenspaar-calculator/index.html"
+    },
+    {
+      "source": "/sv/pensionsspar-kalkylator",
+      "destination": "/sv/pensionsspar-kalkylator/index.html"
+    },
+    {
+      "source": "/sv/pensionsspar-kalkylator/",
+      "destination": "/sv/pensionsspar-kalkylator/index.html"
+    },
+    {
+      "source": "/da/pensionsopsparing-beregner",
+      "destination": "/da/pensionsopsparing-beregner/index.html"
+    },
+    {
+      "source": "/da/pensionsopsparing-beregner/",
+      "destination": "/da/pensionsopsparing-beregner/index.html"
+    },
+    {
+      "source": "/no/pensjonssparing-kalkulator",
+      "destination": "/no/pensjonssparing-kalkulator/index.html"
+    },
+    {
+      "source": "/no/pensjonssparing-kalkulator/",
+      "destination": "/no/pensjonssparing-kalkulator/index.html"
+    },
+    {
+      "source": "/fi/elakesaastolaskuri",
+      "destination": "/fi/elakesaastolaskuri/index.html"
+    },
+    {
+      "source": "/fi/elakesaastolaskuri/",
+      "destination": "/fi/elakesaastolaskuri/index.html"
+    },
+    {
+      "source": "/zh/tuixiu-chuxu-jisuanqi",
+      "destination": "/zh/tuixiu-chuxu-jisuanqi/index.html"
+    },
+    {
+      "source": "/zh/tuixiu-chuxu-jisuanqi/",
+      "destination": "/zh/tuixiu-chuxu-jisuanqi/index.html"
+    },
+    {
+      "source": "/pt/calculadora-poupanca-reforma",
+      "destination": "/pt/calculadora-poupanca-reforma/index.html"
+    },
+    {
+      "source": "/pt/calculadora-poupanca-reforma/",
+      "destination": "/pt/calculadora-poupanca-reforma/index.html"
+    },
+    {
+      "source": "/en/vat-calculator",
+      "destination": "/en/vat-calculator/index.html"
+    },
+    {
+      "source": "/en/vat-calculator/",
+      "destination": "/en/vat-calculator/index.html"
+    },
+    {
+      "source": "/tr/kdv-hesaplama",
+      "destination": "/tr/kdv-hesaplama/index.html"
+    },
+    {
+      "source": "/tr/kdv-hesaplama/",
+      "destination": "/tr/kdv-hesaplama/index.html"
+    },
+    {
+      "source": "/de/mwst-rechner",
+      "destination": "/de/mwst-rechner/index.html"
+    },
+    {
+      "source": "/de/mwst-rechner/",
+      "destination": "/de/mwst-rechner/index.html"
+    },
+    {
+      "source": "/fr/calculateur-tva",
+      "destination": "/fr/calculateur-tva/index.html"
+    },
+    {
+      "source": "/fr/calculateur-tva/",
+      "destination": "/fr/calculateur-tva/index.html"
+    },
+    {
+      "source": "/es/calculadora-iva",
+      "destination": "/es/calculadora-iva/index.html"
+    },
+    {
+      "source": "/es/calculadora-iva/",
+      "destination": "/es/calculadora-iva/index.html"
+    },
+    {
+      "source": "/it/calcolatore-iva",
+      "destination": "/it/calcolatore-iva/index.html"
+    },
+    {
+      "source": "/it/calcolatore-iva/",
+      "destination": "/it/calcolatore-iva/index.html"
+    },
+    {
+      "source": "/nl/btw-calculator",
+      "destination": "/nl/btw-calculator/index.html"
+    },
+    {
+      "source": "/nl/btw-calculator/",
+      "destination": "/nl/btw-calculator/index.html"
+    },
+    {
+      "source": "/sv/moms-kalkylator",
+      "destination": "/sv/moms-kalkylator/index.html"
+    },
+    {
+      "source": "/sv/moms-kalkylator/",
+      "destination": "/sv/moms-kalkylator/index.html"
+    },
+    {
+      "source": "/da/momsberegner",
+      "destination": "/da/momsberegner/index.html"
+    },
+    {
+      "source": "/da/momsberegner/",
+      "destination": "/da/momsberegner/index.html"
+    },
+    {
+      "source": "/no/mva-kalkulator",
+      "destination": "/no/mva-kalkulator/index.html"
+    },
+    {
+      "source": "/no/mva-kalkulator/",
+      "destination": "/no/mva-kalkulator/index.html"
+    },
+    {
+      "source": "/fi/alv-laskuri",
+      "destination": "/fi/alv-laskuri/index.html"
+    },
+    {
+      "source": "/fi/alv-laskuri/",
+      "destination": "/fi/alv-laskuri/index.html"
+    },
+    {
+      "source": "/zh/zengzhi-shui-jisuanqi",
+      "destination": "/zh/zengzhi-shui-jisuanqi/index.html"
+    },
+    {
+      "source": "/zh/zengzhi-shui-jisuanqi/",
+      "destination": "/zh/zengzhi-shui-jisuanqi/index.html"
+    },
+    {
+      "source": "/pt/calculadora-iva",
+      "destination": "/pt/calculadora-iva/index.html"
+    },
+    {
+      "source": "/pt/calculadora-iva/",
+      "destination": "/pt/calculadora-iva/index.html"
+    },
+    {
+      "source": "/en/ad-budget-calculator",
+      "destination": "/en/ad-budget-calculator/index.html"
+    },
+    {
+      "source": "/en/ad-budget-calculator/",
+      "destination": "/en/ad-budget-calculator/index.html"
+    },
+    {
+      "source": "/tr/reklam-butcesi-hesaplayici",
+      "destination": "/tr/reklam-butcesi-hesaplayici/index.html"
+    },
+    {
+      "source": "/tr/reklam-butcesi-hesaplayici/",
+      "destination": "/tr/reklam-butcesi-hesaplayici/index.html"
+    },
+    {
+      "source": "/de/werbebudget-rechner",
+      "destination": "/de/werbebudget-rechner/index.html"
+    },
+    {
+      "source": "/de/werbebudget-rechner/",
+      "destination": "/de/werbebudget-rechner/index.html"
+    },
+    {
+      "source": "/fr/calculateur-budget-publicitaire",
+      "destination": "/fr/calculateur-budget-publicitaire/index.html"
+    },
+    {
+      "source": "/fr/calculateur-budget-publicitaire/",
+      "destination": "/fr/calculateur-budget-publicitaire/index.html"
+    },
+    {
+      "source": "/es/calculadora-presupuesto-anuncios",
+      "destination": "/es/calculadora-presupuesto-anuncios/index.html"
+    },
+    {
+      "source": "/es/calculadora-presupuesto-anuncios/",
+      "destination": "/es/calculadora-presupuesto-anuncios/index.html"
+    },
+    {
+      "source": "/it/calcolatore-budget-annunci",
+      "destination": "/it/calcolatore-budget-annunci/index.html"
+    },
+    {
+      "source": "/it/calcolatore-budget-annunci/",
+      "destination": "/it/calcolatore-budget-annunci/index.html"
+    },
+    {
+      "source": "/nl/advertentiebudget-calculator",
+      "destination": "/nl/advertentiebudget-calculator/index.html"
+    },
+    {
+      "source": "/nl/advertentiebudget-calculator/",
+      "destination": "/nl/advertentiebudget-calculator/index.html"
+    },
+    {
+      "source": "/sv/annonsbudget-kalkylator",
+      "destination": "/sv/annonsbudget-kalkylator/index.html"
+    },
+    {
+      "source": "/sv/annonsbudget-kalkylator/",
+      "destination": "/sv/annonsbudget-kalkylator/index.html"
+    },
+    {
+      "source": "/da/annoncebudget-beregner",
+      "destination": "/da/annoncebudget-beregner/index.html"
+    },
+    {
+      "source": "/da/annoncebudget-beregner/",
+      "destination": "/da/annoncebudget-beregner/index.html"
+    },
+    {
+      "source": "/no/annonsebudsjett-kalkulator",
+      "destination": "/no/annonsebudsjett-kalkulator/index.html"
+    },
+    {
+      "source": "/no/annonsebudsjett-kalkulator/",
+      "destination": "/no/annonsebudsjett-kalkulator/index.html"
+    },
+    {
+      "source": "/fi/mainosbudjettilaskuri",
+      "destination": "/fi/mainosbudjettilaskuri/index.html"
+    },
+    {
+      "source": "/fi/mainosbudjettilaskuri/",
+      "destination": "/fi/mainosbudjettilaskuri/index.html"
+    },
+    {
+      "source": "/zh/guanggao-yusuan-jisuanqi",
+      "destination": "/zh/guanggao-yusuan-jisuanqi/index.html"
+    },
+    {
+      "source": "/zh/guanggao-yusuan-jisuanqi/",
+      "destination": "/zh/guanggao-yusuan-jisuanqi/index.html"
+    },
+    {
+      "source": "/pt/calculadora-orcamento-anuncios",
+      "destination": "/pt/calculadora-orcamento-anuncios/index.html"
+    },
+    {
+      "source": "/pt/calculadora-orcamento-anuncios/",
+      "destination": "/pt/calculadora-orcamento-anuncios/index.html"
     }
   ],
   "redirects": [
@@ -5835,19 +6203,113 @@
       "permanent": true
     },
     {
+      "source": "/vatcalculator/",
+      "destination": "/en/vat-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/tools/vat-calculator.html/",
+      "destination": "/en/vat-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/autoloancalculator/",
+      "destination": "/en/auto-loan-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/tools/auto-loan-calculator.html/",
+      "destination": "/en/auto-loan-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/retirementsavingscalculator/",
+      "destination": "/en/retirement-savings-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/tools/retirement-savings-calculator.html/",
+      "destination": "/en/retirement-savings-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/vatcalculator",
+      "destination": "/en/vat-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/vatcalculator/",
+      "destination": "/en/vat-calculator",
+      "permanent": true
+    },
+    {
       "source": "/tools/vat-calculator.html",
-      "destination": "/vatcalculator",
+      "destination": "/en/vat-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/tools/vat-calculator.html/",
+      "destination": "/en/vat-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/autoloancalculator",
+      "destination": "/en/auto-loan-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/autoloancalculator/",
+      "destination": "/en/auto-loan-calculator",
       "permanent": true
     },
     {
       "source": "/tools/auto-loan-calculator.html",
-      "destination": "/autoloancalculator",
+      "destination": "/en/auto-loan-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/tools/auto-loan-calculator.html/",
+      "destination": "/en/auto-loan-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/retirementsavingscalculator",
+      "destination": "/en/retirement-savings-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/retirementsavingscalculator/",
+      "destination": "/en/retirement-savings-calculator",
       "permanent": true
     },
     {
       "source": "/tools/retirement-savings-calculator.html",
-      "destination": "/retirementsavingscalculator",
+      "destination": "/en/retirement-savings-calculator",
       "permanent": true
+    },
+    {
+      "source": "/tools/retirement-savings-calculator.html/",
+      "destination": "/en/retirement-savings-calculator",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(self), microphone=(self), geolocation=(self)"
+        }
+      ]
     }
   ]
 }

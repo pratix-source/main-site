@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="Pratix.io">
+  <title>Free Ad Budget, CPC, CPA &amp; ROAS Calculator</title>
+  <meta name="description" content="Plan ad budgets and calculate CPC, CVR, CPA, CTR, ROAS, ACoS and break-even ROAS. Compare campaign results with your margin. Browser only.">
+  <link rel="canonical" href="https://www.pratix.io/en/ad-budget-calculator">
+  <link rel="alternate" hreflang="en" href="https://www.pratix.io/en/ad-budget-calculator">
+  <link rel="alternate" hreflang="tr" href="https://www.pratix.io/tr/reklam-butcesi-hesaplayici">
+  <link rel="alternate" hreflang="de" href="https://www.pratix.io/de/werbebudget-rechner">
+  <link rel="alternate" hreflang="fr" href="https://www.pratix.io/fr/calculateur-budget-publicitaire">
+  <link rel="alternate" hreflang="es" href="https://www.pratix.io/es/calculadora-presupuesto-anuncios">
+  <link rel="alternate" hreflang="it" href="https://www.pratix.io/it/calcolatore-budget-annunci">
+  <link rel="alternate" hreflang="nl" href="https://www.pratix.io/nl/advertentiebudget-calculator">
+  <link rel="alternate" hreflang="sv" href="https://www.pratix.io/sv/annonsbudget-kalkylator">
+  <link rel="alternate" hreflang="da" href="https://www.pratix.io/da/annoncebudget-beregner">
+  <link rel="alternate" hreflang="no" href="https://www.pratix.io/no/annonsebudsjett-kalkulator">
+  <link rel="alternate" hreflang="fi" href="https://www.pratix.io/fi/mainosbudjettilaskuri">
+  <link rel="alternate" hreflang="zh" href="https://www.pratix.io/zh/guanggao-yusuan-jisuanqi">
+  <link rel="alternate" hreflang="pt" href="https://www.pratix.io/pt/calculadora-orcamento-anuncios">
+  <link rel="alternate" hreflang="x-default" href="https://www.pratix.io/en/ad-budget-calculator">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pratix.io">
+  <meta property="og:title" content="Free Ad Budget, CPC, CPA &amp; ROAS Calculator">
+  <meta property="og:description" content="Plan ad budgets and calculate CPC, CVR, CPA, CTR, ROAS, ACoS and break-even ROAS. Compare campaign results with your margin. Browser only.">
+  <meta property="og:url" content="https://www.pratix.io/en/ad-budget-calculator">
+  <meta property="og:locale" content="en">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Free Ad Budget, CPC, CPA &amp; ROAS Calculator">
+  <meta name="twitter:description" content="Plan ad budgets and calculate CPC, CVR, CPA, CTR, ROAS, ACoS and break-even ROAS. Compare campaign results with your margin. Browser only.">
+  <script type="application/ld+json" data-seo-jsonld="true">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Ad Budget, CPC, CPA \u0026 ROAS Calculator","description":"Plan ad budgets and calculate CPC, CVR, CPA, CTR, ROAS, ACoS and break-even ROAS. Compare campaign results with your margin. Browser only.","url":"https://www.pratix.io/en/ad-budget-calculator","applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript. Requires HTML5.","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Pratix.io","url":"https://www.pratix.io/"}}</script>
+  <script type="application/ld+json" data-faq-jsonld="true">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between CPA and CPC?","acceptedAnswer":{"@type":"Answer","text":"CPC is ad spend divided by clicks. CPA is ad spend divided by conversions. A campaign can have a low CPC but a high CPA if its landing page or offer converts poorly."}},{"@type":"Question","name":"Is ROAS the same as profit or ROI?","acceptedAnswer":{"@type":"Answer","text":"No. ROAS measures attributed revenue divided by ad spend. It ignores product costs and other expenses. Compare it with break-even ROAS to understand contribution, and include operating costs separately for a profit or ROI analysis."}},{"@type":"Question","name":"Why is break-even ROAS higher than 1?","acceptedAnswer":{"@type":"Answer","text":"Revenue must cover variable costs before it can contribute to fixed costs and profit. With a 60% contribution margin, only 60 cents of each revenue unit remains before fixed costs, so ROAS must be at least 1.667 to break even at the contribution level."}},{"@type":"Question","name":"Why is CTR unavailable?","acceptedAnswer":{"@type":"Answer","text":"CTR needs impressions as well as clicks. Enter impressions in results mode for the same period and attribution settings. Leaving impressions blank does not prevent CPC, CVR, CPA, ROAS or ACoS calculations."}},{"@type":"Question","name":"Are the calculator inputs or results stored?","acceptedAnswer":{"@type":"Answer","text":"No. The calculations happen locally in this browser tab. Inputs and results are not sent to Pratix.io or saved to an account or database. Copying a summary uses your clipboard; refreshing or closing the page clears the inputs."}}]}</script>
+  <link rel="stylesheet" href="/tools/local-tools/pratix-tool-kit.css">
+  <style>
+    .meter-row{display:grid;grid-template-columns:120px 1fr 84px;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid #f1f3f7;font-size:12px}.meter-row:last-child{border-bottom:0}.meter-row b{color:#344054;font-weight:750}.meter-row .num{text-align:right;font-variant-numeric:tabular-nums;color:#475467;font-size:11.5px;font-weight:700}.meter-row.over .num{color:var(--red)}
+    .thread-part{border:1px solid var(--line);border-radius:12px;padding:11px 12px;background:#fff;margin:0 0 9px}.thread-part header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 6px;font-size:11px;color:var(--muted);font-weight:750}.thread-part p{margin:0;white-space:pre-wrap;word-break:break-word;font-size:13px;color:#344054}
+    @media(max-width:560px){.meter-row{grid-template-columns:92px 1fr 70px}}
+    .tabs{display:flex;gap:6px;padding:5px;border-radius:12px;background:#f1f5f9;margin:0 0 16px}.tabs button{flex:1;min-height:42px;padding:8px;border:1px solid transparent;border-radius:9px;background:transparent;color:var(--muted);font-size:12px;font-weight:800;cursor:pointer}.tabs button[aria-selected="true"]{background:white;color:var(--blue-dark);border-color:var(--line);box-shadow:0 1px 4px #1018280a}.tabs button:focus-visible,.stat:focus-visible{outline:3px solid #84adff;outline-offset:3px}.mode-fields{border:0;padding:0;margin:0;min-width:0}.results-panel .panel-body{min-width:0}.results-panel .stats{grid-template-columns:repeat(auto-fit,minmax(112px,1fr))}.results-panel .stat{min-width:0;overflow-wrap:anywhere}.results-panel .stat strong{font-size:19px}.verdict{margin:12px 0;padding:12px;border-radius:12px;background:#f8fafc;border:1px solid var(--line)}.verdict p{margin:7px 0 0;font-size:11px;color:var(--muted)}.break-even-note{font-size:12px;color:var(--muted);margin:10px 0}.formulas{margin:8px 0 0;padding-left:20px;line-height:1.8}.example-wrap{overflow:auto;margin-top:10px}.example-wrap table{min-width:500px}.faq details p{white-space:pre-line}
+  </style>
+</head>
+<body data-pratix-tool="ad-budget-calculator">
+<header class="top"><div class="wrap topin"><a class="brand" href="/" aria-label="Pratix.io"><span class="brand-mark" aria-hidden="true">P</span><span>Pratix.io</span></a><nav class="nav"><a href="/">All Pratix tools</a><label for="siteLanguage">Language</label><select id="siteLanguage" aria-label="Language"><option value="en" selected>English (EN)</option><option value="tr">Türkçe (TR)</option><option value="de">Deutsch (DE)</option><option value="fr">Français (FR)</option><option value="es">Español (ES)</option><option value="it">Italiano (IT)</option><option value="nl">Nederlands (NL)</option><option value="sv">Svenska (SV)</option><option value="da">Dansk (DA)</option><option value="no">Norsk (NO)</option><option value="fi">Suomi (FI)</option><option value="zh">中文 (ZH)</option><option value="pt">Português (PT)</option></select></nav></div></header>
+<main class="wrap">
+  <section class="hero"><div class="kicker">Free advertising math calculator</div><h1>Ad Budget, CPC, CPA &amp; ROAS Calculator</h1><p>Plan the spend you need for your conversion target, then check campaign performance against your margins. Two calculators, no sign-up, and your numbers stay in this browser.</p></section>
+  <div class="ad-slot" aria-label="Reserved space for a discreet ad">Reserved space for a discreet ad</div>
+  <p class="local-note">All calculations run in this browser tab. Your ad spend and campaign figures are not uploaded to Pratix.io. Standard site analytics may record page visits.</p>
+  <section class="workspace" aria-label="Ad calculator">
+    <article class="panel"><div class="panel-head"><h2>Ad calculator</h2><div class="actions" style="margin:0"><button class="btn secondary" type="button" id="sampleBtn">Load sample</button><button class="btn ghost" type="button" id="resetBtn">Reset</button></div></div><div class="panel-body">
+      <div class="tabs" role="tablist" aria-label="Ad calculator"><button type="button" role="tab" id="plannerTab" aria-controls="plannerFields" aria-selected="true">Budget planner</button><button type="button" role="tab" id="resultsTab" aria-controls="resultsFields" aria-selected="false" tabindex="-1">Campaign results</button></div>
+      <label class="field"><span>Currency</span><select id="currency"></select></label>
+      <fieldset class="mode-fields" id="plannerFields" role="tabpanel" aria-labelledby="plannerTab">
+        <p class="small" style="margin:0 0 12px">Plan a monthly conversion goal from your expected cost per click and landing-page conversion rate.</p>
+        <label class="field"><span>Target monthly conversions</span><input id="targetConversions" type="number" min="0" step="1" inputmode="decimal" value="20"></label>
+        <label class="field"><span>Expected cost per click (CPC)</span><input id="expectedCpc" type="number" min="0" step="0.01" inputmode="decimal" value="2"></label>
+        <label class="field"><span>Click-to-conversion rate (%)</span><input id="conversionRate" type="number" min="0" max="100" step="0.01" inputmode="decimal" value="5" aria-describedby="cvrHint"></label>
+        <p class="small" id="cvrHint" style="margin:-3px 0 10px">Use the share of ad clicks that become conversions, not the share of visitors.</p>
+      </fieldset>
+      <fieldset class="mode-fields" id="resultsFields" role="tabpanel" aria-labelledby="resultsTab" hidden>
+        <p class="small" style="margin:0 0 12px">Enter spend, clicks and tracked results. Leave impressions empty if you do not need CTR.</p>
+        <div class="two"><label class="field"><span>Ad spend</span><input id="spend" type="number" min="0" step="0.01" inputmode="decimal" value="1000"></label><label class="field"><span>Ad clicks</span><input id="clicks" type="number" min="0" step="1" inputmode="decimal" value="500"></label></div>
+        <div class="two"><label class="field"><span>Conversions</span><input id="conversions" type="number" min="0" step="1" inputmode="decimal" value="25"></label><label class="field"><span>Revenue attributed to ads</span><input id="revenue" type="number" min="0" step="0.01" inputmode="decimal" value="2500"></label></div>
+        <label class="field"><span>Impressions (optional)</span><input id="impressions" type="number" min="0" step="1" inputmode="decimal" placeholder="50000" aria-describedby="impressionsHint"></label><p class="small" id="impressionsHint" style="margin:-3px 0 10px">Required only for CTR. Use impressions from the same period and attribution window as clicks.</p>
+        <label class="field"><span>Contribution margin (%)</span><input id="margin" type="number" min="0" max="100" step="0.01" inputmode="decimal" value="60" aria-describedby="marginHint"></label><p class="small" id="marginHint" style="margin:-3px 0 10px">Percentage of revenue left after product costs, fulfillment and other variable costs, before fixed costs and overheads. Used only for break-even and the verdict.</p>
+      </fieldset>
+      <div class="actions"><button class="btn" type="button" id="copyBtn">Copy summary</button></div><p id="status" class="notice" role="status" aria-live="polite"></p>
+    </div></article>
+    <article class="panel results-panel"><div class="panel-head"><h2>Your results</h2></div><div class="panel-body">
+      <div class="stats" aria-live="polite" aria-atomic="true">
+        <div class="stat"><span id="lbl1">Required clicks</span><strong id="out1">0</strong></div><div class="stat"><span id="lbl2">Cost per acquisition (CPA)</span><strong id="out2">0</strong></div><div class="stat"><span id="lbl3">Monthly visitors needed</span><strong id="out3">0</strong></div><div class="stat" id="budgetCard"><span id="lbl4">Required monthly budget</span><strong id="out4">0</strong></div><div class="stat"><span id="lbl5">Return on ad spend (ROAS)</span><strong id="out5">0</strong></div><div class="stat"><span id="lbl6">Ad spend / revenue (ACoS)</span><strong id="out6">0</strong></div><div class="stat"><span id="lbl7">Break-even ROAS</span><strong id="out7">0</strong></div>
+      </div>
+      <p class="break-even-note" id="breakEvenExplainer">Break-even ROAS: 1 ÷ contribution margin. At {n}×, ad revenue covers variable costs, before fixed costs.</p>
+      <div class="verdict"><span class="badge info" id="verdictBadge">—</span><p id="verdictNote">A directional contribution estimate, not a guarantee of net profit. Use consistent tracking and your own cost data.</p></div>
+    </div></article>
+  </section>
+  <section class="seo-section"><h2>How to calculate ROAS, CPA and break-even ROAS</h2><p class="prose">Use the same date range and attribution settings for every input. CPC describes click cost, CPA describes acquisition cost, CVR connects clicks to conversions, and ROAS measures attributed revenue per unit of ad spend. The budget planner assumes a constant CPC and conversion rate; results mode uses the figures you enter.</p><ul class="prose formulas"><li>CPC = ad spend ÷ clicks</li><li>CTR = clicks ÷ impressions × 100</li><li>CVR = conversions ÷ clicks × 100</li><li>CPA = ad spend ÷ conversions</li><li>ROAS = attributed revenue ÷ ad spend</li><li>ACoS = ad spend ÷ attributed revenue × 100</li><li>Break-even ROAS = 1 ÷ contribution margin as a decimal</li></ul><p class="prose">For example, a 60% contribution margin gives 1 ÷ 0.60 = 1.667. ROAS above this threshold generates advertising contribution profit; below it, ads lose contribution. This is not a full business profit calculation: fixed costs, taxes and other overheads are not included.</p><h2>Campaign results example table</h2><p class="prose">Illustrative results using a consistent attribution window, not platform benchmarks. With a 60% contribution margin, Google Ads is profitable and Meta Ads is losing.</p><div class="example-wrap"><table class="data"><thead><tr><th>Platform</th><th>Spend (USD)</th><th>Clicks</th><th>Conversions</th><th>Revenue (USD)</th><th>CPA (USD)</th><th>ROAS</th></tr></thead><tbody><tr><td>Google Ads</td><td>1000 USD</td><td>500</td><td>25</td><td>2500 USD</td><td>40 USD</td><td>2.5×</td></tr><tr><td>Meta Ads</td><td>800 USD</td><td>400</td><td>20</td><td>1200 USD</td><td>40 USD</td><td>1.5×</td></tr></tbody></table></div><h2>Privacy: browser-only calculations</h2><p class="prose">No account, database or server calculation is used. Your values stay in the open page; refreshing or closing it clears them. Copying a summary only places text on your clipboard. Standard site analytics may record page visits, but not the numbers entered here.</p><h2>Advertising tips</h2><p class="prose">Benchmarks are directional only: CPC, CTR, CVR and ROAS vary by industry, audience, offer, season and attribution. A useful comparison starts with your own historical results. Fix tracking first: confirm that purchase events fire once, deduplicate lead conversions, and check attribution settings, landing pages and revenue values. Do not make budget decisions from a single day. Test changes long enough to gather meaningful data.</p></section>
+  <section class="faq"><h2>Ad budget and ROAS FAQ</h2><div>
+      <details><summary>What is the difference between CPA and CPC?</summary><p>CPC is ad spend divided by clicks. CPA is ad spend divided by conversions. A campaign can have a low CPC but a high CPA if its landing page or offer converts poorly.</p></details>
+      <details><summary>Is ROAS the same as profit or ROI?</summary><p>No. ROAS measures attributed revenue divided by ad spend. It ignores product costs and other expenses. Compare it with break-even ROAS to understand contribution, and include operating costs separately for a profit or ROI analysis.</p></details>
+      <details><summary>Why is break-even ROAS higher than 1?</summary><p>Revenue must cover variable costs before it can contribute to fixed costs and profit. With a 60% contribution margin, only 60 cents of each revenue unit remains before fixed costs, so ROAS must be at least 1.667 to break even at the contribution level.</p></details>
+      <details><summary>Why is CTR unavailable?</summary><p>CTR needs impressions as well as clicks. Enter impressions in results mode for the same period and attribution settings. Leaving impressions blank does not prevent CPC, CVR, CPA, ROAS or ACoS calculations.</p></details>
+      <details><summary>Are the calculator inputs or results stored?</summary><p>No. The calculations happen locally in this browser tab. Inputs and results are not sent to Pratix.io or saved to an account or database. Copying a summary uses your clipboard; refreshing or closing the page clears the inputs.</p></details>
+  </div></section>
+  <div class="ad-slot" aria-label="Reserved space for a discreet ad">Reserved space for a discreet ad</div>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/">Pratix.io</a><p>Free browser tool by Pratix.io. Your inputs stay in this tab; standard site analytics may record page visits.</p></div></footer>
+<script type="application/json" id="toolCopy">{"pageTitle":"Free Ad Budget, CPC, CPA \u0026 ROAS Calculator","metaDescription":"Plan ad budgets and calculate CPC, CVR, CPA, CTR, ROAS, ACoS and break-even ROAS. Compare campaign results with your margin. Browser only.","allTools":"All Pratix tools","languageLabel":"Language","heroKicker":"Free advertising math calculator","heroTitle":"Ad Budget, CPC, CPA \u0026 ROAS Calculator","heroDesc":"Plan the spend you need for your conversion target, then check campaign performance against your margins. Two calculators, no sign-up, and your numbers stay in this browser.","adLabel":"Reserved space for a discreet ad","localNotice":"All calculations run in this browser tab. Your ad spend and campaign figures are not uploaded to Pratix.io. Standard site analytics may record page visits.","editorTitle":"Ad calculator","sampleBtn":"Load sample","resetBtn":"Reset","plannerTab":"Budget planner","resultsTab":"Campaign results","currencyLabel":"Currency","plannerHelp":"Plan a monthly conversion goal from your expected cost per click and landing-page conversion rate.","targetConversions":"Target monthly conversions","expectedCpc":"Expected cost per click (CPC)","conversionRate":"Click-to-conversion rate (%)","conversionHint":"Use the share of ad clicks that become conversions, not the share of visitors.","resultsHelp":"Enter spend, clicks and tracked results. Leave impressions empty if you do not need CTR.","spend":"Ad spend","clicks":"Ad clicks","conversions":"Conversions","revenue":"Revenue attributed to ads","impressions":"Impressions (optional)","impressionsHint":"Required only for CTR. Use impressions from the same period and attribution window as clicks.","margin":"Contribution margin (%)","marginHint":"Percentage of revenue left after product costs, fulfillment and other variable costs, before fixed costs and overheads. Used only for break-even and the verdict.","copyBtn":"Copy summary","summaryTitle":"Your results","clicksCard":"Required clicks","cpaCard":"Cost per acquisition (CPA)","visitorsCard":"Monthly visitors needed","budgetCard":"Required monthly budget","cpcCard":"Cost per click (CPC)","ctrCard":"Click-through rate (CTR)","cvrCard":"Conversion rate (CVR)","roasCard":"Return on ad spend (ROAS)","acosCard":"Ad spend / revenue (ACoS)","breakEvenCard":"Break-even ROAS","breakEvenExplainer":"Break-even ROAS: 1 ÷ contribution margin. At {n}×, ad revenue covers variable costs, before fixed costs.","verdictNote":"A directional contribution estimate, not a guarantee of net profit. Use consistent tracking and your own cost data.","verdictLabel":"Verdict","profitable":"Profitable","breakEven":"Break-even","losing":"Losing","noMargin":"Set a positive margin to calculate it.","howTitle":"How to calculate ROAS, CPA and break-even ROAS","howBody":"Use the same date range and attribution settings for every input. CPC describes click cost, CPA describes acquisition cost, CVR connects clicks to conversions, and ROAS measures attributed revenue per unit of ad spend. The budget planner assumes a constant CPC and conversion rate; results mode uses the figures you enter.","formulaCpc":"CPC = ad spend ÷ clicks","formulaCtr":"CTR = clicks ÷ impressions × 100","formulaCvr":"CVR = conversions ÷ clicks × 100","formulaCpa":"CPA = ad spend ÷ conversions","formulaRoas":"ROAS = attributed revenue ÷ ad spend","formulaAcos":"ACoS = ad spend ÷ attributed revenue × 100","formulaBreakEven":"Break-even ROAS = 1 ÷ contribution margin as a decimal","breakEvenBody":"For example, a 60% contribution margin gives 1 ÷ 0.60 = 1.667. ROAS above this threshold generates advertising contribution profit; below it, ads lose contribution. This is not a full business profit calculation: fixed costs, taxes and other overheads are not included.","exampleTitle":"Campaign results example table","exampleBody":"Illustrative results using a consistent attribution window, not platform benchmarks. With a 60% contribution margin, Google Ads is profitable and Meta Ads is losing.","colPlatform":"Platform","colSpend":"Spend (USD)","colClicks":"Clicks","colConversions":"Conversions","colRevenue":"Revenue (USD)","colCpa":"CPA (USD)","colRoas":"ROAS","privacyTitle":"Privacy: browser-only calculations","privacyBody":"No account, database or server calculation is used. Your values stay in the open page; refreshing or closing it clears them. Copying a summary only places text on your clipboard. Standard site analytics may record page visits, but not the numbers entered here.","tipsTitle":"Advertising tips","tipsBody":"Benchmarks are directional only: CPC, CTR, CVR and ROAS vary by industry, audience, offer, season and attribution. A useful comparison starts with your own historical results. Fix tracking first: confirm that purchase events fire once, deduplicate lead conversions, and check attribution settings, landing pages and revenue values. Do not make budget decisions from a single day. Test changes long enough to gather meaningful data.","faqTitle":"Ad budget and ROAS FAQ","footer":"Free browser tool by Pratix.io. Your inputs stay in this tab; standard site analytics may record page visits.","faqQ1":"What is the difference between CPA and CPC?","faqA1":"CPC is ad spend divided by clicks. CPA is ad spend divided by conversions. A campaign can have a low CPC but a high CPA if its landing page or offer converts poorly.","faqQ2":"Is ROAS the same as profit or ROI?","faqA2":"No. ROAS measures attributed revenue divided by ad spend. It ignores product costs and other expenses. Compare it with break-even ROAS to understand contribution, and include operating costs separately for a profit or ROI analysis.","faqQ3":"Why is break-even ROAS higher than 1?","faqA3":"Revenue must cover variable costs before it can contribute to fixed costs and profit. With a 60% contribution margin, only 60 cents of each revenue unit remains before fixed costs, so ROAS must be at least 1.667 to break even at the contribution level.","faqQ4":"Why is CTR unavailable?","faqA4":"CTR needs impressions as well as clicks. Enter impressions in results mode for the same period and attribution settings. Leaving impressions blank does not prevent CPC, CVR, CPA, ROAS or ACoS calculations.","faqQ5":"Are the calculator inputs or results stored?","faqA5":"No. The calculations happen locally in this browser tab. Inputs and results are not sent to Pratix.io or saved to an account or database. Copying a summary uses your clipboard; refreshing or closing the page clears the inputs."}</script>
+<script>
+(()=>{
+  'use strict';
+  const T=JSON.parse(document.getElementById('toolCopy').textContent);
+  const $=id=>document.getElementById(id);
+  const esc=value=>String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+  const LANG=document.documentElement.lang;
+  const CURRENCIES=['USD','EUR','TRY','GBP','AUD','CAD','CHF','JPY','CNY','SEK','NOK','DKK'];
+  let mode='planner';
+  let lastSummary='';
+  const value=id=>{const n=Number($(id).value);return Number.isFinite(n)&&n>=0?n:0};
+  const number=n=>Number.isFinite(n)?new Intl.NumberFormat(LANG,{maximumFractionDigits:2}).format(n):'—';
+  const money=n=>Number.isFinite(n)?new Intl.NumberFormat(LANG,{style:'currency',currency:$('currency').value,maximumFractionDigits:2}).format(n):'—';
+  const percent=n=>Number.isFinite(n)?new Intl.NumberFormat(LANG,{style:'percent',maximumFractionDigits:2}).format(n/100):'—';
+  const ratio=n=>Number.isFinite(n)?`${new Intl.NumberFormat(LANG,{maximumFractionDigits:3}).format(n)}×`:'—';
+  const ratioNumber=n=>Number.isFinite(n)?new Intl.NumberFormat(LANG,{maximumFractionDigits:3}).format(n):'—';
+  const filled=(text,n)=>String(text).replace('{n}',n);
+  const output=(id,text)=>{$(id).textContent=text};
+  function metrics(){
+    const planner=mode==='planner';
+    const spend=planner?0:value('spend'), clicks=planner?value('targetConversions')*100/value('conversionRate'):value('clicks');
+    const conversions=planner?value('targetConversions'):value('conversions'), revenue=planner?0:value('revenue');
+    const cpc=planner?value('expectedCpc'):(spend>0?spend/clicks:0);
+    const budget=planner?clicks*cpc:spend, margin=planner?0:value('margin');
+    return {planner,spend:budget,budget,clicks,conversions,revenue,impressions:value('impressions'),margin,cpc,
+      ctr:!planner&&value('impressions')>0?clicks/value('impressions')*100:null,
+      cvr:planner?value('conversionRate'):(clicks>0?conversions/clicks*100:null),
+      cpa:conversions>0?budget/conversions:null,
+      visitors:value('conversionRate')>0?clicks/(value('conversionRate')/100):null,
+      roas:!planner&&spend>0?revenue/spend:null,
+      acos:!planner&&revenue>0?spend/revenue*100:null,
+      breakEven:margin>0?100/margin:null};
+  }
+  function render(){
+    const r=metrics();
+    const labels=r.planner?[T.clicksCard,T.cpaCard,T.visitorsCard,T.budgetCard,T.cpcCard]:[T.cpcCard,T.ctrCard,T.cvrCard,T.cpaCard,T.roasCard,T.acosCard,T.breakEvenCard];
+    const values=r.planner?[number(r.clicks),money(r.cpa),number(r.visitors),money(r.budget),money(r.cpc)]:[money(r.cpc),percent(r.ctr),percent(r.cvr),money(r.cpa),ratio(r.roas),percent(r.acos),ratio(r.breakEven)];
+    for(let i=1;i<=7;i++){$(`out${i}`).closest('.stat').hidden=i>labels.length;if(i<=labels.length){$(`lbl${i}`).textContent=labels[i-1];output(`out${i}`,values[i-1])}}
+    let verdict='losing',kind='bad';
+    if(!r.planner&&r.roas!==null&&r.breakEven!==null){if(Math.abs(r.roas-r.breakEven)<0.000001){verdict='breakEven';kind='warn'}else if(r.roas>r.breakEven){verdict='profitable';kind='ok'}}
+    $('verdictBadge').className=`badge ${kind}`;$('verdictBadge').textContent=T[verdict];
+    const explainer=r.breakEven===null?T.noMargin:filled(T.breakEvenExplainer,ratioNumber(r.breakEven));
+    output('breakEvenExplainer',explainer);
+    if(r.planner){
+      lastSummary=[T.heroTitle,T.plannerTab,`${T.currencyLabel}: ${$('currency').value}`,`${T.targetConversions}: ${number(value('targetConversions'))}`,`${T.expectedCpc}: ${money(value('expectedCpc'))}`,`${T.conversionRate}: ${percent(value('conversionRate'))}`,`${T.clicksCard}: ${number(r.clicks)}`,`${T.budgetCard}: ${money(r.budget)}`,`${T.cpaCard}: ${money(r.cpa)}`,`${T.visitorsCard}: ${number(r.visitors)}`].join('\n');
+    }else{
+      lastSummary=[T.heroTitle,T.resultsTab,`${T.currencyLabel}: ${$('currency').value}`,`${T.spend}: ${money(r.spend)}`,`${T.clicks}: ${number(r.clicks)}`,`${T.conversions}: ${number(r.conversions)}`,`${T.revenue}: ${money(r.revenue)}`,`${T.impressions}: ${number(r.impressions)}`,`${T.margin}: ${percent(r.margin)}`,`${T.cpcCard}: ${money(r.cpc)}`,`${T.ctrCard}: ${percent(r.ctr)}`,`${T.cvrCard}: ${percent(r.cvr)}`,`${T.cpaCard}: ${money(r.cpa)}`,`${T.roasCard}: ${ratio(r.roas)}`,`${T.acosCard}: ${percent(r.acos)}`,`${T.breakEvenCard}: ${ratio(r.breakEven)}`,`${T.verdictLabel}: ${T[verdict]}`,explainer,T.verdictNote].join('\n');
+    }
+  }
+  function selectMode(next,focus=false){
+    mode=next;
+    for(const name of ['planner','results']){const active=mode===name;const tab=$(name+'Tab');tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1;$(name+'Fields').hidden=!active;if(active&&focus)tab.focus()}
+    $('status').textContent='';render();
+  }
+  async function copyText(text){
+    try{await navigator.clipboard.writeText(text)}catch{const area=document.createElement('textarea');area.value=text;area.style.position='fixed';area.style.opacity='0';document.body.append(area);area.select();const ok=document.execCommand('copy');area.remove();if(!ok)throw new Error('copy failed')}
+  }
+  function reset(){setInputs({targetConversions:20,expectedCpc:2,conversionRate:5,spend:1000,clicks:500,conversions:25,revenue:2500,impressions:50000,margin:60});$('status').textContent='';render()}
+  function setInputs(values){for(const [id,value] of Object.entries(values))$(id).value=value}
+  function init(){
+    $('currency').innerHTML=CURRENCIES.map(code=>{let label=code;try{label=new Intl.DisplayNames([LANG],{type:'currency'}).of(code)||code}catch{}return `<option value="${esc(code)}">${esc(code)} · ${esc(label)}</option>`}).join('');
+    $('currency').value='USD';
+    $('plannerTab').addEventListener('click',()=>selectMode('planner'));$('resultsTab').addEventListener('click',()=>selectMode('results'));
+    document.querySelector('.tabs').addEventListener('keydown',event=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;event.preventDefault();const next=event.key==='Home'?'planner':event.key==='End'?'results':mode==='planner'?'results':'planner';selectMode(next,true)});
+    document.querySelectorAll('input').forEach(input=>input.addEventListener('input',render));
+    $('currency').addEventListener('change',render);
+    $('sampleBtn').addEventListener('click',reset);$('resetBtn').addEventListener('click',reset);
+    $('copyBtn').addEventListener('click',async()=>{try{await copyText(lastSummary);$('status').className='notice ok';$('status').textContent=T.copied}catch{$('status').className='notice error';$('status').textContent=T.copyFailed}});
+    document.addEventListener('change',event=>{if(event.target?.id==='siteLanguage'){const routes=JSON.parse(document.getElementById('localizedRoutes').textContent);const slug=routes[event.target.value];if(slug)location.href=`/${event.target.value}/${encodeURIComponent(slug)}`}});
+    render();
+  }
+  init();
+})();
+</script>
+<script type="application/json" id="localizedRoutes">{"en":"ad-budget-calculator","tr":"reklam-butcesi-hesaplayici","de":"werbebudget-rechner","fr":"calculateur-budget-publicitaire","es":"calculadora-presupuesto-anuncios","it":"calcolatore-budget-annunci","nl":"advertentiebudget-calculator","sv":"annonsbudget-kalkylator","da":"annoncebudget-beregner","no":"annonsebudsjett-kalkulator","fi":"mainosbudjettilaskuri","zh":"guanggao-yusuan-jisuanqi","pt":"calculadora-orcamento-anuncios"}</script>
+</body>
+</html>

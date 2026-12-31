@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="Pratix.io">
+  <title>KDV Hesaplama: KDV Ekleme ve KDV Ayrıştırma</title>
+  <meta name="description" content="Net fiyata KDV ekleyin veya KDV dahil fiyattan KDV’yi ayrıştırın. Net, KDV ve toplam tutarları fatura kalemleriyle tarayıcınızda hesaplayın.">
+  <link rel="canonical" href="https://www.pratix.io/tr/kdv-hesaplama">
+  <link rel="alternate" hreflang="en" href="https://www.pratix.io/en/vat-calculator">
+  <link rel="alternate" hreflang="tr" href="https://www.pratix.io/tr/kdv-hesaplama">
+  <link rel="alternate" hreflang="de" href="https://www.pratix.io/de/mwst-rechner">
+  <link rel="alternate" hreflang="fr" href="https://www.pratix.io/fr/calculateur-tva">
+  <link rel="alternate" hreflang="es" href="https://www.pratix.io/es/calculadora-iva">
+  <link rel="alternate" hreflang="it" href="https://www.pratix.io/it/calcolatore-iva">
+  <link rel="alternate" hreflang="nl" href="https://www.pratix.io/nl/btw-calculator">
+  <link rel="alternate" hreflang="sv" href="https://www.pratix.io/sv/moms-kalkylator">
+  <link rel="alternate" hreflang="da" href="https://www.pratix.io/da/momsberegner">
+  <link rel="alternate" hreflang="no" href="https://www.pratix.io/no/mva-kalkulator">
+  <link rel="alternate" hreflang="fi" href="https://www.pratix.io/fi/alv-laskuri">
+  <link rel="alternate" hreflang="zh" href="https://www.pratix.io/zh/zengzhi-shui-jisuanqi">
+  <link rel="alternate" hreflang="pt" href="https://www.pratix.io/pt/calculadora-iva">
+  <link rel="alternate" hreflang="x-default" href="https://www.pratix.io/en/vat-calculator">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pratix.io">
+  <meta property="og:title" content="KDV Hesaplama: KDV Ekleme ve KDV Ayrıştırma">
+  <meta property="og:description" content="Net fiyata KDV ekleyin veya KDV dahil fiyattan KDV’yi ayrıştırın. Net, KDV ve toplam tutarları fatura kalemleriyle tarayıcınızda hesaplayın.">
+  <meta property="og:url" content="https://www.pratix.io/tr/kdv-hesaplama">
+  <meta property="og:locale" content="tr">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="KDV Hesaplama: KDV Ekleme ve KDV Ayrıştırma">
+  <meta name="twitter:description" content="Net fiyata KDV ekleyin veya KDV dahil fiyattan KDV’yi ayrıştırın. Net, KDV ve toplam tutarları fatura kalemleriyle tarayıcınızda hesaplayın.">
+  <script type="application/ld+json" data-seo-jsonld="true">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"KDV / VAT Hesaplama Aracı","description":"Net fiyata KDV ekleyin veya KDV dahil fiyattan KDV’yi ayrıştırın. Net, KDV ve toplam tutarları fatura kalemleriyle tarayıcınızda hesaplayın.","url":"https://www.pratix.io/tr/kdv-hesaplama","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript. Requires HTML5.","inLanguage":"tr","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Pratix.io","url":"https://www.pratix.io/"}}</script>
+  <script type="application/ld+json" data-faq-jsonld="true">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"KDV ekleme ile KDV’yi ayırma arasındaki fark nedir?","acceptedAnswer":{"@type":"Answer","text":"KDV eklemede KDV hariç fiyattan başlanır ve vergi eklenir: %20 oranında 100 € net, 20 € KDV ile 120 € brüt olur. KDV’yi ayırmada KDV dahil toplamdan vergi ayrıştırılır: %20 oranında 120 € brüt, 100 € net ve 20 € KDV verir. Elinizdeki tutara uyan modu seçin."}},{"@type":"Question","name":"İndirimli KDV oranı kullanabilir miyim?","acceptedAnswer":{"@type":"Answer","text":"Satışınıza uygulanıyorsa evet. İndirimli oranı özel oran alanına girin; hazır seçeneklerde %5, %7 ve %10 bulunur. Doğru oran ülkeye ve satılan mal veya hizmete göre değişir. Ülke için varsayılan oran yalnızca başlangıç noktasıdır."}},{"@type":"Question","name":"100 € KDV dahil mi, KDV hariç mi bir fiyattır?","acceptedAnswer":{"@type":"Answer","text":"Seçilen moda bağlıdır. KDV ekleme modunda ana tutar nettir; %21 oranında 100 € için brüt 121 € olur. KDV ayırma modunda ana tutar brüttür; %21 oranında 100 € yaklaşık 82,64 € net ve 17,36 € KDV demektir. Modu seçmeden önce fiyat listesini kontrol edin."}},{"@type":"Question","name":"Fatura kalemleri ve yuvarlama nasıl ele alınıyor?","acceptedAnswer":{"@type":"Answer","text":"Fatura kalemleri girildiğinde adet × birim fiyat değerleri toplanır ve seçilen oran bu tabana uygulanır. Her kalem ayrı hesaplanıp sonra toplanır. KDV ayırırken KDV, brüt eksi net olarak bulunur; böylece gösterilen toplamlar arasında bir kuruşluk fark oluşmaz. İki ondalığa yuvarlama bir tahmindir; vergi veya fatura uyumu için bağlayıcı değildir."}},{"@type":"Question","name":"Sınır ötesi ticari satışların KDV’sini hesaplıyor mu?","acceptedAnswer":{"@type":"Answer","text":"Hayır. Sınır ötesi B2B işlemler, KDV numaraları, ters vergi yükümlülüğü, sıfır oranlı ihracatlar ve diğer özel durumlar hesaba katılmaz. Bunlar için ülkeye özgü kontroller ve farklı fatura uygulamaları gerekebilir. Aracı yalnızca KDV dahil veya hariç fiyatların temel tahminleri için kullanın."}}]}</script>
+  <link rel="stylesheet" href="/tools/local-tools/pratix-tool-kit.css">
+  <style>
+    .mode-toggle{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:0 0 14px}.mode-toggle button{min-height:44px;border:1px solid var(--line);border-radius:10px;background:#fff;color:#475467;font-size:12px;font-weight:750;cursor:pointer;padding:8px}.mode-toggle button[aria-pressed=true]{background:#eff6ff;border-color:#93b4f8;color:#1d4ed8;box-shadow:0 0 0 2px #dbe7ff}
+    .rate-input{max-width:190px}.item-row{display:grid;grid-template-columns:68px minmax(90px,1fr) auto;gap:7px;align-items:end;margin:0 0 9px}.item-row label{display:grid;gap:4px;color:var(--muted);font-size:11px;font-weight:700}.item-row input{min-width:0;width:100%;min-height:40px;padding:8px;border:1px solid #d0d5dd;border-radius:9px}.item-row input:focus{outline:0;border-color:#84adff;box-shadow:0 0 0 3px #dbe7ff}.remove-item{min-height:40px;padding:6px 10px}
+    .results-hero .stat strong{font-size:23px}.totals-table{font-variant-numeric:tabular-nums}.totals-table th,.totals-table td{white-space:nowrap}.totals-table td:first-child{white-space:normal}.table-scroll{overflow-x:auto}.disclaimer{margin:14px 0 0;padding:10px 12px;border:1px solid #fde3a7;border-radius:11px;background:var(--amber-soft);color:#7a4b06;font-size:12px}.vat-note{margin:0 0 12px;font-size:12px;color:#475467}.formula{font:13px/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#f8fafc;padding:10px;border-radius:9px;border:1px solid var(--line);white-space:pre-wrap}.example-table td{font-variant-numeric:tabular-nums}
+    @media(max-width:560px){.results-hero .stat strong{font-size:20px}.item-row{grid-template-columns:60px minmax(70px,1fr) auto}}
+  </style>
+</head>
+<body data-pratix-tool="vat-calculator">
+<header class="top"><div class="wrap topin"><a class="brand" href="/" aria-label="Pratix.io"><span class="brand-mark" aria-hidden="true">P</span><span>Pratix.io</span></a><nav class="nav"><a href="/">Tüm Pratix araçları</a><label for="siteLanguage">Dil</label><select id="siteLanguage" aria-label="Dil"><option value="en">English (EN)</option><option value="tr" selected>Türkçe (TR)</option><option value="de">Deutsch (DE)</option><option value="fr">Français (FR)</option><option value="es">Español (ES)</option><option value="it">Italiano (IT)</option><option value="nl">Nederlands (NL)</option><option value="sv">Svenska (SV)</option><option value="da">Dansk (DA)</option><option value="no">Norsk (NO)</option><option value="fi">Suomi (FI)</option><option value="zh">中文 (ZH)</option><option value="pt">Português (PT)</option></select></nav></div></header>
+<main class="wrap">
+  <section class="hero"><div class="kicker">Ücretsiz fatura ve fiyat hesaplama aracı</div><h1>KDV / VAT Hesaplama Aracı</h1><p>Net tutara KDV ekleyin veya KDV dahil tutardan KDV’yi ayrıştırın. Net, KDV ve toplam tutarları isteğe bağlı fatura kalemleriyle anında görün.</p></section>
+  <div class="ad-slot" aria-label="Göz yormayan bir reklam için ayrılmış alan">Göz yormayan bir reklam için ayrılmış alan</div>
+  <p class="local-note">Tutarlarınız bu tarayıcı sekmesinde hesaplanır ve Pratix.io’ya yüklenmez. Pratix.io, sayfa kullanımını anlamak için standart site analizlerinden yararlanır.</p>
+  <section class="workspace">
+    <article class="panel"><div class="panel-head"><h2>Tutarlarınızı girin</h2><div class="actions" style="margin:0"><button class="btn ghost" type="button" id="resetBtn">Sıfırla</button></div></div><div class="panel-body">
+      <div class="mode-toggle" role="group" aria-label="KDV hesaplama modu"><button type="button" id="modeAdd" aria-pressed="true">KDV ekle (net → brüt)</button><button type="button" id="modeRemove" aria-pressed="false">KDV’yi ayır (brüt → net)</button></div>
+      <label class="field"><span id="amountLabel">Net tutar</span><input id="amount" type="number" min="0" step="0.01" value="100" inputmode="decimal" aria-describedby="amountHint"><small id="amountHint">KDV hariç, vergisiz fiyat.</small></label>
+      <div class="field-label" style="margin-top:14px">KDV oranı</div>
+      <div class="chips" id="rateChips"></div>
+      <label class="field rate-input"><span>Özel KDV oranı (%)</span><input id="rate" type="number" min="0" step="0.01" value="20" inputmode="decimal"></label>
+      <p class="vat-note" id="vatNote" hidden>KDV, Katma Değer Vergisi’dir. Satışınıza uygulanacak oranı kullanın; %20 yaygın bir genel orandır ancak her satış için varsayılan değildir.</p>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin:18px 0 7px"><div class="field-label" style="margin:0">Fatura kalemleri <span class="small">İsteğe bağlı</span></div><button class="btn secondary" type="button" id="addItem">Kalem ekle</button></div>
+      <p class="small" style="margin:0 0 12px">Bir faturayı kalemlere ayırmak için adetleri ve birim fiyatları ekleyin. Kalemler varsa toplamları ana tutarın yerine kullanılır. Yukarıdaki tutardan hesaplamak için listeyi boş bırakın.</p>
+      <div id="items"></div>
+      <p class="small" style="margin:10px 0 0">KDV ekleme modunda KDV hariç birim fiyatları; KDV ayırma modunda KDV dahil birim fiyatları girin. Her kalem ayrı hesaplanır, ardından toplanır; görünen parasal tutarlar iki ondalık basamağa yuvarlanır.</p>
+      <p id="status" class="notice" role="status" aria-live="polite"></p>
+    </div></article>
+    <article class="panel"><div class="panel-head"><h2>KDV toplamları</h2></div><div class="panel-body">
+      <div class="stats results-hero"><div class="stat"><span>Net (KDV hariç)</span><strong id="net">–</strong></div><div class="stat"><span>KDV tutarı</span><strong id="vat">–</strong></div><div class="stat"><span>Brüt (KDV dahil)</span><strong id="gross">–</strong></div></div>
+      <div class="card" style="margin:0 0 14px"><div class="card-head">Kalemlerin dökümü <span class="badge info" id="rateBadge">–</span></div><div class="card-body"><div class="table-scroll"><table class="data totals-table" id="totalsTable"><caption class="small" style="text-align:left;padding:0 0 9px">Fatura kalemi girilmediğinde aşağıdaki toplamlar ana tutarınızdan hesaplanır.</caption><thead><tr><th scope="col">Kalem</th><th scope="col">Adet</th><th scope="col">Birim fiyat (EUR)</th><th scope="col">Net (KDV hariç)</th><th scope="col">KDV tutarı</th><th scope="col">Brüt (KDV dahil)</th></tr></thead><tbody id="breakdown"></tbody></table></div></div></div>
+      <button class="btn" type="button" id="copyBtn" disabled>Sonucu kopyala</button>
+      <p class="disclaimer">Yalnızca bilgilendirme amaçlı bir tahmindir. İstisnalar, yuvarlama ve fatura gereklilikleri dahil geçerli yerel kuralları doğrulayın. Sınır ötesi B2B işlemler, KDV numarası durumları, ters vergi yükümlülüğü ve diğer özel uygulamalar hesaba katılmaz.</p>
+    </div></article>
+  </section>
+  <section class="seo-section">
+    <h2>KDV nasıl hesaplanır?</h2><p class="prose">KDV hariç fiyatı biliyor ve vergi dahil tutarı bulmak istiyorsanız “KDV ekle”yi seçin. KDV dahil tutarı biliyor ve vergiyi ayırmak istiyorsanız “KDV’yi ayır”ı seçin. Bir oran seçin veya kendi oranınızı girin. İsteğe bağlı fatura kalemleri, ana tutar yerine adet × birim fiyat üzerinden hesaplamanızı sağlar.</p><div class="formula" id="formulas">Net = adet × KDV hariç birim fiyat
+KDV = Net × oran / 100
+Brüt = Net + KDV = Net × (1 + oran / 100)<br>Brüt = adet × KDV dahil birim fiyat
+Net = Brüt / (1 + oran / 100)
+KDV = Brüt − Net</div>
+    <h2>Örnek tablo</h2><p class="prose">%21 KDV oranında, 100,00 € net fiyat 121,00 € brüt olur ve 21,00 € KDV içerir. Ters hesapta, 121,00 € brüt fiyattan 100,00 € net ve 21,00 € KDV elde edilir. İki mod aynı faturayı ifade eder; KDV iki kez uygulanmaz.</p><div class="table-scroll"><table class="data example-table"><thead><tr><th scope="col">Hesaplama</th><th scope="col">Net (KDV hariç)</th><th scope="col">KDV tutarı</th><th scope="col">Brüt (KDV dahil)</th></tr></thead><tbody><tr><td>KDV ekle (net → brüt)</td><td>€100.00</td><td>€21.00</td><td>€121.00</td></tr><tr><td>KDV’yi ayır (brüt → net)</td><td>€100.00</td><td>€21.00</td><td>€121.00</td></tr></tbody></table></div>
+    <h2>AB ve AB dışı ülkeler için notlar</h2><p class="prose">KDV kuralları ve oranları ülkelere, ayrıca ürün veya hizmetlere göre değişir. İndirimli oranlar her kaleme otomatik olarak uygulanmaz. Bu araç vergi yükümlülüğünü veya bir fiyatın hukuken KDV hariç olup olmadığını belirlemez. KDV numarası doğrulama veya ters vergi yükümlülüğü hesaplama aracı değildir.</p>
+    <h2>Gizlilik: yalnızca tarayıcıda</h2><p class="prose">Tutarlar, oranlar ve fatura kalemleri yalnızca tarayıcı sekmenizde işlenir. Pratix.io’ya gönderilmez; bir hesaplayıcı hesabında veya veri tabanında saklanmaz. Sayfayı yenilemek ya da kapatmak verileri temizler. Standart site analizleri sayfa ziyaretlerini kaydedebilir, ancak hesaplama girdilerinizi kaydetmez.</p>
+    <h2>Faturalar için ipuçları</h2><p class="prose">Her kalemde aynı KDV oranını kullanın; adet ve ölçü birimini açıkça gösterin, fiyatların KDV dahil olup olmadığını belirtin. Para birimi ve iki ondalık yuvarlama faturayla uyumlu olsun. Kalemleri topladıktan sonra genel toplamları kontrol edin. Farklı oranlar içeren faturalarda ortalama oran yerine her oranı ayrı hesaplayın.</p>
+  </section>
+  <section class="faq"><h2>KDV hesaplama aracıyla ilgili sık sorulan sorular</h2><div>
+      <details><summary>KDV ekleme ile KDV’yi ayırma arasındaki fark nedir?</summary><p>KDV eklemede KDV hariç fiyattan başlanır ve vergi eklenir: %20 oranında 100 € net, 20 € KDV ile 120 € brüt olur. KDV’yi ayırmada KDV dahil toplamdan vergi ayrıştırılır: %20 oranında 120 € brüt, 100 € net ve 20 € KDV verir. Elinizdeki tutara uyan modu seçin.</p></details>
+      <details><summary>İndirimli KDV oranı kullanabilir miyim?</summary><p>Satışınıza uygulanıyorsa evet. İndirimli oranı özel oran alanına girin; hazır seçeneklerde %5, %7 ve %10 bulunur. Doğru oran ülkeye ve satılan mal veya hizmete göre değişir. Ülke için varsayılan oran yalnızca başlangıç noktasıdır.</p></details>
+      <details><summary>100 € KDV dahil mi, KDV hariç mi bir fiyattır?</summary><p>Seçilen moda bağlıdır. KDV ekleme modunda ana tutar nettir; %21 oranında 100 € için brüt 121 € olur. KDV ayırma modunda ana tutar brüttür; %21 oranında 100 € yaklaşık 82,64 € net ve 17,36 € KDV demektir. Modu seçmeden önce fiyat listesini kontrol edin.</p></details>
+      <details><summary>Fatura kalemleri ve yuvarlama nasıl ele alınıyor?</summary><p>Fatura kalemleri girildiğinde adet × birim fiyat değerleri toplanır ve seçilen oran bu tabana uygulanır. Her kalem ayrı hesaplanıp sonra toplanır. KDV ayırırken KDV, brüt eksi net olarak bulunur; böylece gösterilen toplamlar arasında bir kuruşluk fark oluşmaz. İki ondalığa yuvarlama bir tahmindir; vergi veya fatura uyumu için bağlayıcı değildir.</p></details>
+      <details><summary>Sınır ötesi ticari satışların KDV’sini hesaplıyor mu?</summary><p>Hayır. Sınır ötesi B2B işlemler, KDV numaraları, ters vergi yükümlülüğü, sıfır oranlı ihracatlar ve diğer özel durumlar hesaba katılmaz. Bunlar için ülkeye özgü kontroller ve farklı fatura uygulamaları gerekebilir. Aracı yalnızca KDV dahil veya hariç fiyatların temel tahminleri için kullanın.</p></details>
+  </div></section>
+  <div class="ad-slot" aria-label="Göz yormayan bir reklam için ayrılmış alan">Göz yormayan bir reklam için ayrılmış alan</div>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/">Pratix.io</a><p>Pratix.io tarafından sunulan ücretsiz tarayıcı aracı. Girdileriniz bu sekmede kalır; standart site analizleri sayfa ziyaretlerini kaydedebilir.</p></div></footer>
+<script type="application/json" id="toolCopy">{"pageTitle":"KDV Hesaplama: KDV Ekleme ve KDV Ayrıştırma","metaDescription":"Net fiyata KDV ekleyin veya KDV dahil fiyattan KDV’yi ayrıştırın. Net, KDV ve toplam tutarları fatura kalemleriyle tarayıcınızda hesaplayın.","allTools":"Tüm Pratix araçları","languageLabel":"Dil","heroKicker":"Ücretsiz fatura ve fiyat hesaplama aracı","heroTitle":"KDV / VAT Hesaplama Aracı","heroDesc":"Net tutara KDV ekleyin veya KDV dahil tutardan KDV’yi ayrıştırın. Net, KDV ve toplam tutarları isteğe bağlı fatura kalemleriyle anında görün.","adLabel":"Göz yormayan bir reklam için ayrılmış alan","localNotice":"Tutarlarınız bu tarayıcı sekmesinde hesaplanır ve Pratix.io’ya yüklenmez. Pratix.io, sayfa kullanımını anlamak için standart site analizlerinden yararlanır.","inputTitle":"Tutarlarınızı girin","resetBtn":"Sıfırla","modeLabel":"KDV hesaplama modu","addMode":"KDV ekle (net → brüt)","removeMode":"KDV’yi ayır (brüt → net)","amountNet":"Net tutar","amountGross":"Brüt tutar (KDV dahil)","amountHintAdd":"KDV hariç, vergisiz fiyat.","amountHintRemove":"KDV dahil, vergili toplam tutar.","rateLabel":"KDV oranı","customRate":"Özel KDV oranı (%)","vatNote":"KDV, Katma Değer Vergisi’dir. Satışınıza uygulanacak oranı kullanın; %20 yaygın bir genel orandır ancak her satış için varsayılan değildir.","itemsTitle":"Fatura kalemleri","optional":"İsteğe bağlı","addItem":"Kalem ekle","itemsHint":"Bir faturayı kalemlere ayırmak için adetleri ve birim fiyatları ekleyin. Kalemler varsa toplamları ana tutarın yerine kullanılır. Yukarıdaki tutardan hesaplamak için listeyi boş bırakın.","priceHint":"KDV ekleme modunda KDV hariç birim fiyatları; KDV ayırma modunda KDV dahil birim fiyatları girin. Her kalem ayrı hesaplanır, ardından toplanır; görünen parasal tutarlar iki ondalık basamağa yuvarlanır.","resultsTitle":"KDV toplamları","netLabel":"Net (KDV hariç)","vatLabel":"KDV tutarı","grossLabel":"Brüt (KDV dahil)","breakdownTitle":"Kalemlerin dökümü","breakdownHint":"Fatura kalemi girilmediğinde aşağıdaki toplamlar ana tutarınızdan hesaplanır.","itemLabel":"Kalem","qtyLabel":"Adet","unitLabel":"Birim fiyat (EUR)","copyBtn":"Sonucu kopyala","disclaimer":"Yalnızca bilgilendirme amaçlı bir tahmindir. İstisnalar, yuvarlama ve fatura gereklilikleri dahil geçerli yerel kuralları doğrulayın. Sınır ötesi B2B işlemler, KDV numarası durumları, ters vergi yükümlülüğü ve diğer özel uygulamalar hesaba katılmaz.","howTitle":"KDV nasıl hesaplanır?","howBody":"KDV hariç fiyatı biliyor ve vergi dahil tutarı bulmak istiyorsanız “KDV ekle”yi seçin. KDV dahil tutarı biliyor ve vergiyi ayırmak istiyorsanız “KDV’yi ayır”ı seçin. Bir oran seçin veya kendi oranınızı girin. İsteğe bağlı fatura kalemleri, ana tutar yerine adet × birim fiyat üzerinden hesaplamanızı sağlar.","formulaAdd":"Net = adet × KDV hariç birim fiyat\nKDV = Net × oran / 100\nBrüt = Net + KDV = Net × (1 + oran / 100)","formulaRemove":"Brüt = adet × KDV dahil birim fiyat\nNet = Brüt / (1 + oran / 100)\nKDV = Brüt − Net","exampleTitle":"Örnek tablo","exampleType":"Hesaplama","exampleBody":"%21 KDV oranında, 100,00 € net fiyat 121,00 € brüt olur ve 21,00 € KDV içerir. Ters hesapta, 121,00 € brüt fiyattan 100,00 € net ve 21,00 € KDV elde edilir. İki mod aynı faturayı ifade eder; KDV iki kez uygulanmaz.","euTitle":"AB ve AB dışı ülkeler için notlar","euBody":"KDV kuralları ve oranları ülkelere, ayrıca ürün veya hizmetlere göre değişir. İndirimli oranlar her kaleme otomatik olarak uygulanmaz. Bu araç vergi yükümlülüğünü veya bir fiyatın hukuken KDV hariç olup olmadığını belirlemez. KDV numarası doğrulama veya ters vergi yükümlülüğü hesaplama aracı değildir.","privacyTitle":"Gizlilik: yalnızca tarayıcıda","privacyBody":"Tutarlar, oranlar ve fatura kalemleri yalnızca tarayıcı sekmenizde işlenir. Pratix.io’ya gönderilmez; bir hesaplayıcı hesabında veya veri tabanında saklanmaz. Sayfayı yenilemek ya da kapatmak verileri temizler. Standart site analizleri sayfa ziyaretlerini kaydedebilir, ancak hesaplama girdilerinizi kaydetmez.","tipsTitle":"Faturalar için ipuçları","tipsBody":"Her kalemde aynı KDV oranını kullanın; adet ve ölçü birimini açıkça gösterin, fiyatların KDV dahil olup olmadığını belirtin. Para birimi ve iki ondalık yuvarlama faturayla uyumlu olsun. Kalemleri topladıktan sonra genel toplamları kontrol edin. Farklı oranlar içeren faturalarda ortalama oran yerine her oranı ayrı hesaplayın.","faqTitle":"KDV hesaplama aracıyla ilgili sık sorulan sorular","footer":"Pratix.io tarafından sunulan ücretsiz tarayıcı aracı. Girdileriniz bu sekmede kalır; standart site analizleri sayfa ziyaretlerini kaydedebilir.","invalidAmount":"Geçerli, negatif olmayan bir tutar veya fatura kalemleri girin.","invalidRate":"Geçerli ve negatif olmayan bir KDV oranı girin.","invalidItem":"Doldurulan her kalem için pozitif bir adet ve negatif olmayan bir birim fiyat girin.","noItems":"Henüz fatura kalemi yok. Toplamlar ana tutardan hesaplanır.","removeItem":"Kalemi kaldır","copied":"Sonuç kopyalandı.","faqQ1":"KDV ekleme ile KDV’yi ayırma arasındaki fark nedir?","faqQ2":"İndirimli KDV oranı kullanabilir miyim?","faqA3":"Seçilen moda bağlıdır. KDV ekleme modunda ana tutar nettir; %21 oranında 100 € için brüt 121 € olur. KDV ayırma modunda ana tutar brüttür; %21 oranında 100 € yaklaşık 82,64 € net ve 17,36 € KDV demektir. Modu seçmeden önce fiyat listesini kontrol edin.","faqQ4":"Fatura kalemleri ve yuvarlama nasıl ele alınıyor?","faqQ5":"Sınır ötesi ticari satışların KDV’sini hesaplıyor mu?","faqA1":"KDV eklemede KDV hariç fiyattan başlanır ve vergi eklenir: %20 oranında 100 € net, 20 € KDV ile 120 € brüt olur. KDV’yi ayırmada KDV dahil toplamdan vergi ayrıştırılır: %20 oranında 120 € brüt, 100 € net ve 20 € KDV verir. Elinizdeki tutara uyan modu seçin.","faqA2":"Satışınıza uygulanıyorsa evet. İndirimli oranı özel oran alanına girin; hazır seçeneklerde %5, %7 ve %10 bulunur. Doğru oran ülkeye ve satılan mal veya hizmete göre değişir. Ülke için varsayılan oran yalnızca başlangıç noktasıdır.","faqA4":"Fatura kalemleri girildiğinde adet × birim fiyat değerleri toplanır ve seçilen oran bu tabana uygulanır. Her kalem ayrı hesaplanıp sonra toplanır. KDV ayırırken KDV, brüt eksi net olarak bulunur; böylece gösterilen toplamlar arasında bir kuruşluk fark oluşmaz. İki ondalığa yuvarlama bir tahmindir; vergi veya fatura uyumu için bağlayıcı değildir.","faqA5":"Hayır. Sınır ötesi B2B işlemler, KDV numaraları, ters vergi yükümlülüğü, sıfır oranlı ihracatlar ve diğer özel durumlar hesaba katılmaz. Bunlar için ülkeye özgü kontroller ve farklı fatura uygulamaları gerekebilir. Aracı yalnızca KDV dahil veya hariç fiyatların temel tahminleri için kullanın.","faqQ3":"100 € KDV dahil mi, KDV hariç mi bir fiyattır?"}</script>
+<script>
+(()=>{
+  'use strict';
+  const T=JSON.parse(document.getElementById('toolCopy').textContent);
+  const LANG=document.documentElement.lang;
+  const DEFAULTS={tr:20,de:19,fr:21,es:21,it:22,pt:23,nl:21,sv:25,da:25,no:25,fi:25,zh:13,en:20};
+  const $=id=>document.getElementById(id);
+  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const fill=(text,n)=>String(text).replace('{n}',n);
+  const number=new Intl.NumberFormat(LANG,{maximumFractionDigits:4});
+  const money=new Intl.NumberFormat(LANG,{style:'currency',currency:'EUR',minimumFractionDigits:2,maximumFractionDigits:2});
+  const fmt=v=>money.format(v);
+  const say=(message,kind='')=>{$('status').textContent=message;$('status').className=`notice${kind?' '+kind:''}`};
+  let mode='add',items=[],result=null;
+
+  function rateValue(){
+    const rate=$('rate').value.trim();
+    if(!rate)throw new Error(T.invalidRate);
+    const value=Number(rate);
+    if(!Number.isFinite(value)||value<0)throw new Error(T.invalidRate);
+    return value;
+  }
+  function itemInput(row,field){return row.querySelector(`[data-field="${field}"]`)}
+  function readItems(){
+    const list=[];
+    for(const row of $('items').children){
+      const qtyInput=itemInput(row,'quantity'),priceInput=itemInput(row,'price');
+      if(!qtyInput.value.trim()&&!priceInput.value.trim())continue;
+      const quantity=Number(qtyInput.value),unit=Number(priceInput.value);
+      if(!Number.isFinite(quantity)||quantity<=0||!Number.isFinite(unit)||unit<0)throw new Error(T.invalidItem);
+      list.push({quantity,unit});
+    }
+    return list;
+  }
+  function calculate(base,rate){
+    const factor=1+rate/100,isAdd=mode==='add';
+    const net=isAdd?base:base/factor;
+    const gross=isAdd?base*factor:base;
+    return {net,vat:gross-net,gross};
+  }
+  function renderItems(){
+    $('items').innerHTML=items.map((item,index)=>`<div class="item-row" data-index="${index}"><label>${esc(T.QTY_LABEL)}<input type="number" min="0.0001" step="any" value="${esc(item.quantity)}" inputmode="decimal" data-field="quantity" aria-label="${esc(T.QTY_LABEL)} ${index+1}"></label><label>${esc(T.UNIT_LABEL)}<input type="number" min="0" step="0.01" value="${esc(item.price)}" inputmode="decimal" data-field="price" aria-label="${esc(T.UNIT_LABEL)} ${index+1}"></label><button class="btn ghost remove-item" type="button" data-remove="${index}" aria-label="${esc(T.REMOVE_ITEM)} ${index+1}">×</button></div>`).join('');
+  }
+  function renderTable(lines,rate){
+    const tbody=$('breakdown');
+    if(!lines.length){tbody.innerHTML=`<tr><td colspan="6" class="small">${esc(T.NO_ITEMS)}</td></tr>`;return}
+    tbody.innerHTML=lines.map((line,index)=>{const totals=calculate(line.quantity*line.unit,rate);return `<tr><td>${esc(T.ITEM_LABEL)} ${index+1}</td><td>${number.format(line.quantity)}</td><td>${fmt(line.unit)}</td><td>${fmt(totals.net)}</td><td>${fmt(totals.vat)}</td><td>${fmt(totals.gross)}</td></tr>`}).join('');
+  }
+  function render(){
+    try{
+      const rate=rateValue();
+      let amountInput=Number($('amount').value);
+      if(!$('amount').value.trim()||!Number.isFinite(amountInput)||amountInput<0)throw new Error(T.invalidAmount);
+      const lines=readItems();
+      if(lines.length)amountInput=lines.reduce((sum,line)=>sum+line.quantity*line.unit,0);
+      result=calculate(amountInput,rate);
+      result.rate=rate;result.mode=mode;result.items=lines;
+      for(const key of ['net','vat','gross'])$(key).textContent=fmt(result[key]);
+      $('rateBadge').textContent=`${number.format(rate)}%`;
+      renderTable(lines,rate);$('copyBtn').disabled=false;say('');
+    }catch(error){
+      result=null;for(const key of ['net','vat','gross'])$(key).textContent='–';
+      $('rateBadge').textContent='–';$('copyBtn').disabled=true;renderTable([],0);say(error.message,T.invalidAmount);
+    }
+  }
+  function setMode(next){
+    mode=next;$('modeAdd').setAttribute('aria-pressed',String(mode==='add'));$('modeRemove').setAttribute('aria-pressed',String(mode==='remove'));
+    $('amountLabel').textContent=mode==='add'?T.AMOUNT_NET:T.AMOUNT_GROSS;
+    $('amountHint').textContent=mode==='add'?T.AMOUNT_HINT_ADD:T.AMOUNT_HINT_REMOVE;render();
+  }
+  function syncChips(){
+    document.querySelectorAll('[data-rate]').forEach(button=>button.setAttribute('aria-pressed',String(Number(button.dataset.rate)===Number($('rate').value))));
+  }
+  async function copyText(text){try{await navigator.clipboard.writeText(text);return true}catch{const area=document.createElement('textarea');area.value=text;area.style.position='fixed';area.style.opacity='0';document.body.append(area);area.select();const ok=document.execCommand('copy');area.remove();return ok}}
+  function init(){
+    const defaultRate=DEFAULTS[LANG]||20;$('rate').value=String(defaultRate);
+    $('vatNote').hidden=LANG!=='tr';
+    $('rateChips').innerHTML=[20,21,22,24,19,7,10,5].map(rate=>`<button class="chip" type="button" data-rate="${rate}" aria-pressed="${rate===defaultRate}">${rate}%</button>`).join('');
+    $('rateChips').addEventListener('click',event=>{const button=event.target.closest('[data-rate]');if(!button)return;$('rate').value=button.dataset.rate;syncChips();render()});
+    $('modeAdd').addEventListener('click',()=>setMode('add'));$('modeRemove').addEventListener('click',()=>setMode('remove'));
+    $('amount').addEventListener('input',render);$('rate').addEventListener('input',()=>{syncChips();render()});
+    $('addItem').addEventListener('click',()=>{items.push({quantity:'1',price:$('amount').value||'0'});renderItems();render()});
+    $('items').addEventListener('input',render);
+    $('items').addEventListener('click',event=>{const button=event.target.closest('[data-remove]');if(!button)return;items.splice(Number(button.dataset.remove),1);renderItems();render()});
+    $('resetBtn').addEventListener('click',()=>{$('amount').value='100';$('rate').value=String(defaultRate);items=[];renderItems();setMode('add');say('')});
+    $('copyBtn').addEventListener('click',async()=>{
+      if(!result)return;
+      const text=[T.HERO_TITLE,`${T.MODE_LABEL}: ${result.mode==='add'?T.ADD_MODE:T.REMOVE_MODE}`,`${T.RATE_LABEL}: ${number.format(result.rate)}%`,`${T.NET_LABEL}: ${fmt(result.net)}`,`${T.VAT_LABEL}: ${fmt(result.vat)}`,`${T.GROSS_LABEL}: ${fmt(result.gross)}`,T.DISCLAIMER].join('\n');
+      if(await copyText(text))say(T.COPIED,'ok');
+    });
+    renderItems();setMode('add');
+  }
+  init();
+})();
+</script>
+<script type="application/json" id="localizedRoutes">{"en":"vat-calculator","tr":"kdv-hesaplama","de":"mwst-rechner","fr":"calculateur-tva","es":"calculadora-iva","it":"calcolatore-iva","nl":"btw-calculator","sv":"moms-kalkylator","da":"momsberegner","no":"mva-kalkulator","fi":"alv-laskuri","zh":"zengzhi-shui-jisuanqi","pt":"calculadora-iva"}</script>
+</body>
+</html>

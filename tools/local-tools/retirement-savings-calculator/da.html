@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="Pratix.io">
+  <title>Gratis beregner til pensionsopsparing</title>
+  <meta name="description" content="Beregne pensionsbeløbet, den inflationskorrigerede værdi og mulig månedlig indkomst. Sammenlign opsparingsscenarier i browseren.">
+  <link rel="canonical" href="https://www.pratix.io/da/pensionsopsparing-beregner">
+  <link rel="alternate" hreflang="en" href="https://www.pratix.io/en/retirement-savings-calculator">
+  <link rel="alternate" hreflang="tr" href="https://www.pratix.io/tr/emeklilik-tasarrufu-hesaplayici">
+  <link rel="alternate" hreflang="de" href="https://www.pratix.io/de/altersvorsorge-rechner">
+  <link rel="alternate" hreflang="fr" href="https://www.pratix.io/fr/calculateur-epargne-retraite">
+  <link rel="alternate" hreflang="es" href="https://www.pratix.io/es/calculadora-ahorro-jubilacion">
+  <link rel="alternate" hreflang="it" href="https://www.pratix.io/it/calcolatore-risparmio-pensione">
+  <link rel="alternate" hreflang="nl" href="https://www.pratix.io/nl/pensioenspaar-calculator">
+  <link rel="alternate" hreflang="sv" href="https://www.pratix.io/sv/pensionsspar-kalkylator">
+  <link rel="alternate" hreflang="da" href="https://www.pratix.io/da/pensionsopsparing-beregner">
+  <link rel="alternate" hreflang="no" href="https://www.pratix.io/no/pensjonssparing-kalkulator">
+  <link rel="alternate" hreflang="fi" href="https://www.pratix.io/fi/elakesaastolaskuri">
+  <link rel="alternate" hreflang="zh" href="https://www.pratix.io/zh/tuixiu-chuxu-jisuanqi">
+  <link rel="alternate" hreflang="pt" href="https://www.pratix.io/pt/calculadora-poupanca-reforma">
+  <link rel="alternate" hreflang="x-default" href="https://www.pratix.io/en/retirement-savings-calculator">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pratix.io">
+  <meta property="og:title" content="Gratis beregner til pensionsopsparing">
+  <meta property="og:description" content="Beregne pensionsbeløbet, den inflationskorrigerede værdi og mulig månedlig indkomst. Sammenlign opsparingsscenarier i browseren.">
+  <meta property="og:url" content="https://www.pratix.io/da/pensionsopsparing-beregner">
+  <meta property="og:locale" content="da">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Gratis beregner til pensionsopsparing">
+  <meta name="twitter:description" content="Beregne pensionsbeløbet, den inflationskorrigerede værdi og mulig månedlig indkomst. Sammenlign opsparingsscenarier i browseren.">
+  <script type="application/ld+json" data-seo-jsonld="true">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Pensionsopsparing-beregner","description":"Beregne pensionsbeløbet, den inflationskorrigerede værdi og mulig månedlig indkomst. Sammenlign opsparingsscenarier i browseren.","url":"https://www.pratix.io/da/pensionsopsparing-beregner","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript. Requires HTML5.","inLanguage":"da","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Pratix.io","url":"https://www.pratix.io/"}}</script>
+  <script type="application/ld+json" data-faq-jsonld="true">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hvilket afkast skal jeg indtaste?","acceptedAnswer":{"@type":"Answer","text":"Intet afkast er garanteret. Prøv flere satser over og under dit eget antagelse for en langsigtet illustration. Værktøjet omregner det årlige afkast hver måned: 6 % svarer til cirka 0,5 % om måneden før indbetalinger. Tidligere markedsafkast er ikke en prognose."}},{"@type":"Question","name":"Hvorfor er beløbet lavere i dagens købekraft?","acceptedAnswer":{"@type":"Answer","text":"Inflation reducerer, hvad et fremtidigt beløb kan købe. En krone i dag og en krone ved pensionen har ikke samme værdi. Vi dividerer det beregnede beløb med (1 + inflation)^antal år for at udtrykke det i dagens købekraft. Den faktiske inflation kan variere."}},{"@type":"Question","name":"Hvad betyder 4-procentreglen?","acceptedAnswer":{"@type":"Answer","text":"Et almindeligt regneeksempel antager, at man hæver 4 % af beløbet i første pensionsår. Her divideres det årlige beløb med 12. Du kan ændre satsen, men den garanterer intet for alle pensionslængder, investeringssamlinger eller skattesituationer. Skatter, sundhedsudgifter og folkepension er ikke medregnet."}},{"@type":"Question","name":"Hvordan beregnes månedlig indkomst?","acceptedAnswer":{"@type":"Answer","text":"Gang beløbet ved pension med din årlige hæveprocent, og divider med 12. Et beløb på 500.000 $ giver for eksempel ved 4 % 20.000 $ om året eller cirka 1.667 $ om måneden før skat. Indkomsten i dagens købekraft beregnes på samme måde fra det inflationskorrigerede beløb."}},{"@type":"Question","name":"Hvad sker der, hvis min pensionsalder svarer til min nuværende alder?","acceptedAnswer":{"@type":"Answer","text":"Værktøjet viser din nuværende opsparing uden yderligere vækstår eller månedlige indbetalinger. Den månedlige indkomst beregnes ved at anvende hæveprocenten på startbeløbet. Indtast en højere pensionsalder for at medregne indbetalinger og vækst; begge aldersangivelser skal ligge inden for de angivne grænser."}}]}</script>
+  <link rel="stylesheet" href="/tools/local-tools/pratix-tool-kit.css">
+  <style>
+    .field input[type="number"]{font-variant-numeric:tabular-nums}.summary{white-space:pre-wrap;word-break:break-word;font:12px/1.65 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#344054;margin:0}.chart{display:block;width:100%;height:auto;background:#fbfcfe}.legend{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 0;font-size:11px;color:#475467}.legend i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:5px}.interpretation{font-size:13px;color:#344054;background:#eff6ff;padding:12px;border-radius:11px;border:1px solid #dbe7ff;margin:14px 0}.disclaimer{font-size:11px;color:#667085;margin:12px 0 0}.disclaimer b{color:#475467}.result-box table th:nth-child(n+3),.result-box table td:nth-child(n+3){text-align:right;white-space:nowrap}.result-box summary{cursor:pointer;font-size:12px;font-weight:750;padding:10px 12px}.result-box details[open] summary{border-bottom:1px solid var(--line)}.result-box .table-wrap{overflow:auto;max-height:420px}.result-box table{margin:0}.stats strong{overflow-wrap:anywhere;font-size:16px}@media(max-width:560px){.legend{gap:8px}}
+  </style>
+</head>
+<body data-pratix-tool="retirement-savings-calculator">
+<header class="top"><div class="wrap topin"><a class="brand" href="/" aria-label="Pratix.io"><span class="brand-mark" aria-hidden="true">P</span><span>Pratix.io</span></a><nav class="nav"><a href="/">Alle Pratix-værktøjer</a><label for="siteLanguage">Sprog</label><select id="siteLanguage" aria-label="Sprog"><option value="en">English (EN)</option><option value="tr">Türkçe (TR)</option><option value="de">Deutsch (DE)</option><option value="fr">Français (FR)</option><option value="es">Español (ES)</option><option value="it">Italiano (IT)</option><option value="nl">Nederlands (NL)</option><option value="sv">Svenska (SV)</option><option value="da" selected>Dansk (DA)</option><option value="no">Norsk (NO)</option><option value="fi">Suomi (FI)</option><option value="zh">中文 (ZH)</option><option value="pt">Português (PT)</option></select></nav></div></header>
+<main class="wrap">
+  <section class="hero"><div class="kicker">Gratis hjælp til pensionsplanlægning</div><h1>Pensionsopsparing-beregner</h1><p>Se, hvordan din opsparing og dine månedlige indbetalinger kan vokse frem til pensionen. Sammenlign dagens købekraft med fremtidens og beregn en mulig månedlig indkomst.</p></section>
+  <div class="ad-slot" aria-label="Reserveret plads til en diskret annonce">Reserveret plads til en diskret annonce</div>
+  <p class="local-note">Dine oplysninger beregnes i denne browservfane og uploades ikke til Pratix.io. Pratix.io bruger almindelig hjemmesidestatistik til at forstå brugen af siden.</p>
+  <section class="workspace">
+    <article class="panel"><div class="panel-head"><h2>Din pensionsplan</h2><div class="actions" style="margin:0"><button class="btn secondary" type="button" id="sampleBtn">Indlæs eksempel</button><button class="btn ghost" type="button" id="resetBtn">Nulstil</button></div></div><div class="panel-body">
+      <div class="two">
+        <label class="field"><span for="currentAge">Nuværende alder</span><input id="currentAge" type="number" value="30" min="0" max="130" step="1" required inputmode="numeric"></label>
+        <label class="field"><span for="retirementAge">Pensionsalder</span><input id="retirementAge" type="number" value="65" min="0" max="130" step="1" required inputmode="numeric"></label>
+      </div>
+      <label class="field"><span for="currency">Valuta</span><select id="currency"><option value="USD">USD — US Dollar</option><option value="EUR">EUR — Euro</option><option value="GBP">GBP — British Pound</option><option value="TRY">TRY — Turkish Lira</option><option value="CAD">CAD — Canadian Dollar</option><option value="AUD">AUD — Australian Dollar</option><option value="JPY">JPY — Japanese Yen</option><option value="CHF">CHF — Swiss Franc</option></select></label>
+      <label class="field"><span for="currentSavings">Nuværende opsparing</span><input id="currentSavings" type="number" value="0" min="0" step="any" required inputmode="decimal"></label>
+      <label class="field"><span for="monthlyContribution">Månedlig indbetaling</span><input id="monthlyContribution" type="number" value="300" min="0" step="any" required inputmode="decimal"></label>
+      <div class="two">
+        <label class="field"><span for="annualReturn">Forventet årligt afkast (%)</span><input id="annualReturn" type="number" value="6" min="-20" max="20" step="any" required inputmode="decimal"></label>
+        <label class="field"><span for="inflationRate">Inflationsrate (%)</span><input id="inflationRate" type="number" value="2" min="-10" max="30" step="any" required inputmode="decimal"></label>
+      </div>
+      <label class="field"><span for="withdrawalRate">Årlig hæveprocent (%)</span><input id="withdrawalRate" type="number" value="4" min="0.1" max="20" step="any" required inputmode="decimal"><small>Juster udgangspunktet på 4 % for at sammenligne forskellige hæveregler.</small></label>
+      <p id="status" class="notice error" role="status" aria-live="polite"></p>
+      <p class="disclaimer"><b>Kun skøn, ikke finansiel rådgivning. Skatter og folkepension er ikke medregnet.</b> Kun skøn, ikke finansiel rådgivning. Skatter og folkepension er ikke medregnet.</p>
+    </div></article>
+    <article class="panel"><div class="panel-head"><h2>Dit beregnede pensionsbeløb</h2><button class="btn" type="button" id="copyBtn" disabled>Kopiér oversigt</button></div><div class="panel-body">
+      <div class="stats">
+        <div class="stat"><span>År til pension</span><strong id="stYears">—</strong></div>
+        <div class="stat good"><span>Beløb ved pension</span><strong id="stNominal">—</strong></div>
+        <div class="stat"><span>I dagens penge</span><strong id="stReal">—</strong></div>
+        <div class="stat"><span id="incomeLabel">Månedlig indkomst ({rate} %-regel)</span><strong id="stIncome">—</strong></div>
+        <div class="stat"><span>Indkomst i dagens købekraft</span><strong id="stRealIncome">—</strong></div>
+      </div>
+      <p class="small">Den månedlige indkomst gælder første pensionsår. Begge beløb sammenlignes på samme købekraftgrundlag: Beløb i dagens penge er allerede korrigeret for inflation.</p>
+      <p id="interpretation" class="interpretation" aria-live="polite"></p>
+      <h3 style="font-size:13px;margin:16px 0 8px">Beløbets udvikling</h3>
+      <p class="small">Hold musen over eller tryk på et punkt på den blå linje for at se alder og beløb.</p>
+      <div id="chart" role="img"></div>
+      <div class="legend"><span><i style="background:#2563eb"></i>Beløb ved pension</span><span><i style="background:#087443;border-top:2px dashed #087443"></i>I dagens penge</span></div>
+      <div class="result-box" style="margin-top:14px"><details id="yearDetails"><summary id="tableToggle">Se den årlige udvikling frem til {age} års alderen</summary><div class="table-wrap"><table class="data"><thead><tr><th>År</th><th>Alder</th><th>Samlede indbetalinger</th><th>Afkast af investeringer</th><th>Beløb ved årets udgang</th><th>Ved årets udgang, i dagens penge</th></tr></thead><tbody id="scheduleBody"></tbody></table></div></details></div>
+    </div></article>
+  </section>
+  <section class="seo-section"><h2>Sådan beregnes pensionsopsparingen</h2><p class="prose">Indtast din alder og opsparing, tilføj månedlige indbetalinger og anvend det forventede afkast hver måned. Indbetalinger tilføjes ved udgangen af måneden. Med renters rente giver også opnået afkast nye gevinster. Beløbet ved pension er den nominelle fremtidsværdi. I dagens penge divideres beløbet med den samlede inflation og viser, hvad det kunne købe til dagens priser. Månedlig indkomst er det årlige beløb efter hæveprocenten divideret med 12. 4-procentreglen er et udgangspunkt, ikke en garanti.</p><h2>Eksempler på opsparingsscenarier til pensionen</h2><p class="prose">Antagelser: ingen startopsparing, pension ved 65 år, 6 % årligt afkast, 2 % inflation og månedlig renteberegning. Sammenligningerne er hypotetiske og garanterer intet afkast.</p>
+    <div class="result-box" style="max-height:none"><table class="data"><thead><tr><th>Startalder</th><th>Månedlig indbetaling</th><th>Beløb ved 65 år</th><th>Ved 65, i dagens penge</th></tr></thead><tbody id="exampleBody"></tbody></table></div>
+    <h2>Fortrolighed</h2><p class="prose">Alle beregninger foregår i denne browserfane. Din alder, dine beløb og indbetalinger uploades ikke til Pratix.io og gemmes ikke i en konto eller database. Oplysningerne slettes, når du genindlæser eller lukker siden. Pratix.io bruger almindelig hjemmesidestatistik til at forstå brugen af siden.</p><h2>Gør din pensionsplan mere robust</h2><p class="prose">Begynd tidligt: flere år med renters rente kan hjælpe selv små indbetalinger med at vokse. Hvis din arbejdsgiver bidrager til opsparingen, indbetal mindst nok til at få hele arbejdsgiverbidraget. Hold investeringsomkostningerne lave, og vælg en passende fordeling frem for kun at gå efter det højeste annoncerede afkast. Gennemgå planen regelmæssigt, og opbyg en nødopsparing, før du øger dine indbetalinger.</p></section>
+  <section class="faq"><h2>Ofte stillede spørgsmål om pensionsopsparing</h2><div>
+      <details><summary>Hvilket afkast skal jeg indtaste?</summary><p>Intet afkast er garanteret. Prøv flere satser over og under dit eget antagelse for en langsigtet illustration. Værktøjet omregner det årlige afkast hver måned: 6 % svarer til cirka 0,5 % om måneden før indbetalinger. Tidligere markedsafkast er ikke en prognose.</p></details>
+      <details><summary>Hvorfor er beløbet lavere i dagens købekraft?</summary><p>Inflation reducerer, hvad et fremtidigt beløb kan købe. En krone i dag og en krone ved pensionen har ikke samme værdi. Vi dividerer det beregnede beløb med (1 + inflation)^antal år for at udtrykke det i dagens købekraft. Den faktiske inflation kan variere.</p></details>
+      <details><summary>Hvad betyder 4-procentreglen?</summary><p>Et almindeligt regneeksempel antager, at man hæver 4 % af beløbet i første pensionsår. Her divideres det årlige beløb med 12. Du kan ændre satsen, men den garanterer intet for alle pensionslængder, investeringssamlinger eller skattesituationer. Skatter, sundhedsudgifter og folkepension er ikke medregnet.</p></details>
+      <details><summary>Hvordan beregnes månedlig indkomst?</summary><p>Gang beløbet ved pension med din årlige hæveprocent, og divider med 12. Et beløb på 500.000 $ giver for eksempel ved 4 % 20.000 $ om året eller cirka 1.667 $ om måneden før skat. Indkomsten i dagens købekraft beregnes på samme måde fra det inflationskorrigerede beløb.</p></details>
+      <details><summary>Hvad sker der, hvis min pensionsalder svarer til min nuværende alder?</summary><p>Værktøjet viser din nuværende opsparing uden yderligere vækstår eller månedlige indbetalinger. Den månedlige indkomst beregnes ved at anvende hæveprocenten på startbeløbet. Indtast en højere pensionsalder for at medregne indbetalinger og vækst; begge aldersangivelser skal ligge inden for de angivne grænser.</p></details>
+  </div></section>
+  <div class="ad-slot" aria-label="Reserveret plads til en diskret annonce">Reserveret plads til en diskret annonce</div>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/">Pratix.io</a><p>Gratis browserværktøj fra Pratix.io. Dine oplysninger bliver i denne fane; almindelig hjemmesidestatistik kan registrere sidebesøg.</p></div></footer>
+<script type="application/json" id="toolCopy">{"pageTitle":"Gratis beregner til pensionsopsparing","metaDescription":"Beregne pensionsbeløbet, den inflationskorrigerede værdi og mulig månedlig indkomst. Sammenlign opsparingsscenarier i browseren.","allTools":"Alle Pratix-værktøjer","languageLabel":"Sprog","heroKicker":"Gratis hjælp til pensionsplanlægning","heroTitle":"Pensionsopsparing-beregner","heroDesc":"Se, hvordan din opsparing og dine månedlige indbetalinger kan vokse frem til pensionen. Sammenlign dagens købekraft med fremtidens og beregn en mulig månedlig indkomst.","adLabel":"Reserveret plads til en diskret annonce","localNotice":"Dine oplysninger beregnes i denne browservfane og uploades ikke til Pratix.io. Pratix.io bruger almindelig hjemmesidestatistik til at forstå brugen af siden.","calculatorTitle":"Din pensionsplan","sampleBtn":"Indlæs eksempel","resetBtn":"Nulstil","currentAge":"Nuværende alder","retirementAge":"Pensionsalder","currencyLabel":"Valuta","currentSavings":"Nuværende opsparing","monthlyContribution":"Månedlig indbetaling","annualReturn":"Forventet årligt afkast (%)","inflationRate":"Inflationsrate (%)","withdrawalRate":"Årlig hæveprocent (%)","withdrawalHint":"Juster udgangspunktet på 4 % for at sammenligne forskellige hæveregler.","disclaimerLabel":"Kun skøn, ikke finansiel rådgivning. Skatter og folkepension er ikke medregnet.","disclaimer":"Kun skøn, ikke finansiel rådgivning. Skatter og folkepension er ikke medregnet.","resultsTitle":"Dit beregnede pensionsbeløb","copyBtn":"Kopiér oversigt","yearsToRetirement":"År til pension","nominalBalance":"Beløb ved pension","todayMoney":"I dagens penge","monthlyIncome":"Månedlig indkomst ({rate} %-regel)","realMonthlyIncome":"Indkomst i dagens købekraft","monthlyNote":"Den månedlige indkomst gælder første pensionsår. Begge beløb sammenlignes på samme købekraftgrundlag: Beløb i dagens penge er allerede korrigeret for inflation.","chartTitle":"Beløbets udvikling","chartHint":"Hold musen over eller tryk på et punkt på den blå linje for at se alder og beløb.","tableToggle":"Se den årlige udvikling frem til {age} års alderen","year":"År","age":"Alder","contributions":"Samlede indbetalinger","growth":"Afkast af investeringer","endingNominal":"Beløb ved årets udgang","endingReal":"Ved årets udgang, i dagens penge","howTitle":"Sådan beregnes pensionsopsparingen","howBody":"Indtast din alder og opsparing, tilføj månedlige indbetalinger og anvend det forventede afkast hver måned. Indbetalinger tilføjes ved udgangen af måneden. Med renters rente giver også opnået afkast nye gevinster. Beløbet ved pension er den nominelle fremtidsværdi. I dagens penge divideres beløbet med den samlede inflation og viser, hvad det kunne købe til dagens priser. Månedlig indkomst er det årlige beløb efter hæveprocenten divideret med 12. 4-procentreglen er et udgangspunkt, ikke en garanti.","exampleTitle":"Eksempler på opsparingsscenarier til pensionen","exampleIntro":"Antagelser: ingen startopsparing, pension ved 65 år, 6 % årligt afkast, 2 % inflation og månedlig renteberegning. Sammenligningerne er hypotetiske og garanterer intet afkast.","exampleColumnAge":"Startalder","exampleColumnMonthly":"Månedlig indbetaling","exampleColumnNominal":"Beløb ved 65 år","exampleColumnToday":"Ved 65, i dagens penge","example1Age":"30 år","example1Monthly":"100 $ om måneden","example2Age":"40 år","example2Monthly":"300 $ om måneden","example3Age":"50 år","example3Monthly":"600 $ om måneden","privacyTitle":"Fortrolighed","privacyBody":"Alle beregninger foregår i denne browserfane. Din alder, dine beløb og indbetalinger uploades ikke til Pratix.io og gemmes ikke i en konto eller database. Oplysningerne slettes, når du genindlæser eller lukker siden. Pratix.io bruger almindelig hjemmesidestatistik til at forstå brugen af siden.","tipsTitle":"Gør din pensionsplan mere robust","tipsBody":"Begynd tidligt: flere år med renters rente kan hjælpe selv små indbetalinger med at vokse. Hvis din arbejdsgiver bidrager til opsparingen, indbetal mindst nok til at få hele arbejdsgiverbidraget. Hold investeringsomkostningerne lave, og vælg en passende fordeling frem for kun at gå efter det højeste annoncerede afkast. Gennemgå planen regelmæssigt, og opbyg en nødopsparing, før du øger dine indbetalinger.","faqTitle":"Ofte stillede spørgsmål om pensionsopsparing","footer":"Gratis browserværktøj fra Pratix.io. Dine oplysninger bliver i denne fane; almindelig hjemmesidestatistik kan registrere sidebesøg.","invalidNumber":"Indtast et tal inden for det tilladte interval.","retirementAgeInvalid":"Pensionsalderen skal være lig med eller højere end din nuværende alder.","interpretation":"Når du er {age} år, kan du have {nominal} i fremtidige penge, eller {today} i dagens penge. En årlig hæveprocent på {rate} % svarer til cirka {income} om måneden i fremtidige penge, eller {realIncome} om måneden i dagens købekraft.","copied":"Oversigten er kopieret.","chartPoint":"Når du er {age} år: {amount} i fremtidige penge, eller {today} i dagens penge.","faqQ1":"Hvilket afkast skal jeg indtaste?","faqA1":"Intet afkast er garanteret. Prøv flere satser over og under dit eget antagelse for en langsigtet illustration. Værktøjet omregner det årlige afkast hver måned: 6 % svarer til cirka 0,5 % om måneden før indbetalinger. Tidligere markedsafkast er ikke en prognose.","faqQ2":"Hvorfor er beløbet lavere i dagens købekraft?","faqA2":"Inflation reducerer, hvad et fremtidigt beløb kan købe. En krone i dag og en krone ved pensionen har ikke samme værdi. Vi dividerer det beregnede beløb med (1 + inflation)^antal år for at udtrykke det i dagens købekraft. Den faktiske inflation kan variere.","faqQ3":"Hvad betyder 4-procentreglen?","faqA3":"Et almindeligt regneeksempel antager, at man hæver 4 % af beløbet i første pensionsår. Her divideres det årlige beløb med 12. Du kan ændre satsen, men den garanterer intet for alle pensionslængder, investeringssamlinger eller skattesituationer. Skatter, sundhedsudgifter og folkepension er ikke medregnet.","faqQ4":"Hvordan beregnes månedlig indkomst?","faqA4":"Gang beløbet ved pension med din årlige hæveprocent, og divider med 12. Et beløb på 500.000 $ giver for eksempel ved 4 % 20.000 $ om året eller cirka 1.667 $ om måneden før skat. Indkomsten i dagens købekraft beregnes på samme måde fra det inflationskorrigerede beløb.","faqQ5":"Hvad sker der, hvis min pensionsalder svarer til min nuværende alder?","faqA5":"Værktøjet viser din nuværende opsparing uden yderligere vækstår eller månedlige indbetalinger. Den månedlige indkomst beregnes ved at anvende hæveprocenten på startbeløbet. Indtast en højere pensionsalder for at medregne indbetalinger og vækst; begge aldersangivelser skal ligge inden for de angivne grænser.","summary":"Beregningsgrundlag for pensionsopsparing\nAlder: {age}\nÅr til pension: {years}\nMånedlig indbetaling: {contribution}\nForventet årligt afkast: {returnRate} %\nInflation: {inflation} %\nBeløb ved pension: {nominal}\nBeløb i dagens købekraft: {today}\nHæveprocent: {rate} % årligt\nMånedlig indkomst: {income}\nMånedlig indkomst i dagens købekraft: {realIncome}\nValuta: {currency}"}</script>
+<script>
+(()=>{
+  'use strict';
+  const T=JSON.parse(document.getElementById('toolCopy').textContent);
+  const $=id=>document.getElementById(id);
+  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const fields=['currentAge','retirementAge','currentSavings','monthlyContribution','annualReturn','inflationRate','withdrawalRate'];
+  const defaults={currentAge:30,retirementAge:65,currentSavings:0,monthlyContribution:300,annualReturn:6,inflationRate:2,withdrawalRate:4,currency:'USD'};
+  const numberFormat=new Intl.NumberFormat(document.documentElement.lang,{maximumFractionDigits:0});
+  const decimalFormat=new Intl.NumberFormat(document.documentElement.lang,{maximumFractionDigits:1});
+  const compactFormat=new Intl.NumberFormat(document.documentElement.lang,{notation:'compact',maximumFractionDigits:1});
+  let formatter;
+  try{formatter=new Intl.NumberFormat(document.documentElement.lang,{style:'currency',currency:defaults.currency,maximumFractionDigits:2})}catch{formatter=new Intl.NumberFormat('en',{style:'currency',currency:'USD'})}
+  const money=v=>esc(formatter.format(v));
+  const compact=v=>esc(compactFormat.format(v));
+  const whole=v=>esc(numberFormat.format(v));
+  const fill=(text,values)=>Object.entries(values).reduce((result,[key,value])=>result.replaceAll(`{${key}}`,String(value)),text);
+  const pt=(v,scale)=>`${(v*scale).toFixed(2)},${(240-v*scale).toFixed(2)}`;
+
+  function calculate(values){
+    const annual=values.annualReturn/100,inflation=values.inflationRate/100,monthlyRate=annual/12;
+    const months=Math.round((values.retirementAge-values.currentAge)*12);
+    const rows=[{month:0,age:values.currentAge,nominal:values.currentSavings,real:values.currentSavings,contributions:values.currentSavings,growth:0}];
+    let nominal=values.currentSavings,contributions=values.currentSavings;
+    for(let month=1;month<=months;month++){
+      nominal=nominal*(1+monthlyRate)+values.monthlyContribution;
+      contributions+=values.monthlyContribution;
+      if(month%12===0||month===months){
+        const elapsed=month/12;
+        rows.push({month,age:values.currentAge+elapsed,nominal,real:nominal/((1+inflation)**elapsed),contributions,growth:nominal-contributions});
+      }
+    }
+    const annualIncome=nominal*values.withdrawalRate/100;
+    const inflationFactor=(1+inflation)**(months/12);
+    return {months,rows,contributions,nominal,real:nominal/inflationFactor,annualIncome,income:annualIncome/12,realIncome:annualIncome/12/inflationFactor};
+  }
+
+  function readValues(){
+    const values={currency:$('currency').value};
+    for(const id of fields){
+      const raw=String($(id).value).trim(),value=Number(raw);
+      if(!raw||!Number.isFinite(value))return {error:T.invalidNumber};
+      values[id]=value;
+      $(id).setAttribute('aria-invalid','false');
+    }
+    const error=(id,message)=>{$(id).setAttribute('aria-invalid','true');return {error:message}};
+    if(values.currentAge<0||values.currentAge>130)return error('currentAge',T.invalidNumber);
+    if(values.retirementAge>130)return error('retirementAge',T.invalidNumber);
+    if(values.retirementAge<values.currentAge)return error('retirementAge',T.retirementAgeInvalid);
+    if(values.currentSavings<0||values.monthlyContribution<0)return error(values.currentSavings<0?'currentSavings':'monthlyContribution',T.invalidNumber);
+    if(values.currentSavings>1e12||values.monthlyContribution>1e12)return error('monthlyContribution',T.invalidNumber);
+    if(values.annualReturn<-20||values.annualReturn>20)return error('annualReturn',T.invalidNumber);
+    if(values.inflationRate<-10||values.inflationRate>30)return error('inflationRate',T.invalidNumber);
+    if(values.withdrawalRate<0.1||values.withdrawalRate>20)return error('withdrawalRate',T.invalidNumber);
+    return {values};
+  }
+
+  function chart(result,values){
+    const width=640,height=250,left=62,right=16,top=16,bottom=32;
+    const maximum=Math.max(...result.rows.map(row=>row.nominal),0);
+    const yMax=maximum>0?maximum:1;
+    const x=month=>left+(width-left-right)*(result.months?month/result.months:0);
+    const y=value=>top+(height-top-bottom)*(1-value/yMax);
+    const line=key=>result.rows.map(row=>`${x(row.month)},${y(row[key])}`).join(' ');
+    let marks='';
+    for(let i=0;i<=4;i++){
+      const value=yMax*(1-i/4),cy=y(value);
+      marks+=`<line x1="${left}" y1="${cy}" x2="${width-right}" y2="${cy}" stroke="#e5e7eb" stroke-width="1"/><text x="${left-8}" y="${cy+4}" text-anchor="end" font-size="10" fill="#667085">${compact(value)}</text>`;
+    }
+    const xTicks=result.months?[...new Set([0,Math.round(result.months/2),result.months])]:[0];
+    const axis=xTicks.map(month=>`<text x="${x(month)}" y="${height-9}" text-anchor="${month===0?'start':'middle'}" font-size="10" fill="#667085">${whole(values.currentAge+month/12)}</text>`).join('');
+    const points=result.rows.map(row=>`<circle cx="${x(row.month)}" cy="${y(row.nominal)}" r="2.5" fill="#2563eb"><title>${esc(fill(T.chartPoint,{age:whole(row.age),amount:formatter.format(row.nominal),today:formatter.format(row.real)}))}</title></circle>`).join('');
+    $('chart').innerHTML=`<svg class="chart" viewBox="0 0 ${width} ${height}" aria-label="${esc(T.chartTitle)}"><polyline points="${line('real')}" fill="none" stroke="#087443" stroke-width="2" stroke-dasharray="6 5"/><polyline points="${line('nominal')}" fill="none" stroke="#2563eb" stroke-width="3"/>${points}${marks}${axis}<line x1="${left}" y1="${top}" x2="${left}" y2="${height-bottom}" stroke="#98a2b3"/><line x1="${left}" y1="${height-bottom}" x2="${width-right}" y2="${height-bottom}" stroke="#98a2b3"/></svg>`;
+  }
+
+  function render(){
+    const parsed=readValues();
+    if(parsed.error){$('status').textContent=parsed.error;$('copyBtn').disabled=true;$('interpretation').textContent='';for(const id of ['stYears','stNominal','stReal','stIncome','stRealIncome'])$(id).textContent='—';$('chart').innerHTML='';$('scheduleBody').innerHTML='';$('tableToggle').textContent=T.tableToggle;return}
+    const values=parsed.values;
+    $('status').textContent='';
+    try{formatter=new Intl.NumberFormat(document.documentElement.lang,{style:'currency',currency:values.currency,maximumFractionDigits:2})}catch{formatter=new Intl.NumberFormat('en',{style:'currency',currency:'USD'})}
+    const result=calculate(values);
+    $('stYears').textContent=whole(result.months/12);
+    $('stNominal').textContent=money(result.nominal);
+    $('stReal').textContent=money(result.real);
+    $('stIncome').textContent=money(result.income);
+    $('stRealIncome').textContent=money(result.realIncome);
+    $('incomeLabel').textContent=fill(T.monthlyIncome,{rate:decimalFormat.format(values.withdrawalRate)});
+    $('interpretation').textContent=fill(T.interpretation,{age:whole(values.retirementAge),nominal:formatter.format(result.nominal),today:formatter.format(result.real),income:formatter.format(result.income),realIncome:formatter.format(result.realIncome),rate:decimalFormat.format(values.withdrawalRate)});
+    $('tableToggle').textContent=fill(T.tableToggle,{age:whole(values.retirementAge)});
+    $('scheduleBody').innerHTML=result.rows.map(row=>`<tr><td>${whole(2027+row.month/12)}</td><td>${whole(row.age)}</td><td>${money(row.contributions)}</td><td>${money(row.growth)}</td><td>${money(row.nominal)}</td><td>${money(row.real)}</td></tr>`).join('');
+    chart(result,values);
+    $('copyBtn').disabled=false;
+    $('copyBtn').onclick=async()=>{
+      const summary=fill(T.summary,{currency:values.currency,age:whole(values.retirementAge),years:whole(result.months/12),contribution:formatter.format(values.monthlyContribution),returnRate:decimalFormat.format(values.annualReturn),inflation:decimalFormat.format(values.inflationRate),nominal:formatter.format(result.nominal),today:formatter.format(result.real),rate:decimalFormat.format(values.withdrawalRate),income:formatter.format(result.income),realIncome:formatter.format(result.realIncome)});
+      if(await copyText(`${summary}\n\n${T.disclaimer}`))$('status').textContent=T.copied;
+    };
+  }
+
+  async function copyText(text){
+    try{await navigator.clipboard.writeText(text);return true}
+    catch{const area=document.createElement('textarea');area.value=text;area.style.position='fixed';area.style.opacity='0';document.body.append(area);area.select();const ok=document.execCommand('copy');area.remove();return ok}
+  }
+
+  function examples(){
+    $('exampleBody').innerHTML=[[T.example1Age,30,T.example1Monthly,100],[T.example2Age,40,T.example2Monthly,300],[T.example3Age,50,T.example3Monthly,600]].map(([age,current,monthly,amount])=>{
+      const result=calculate({currentAge:current,retirementAge:65,currentSavings:0,monthlyContribution:amount,annualReturn:6,inflationRate:2,withdrawalRate:4});
+      return `<tr><td>${esc(age)}</td><td>${esc(monthly)}</td><td>${money(result.nominal)}</td><td>${money(result.real)}</td></tr>`;
+    }).join('');
+  }
+
+  function init(){
+    for(const id of fields)$(id).addEventListener('input',render);
+    $('currency').addEventListener('change',render);
+    $('resetBtn').addEventListener('click',()=>{for(const [id,value] of Object.entries(defaults))$(id).value=value;render()});
+    $('sampleBtn').addEventListener('click',()=>{for(const [id,value] of Object.entries(defaults))$(id).value=value;render()});
+    examples();render();
+  }
+  init();
+})();
+</script>
+<script type="application/json" id="localizedRoutes">{"en":"retirement-savings-calculator","tr":"emeklilik-tasarrufu-hesaplayici","de":"altersvorsorge-rechner","fr":"calculateur-epargne-retraite","es":"calculadora-ahorro-jubilacion","it":"calcolatore-risparmio-pensione","nl":"pensioenspaar-calculator","sv":"pensionsspar-kalkylator","da":"pensionsopsparing-beregner","no":"pensjonssparing-kalkulator","fi":"elakesaastolaskuri","zh":"tuixiu-chuxu-jisuanqi","pt":"calculadora-poupanca-reforma"}</script>
+</body>
+</html>

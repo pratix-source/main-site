@@ -88,9 +88,11 @@ function pageFor(tool, template, copy, language, fees) {
     ROUTES_JSON: scriptJson(tool.slugs),
     TOOL_ID: tool.id,
   });
-  let html = template.replaceAll('__LANG__', language);
+  let html = template.split('__LANG__').join(language);
   for (const [token, value] of Object.entries(values)) {
-    html = html.replaceAll(`__${token}__`, RAW_TOKENS.has(token) ? String(value) : escapeHtml(value));
+    // split/join instead of replaceAll: String.replaceAll expands `$`-patterns in the replacement
+    // text (e.g. "$'", "$&"), which corrupted localized copy containing prices.
+    html = html.split(`__${token}__`).join(RAW_TOKENS.has(token) ? String(value) : escapeHtml(value));
   }
   const unresolved = html.match(/__[A-Z][A-Z0-9_]*__/g);
   if (unresolved) throw new Error(`${tool.id}: unresolved template tokens for ${language}: ${[...new Set(unresolved)].join(', ')}`);

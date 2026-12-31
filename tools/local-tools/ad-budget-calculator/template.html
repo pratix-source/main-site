@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="__LANG__">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="Pratix.io">
+  <title>__PAGE_TITLE__</title>
+  <meta name="description" content="__META_DESCRIPTION__">
+  <link rel="canonical" href="__CANONICAL__">
+  __ALT_LINKS__
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pratix.io">
+  <meta property="og:title" content="__PAGE_TITLE__">
+  <meta property="og:description" content="__META_DESCRIPTION__">
+  <meta property="og:url" content="__CANONICAL__">
+  <meta property="og:locale" content="__LANG__">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="__PAGE_TITLE__">
+  <meta name="twitter:description" content="__META_DESCRIPTION__">
+  __APP_SCHEMA__
+  __FAQ_SCHEMA__
+  <link rel="stylesheet" href="/tools/local-tools/pratix-tool-kit.css">
+  <style>
+    .meter-row{display:grid;grid-template-columns:120px 1fr 84px;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid #f1f3f7;font-size:12px}.meter-row:last-child{border-bottom:0}.meter-row b{color:#344054;font-weight:750}.meter-row .num{text-align:right;font-variant-numeric:tabular-nums;color:#475467;font-size:11.5px;font-weight:700}.meter-row.over .num{color:var(--red)}
+    .thread-part{border:1px solid var(--line);border-radius:12px;padding:11px 12px;background:#fff;margin:0 0 9px}.thread-part header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 6px;font-size:11px;color:var(--muted);font-weight:750}.thread-part p{margin:0;white-space:pre-wrap;word-break:break-word;font-size:13px;color:#344054}
+    @media(max-width:560px){.meter-row{grid-template-columns:92px 1fr 70px}}
+    .tabs{display:flex;gap:6px;padding:5px;border-radius:12px;background:#f1f5f9;margin:0 0 16px}.tabs button{flex:1;min-height:42px;padding:8px;border:1px solid transparent;border-radius:9px;background:transparent;color:var(--muted);font-size:12px;font-weight:800;cursor:pointer}.tabs button[aria-selected="true"]{background:white;color:var(--blue-dark);border-color:var(--line);box-shadow:0 1px 4px #1018280a}.tabs button:focus-visible,.stat:focus-visible{outline:3px solid #84adff;outline-offset:3px}.mode-fields{border:0;padding:0;margin:0;min-width:0}.results-panel .panel-body{min-width:0}.results-panel .stats{grid-template-columns:repeat(auto-fit,minmax(112px,1fr))}.results-panel .stat{min-width:0;overflow-wrap:anywhere}.results-panel .stat strong{font-size:19px}.verdict{margin:12px 0;padding:12px;border-radius:12px;background:#f8fafc;border:1px solid var(--line)}.verdict p{margin:7px 0 0;font-size:11px;color:var(--muted)}.break-even-note{font-size:12px;color:var(--muted);margin:10px 0}.formulas{margin:8px 0 0;padding-left:20px;line-height:1.8}.example-wrap{overflow:auto;margin-top:10px}.example-wrap table{min-width:500px}.faq details p{white-space:pre-line}
+  </style>
+</head>
+<body data-pratix-tool="__TOOL_ID__">
+<header class="top"><div class="wrap topin"><a class="brand" href="/" aria-label="Pratix.io"><span class="brand-mark" aria-hidden="true">P</span><span>Pratix.io</span></a><nav class="nav"><a href="/">__ALL_TOOLS__</a><label for="siteLanguage">__LANGUAGE_LABEL__</label><select id="siteLanguage" aria-label="__LANGUAGE_LABEL__">__SITE_LANGUAGE_OPTIONS__</select></nav></div></header>
+<main class="wrap">
+  <section class="hero"><div class="kicker">__HERO_KICKER__</div><h1>__HERO_TITLE__</h1><p>__HERO_DESC__</p></section>
+  <div class="ad-slot" aria-label="__AD_LABEL__">__AD_LABEL__</div>
+  <p class="local-note">__LOCAL_NOTICE__</p>
+  <section class="workspace" aria-label="__EDITOR_TITLE__">
+    <article class="panel"><div class="panel-head"><h2>__EDITOR_TITLE__</h2><div class="actions" style="margin:0"><button class="btn secondary" type="button" id="sampleBtn">__SAMPLE_BTN__</button><button class="btn ghost" type="button" id="resetBtn">__RESET_BTN__</button></div></div><div class="panel-body">
+      <div class="tabs" role="tablist" aria-label="__EDITOR_TITLE__"><button type="button" role="tab" id="plannerTab" aria-controls="plannerFields" aria-selected="true">__PLANNER_TAB__</button><button type="button" role="tab" id="resultsTab" aria-controls="resultsFields" aria-selected="false" tabindex="-1">__RESULTS_TAB__</button></div>
+      <label class="field"><span>__CURRENCY_LABEL__</span><select id="currency"></select></label>
+      <fieldset class="mode-fields" id="plannerFields" role="tabpanel" aria-labelledby="plannerTab">
+        <p class="small" style="margin:0 0 12px">__PLANNER_HELP__</p>
+        <label class="field"><span>__TARGET_CONVERSIONS__</span><input id="targetConversions" type="number" min="0" step="1" inputmode="decimal" value="20"></label>
+        <label class="field"><span>__EXPECTED_CPC__</span><input id="expectedCpc" type="number" min="0" step="0.01" inputmode="decimal" value="2"></label>
+        <label class="field"><span>__CONVERSION_RATE__</span><input id="conversionRate" type="number" min="0" max="100" step="0.01" inputmode="decimal" value="5" aria-describedby="cvrHint"></label>
+        <p class="small" id="cvrHint" style="margin:-3px 0 10px">__CONVERSION_HINT__</p>
+      </fieldset>
+      <fieldset class="mode-fields" id="resultsFields" role="tabpanel" aria-labelledby="resultsTab" hidden>
+        <p class="small" style="margin:0 0 12px">__RESULTS_HELP__</p>
+        <div class="two"><label class="field"><span>__SPEND__</span><input id="spend" type="number" min="0" step="0.01" inputmode="decimal" value="1000"></label><label class="field"><span>__CLICKS__</span><input id="clicks" type="number" min="0" step="1" inputmode="decimal" value="500"></label></div>
+        <div class="two"><label class="field"><span>__CONVERSIONS__</span><input id="conversions" type="number" min="0" step="1" inputmode="decimal" value="25"></label><label class="field"><span>__REVENUE__</span><input id="revenue" type="number" min="0" step="0.01" inputmode="decimal" value="2500"></label></div>
+        <label class="field"><span>__IMPRESSIONS__</span><input id="impressions" type="number" min="0" step="1" inputmode="decimal" placeholder="50000" aria-describedby="impressionsHint"></label><p class="small" id="impressionsHint" style="margin:-3px 0 10px">__IMPRESSIONS_HINT__</p>
+        <label class="field"><span>__MARGIN__</span><input id="margin" type="number" min="0" max="100" step="0.01" inputmode="decimal" value="60" aria-describedby="marginHint"></label><p class="small" id="marginHint" style="margin:-3px 0 10px">__MARGIN_HINT__</p>
+      </fieldset>
+      <div class="actions"><button class="btn" type="button" id="copyBtn">__COPY_BTN__</button></div><p id="status" class="notice" role="status" aria-live="polite"></p>
+    </div></article>
+    <article class="panel results-panel"><div class="panel-head"><h2>__SUMMARY_TITLE__</h2></div><div class="panel-body">
+      <div class="stats" aria-live="polite" aria-atomic="true">
+        <div class="stat"><span id="lbl1">__CLICKS_CARD__</span><strong id="out1">0</strong></div><div class="stat"><span id="lbl2">__CPA_CARD__</span><strong id="out2">0</strong></div><div class="stat"><span id="lbl3">__VISITORS_CARD__</span><strong id="out3">0</strong></div><div class="stat" id="budgetCard"><span id="lbl4">__BUDGET_CARD__</span><strong id="out4">0</strong></div><div class="stat"><span id="lbl5">__ROAS_CARD__</span><strong id="out5">0</strong></div><div class="stat"><span id="lbl6">__ACOS_CARD__</span><strong id="out6">0</strong></div><div class="stat"><span id="lbl7">__BREAK_EVEN_CARD__</span><strong id="out7">0</strong></div>
+      </div>
+      <p class="break-even-note" id="breakEvenExplainer">__BREAK_EVEN_EXPLAINER__</p>
+      <div class="verdict"><span class="badge info" id="verdictBadge">—</span><p id="verdictNote">__VERDICT_NOTE__</p></div>
+    </div></article>
+  </section>
+  <section class="seo-section"><h2>__HOW_TITLE__</h2><p class="prose">__HOW_BODY__</p><ul class="prose formulas"><li>__FORMULA_CPC__</li><li>__FORMULA_CTR__</li><li>__FORMULA_CVR__</li><li>__FORMULA_CPA__</li><li>__FORMULA_ROAS__</li><li>__FORMULA_ACOS__</li><li>__FORMULA_BREAK_EVEN__</li></ul><p class="prose">__BREAK_EVEN_BODY__</p><h2>__EXAMPLE_TITLE__</h2><p class="prose">__EXAMPLE_BODY__</p><div class="example-wrap"><table class="data"><thead><tr><th>__COL_PLATFORM__</th><th>__COL_SPEND__</th><th>__COL_CLICKS__</th><th>__COL_CONVERSIONS__</th><th>__COL_REVENUE__</th><th>__COL_CPA__</th><th>__COL_ROAS__</th></tr></thead><tbody><tr><td>Google Ads</td><td>1000 USD</td><td>500</td><td>25</td><td>2500 USD</td><td>40 USD</td><td>2.5×</td></tr><tr><td>Meta Ads</td><td>800 USD</td><td>400</td><td>20</td><td>1200 USD</td><td>40 USD</td><td>1.5×</td></tr></tbody></table></div><h2>__PRIVACY_TITLE__</h2><p class="prose">__PRIVACY_BODY__</p><h2>__TIPS_TITLE__</h2><p class="prose">__TIPS_BODY__</p></section>
+  <section class="faq"><h2>__FAQ_TITLE__</h2><div>
+      __FAQ_BLOCKS__
+  </div></section>
+  <div class="ad-slot" aria-label="__AD_LABEL__">__AD_LABEL__</div>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/">Pratix.io</a><p>__FOOTER__</p></div></footer>
+<script type="application/json" id="toolCopy">__COPY_JSON__</script>
+<script>
+(()=>{
+  'use strict';
+  const T=JSON.parse(document.getElementById('toolCopy').textContent);
+  const $=id=>document.getElementById(id);
+  const esc=value=>String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+  const LANG=document.documentElement.lang;
+  const CURRENCIES=['USD','EUR','TRY','GBP','AUD','CAD','CHF','JPY','CNY','SEK','NOK','DKK'];
+  let mode='planner';
+  let lastSummary='';
+  const value=id=>{const n=Number($(id).value);return Number.isFinite(n)&&n>=0?n:0};
+  const number=n=>Number.isFinite(n)?new Intl.NumberFormat(LANG,{maximumFractionDigits:2}).format(n):'—';
+  const money=n=>Number.isFinite(n)?new Intl.NumberFormat(LANG,{style:'currency',currency:$('currency').value,maximumFractionDigits:2}).format(n):'—';
+  const percent=n=>Number.isFinite(n)?new Intl.NumberFormat(LANG,{style:'percent',maximumFractionDigits:2}).format(n/100):'—';
+  const ratio=n=>Number.isFinite(n)?`${new Intl.NumberFormat(LANG,{maximumFractionDigits:3}).format(n)}×`:'—';
+  const ratioNumber=n=>Number.isFinite(n)?new Intl.NumberFormat(LANG,{maximumFractionDigits:3}).format(n):'—';
+  const filled=(text,n)=>String(text).replace('{n}',n);
+  const output=(id,text)=>{$(id).textContent=text};
+  function metrics(){
+    const planner=mode==='planner';
+    const spend=planner?0:value('spend'), clicks=planner?value('targetConversions')*100/value('conversionRate'):value('clicks');
+    const conversions=planner?value('targetConversions'):value('conversions'), revenue=planner?0:value('revenue');
+    const cpc=planner?value('expectedCpc'):(spend>0?spend/clicks:0);
+    const budget=planner?clicks*cpc:spend, margin=planner?0:value('margin');
+    return {planner,spend:budget,budget,clicks,conversions,revenue,impressions:value('impressions'),margin,cpc,
+      ctr:!planner&&value('impressions')>0?clicks/value('impressions')*100:null,
+      cvr:planner?value('conversionRate'):(clicks>0?conversions/clicks*100:null),
+      cpa:conversions>0?budget/conversions:null,
+      visitors:value('conversionRate')>0?clicks/(value('conversionRate')/100):null,
+      roas:!planner&&spend>0?revenue/spend:null,
+      acos:!planner&&revenue>0?spend/revenue*100:null,
+      breakEven:margin>0?100/margin:null};
+  }
+  function render(){
+    const r=metrics();
+    const labels=r.planner?[T.clicksCard,T.cpaCard,T.visitorsCard,T.budgetCard,T.cpcCard]:[T.cpcCard,T.ctrCard,T.cvrCard,T.cpaCard,T.roasCard,T.acosCard,T.breakEvenCard];
+    const values=r.planner?[number(r.clicks),money(r.cpa),number(r.visitors),money(r.budget),money(r.cpc)]:[money(r.cpc),percent(r.ctr),percent(r.cvr),money(r.cpa),ratio(r.roas),percent(r.acos),ratio(r.breakEven)];
+    for(let i=1;i<=7;i++){$(`out${i}`).closest('.stat').hidden=i>labels.length;if(i<=labels.length){$(`lbl${i}`).textContent=labels[i-1];output(`out${i}`,values[i-1])}}
+    let verdict='losing',kind='bad';
+    if(!r.planner&&r.roas!==null&&r.breakEven!==null){if(Math.abs(r.roas-r.breakEven)<0.000001){verdict='breakEven';kind='warn'}else if(r.roas>r.breakEven){verdict='profitable';kind='ok'}}
+    $('verdictBadge').className=`badge ${kind}`;$('verdictBadge').textContent=T[verdict];
+    const explainer=r.breakEven===null?T.noMargin:filled(T.breakEvenExplainer,ratioNumber(r.breakEven));
+    output('breakEvenExplainer',explainer);
+    if(r.planner){
+      lastSummary=[T.heroTitle,T.plannerTab,`${T.currencyLabel}: ${$('currency').value}`,`${T.targetConversions}: ${number(value('targetConversions'))}`,`${T.expectedCpc}: ${money(value('expectedCpc'))}`,`${T.conversionRate}: ${percent(value('conversionRate'))}`,`${T.clicksCard}: ${number(r.clicks)}`,`${T.budgetCard}: ${money(r.budget)}`,`${T.cpaCard}: ${money(r.cpa)}`,`${T.visitorsCard}: ${number(r.visitors)}`].join('\n');
+    }else{
+      lastSummary=[T.heroTitle,T.resultsTab,`${T.currencyLabel}: ${$('currency').value}`,`${T.spend}: ${money(r.spend)}`,`${T.clicks}: ${number(r.clicks)}`,`${T.conversions}: ${number(r.conversions)}`,`${T.revenue}: ${money(r.revenue)}`,`${T.impressions}: ${number(r.impressions)}`,`${T.margin}: ${percent(r.margin)}`,`${T.cpcCard}: ${money(r.cpc)}`,`${T.ctrCard}: ${percent(r.ctr)}`,`${T.cvrCard}: ${percent(r.cvr)}`,`${T.cpaCard}: ${money(r.cpa)}`,`${T.roasCard}: ${ratio(r.roas)}`,`${T.acosCard}: ${percent(r.acos)}`,`${T.breakEvenCard}: ${ratio(r.breakEven)}`,`${T.verdictLabel}: ${T[verdict]}`,explainer,T.verdictNote].join('\n');
+    }
+  }
+  function selectMode(next,focus=false){
+    mode=next;
+    for(const name of ['planner','results']){const active=mode===name;const tab=$(name+'Tab');tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1;$(name+'Fields').hidden=!active;if(active&&focus)tab.focus()}
+    $('status').textContent='';render();
+  }
+  async function copyText(text){
+    try{await navigator.clipboard.writeText(text)}catch{const area=document.createElement('textarea');area.value=text;area.style.position='fixed';area.style.opacity='0';document.body.append(area);area.select();const ok=document.execCommand('copy');area.remove();if(!ok)throw new Error('copy failed')}
+  }
+  function reset(){setInputs({targetConversions:20,expectedCpc:2,conversionRate:5,spend:1000,clicks:500,conversions:25,revenue:2500,impressions:50000,margin:60});$('status').textContent='';render()}
+  function setInputs(values){for(const [id,value] of Object.entries(values))$(id).value=value}
+  function init(){
+    $('currency').innerHTML=CURRENCIES.map(code=>{let label=code;try{label=new Intl.DisplayNames([LANG],{type:'currency'}).of(code)||code}catch{}return `<option value="${esc(code)}">${esc(code)} · ${esc(label)}</option>`}).join('');
+    $('currency').value='USD';
+    $('plannerTab').addEventListener('click',()=>selectMode('planner'));$('resultsTab').addEventListener('click',()=>selectMode('results'));
+    document.querySelector('.tabs').addEventListener('keydown',event=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;event.preventDefault();const next=event.key==='Home'?'planner':event.key==='End'?'results':mode==='planner'?'results':'planner';selectMode(next,true)});
+    document.querySelectorAll('input').forEach(input=>input.addEventListener('input',render));
+    $('currency').addEventListener('change',render);
+    $('sampleBtn').addEventListener('click',reset);$('resetBtn').addEventListener('click',reset);
+    $('copyBtn').addEventListener('click',async()=>{try{await copyText(lastSummary);$('status').className='notice ok';$('status').textContent=T.copied}catch{$('status').className='notice error';$('status').textContent=T.copyFailed}});
+    document.addEventListener('change',event=>{if(event.target?.id==='siteLanguage'){const routes=JSON.parse(document.getElementById('localizedRoutes').textContent);const slug=routes[event.target.value];if(slug)location.href=`/${event.target.value}/${encodeURIComponent(slug)}`}});
+    render();
+  }
+  init();
+})();
+</script>
+<script type="application/json" id="localizedRoutes">__ROUTES_JSON__</script>
+</body>
+</html>

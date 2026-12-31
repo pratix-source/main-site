@@ -2,6 +2,34 @@
 // Each entry drives the generator, the verifier and the homepage catalogue patch.
 const TOOLS = [
   {
+    id: 'ad-budget-calculator',
+    category: 'marketing',
+    icon: 'target',
+    appCategory: 'BusinessApplication',
+    slugs: { en: 'ad-budget-calculator', tr: 'reklam-butcesi-hesaplayici', de: 'werbebudget-rechner', fr: 'calculateur-budget-publicitaire', es: 'calculadora-presupuesto-anuncios', it: 'calcolatore-budget-annunci', nl: 'advertentiebudget-calculator', sv: 'annonsbudget-kalkylator', da: 'annoncebudget-beregner', no: 'annonsebudsjett-kalkulator', fi: 'mainosbudjettilaskuri', zh: 'guanggao-yusuan-jisuanqi', pt: 'calculadora-orcamento-anuncios' },
+  },
+  {
+    id: 'vat-calculator',
+    category: 'finance',
+    icon: 'receipt',
+    appCategory: 'FinanceApplication',
+    slugs: { en: 'vat-calculator', tr: 'kdv-hesaplama', de: 'mwst-rechner', fr: 'calculateur-tva', es: 'calculadora-iva', it: 'calcolatore-iva', nl: 'btw-calculator', sv: 'moms-kalkylator', da: 'momsberegner', no: 'mva-kalkulator', fi: 'alv-laskuri', zh: 'zengzhi-shui-jisuanqi', pt: 'calculadora-iva' },
+  },
+  {
+    id: 'retirement-savings-calculator',
+    category: 'finance',
+    icon: 'piggy-bank',
+    appCategory: 'FinanceApplication',
+    slugs: { en: 'retirement-savings-calculator', tr: 'emeklilik-tasarrufu-hesaplayici', de: 'altersvorsorge-rechner', fr: 'calculateur-epargne-retraite', es: 'calculadora-ahorro-jubilacion', it: 'calcolatore-risparmio-pensione', nl: 'pensioenspaar-calculator', sv: 'pensionsspar-kalkylator', da: 'pensionsopsparing-beregner', no: 'pensjonssparing-kalkulator', fi: 'elakesaastolaskuri', zh: 'tuixiu-chuxu-jisuanqi', pt: 'calculadora-poupanca-reforma' },
+  },
+  {
+    id: 'auto-loan-calculator',
+    category: 'finance',
+    icon: 'car',
+    appCategory: 'FinanceApplication',
+    slugs: { en: 'auto-loan-calculator', tr: 'arac-kredisi-hesaplayici', de: 'autokredit-rechner', fr: 'calculateur-pret-auto', es: 'calculadora-prestamo-auto', it: 'calcolatore-prestito-auto', nl: 'autolening-calculator', sv: 'billanskalkylator', da: 'billaansberegner', no: 'billanskalkulator', fi: 'autolainalaskuri', zh: 'qiche-daikuan-jisuanqi', pt: 'calculadora-credito-auto' },
+  },
+  {
     id: 'utm-link-auditor',
     category: 'marketing',
     icon: 'list-checks',

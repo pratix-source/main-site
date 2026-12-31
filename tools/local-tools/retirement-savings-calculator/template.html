@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="__LANG__">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="Pratix.io">
+  <title>__PAGE_TITLE__</title>
+  <meta name="description" content="__META_DESCRIPTION__">
+  <link rel="canonical" href="__CANONICAL__">
+  __ALT_LINKS__
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pratix.io">
+  <meta property="og:title" content="__PAGE_TITLE__">
+  <meta property="og:description" content="__META_DESCRIPTION__">
+  <meta property="og:url" content="__CANONICAL__">
+  <meta property="og:locale" content="__LANG__">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="__PAGE_TITLE__">
+  <meta name="twitter:description" content="__META_DESCRIPTION__">
+  __APP_SCHEMA__
+  __FAQ_SCHEMA__
+  <link rel="stylesheet" href="/tools/local-tools/pratix-tool-kit.css">
+  <style>
+    .field input[type="number"]{font-variant-numeric:tabular-nums}.summary{white-space:pre-wrap;word-break:break-word;font:12px/1.65 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#344054;margin:0}.chart{display:block;width:100%;height:auto;background:#fbfcfe}.legend{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 0;font-size:11px;color:#475467}.legend i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:5px}.interpretation{font-size:13px;color:#344054;background:#eff6ff;padding:12px;border-radius:11px;border:1px solid #dbe7ff;margin:14px 0}.disclaimer{font-size:11px;color:#667085;margin:12px 0 0}.disclaimer b{color:#475467}.result-box table th:nth-child(n+3),.result-box table td:nth-child(n+3){text-align:right;white-space:nowrap}.result-box summary{cursor:pointer;font-size:12px;font-weight:750;padding:10px 12px}.result-box details[open] summary{border-bottom:1px solid var(--line)}.result-box .table-wrap{overflow:auto;max-height:420px}.result-box table{margin:0}.stats strong{overflow-wrap:anywhere;font-size:16px}@media(max-width:560px){.legend{gap:8px}}
+  </style>
+</head>
+<body data-pratix-tool="__TOOL_ID__">
+<header class="top"><div class="wrap topin"><a class="brand" href="/" aria-label="Pratix.io"><span class="brand-mark" aria-hidden="true">P</span><span>Pratix.io</span></a><nav class="nav"><a href="/">__ALL_TOOLS__</a><label for="siteLanguage">__LANGUAGE_LABEL__</label><select id="siteLanguage" aria-label="__LANGUAGE_LABEL__">__SITE_LANGUAGE_OPTIONS__</select></nav></div></header>
+<main class="wrap">
+  <section class="hero"><div class="kicker">__HERO_KICKER__</div><h1>__HERO_TITLE__</h1><p>__HERO_DESC__</p></section>
+  <div class="ad-slot" aria-label="__AD_LABEL__">__AD_LABEL__</div>
+  <p class="local-note">__LOCAL_NOTICE__</p>
+  <section class="workspace">
+    <article class="panel"><div class="panel-head"><h2>__CALCULATOR_TITLE__</h2><div class="actions" style="margin:0"><button class="btn secondary" type="button" id="sampleBtn">__SAMPLE_BTN__</button><button class="btn ghost" type="button" id="resetBtn">__RESET_BTN__</button></div></div><div class="panel-body">
+      <div class="two">
+        <label class="field"><span for="currentAge">__CURRENT_AGE__</span><input id="currentAge" type="number" value="30" min="0" max="130" step="1" required inputmode="numeric"></label>
+        <label class="field"><span for="retirementAge">__RETIREMENT_AGE__</span><input id="retirementAge" type="number" value="65" min="0" max="130" step="1" required inputmode="numeric"></label>
+      </div>
+      <label class="field"><span for="currency">__CURRENCY_LABEL__</span><select id="currency"><option value="USD">USD — US Dollar</option><option value="EUR">EUR — Euro</option><option value="GBP">GBP — British Pound</option><option value="TRY">TRY — Turkish Lira</option><option value="CAD">CAD — Canadian Dollar</option><option value="AUD">AUD — Australian Dollar</option><option value="JPY">JPY — Japanese Yen</option><option value="CHF">CHF — Swiss Franc</option></select></label>
+      <label class="field"><span for="currentSavings">__CURRENT_SAVINGS__</span><input id="currentSavings" type="number" value="0" min="0" step="any" required inputmode="decimal"></label>
+      <label class="field"><span for="monthlyContribution">__MONTHLY_CONTRIBUTION__</span><input id="monthlyContribution" type="number" value="300" min="0" step="any" required inputmode="decimal"></label>
+      <div class="two">
+        <label class="field"><span for="annualReturn">__ANNUAL_RETURN__</span><input id="annualReturn" type="number" value="6" min="-20" max="20" step="any" required inputmode="decimal"></label>
+        <label class="field"><span for="inflationRate">__INFLATION_RATE__</span><input id="inflationRate" type="number" value="2" min="-10" max="30" step="any" required inputmode="decimal"></label>
+      </div>
+      <label class="field"><span for="withdrawalRate">__WITHDRAWAL_RATE__</span><input id="withdrawalRate" type="number" value="4" min="0.1" max="20" step="any" required inputmode="decimal"><small>__WITHDRAWAL_HINT__</small></label>
+      <p id="status" class="notice error" role="status" aria-live="polite"></p>
+      <p class="disclaimer"><b>__DISCLAIMER_LABEL__</b> __DISCLAIMER__</p>
+    </div></article>
+    <article class="panel"><div class="panel-head"><h2>__RESULTS_TITLE__</h2><button class="btn" type="button" id="copyBtn" disabled>__COPY_BTN__</button></div><div class="panel-body">
+      <div class="stats">
+        <div class="stat"><span>__YEARS_TO_RETIREMENT__</span><strong id="stYears">—</strong></div>
+        <div class="stat good"><span>__NOMINAL_BALANCE__</span><strong id="stNominal">—</strong></div>
+        <div class="stat"><span>__TODAY_MONEY__</span><strong id="stReal">—</strong></div>
+        <div class="stat"><span id="incomeLabel">__MONTHLY_INCOME__</span><strong id="stIncome">—</strong></div>
+        <div class="stat"><span>__REAL_MONTHLY_INCOME__</span><strong id="stRealIncome">—</strong></div>
+      </div>
+      <p class="small">__MONTHLY_NOTE__</p>
+      <p id="interpretation" class="interpretation" aria-live="polite"></p>
+      <h3 style="font-size:13px;margin:16px 0 8px">__CHART_TITLE__</h3>
+      <p class="small">__CHART_HINT__</p>
+      <div id="chart" role="img"></div>
+      <div class="legend"><span><i style="background:#2563eb"></i>__NOMINAL_BALANCE__</span><span><i style="background:#087443;border-top:2px dashed #087443"></i>__TODAY_MONEY__</span></div>
+      <div class="result-box" style="margin-top:14px"><details id="yearDetails"><summary id="tableToggle">__TABLE_TOGGLE__</summary><div class="table-wrap"><table class="data"><thead><tr><th>__YEAR__</th><th>__AGE__</th><th>__CONTRIBUTIONS__</th><th>__GROWTH__</th><th>__ENDING_NOMINAL__</th><th>__ENDING_REAL__</th></tr></thead><tbody id="scheduleBody"></tbody></table></div></details></div>
+    </div></article>
+  </section>
+  <section class="seo-section"><h2>__HOW_TITLE__</h2><p class="prose">__HOW_BODY__</p><h2>__EXAMPLE_TITLE__</h2><p class="prose">__EXAMPLE_INTRO__</p>
+    <div class="result-box" style="max-height:none"><table class="data"><thead><tr><th>__EXAMPLE_COLUMN_AGE__</th><th>__EXAMPLE_COLUMN_MONTHLY__</th><th>__EXAMPLE_COLUMN_NOMINAL__</th><th>__EXAMPLE_COLUMN_TODAY__</th></tr></thead><tbody id="exampleBody"></tbody></table></div>
+    <h2>__PRIVACY_TITLE__</h2><p class="prose">__PRIVACY_BODY__</p><h2>__TIPS_TITLE__</h2><p class="prose">__TIPS_BODY__</p></section>
+  <section class="faq"><h2>__FAQ_TITLE__</h2><div>
+      __FAQ_BLOCKS__
+  </div></section>
+  <div class="ad-slot" aria-label="__AD_LABEL__">__AD_LABEL__</div>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/">Pratix.io</a><p>__FOOTER__</p></div></footer>
+<script type="application/json" id="toolCopy">__COPY_JSON__</script>
+<script>
+(()=>{
+  'use strict';
+  const T=JSON.parse(document.getElementById('toolCopy').textContent);
+  const $=id=>document.getElementById(id);
+  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const fields=['currentAge','retirementAge','currentSavings','monthlyContribution','annualReturn','inflationRate','withdrawalRate'];
+  const defaults={currentAge:30,retirementAge:65,currentSavings:0,monthlyContribution:300,annualReturn:6,inflationRate:2,withdrawalRate:4,currency:'USD'};
+  const numberFormat=new Intl.NumberFormat(document.documentElement.lang,{maximumFractionDigits:0});
+  const decimalFormat=new Intl.NumberFormat(document.documentElement.lang,{maximumFractionDigits:1});
+  const compactFormat=new Intl.NumberFormat(document.documentElement.lang,{notation:'compact',maximumFractionDigits:1});
+  let formatter;
+  try{formatter=new Intl.NumberFormat(document.documentElement.lang,{style:'currency',currency:defaults.currency,maximumFractionDigits:2})}catch{formatter=new Intl.NumberFormat('en',{style:'currency',currency:'USD'})}
+  const money=v=>esc(formatter.format(v));
+  const compact=v=>esc(compactFormat.format(v));
+  const whole=v=>esc(numberFormat.format(v));
+  const fill=(text,values)=>Object.entries(values).reduce((result,[key,value])=>result.replaceAll(`{${key}}`,String(value)),text);
+  const pt=(v,scale)=>`${(v*scale).toFixed(2)},${(240-v*scale).toFixed(2)}`;
+
+  function calculate(values){
+    const annual=values.annualReturn/100,inflation=values.inflationRate/100,monthlyRate=annual/12;
+    const months=Math.round((values.retirementAge-values.currentAge)*12);
+    const rows=[{month:0,age:values.currentAge,nominal:values.currentSavings,real:values.currentSavings,contributions:values.currentSavings,growth:0}];
+    let nominal=values.currentSavings,contributions=values.currentSavings;
+    for(let month=1;month<=months;month++){
+      nominal=nominal*(1+monthlyRate)+values.monthlyContribution;
+      contributions+=values.monthlyContribution;
+      if(month%12===0||month===months){
+        const elapsed=month/12;
+        rows.push({month,age:values.currentAge+elapsed,nominal,real:nominal/((1+inflation)**elapsed),contributions,growth:nominal-contributions});
+      }
+    }
+    const annualIncome=nominal*values.withdrawalRate/100;
+    const inflationFactor=(1+inflation)**(months/12);
+    return {months,rows,contributions,nominal,real:nominal/inflationFactor,annualIncome,income:annualIncome/12,realIncome:annualIncome/12/inflationFactor};
+  }
+
+  function readValues(){
+    const values={currency:$('currency').value};
+    for(const id of fields){
+      const raw=String($(id).value).trim(),value=Number(raw);
+      if(!raw||!Number.isFinite(value))return {error:T.invalidNumber};
+      values[id]=value;
+      $(id).setAttribute('aria-invalid','false');
+    }
+    const error=(id,message)=>{$(id).setAttribute('aria-invalid','true');return {error:message}};
+    if(values.currentAge<0||values.currentAge>130)return error('currentAge',T.invalidNumber);
+    if(values.retirementAge>130)return error('retirementAge',T.invalidNumber);
+    if(values.retirementAge<values.currentAge)return error('retirementAge',T.retirementAgeInvalid);
+    if(values.currentSavings<0||values.monthlyContribution<0)return error(values.currentSavings<0?'currentSavings':'monthlyContribution',T.invalidNumber);
+    if(values.currentSavings>1e12||values.monthlyContribution>1e12)return error('monthlyContribution',T.invalidNumber);
+    if(values.annualReturn<-20||values.annualReturn>20)return error('annualReturn',T.invalidNumber);
+    if(values.inflationRate<-10||values.inflationRate>30)return error('inflationRate',T.invalidNumber);
+    if(values.withdrawalRate<0.1||values.withdrawalRate>20)return error('withdrawalRate',T.invalidNumber);
+    return {values};
+  }
+
+  function chart(result,values){
+    const width=640,height=250,left=62,right=16,top=16,bottom=32;
+    const maximum=Math.max(...result.rows.map(row=>row.nominal),0);
+    const yMax=maximum>0?maximum:1;
+    const x=month=>left+(width-left-right)*(result.months?month/result.months:0);
+    const y=value=>top+(height-top-bottom)*(1-value/yMax);
+    const line=key=>result.rows.map(row=>`${x(row.month)},${y(row[key])}`).join(' ');
+    let marks='';
+    for(let i=0;i<=4;i++){
+      const value=yMax*(1-i/4),cy=y(value);
+      marks+=`<line x1="${left}" y1="${cy}" x2="${width-right}" y2="${cy}" stroke="#e5e7eb" stroke-width="1"/><text x="${left-8}" y="${cy+4}" text-anchor="end" font-size="10" fill="#667085">${compact(value)}</text>`;
+    }
+    const xTicks=result.months?[...new Set([0,Math.round(result.months/2),result.months])]:[0];
+    const axis=xTicks.map(month=>`<text x="${x(month)}" y="${height-9}" text-anchor="${month===0?'start':'middle'}" font-size="10" fill="#667085">${whole(values.currentAge+month/12)}</text>`).join('');
+    const points=result.rows.map(row=>`<circle cx="${x(row.month)}" cy="${y(row.nominal)}" r="2.5" fill="#2563eb"><title>${esc(fill(T.chartPoint,{age:whole(row.age),amount:formatter.format(row.nominal),today:formatter.format(row.real)}))}</title></circle>`).join('');
+    $('chart').innerHTML=`<svg class="chart" viewBox="0 0 ${width} ${height}" aria-label="${esc(T.chartTitle)}"><polyline points="${line('real')}" fill="none" stroke="#087443" stroke-width="2" stroke-dasharray="6 5"/><polyline points="${line('nominal')}" fill="none" stroke="#2563eb" stroke-width="3"/>${points}${marks}${axis}<line x1="${left}" y1="${top}" x2="${left}" y2="${height-bottom}" stroke="#98a2b3"/><line x1="${left}" y1="${height-bottom}" x2="${width-right}" y2="${height-bottom}" stroke="#98a2b3"/></svg>`;
+  }
+
+  function render(){
+    const parsed=readValues();
+    if(parsed.error){$('status').textContent=parsed.error;$('copyBtn').disabled=true;$('interpretation').textContent='';for(const id of ['stYears','stNominal','stReal','stIncome','stRealIncome'])$(id).textContent='—';$('chart').innerHTML='';$('scheduleBody').innerHTML='';$('tableToggle').textContent=T.tableToggle;return}
+    const values=parsed.values;
+    $('status').textContent='';
+    try{formatter=new Intl.NumberFormat(document.documentElement.lang,{style:'currency',currency:values.currency,maximumFractionDigits:2})}catch{formatter=new Intl.NumberFormat('en',{style:'currency',currency:'USD'})}
+    const result=calculate(values);
+    $('stYears').textContent=whole(result.months/12);
+    $('stNominal').textContent=money(result.nominal);
+    $('stReal').textContent=money(result.real);
+    $('stIncome').textContent=money(result.income);
+    $('stRealIncome').textContent=money(result.realIncome);
+    $('incomeLabel').textContent=fill(T.monthlyIncome,{rate:decimalFormat.format(values.withdrawalRate)});
+    $('interpretation').textContent=fill(T.interpretation,{age:whole(values.retirementAge),nominal:formatter.format(result.nominal),today:formatter.format(result.real),income:formatter.format(result.income),realIncome:formatter.format(result.realIncome),rate:decimalFormat.format(values.withdrawalRate)});
+    $('tableToggle').textContent=fill(T.tableToggle,{age:whole(values.retirementAge)});
+    $('scheduleBody').innerHTML=result.rows.map(row=>`<tr><td>${whole(2027+row.month/12)}</td><td>${whole(row.age)}</td><td>${money(row.contributions)}</td><td>${money(row.growth)}</td><td>${money(row.nominal)}</td><td>${money(row.real)}</td></tr>`).join('');
+    chart(result,values);
+    $('copyBtn').disabled=false;
+    $('copyBtn').onclick=async()=>{
+      const summary=fill(T.summary,{currency:values.currency,age:whole(values.retirementAge),years:whole(result.months/12),contribution:formatter.format(values.monthlyContribution),returnRate:decimalFormat.format(values.annualReturn),inflation:decimalFormat.format(values.inflationRate),nominal:formatter.format(result.nominal),today:formatter.format(result.real),rate:decimalFormat.format(values.withdrawalRate),income:formatter.format(result.income),realIncome:formatter.format(result.realIncome)});
+      if(await copyText(`${summary}\n\n${T.disclaimer}`))$('status').textContent=T.copied;
+    };
+  }
+
+  async function copyText(text){
+    try{await navigator.clipboard.writeText(text);return true}
+    catch{const area=document.createElement('textarea');area.value=text;area.style.position='fixed';area.style.opacity='0';document.body.append(area);area.select();const ok=document.execCommand('copy');area.remove();return ok}
+  }
+
+  function examples(){
+    $('exampleBody').innerHTML=[[T.example1Age,30,T.example1Monthly,100],[T.example2Age,40,T.example2Monthly,300],[T.example3Age,50,T.example3Monthly,600]].map(([age,current,monthly,amount])=>{
+      const result=calculate({currentAge:current,retirementAge:65,currentSavings:0,monthlyContribution:amount,annualReturn:6,inflationRate:2,withdrawalRate:4});
+      return `<tr><td>${esc(age)}</td><td>${esc(monthly)}</td><td>${money(result.nominal)}</td><td>${money(result.real)}</td></tr>`;
+    }).join('');
+  }
+
+  function init(){
+    for(const id of fields)$(id).addEventListener('input',render);
+    $('currency').addEventListener('change',render);
+    $('resetBtn').addEventListener('click',()=>{for(const [id,value] of Object.entries(defaults))$(id).value=value;render()});
+    $('sampleBtn').addEventListener('click',()=>{for(const [id,value] of Object.entries(defaults))$(id).value=value;render()});
+    examples();render();
+  }
+  init();
+})();
+</script>
+<script type="application/json" id="localizedRoutes">__ROUTES_JSON__</script>
+</body>
+</html>

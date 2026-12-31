@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="Pratix.io">
+  <title>Gratis calculator voor pensioensparen</title>
+  <meta name="description" content="Schat je pensioenvermogen, de inflatiegecorrigeerde waarde en je maandinkomen. Vergelijk spaarscenario’s met de 4%-regel in je browser.">
+  <link rel="canonical" href="https://www.pratix.io/nl/pensioenspaar-calculator">
+  <link rel="alternate" hreflang="en" href="https://www.pratix.io/en/retirement-savings-calculator">
+  <link rel="alternate" hreflang="tr" href="https://www.pratix.io/tr/emeklilik-tasarrufu-hesaplayici">
+  <link rel="alternate" hreflang="de" href="https://www.pratix.io/de/altersvorsorge-rechner">
+  <link rel="alternate" hreflang="fr" href="https://www.pratix.io/fr/calculateur-epargne-retraite">
+  <link rel="alternate" hreflang="es" href="https://www.pratix.io/es/calculadora-ahorro-jubilacion">
+  <link rel="alternate" hreflang="it" href="https://www.pratix.io/it/calcolatore-risparmio-pensione">
+  <link rel="alternate" hreflang="nl" href="https://www.pratix.io/nl/pensioenspaar-calculator">
+  <link rel="alternate" hreflang="sv" href="https://www.pratix.io/sv/pensionsspar-kalkylator">
+  <link rel="alternate" hreflang="da" href="https://www.pratix.io/da/pensionsopsparing-beregner">
+  <link rel="alternate" hreflang="no" href="https://www.pratix.io/no/pensjonssparing-kalkulator">
+  <link rel="alternate" hreflang="fi" href="https://www.pratix.io/fi/elakesaastolaskuri">
+  <link rel="alternate" hreflang="zh" href="https://www.pratix.io/zh/tuixiu-chuxu-jisuanqi">
+  <link rel="alternate" hreflang="pt" href="https://www.pratix.io/pt/calculadora-poupanca-reforma">
+  <link rel="alternate" hreflang="x-default" href="https://www.pratix.io/en/retirement-savings-calculator">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pratix.io">
+  <meta property="og:title" content="Gratis calculator voor pensioensparen">
+  <meta property="og:description" content="Schat je pensioenvermogen, de inflatiegecorrigeerde waarde en je maandinkomen. Vergelijk spaarscenario’s met de 4%-regel in je browser.">
+  <meta property="og:url" content="https://www.pratix.io/nl/pensioenspaar-calculator">
+  <meta property="og:locale" content="nl">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Gratis calculator voor pensioensparen">
+  <meta name="twitter:description" content="Schat je pensioenvermogen, de inflatiegecorrigeerde waarde en je maandinkomen. Vergelijk spaarscenario’s met de 4%-regel in je browser.">
+  <script type="application/ld+json" data-seo-jsonld="true">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Pensioenspaar-calculator","description":"Schat je pensioenvermogen, de inflatiegecorrigeerde waarde en je maandinkomen. Vergelijk spaarscenario’s met de 4%-regel in je browser.","url":"https://www.pratix.io/nl/pensioenspaar-calculator","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript. Requires HTML5.","inLanguage":"nl","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Pratix.io","url":"https://www.pratix.io/"}}</script>
+  <script type="application/ld+json" data-faq-jsonld="true">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Welk rendement moet ik invullen?","acceptedAnswer":{"@type":"Answer","text":"Er is geen gegarandeerd rendement. Probeer voor een langetermijnvoorbeeld meerdere percentages boven en onder je eigen aanname. De tool verwerkt het jaarlijkse rendement maandelijks: 6% betekent ongeveer 0,5% per maand vóór inleg. Historische marktrendementen zijn geen voorspelling."}},{"@type":"Question","name":"Waarom is het inflatiegecorrigeerde vermogen lager?","acceptedAnswer":{"@type":"Answer","text":"Inflatie vermindert wat een toekomstig bedrag kan kopen. Een euro van nu en een euro op pensioenleeftijd zijn niet gelijkwaardig. We delen het verwachte vermogen door (1 + inflatie)^jaren, zodat het bedrag in geld van nu overeenkomt met de huidige koopkracht. De werkelijke inflatie kan afwijken."}},{"@type":"Question","name":"Wat betekent de 4%-onttrekkingsregel?","acceptedAnswer":{"@type":"Answer","text":"Een gangbaar voorbeeld gaat ervan uit dat je in het eerste pensioenjaar 4% van het vermogen onttrekt. Hier wordt dat jaarbedrag gedeeld door 12. Je kunt de voet aanpassen, maar die biedt geen garantie voor elke pensioenduur, beleggingsmix of belastingregeling. Belastingen, zorgkosten en staatspensioenen zijn niet meegenomen."}},{"@type":"Question","name":"Hoe wordt het maandelijkse inkomen berekend?","acceptedAnswer":{"@type":"Answer","text":"Vermenigvuldig het nominale pensioenvermogen met je jaarlijkse onttrekkingsvoet en deel door 12. Een vermogen van 500.000 $ geeft bij 4% bijvoorbeeld 20.000 $ per jaar, of ongeveer 1.667 $ per maand vóór belasting. Het inkomen in geld van nu wordt met dezelfde berekening op het inflatiegecorrigeerde vermogen bepaald."}},{"@type":"Question","name":"Wat gebeurt er als mijn pensioenleeftijd gelijk is aan mijn huidige leeftijd?","acceptedAnswer":{"@type":"Answer","text":"De tool toont je huidige spaargeld, zonder extra groeijaren of maandelijkse inleg. Het maandelijkse inkomen past je onttrekkingsvoet toe op dat beginkapitaal. Vul een hogere pensioenleeftijd in om inleg en groei te berekenen; beide leeftijden moeten binnen de aangegeven grenzen vallen."}}]}</script>
+  <link rel="stylesheet" href="/tools/local-tools/pratix-tool-kit.css">
+  <style>
+    .field input[type="number"]{font-variant-numeric:tabular-nums}.summary{white-space:pre-wrap;word-break:break-word;font:12px/1.65 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#344054;margin:0}.chart{display:block;width:100%;height:auto;background:#fbfcfe}.legend{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 0;font-size:11px;color:#475467}.legend i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:5px}.interpretation{font-size:13px;color:#344054;background:#eff6ff;padding:12px;border-radius:11px;border:1px solid #dbe7ff;margin:14px 0}.disclaimer{font-size:11px;color:#667085;margin:12px 0 0}.disclaimer b{color:#475467}.result-box table th:nth-child(n+3),.result-box table td:nth-child(n+3){text-align:right;white-space:nowrap}.result-box summary{cursor:pointer;font-size:12px;font-weight:750;padding:10px 12px}.result-box details[open] summary{border-bottom:1px solid var(--line)}.result-box .table-wrap{overflow:auto;max-height:420px}.result-box table{margin:0}.stats strong{overflow-wrap:anywhere;font-size:16px}@media(max-width:560px){.legend{gap:8px}}
+  </style>
+</head>
+<body data-pratix-tool="retirement-savings-calculator">
+<header class="top"><div class="wrap topin"><a class="brand" href="/" aria-label="Pratix.io"><span class="brand-mark" aria-hidden="true">P</span><span>Pratix.io</span></a><nav class="nav"><a href="/">Alle Pratix-tools</a><label for="siteLanguage">Taal</label><select id="siteLanguage" aria-label="Taal"><option value="en">English (EN)</option><option value="tr">Türkçe (TR)</option><option value="de">Deutsch (DE)</option><option value="fr">Français (FR)</option><option value="es">Español (ES)</option><option value="it">Italiano (IT)</option><option value="nl" selected>Nederlands (NL)</option><option value="sv">Svenska (SV)</option><option value="da">Dansk (DA)</option><option value="no">Norsk (NO)</option><option value="fi">Suomi (FI)</option><option value="zh">中文 (ZH)</option><option value="pt">Português (PT)</option></select></nav></div></header>
+<main class="wrap">
+  <section class="hero"><div class="kicker">Gratis hulpmiddel voor pensioenplanning</div><h1>Pensioenspaar-calculator</h1><p>Bekijk hoe je spaargeld en maandelijkse inleg kunnen groeien tot je pensioen. Vergelijk geld van nu met de koopkracht in de toekomst en schat een mogelijk maandelijks inkomen.</p></section>
+  <div class="ad-slot" aria-label="Gereserveerde ruimte voor een bescheiden advertentie">Gereserveerde ruimte voor een bescheiden advertentie</div>
+  <p class="local-note">Je invoer wordt in dit browsertabblad berekend en niet geüpload naar Pratix.io. Pratix.io gebruikt standaard websiteanalyses om inzicht te krijgen in het gebruik van de pagina.</p>
+  <section class="workspace">
+    <article class="panel"><div class="panel-head"><h2>Je pensioenplan</h2><div class="actions" style="margin:0"><button class="btn secondary" type="button" id="sampleBtn">Voorbeeld laden</button><button class="btn ghost" type="button" id="resetBtn">Opnieuw instellen</button></div></div><div class="panel-body">
+      <div class="two">
+        <label class="field"><span for="currentAge">Huidige leeftijd</span><input id="currentAge" type="number" value="30" min="0" max="130" step="1" required inputmode="numeric"></label>
+        <label class="field"><span for="retirementAge">Pensioenleeftijd</span><input id="retirementAge" type="number" value="65" min="0" max="130" step="1" required inputmode="numeric"></label>
+      </div>
+      <label class="field"><span for="currency">Valuta</span><select id="currency"><option value="USD">USD — US Dollar</option><option value="EUR">EUR — Euro</option><option value="GBP">GBP — British Pound</option><option value="TRY">TRY — Turkish Lira</option><option value="CAD">CAD — Canadian Dollar</option><option value="AUD">AUD — Australian Dollar</option><option value="JPY">JPY — Japanese Yen</option><option value="CHF">CHF — Swiss Franc</option></select></label>
+      <label class="field"><span for="currentSavings">Huidig spaargeld</span><input id="currentSavings" type="number" value="0" min="0" step="any" required inputmode="decimal"></label>
+      <label class="field"><span for="monthlyContribution">Maandelijkse inleg</span><input id="monthlyContribution" type="number" value="300" min="0" step="any" required inputmode="decimal"></label>
+      <div class="two">
+        <label class="field"><span for="annualReturn">Verwacht jaarlijks rendement (%)</span><input id="annualReturn" type="number" value="6" min="-20" max="20" step="any" required inputmode="decimal"></label>
+        <label class="field"><span for="inflationRate">Inflatiepercentage (%)</span><input id="inflationRate" type="number" value="2" min="-10" max="30" step="any" required inputmode="decimal"></label>
+      </div>
+      <label class="field"><span for="withdrawalRate">Jaarlijkse onttrekkingsvoet (%)</span><input id="withdrawalRate" type="number" value="4" min="0.1" max="20" step="any" required inputmode="decimal"><small>Pas het uitgangspunt van 4% aan om verschillende uitgavenregels te vergelijken.</small></label>
+      <p id="status" class="notice error" role="status" aria-live="polite"></p>
+      <p class="disclaimer"><b>Alleen schattingen, geen financieel advies. Belastingen en staatspensioenen zijn niet meegenomen.</b> Alleen schattingen, geen financieel advies. Belastingen en staatspensioenen zijn niet meegenomen.</p>
+    </div></article>
+    <article class="panel"><div class="panel-head"><h2>Je geschatte pensioenvermogen</h2><button class="btn" type="button" id="copyBtn" disabled>Samenvatting kopiëren</button></div><div class="panel-body">
+      <div class="stats">
+        <div class="stat"><span>Jaren tot pensionering</span><strong id="stYears">—</strong></div>
+        <div class="stat good"><span>Vermogen bij pensionering</span><strong id="stNominal">—</strong></div>
+        <div class="stat"><span>In geld van nu</span><strong id="stReal">—</strong></div>
+        <div class="stat"><span id="incomeLabel">Maandelijks inkomen ({rate}%-regel)</span><strong id="stIncome">—</strong></div>
+        <div class="stat"><span>Inkomen in huidige koopkracht</span><strong id="stRealIncome">—</strong></div>
+      </div>
+      <p class="small">Het maandelijkse inkomen geldt voor het eerste pensioenjaar. Beide vermogens worden op dezelfde koopkrachtbasis vergeleken: bedragen van nu zijn al voor inflatie gecorrigeerd.</p>
+      <p id="interpretation" class="interpretation" aria-live="polite"></p>
+      <h3 style="font-size:13px;margin:16px 0 8px">Groei van het vermogen</h3>
+      <p class="small">Beweeg over een punt op de blauwe lijn of tik erop om de leeftijd en waarden te zien.</p>
+      <div id="chart" role="img"></div>
+      <div class="legend"><span><i style="background:#2563eb"></i>Vermogen bij pensionering</span><span><i style="background:#087443;border-top:2px dashed #087443"></i>In geld van nu</span></div>
+      <div class="result-box" style="margin-top:14px"><details id="yearDetails"><summary id="tableToggle">Jaarlijkse groei tot {age} jaar bekijken</summary><div class="table-wrap"><table class="data"><thead><tr><th>Jaar</th><th>Leeftijd</th><th>Totale inleg</th><th>Beleggingswinst</th><th>Vermogen aan het einde van het jaar</th><th>Aan het einde van het jaar, in geld van nu</th></tr></thead><tbody id="scheduleBody"></tbody></table></div></details></div>
+    </div></article>
+  </section>
+  <section class="seo-section"><h2>Hoe pensioensparen wordt berekend</h2><p class="prose">Vul je leeftijd en spaargeld in, voeg maandelijkse inleg toe en pas het verwachte rendement elke maand toe. Inleg wordt aan het einde van elke maand toegevoegd. Door samengestelde rente leveren ook behaalde rendementen nieuwe opbrengsten op. ‘Vermogen bij pensionering’ is de nominale toekomstwaarde. ‘In geld van nu’ deelt dat vermogen door de opgetelde inflatie en laat zien wat je ermee kunt kopen tegen de huidige prijzen. Het maandelijkse inkomen is het jaarbedrag bij je onttrekkingsvoet, gedeeld door 12. De 4%-regel is een uitgangspunt, geen garantie.</p><h2>Voorbeelden van pensioenspaarscenario’s</h2><p class="prose">Uitgangspunten: geen beginspaargeld, pensionering op 65-jarige leeftijd, 6% jaarlijks rendement, 2% inflatie en maandelijkse renteberekening. Dit zijn hypothetische vergelijkingen, geen rendementsbeloften.</p>
+    <div class="result-box" style="max-height:none"><table class="data"><thead><tr><th>Beginsleeftijd</th><th>Maandelijkse inleg</th><th>Vermogen op 65-jarige leeftijd</th><th>Op 65-jarige leeftijd, in geld van nu</th></tr></thead><tbody id="exampleBody"></tbody></table></div>
+    <h2>Privacy</h2><p class="prose">Alle berekeningen vinden plaats in dit browsertabblad. Je leeftijd, saldi en inleg worden niet geüpload naar Pratix.io en niet opgeslagen in een account of database. Vernieuwen of sluiten van de pagina wist je invoer. Pratix.io gebruikt standaard websiteanalyses om inzicht te krijgen in het gebruik van de pagina.</p><h2>Je pensioenplan weerbaarder maken</h2><p class="prose">Begin vroeg: meer jaren samengestelde rente kunnen ook kleine bedragen helpen groeien. Als je werkgever bijdraagt, leg dan minstens genoeg in om de volledige bijdrage te ontvangen. Houd beleggingskosten laag en kies een passende mix van beleggingen in plaats van alleen het hoogste geadverteerde rendement na te jagen. Bekijk je plan regelmatig en bouw eerst een noodreserve op voordat je je inleg verhoogt.</p></section>
+  <section class="faq"><h2>Veelgestelde vragen over pensioensparen</h2><div>
+      <details><summary>Welk rendement moet ik invullen?</summary><p>Er is geen gegarandeerd rendement. Probeer voor een langetermijnvoorbeeld meerdere percentages boven en onder je eigen aanname. De tool verwerkt het jaarlijkse rendement maandelijks: 6% betekent ongeveer 0,5% per maand vóór inleg. Historische marktrendementen zijn geen voorspelling.</p></details>
+      <details><summary>Waarom is het inflatiegecorrigeerde vermogen lager?</summary><p>Inflatie vermindert wat een toekomstig bedrag kan kopen. Een euro van nu en een euro op pensioenleeftijd zijn niet gelijkwaardig. We delen het verwachte vermogen door (1 + inflatie)^jaren, zodat het bedrag in geld van nu overeenkomt met de huidige koopkracht. De werkelijke inflatie kan afwijken.</p></details>
+      <details><summary>Wat betekent de 4%-onttrekkingsregel?</summary><p>Een gangbaar voorbeeld gaat ervan uit dat je in het eerste pensioenjaar 4% van het vermogen onttrekt. Hier wordt dat jaarbedrag gedeeld door 12. Je kunt de voet aanpassen, maar die biedt geen garantie voor elke pensioenduur, beleggingsmix of belastingregeling. Belastingen, zorgkosten en staatspensioenen zijn niet meegenomen.</p></details>
+      <details><summary>Hoe wordt het maandelijkse inkomen berekend?</summary><p>Vermenigvuldig het nominale pensioenvermogen met je jaarlijkse onttrekkingsvoet en deel door 12. Een vermogen van 500.000 $ geeft bij 4% bijvoorbeeld 20.000 $ per jaar, of ongeveer 1.667 $ per maand vóór belasting. Het inkomen in geld van nu wordt met dezelfde berekening op het inflatiegecorrigeerde vermogen bepaald.</p></details>
+      <details><summary>Wat gebeurt er als mijn pensioenleeftijd gelijk is aan mijn huidige leeftijd?</summary><p>De tool toont je huidige spaargeld, zonder extra groeijaren of maandelijkse inleg. Het maandelijkse inkomen past je onttrekkingsvoet toe op dat beginkapitaal. Vul een hogere pensioenleeftijd in om inleg en groei te berekenen; beide leeftijden moeten binnen de aangegeven grenzen vallen.</p></details>
+  </div></section>
+  <div class="ad-slot" aria-label="Gereserveerde ruimte voor een bescheiden advertentie">Gereserveerde ruimte voor een bescheiden advertentie</div>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/">Pratix.io</a><p>Gratis browsertool van Pratix.io. Je invoer blijft in dit tabblad; standaard websiteanalyses kunnen paginaweergaven registreren.</p></div></footer>
+<script type="application/json" id="toolCopy">{"pageTitle":"Gratis calculator voor pensioensparen","metaDescription":"Schat je pensioenvermogen, de inflatiegecorrigeerde waarde en je maandinkomen. Vergelijk spaarscenario’s met de 4%-regel in je browser.","allTools":"Alle Pratix-tools","languageLabel":"Taal","heroKicker":"Gratis hulpmiddel voor pensioenplanning","heroTitle":"Pensioenspaar-calculator","heroDesc":"Bekijk hoe je spaargeld en maandelijkse inleg kunnen groeien tot je pensioen. Vergelijk geld van nu met de koopkracht in de toekomst en schat een mogelijk maandelijks inkomen.","adLabel":"Gereserveerde ruimte voor een bescheiden advertentie","localNotice":"Je invoer wordt in dit browsertabblad berekend en niet geüpload naar Pratix.io. Pratix.io gebruikt standaard websiteanalyses om inzicht te krijgen in het gebruik van de pagina.","calculatorTitle":"Je pensioenplan","sampleBtn":"Voorbeeld laden","resetBtn":"Opnieuw instellen","currentAge":"Huidige leeftijd","retirementAge":"Pensioenleeftijd","currencyLabel":"Valuta","currentSavings":"Huidig spaargeld","monthlyContribution":"Maandelijkse inleg","annualReturn":"Verwacht jaarlijks rendement (%)","inflationRate":"Inflatiepercentage (%)","withdrawalRate":"Jaarlijkse onttrekkingsvoet (%)","withdrawalHint":"Pas het uitgangspunt van 4% aan om verschillende uitgavenregels te vergelijken.","disclaimerLabel":"Alleen schattingen, geen financieel advies. Belastingen en staatspensioenen zijn niet meegenomen.","disclaimer":"Alleen schattingen, geen financieel advies. Belastingen en staatspensioenen zijn niet meegenomen.","resultsTitle":"Je geschatte pensioenvermogen","copyBtn":"Samenvatting kopiëren","yearsToRetirement":"Jaren tot pensionering","nominalBalance":"Vermogen bij pensionering","todayMoney":"In geld van nu","monthlyIncome":"Maandelijks inkomen ({rate}%-regel)","realMonthlyIncome":"Inkomen in huidige koopkracht","monthlyNote":"Het maandelijkse inkomen geldt voor het eerste pensioenjaar. Beide vermogens worden op dezelfde koopkrachtbasis vergeleken: bedragen van nu zijn al voor inflatie gecorrigeerd.","chartTitle":"Groei van het vermogen","chartHint":"Beweeg over een punt op de blauwe lijn of tik erop om de leeftijd en waarden te zien.","tableToggle":"Jaarlijkse groei tot {age} jaar bekijken","year":"Jaar","age":"Leeftijd","contributions":"Totale inleg","growth":"Beleggingswinst","endingNominal":"Vermogen aan het einde van het jaar","endingReal":"Aan het einde van het jaar, in geld van nu","howTitle":"Hoe pensioensparen wordt berekend","howBody":"Vul je leeftijd en spaargeld in, voeg maandelijkse inleg toe en pas het verwachte rendement elke maand toe. Inleg wordt aan het einde van elke maand toegevoegd. Door samengestelde rente leveren ook behaalde rendementen nieuwe opbrengsten op. ‘Vermogen bij pensionering’ is de nominale toekomstwaarde. ‘In geld van nu’ deelt dat vermogen door de opgetelde inflatie en laat zien wat je ermee kunt kopen tegen de huidige prijzen. Het maandelijkse inkomen is het jaarbedrag bij je onttrekkingsvoet, gedeeld door 12. De 4%-regel is een uitgangspunt, geen garantie.","exampleTitle":"Voorbeelden van pensioenspaarscenario’s","exampleIntro":"Uitgangspunten: geen beginspaargeld, pensionering op 65-jarige leeftijd, 6% jaarlijks rendement, 2% inflatie en maandelijkse renteberekening. Dit zijn hypothetische vergelijkingen, geen rendementsbeloften.","exampleColumnAge":"Beginsleeftijd","exampleColumnMonthly":"Maandelijkse inleg","exampleColumnNominal":"Vermogen op 65-jarige leeftijd","exampleColumnToday":"Op 65-jarige leeftijd, in geld van nu","example1Age":"30 jaar","example1Monthly":"100 $ per maand","example2Age":"40 jaar","example2Monthly":"300 $ per maand","example3Age":"50 jaar","example3Monthly":"600 $ per maand","privacyTitle":"Privacy","privacyBody":"Alle berekeningen vinden plaats in dit browsertabblad. Je leeftijd, saldi en inleg worden niet geüpload naar Pratix.io en niet opgeslagen in een account of database. Vernieuwen of sluiten van de pagina wist je invoer. Pratix.io gebruikt standaard websiteanalyses om inzicht te krijgen in het gebruik van de pagina.","tipsTitle":"Je pensioenplan weerbaarder maken","tipsBody":"Begin vroeg: meer jaren samengestelde rente kunnen ook kleine bedragen helpen groeien. Als je werkgever bijdraagt, leg dan minstens genoeg in om de volledige bijdrage te ontvangen. Houd beleggingskosten laag en kies een passende mix van beleggingen in plaats van alleen het hoogste geadverteerde rendement na te jagen. Bekijk je plan regelmatig en bouw eerst een noodreserve op voordat je je inleg verhoogt.","faqTitle":"Veelgestelde vragen over pensioensparen","footer":"Gratis browsertool van Pratix.io. Je invoer blijft in dit tabblad; standaard websiteanalyses kunnen paginaweergaven registreren.","invalidNumber":"Voer een getal in binnen het toegestane bereik.","retirementAgeInvalid":"De pensioenleeftijd moet gelijk aan of hoger dan je huidige leeftijd zijn.","interpretation":"Op {age}-jarige leeftijd zou je {nominal} kunnen hebben in toekomstwaarde, of {today} in geld van nu. Bij een jaarlijkse onttrekkingsvoet van {rate}% komt dat neer op ongeveer {income} per maand in toekomstwaarde, of {realIncome} per maand in huidige koopkracht.","copied":"Samenvatting gekopieerd.","chartPoint":"Op {age}-jarige leeftijd: {amount} in toekomstwaarde, of {today} in geld van nu.","faqQ1":"Welk rendement moet ik invullen?","faqA1":"Er is geen gegarandeerd rendement. Probeer voor een langetermijnvoorbeeld meerdere percentages boven en onder je eigen aanname. De tool verwerkt het jaarlijkse rendement maandelijks: 6% betekent ongeveer 0,5% per maand vóór inleg. Historische marktrendementen zijn geen voorspelling.","faqQ2":"Waarom is het inflatiegecorrigeerde vermogen lager?","faqA2":"Inflatie vermindert wat een toekomstig bedrag kan kopen. Een euro van nu en een euro op pensioenleeftijd zijn niet gelijkwaardig. We delen het verwachte vermogen door (1 + inflatie)^jaren, zodat het bedrag in geld van nu overeenkomt met de huidige koopkracht. De werkelijke inflatie kan afwijken.","faqQ3":"Wat betekent de 4%-onttrekkingsregel?","faqA3":"Een gangbaar voorbeeld gaat ervan uit dat je in het eerste pensioenjaar 4% van het vermogen onttrekt. Hier wordt dat jaarbedrag gedeeld door 12. Je kunt de voet aanpassen, maar die biedt geen garantie voor elke pensioenduur, beleggingsmix of belastingregeling. Belastingen, zorgkosten en staatspensioenen zijn niet meegenomen.","faqQ4":"Hoe wordt het maandelijkse inkomen berekend?","faqA4":"Vermenigvuldig het nominale pensioenvermogen met je jaarlijkse onttrekkingsvoet en deel door 12. Een vermogen van 500.000 $ geeft bij 4% bijvoorbeeld 20.000 $ per jaar, of ongeveer 1.667 $ per maand vóór belasting. Het inkomen in geld van nu wordt met dezelfde berekening op het inflatiegecorrigeerde vermogen bepaald.","faqQ5":"Wat gebeurt er als mijn pensioenleeftijd gelijk is aan mijn huidige leeftijd?","faqA5":"De tool toont je huidige spaargeld, zonder extra groeijaren of maandelijkse inleg. Het maandelijkse inkomen past je onttrekkingsvoet toe op dat beginkapitaal. Vul een hogere pensioenleeftijd in om inleg en groei te berekenen; beide leeftijden moeten binnen de aangegeven grenzen vallen.","summary":"Schatting van je pensioenspaargeld\nLeeftijd: {age}\nJaren tot pensionering: {years}\nMaandelijkse inleg: {contribution}\nVerwacht jaarlijks rendement: {returnRate}%\nInflatie: {inflation}%\nVermogen bij pensionering: {nominal}\nVermogen in huidige koopkracht: {today}\nOnttrekkingsvoet: {rate}% per jaar\nMaandelijks inkomen: {income}\nMaandelijks inkomen in huidige koopkracht: {realIncome}\nValuta: {currency}"}</script>
+<script>
+(()=>{
+  'use strict';
+  const T=JSON.parse(document.getElementById('toolCopy').textContent);
+  const $=id=>document.getElementById(id);
+  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const fields=['currentAge','retirementAge','currentSavings','monthlyContribution','annualReturn','inflationRate','withdrawalRate'];
+  const defaults={currentAge:30,retirementAge:65,currentSavings:0,monthlyContribution:300,annualReturn:6,inflationRate:2,withdrawalRate:4,currency:'USD'};
+  const numberFormat=new Intl.NumberFormat(document.documentElement.lang,{maximumFractionDigits:0});
+  const decimalFormat=new Intl.NumberFormat(document.documentElement.lang,{maximumFractionDigits:1});
+  const compactFormat=new Intl.NumberFormat(document.documentElement.lang,{notation:'compact',maximumFractionDigits:1});
+  let formatter;
+  try{formatter=new Intl.NumberFormat(document.documentElement.lang,{style:'currency',currency:defaults.currency,maximumFractionDigits:2})}catch{formatter=new Intl.NumberFormat('en',{style:'currency',currency:'USD'})}
+  const money=v=>esc(formatter.format(v));
+  const compact=v=>esc(compactFormat.format(v));
+  const whole=v=>esc(numberFormat.format(v));
+  const fill=(text,values)=>Object.entries(values).reduce((result,[key,value])=>result.replaceAll(`{${key}}`,String(value)),text);
+  const pt=(v,scale)=>`${(v*scale).toFixed(2)},${(240-v*scale).toFixed(2)}`;
+
+  function calculate(values){
+    const annual=values.annualReturn/100,inflation=values.inflationRate/100,monthlyRate=annual/12;
+    const months=Math.round((values.retirementAge-values.currentAge)*12);
+    const rows=[{month:0,age:values.currentAge,nominal:values.currentSavings,real:values.currentSavings,contributions:values.currentSavings,growth:0}];
+    let nominal=values.currentSavings,contributions=values.currentSavings;
+    for(let month=1;month<=months;month++){
+      nominal=nominal*(1+monthlyRate)+values.monthlyContribution;
+      contributions+=values.monthlyContribution;
+      if(month%12===0||month===months){
+        const elapsed=month/12;
+        rows.push({month,age:values.currentAge+elapsed,nominal,real:nominal/((1+inflation)**elapsed),contributions,growth:nominal-contributions});
+      }
+    }
+    const annualIncome=nominal*values.withdrawalRate/100;
+    const inflationFactor=(1+inflation)**(months/12);
+    return {months,rows,contributions,nominal,real:nominal/inflationFactor,annualIncome,income:annualIncome/12,realIncome:annualIncome/12/inflationFactor};
+  }
+
+  function readValues(){
+    const values={currency:$('currency').value};
+    for(const id of fields){
+      const raw=String($(id).value).trim(),value=Number(raw);
+      if(!raw||!Number.isFinite(value))return {error:T.invalidNumber};
+      values[id]=value;
+      $(id).setAttribute('aria-invalid','false');
+    }
+    const error=(id,message)=>{$(id).setAttribute('aria-invalid','true');return {error:message}};
+    if(values.currentAge<0||values.currentAge>130)return error('currentAge',T.invalidNumber);
+    if(values.retirementAge>130)return error('retirementAge',T.invalidNumber);
+    if(values.retirementAge<values.currentAge)return error('retirementAge',T.retirementAgeInvalid);
+    if(values.currentSavings<0||values.monthlyContribution<0)return error(values.currentSavings<0?'currentSavings':'monthlyContribution',T.invalidNumber);
+    if(values.currentSavings>1e12||values.monthlyContribution>1e12)return error('monthlyContribution',T.invalidNumber);
+    if(values.annualReturn<-20||values.annualReturn>20)return error('annualReturn',T.invalidNumber);
+    if(values.inflationRate<-10||values.inflationRate>30)return error('inflationRate',T.invalidNumber);
+    if(values.withdrawalRate<0.1||values.withdrawalRate>20)return error('withdrawalRate',T.invalidNumber);
+    return {values};
+  }
+
+  function chart(result,values){
+    const width=640,height=250,left=62,right=16,top=16,bottom=32;
+    const maximum=Math.max(...result.rows.map(row=>row.nominal),0);
+    const yMax=maximum>0?maximum:1;
+    const x=month=>left+(width-left-right)*(result.months?month/result.months:0);
+    const y=value=>top+(height-top-bottom)*(1-value/yMax);
+    const line=key=>result.rows.map(row=>`${x(row.month)},${y(row[key])}`).join(' ');
+    let marks='';
+    for(let i=0;i<=4;i++){
+      const value=yMax*(1-i/4),cy=y(value);
+      marks+=`<line x1="${left}" y1="${cy}" x2="${width-right}" y2="${cy}" stroke="#e5e7eb" stroke-width="1"/><text x="${left-8}" y="${cy+4}" text-anchor="end" font-size="10" fill="#667085">${compact(value)}</text>`;
+    }
+    const xTicks=result.months?[...new Set([0,Math.round(result.months/2),result.months])]:[0];
+    const axis=xTicks.map(month=>`<text x="${x(month)}" y="${height-9}" text-anchor="${month===0?'start':'middle'}" font-size="10" fill="#667085">${whole(values.currentAge+month/12)}</text>`).join('');
+    const points=result.rows.map(row=>`<circle cx="${x(row.month)}" cy="${y(row.nominal)}" r="2.5" fill="#2563eb"><title>${esc(fill(T.chartPoint,{age:whole(row.age),amount:formatter.format(row.nominal),today:formatter.format(row.real)}))}</title></circle>`).join('');
+    $('chart').innerHTML=`<svg class="chart" viewBox="0 0 ${width} ${height}" aria-label="${esc(T.chartTitle)}"><polyline points="${line('real')}" fill="none" stroke="#087443" stroke-width="2" stroke-dasharray="6 5"/><polyline points="${line('nominal')}" fill="none" stroke="#2563eb" stroke-width="3"/>${points}${marks}${axis}<line x1="${left}" y1="${top}" x2="${left}" y2="${height-bottom}" stroke="#98a2b3"/><line x1="${left}" y1="${height-bottom}" x2="${width-right}" y2="${height-bottom}" stroke="#98a2b3"/></svg>`;
+  }
+
+  function render(){
+    const parsed=readValues();
+    if(parsed.error){$('status').textContent=parsed.error;$('copyBtn').disabled=true;$('interpretation').textContent='';for(const id of ['stYears','stNominal','stReal','stIncome','stRealIncome'])$(id).textContent='—';$('chart').innerHTML='';$('scheduleBody').innerHTML='';$('tableToggle').textContent=T.tableToggle;return}
+    const values=parsed.values;
+    $('status').textContent='';
+    try{formatter=new Intl.NumberFormat(document.documentElement.lang,{style:'currency',currency:values.currency,maximumFractionDigits:2})}catch{formatter=new Intl.NumberFormat('en',{style:'currency',currency:'USD'})}
+    const result=calculate(values);
+    $('stYears').textContent=whole(result.months/12);
+    $('stNominal').textContent=money(result.nominal);
+    $('stReal').textContent=money(result.real);
+    $('stIncome').textContent=money(result.income);
+    $('stRealIncome').textContent=money(result.realIncome);
+    $('incomeLabel').textContent=fill(T.monthlyIncome,{rate:decimalFormat.format(values.withdrawalRate)});
+    $('interpretation').textContent=fill(T.interpretation,{age:whole(values.retirementAge),nominal:formatter.format(result.nominal),today:formatter.format(result.real),income:formatter.format(result.income),realIncome:formatter.format(result.realIncome),rate:decimalFormat.format(values.withdrawalRate)});
+    $('tableToggle').textContent=fill(T.tableToggle,{age:whole(values.retirementAge)});
+    $('scheduleBody').innerHTML=result.rows.map(row=>`<tr><td>${whole(2027+row.month/12)}</td><td>${whole(row.age)}</td><td>${money(row.contributions)}</td><td>${money(row.growth)}</td><td>${money(row.nominal)}</td><td>${money(row.real)}</td></tr>`).join('');
+    chart(result,values);
+    $('copyBtn').disabled=false;
+    $('copyBtn').onclick=async()=>{
+      const summary=fill(T.summary,{currency:values.currency,age:whole(values.retirementAge),years:whole(result.months/12),contribution:formatter.format(values.monthlyContribution),returnRate:decimalFormat.format(values.annualReturn),inflation:decimalFormat.format(values.inflationRate),nominal:formatter.format(result.nominal),today:formatter.format(result.real),rate:decimalFormat.format(values.withdrawalRate),income:formatter.format(result.income),realIncome:formatter.format(result.realIncome)});
+      if(await copyText(`${summary}\n\n${T.disclaimer}`))$('status').textContent=T.copied;
+    };
+  }
+
+  async function copyText(text){
+    try{await navigator.clipboard.writeText(text);return true}
+    catch{const area=document.createElement('textarea');area.value=text;area.style.position='fixed';area.style.opacity='0';document.body.append(area);area.select();const ok=document.execCommand('copy');area.remove();return ok}
+  }
+
+  function examples(){
+    $('exampleBody').innerHTML=[[T.example1Age,30,T.example1Monthly,100],[T.example2Age,40,T.example2Monthly,300],[T.example3Age,50,T.example3Monthly,600]].map(([age,current,monthly,amount])=>{
+      const result=calculate({currentAge:current,retirementAge:65,currentSavings:0,monthlyContribution:amount,annualReturn:6,inflationRate:2,withdrawalRate:4});
+      return `<tr><td>${esc(age)}</td><td>${esc(monthly)}</td><td>${money(result.nominal)}</td><td>${money(result.real)}</td></tr>`;
+    }).join('');
+  }
+
+  function init(){
+    for(const id of fields)$(id).addEventListener('input',render);
+    $('currency').addEventListener('change',render);
+    $('resetBtn').addEventListener('click',()=>{for(const [id,value] of Object.entries(defaults))$(id).value=value;render()});
+    $('sampleBtn').addEventListener('click',()=>{for(const [id,value] of Object.entries(defaults))$(id).value=value;render()});
+    examples();render();
+  }
+  init();
+})();
+</script>
+<script type="application/json" id="localizedRoutes">{"en":"retirement-savings-calculator","tr":"emeklilik-tasarrufu-hesaplayici","de":"altersvorsorge-rechner","fr":"calculateur-epargne-retraite","es":"calculadora-ahorro-jubilacion","it":"calcolatore-risparmio-pensione","nl":"pensioenspaar-calculator","sv":"pensionsspar-kalkylator","da":"pensionsopsparing-beregner","no":"pensjonssparing-kalkulator","fi":"elakesaastolaskuri","zh":"tuixiu-chuxu-jisuanqi","pt":"calculadora-poupanca-reforma"}</script>
+</body>
+</html>

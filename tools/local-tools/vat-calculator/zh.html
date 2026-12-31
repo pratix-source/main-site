@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="Pratix.io">
+  <title>增值税计算器：含税与不含税价格换算</title>
+  <meta name="description" content="为不含税价格加上增值税，或从含税价格中扣除增值税。在浏览器中计算税额、净额与总额，并支持发票明细。">
+  <link rel="canonical" href="https://www.pratix.io/zh/zengzhi-shui-jisuanqi">
+  <link rel="alternate" hreflang="en" href="https://www.pratix.io/en/vat-calculator">
+  <link rel="alternate" hreflang="tr" href="https://www.pratix.io/tr/kdv-hesaplama">
+  <link rel="alternate" hreflang="de" href="https://www.pratix.io/de/mwst-rechner">
+  <link rel="alternate" hreflang="fr" href="https://www.pratix.io/fr/calculateur-tva">
+  <link rel="alternate" hreflang="es" href="https://www.pratix.io/es/calculadora-iva">
+  <link rel="alternate" hreflang="it" href="https://www.pratix.io/it/calcolatore-iva">
+  <link rel="alternate" hreflang="nl" href="https://www.pratix.io/nl/btw-calculator">
+  <link rel="alternate" hreflang="sv" href="https://www.pratix.io/sv/moms-kalkylator">
+  <link rel="alternate" hreflang="da" href="https://www.pratix.io/da/momsberegner">
+  <link rel="alternate" hreflang="no" href="https://www.pratix.io/no/mva-kalkulator">
+  <link rel="alternate" hreflang="fi" href="https://www.pratix.io/fi/alv-laskuri">
+  <link rel="alternate" hreflang="zh" href="https://www.pratix.io/zh/zengzhi-shui-jisuanqi">
+  <link rel="alternate" hreflang="pt" href="https://www.pratix.io/pt/calculadora-iva">
+  <link rel="alternate" hreflang="x-default" href="https://www.pratix.io/en/vat-calculator">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pratix.io">
+  <meta property="og:title" content="增值税计算器：含税与不含税价格换算">
+  <meta property="og:description" content="为不含税价格加上增值税，或从含税价格中扣除增值税。在浏览器中计算税额、净额与总额，并支持发票明细。">
+  <meta property="og:url" content="https://www.pratix.io/zh/zengzhi-shui-jisuanqi">
+  <meta property="og:locale" content="zh">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="增值税计算器：含税与不含税价格换算">
+  <meta name="twitter:description" content="为不含税价格加上增值税，或从含税价格中扣除增值税。在浏览器中计算税额、净额与总额，并支持发票明细。">
+  <script type="application/ld+json" data-seo-jsonld="true">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"增值税计算器","description":"为不含税价格加上增值税，或从含税价格中扣除增值税。在浏览器中计算税额、净额与总额，并支持发票明细。","url":"https://www.pratix.io/zh/zengzhi-shui-jisuanqi","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript. Requires HTML5.","inLanguage":"zh","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Pratix.io","url":"https://www.pratix.io/"}}</script>
+  <script type="application/ld+json" data-faq-jsonld="true">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"加增值税与扣除增值税有什么区别？","acceptedAnswer":{"@type":"Answer","text":"加增值税是从不含税价格出发加上税款：100 欧元净额按 20% 计算，得到 120 欧元含税总额，其中税额为 20 欧元。扣除增值税是从含税总额中分离税款：120 欧元含税总额按 20% 计算，得到 100 欧元净额和 20 欧元税额。请选择与你现有金额相符的模式。"}},{"@type":"Question","name":"可以使用优惠增值税税率吗？","acceptedAnswer":{"@type":"Answer","text":"如果该税率适用于本次销售，就可以使用。请在自定义税率中输入优惠税率，快捷选项包括 5%、7% 和 10%。正确税率取决于国家和所售商品或服务。按语言预设的税率只是计算起点。"}},{"@type":"Question","name":"100 欧元是含税还是不含税金额？","acceptedAnswer":{"@type":"Answer","text":"取决于所选模式。“加增值税”模式下，主金额不含税，100 欧元按 21% 计算，含税总额为 121 欧元。“扣除增值税”模式下，主金额含税，100 欧元按 21% 计算，净额约为 82.64 欧元，税额约为 17.36 欧元。选择前请核对价目表。"}},{"@type":"Question","name":"明细和舍入如何处理？","acceptedAnswer":{"@type":"Answer","text":"填写明细后，计算器会汇总各项数量 × 单价，并对该基数应用所选税率。每项明细先单独计算，再汇总总额。扣除增值税时，税额以含税总额减去净额得出，避免显示总额之间出现一分钱的差异。两位小数舍入属于估算，不代表税务或发票合规结论。"}},{"@type":"Question","name":"是否计算跨境企业销售的增值税？","acceptedAnswer":{"@type":"Answer","text":"不计算。本工具不考虑跨境 B2B 交易、VAT 税号、反向征税、零税率出口及其他特殊情况。这些情形需要按国家核查，也可能需要不同的发票处理。本工具仅适合对含税或不含税价格进行简单估算。"}}]}</script>
+  <link rel="stylesheet" href="/tools/local-tools/pratix-tool-kit.css">
+  <style>
+    .mode-toggle{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:0 0 14px}.mode-toggle button{min-height:44px;border:1px solid var(--line);border-radius:10px;background:#fff;color:#475467;font-size:12px;font-weight:750;cursor:pointer;padding:8px}.mode-toggle button[aria-pressed=true]{background:#eff6ff;border-color:#93b4f8;color:#1d4ed8;box-shadow:0 0 0 2px #dbe7ff}
+    .rate-input{max-width:190px}.item-row{display:grid;grid-template-columns:68px minmax(90px,1fr) auto;gap:7px;align-items:end;margin:0 0 9px}.item-row label{display:grid;gap:4px;color:var(--muted);font-size:11px;font-weight:700}.item-row input{min-width:0;width:100%;min-height:40px;padding:8px;border:1px solid #d0d5dd;border-radius:9px}.item-row input:focus{outline:0;border-color:#84adff;box-shadow:0 0 0 3px #dbe7ff}.remove-item{min-height:40px;padding:6px 10px}
+    .results-hero .stat strong{font-size:23px}.totals-table{font-variant-numeric:tabular-nums}.totals-table th,.totals-table td{white-space:nowrap}.totals-table td:first-child{white-space:normal}.table-scroll{overflow-x:auto}.disclaimer{margin:14px 0 0;padding:10px 12px;border:1px solid #fde3a7;border-radius:11px;background:var(--amber-soft);color:#7a4b06;font-size:12px}.vat-note{margin:0 0 12px;font-size:12px;color:#475467}.formula{font:13px/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#f8fafc;padding:10px;border-radius:9px;border:1px solid var(--line);white-space:pre-wrap}.example-table td{font-variant-numeric:tabular-nums}
+    @media(max-width:560px){.results-hero .stat strong{font-size:20px}.item-row{grid-template-columns:60px minmax(70px,1fr) auto}}
+  </style>
+</head>
+<body data-pratix-tool="vat-calculator">
+<header class="top"><div class="wrap topin"><a class="brand" href="/" aria-label="Pratix.io"><span class="brand-mark" aria-hidden="true">P</span><span>Pratix.io</span></a><nav class="nav"><a href="/">所有 Pratix 工具</a><label for="siteLanguage">语言</label><select id="siteLanguage" aria-label="语言"><option value="en">English (EN)</option><option value="tr">Türkçe (TR)</option><option value="de">Deutsch (DE)</option><option value="fr">Français (FR)</option><option value="es">Español (ES)</option><option value="it">Italiano (IT)</option><option value="nl">Nederlands (NL)</option><option value="sv">Svenska (SV)</option><option value="da">Dansk (DA)</option><option value="no">Norsk (NO)</option><option value="fi">Suomi (FI)</option><option value="zh" selected>中文 (ZH)</option><option value="pt">Português (PT)</option></select></nav></div></header>
+<main class="wrap">
+  <section class="hero"><div class="kicker">免费价格与发票计算工具</div><h1>增值税计算器</h1><p>为不含税金额加上增值税，或从含税金额中扣除增值税。即时查看不含税金额、税额与总额，还可填写发票明细。</p></section>
+  <div class="ad-slot" aria-label="预留的简洁广告位">预留的简洁广告位</div>
+  <p class="local-note">金额仅在此浏览器标签页中计算，不会上传到 Pratix.io。Pratix.io 使用常规网站分析来了解页面使用情况。</p>
+  <section class="workspace">
+    <article class="panel"><div class="panel-head"><h2>输入金额</h2><div class="actions" style="margin:0"><button class="btn ghost" type="button" id="resetBtn">重置</button></div></div><div class="panel-body">
+      <div class="mode-toggle" role="group" aria-label="增值税计算方式"><button type="button" id="modeAdd" aria-pressed="true">加增值税（不含税 → 含税）</button><button type="button" id="modeRemove" aria-pressed="false">扣除增值税（含税 → 不含税）</button></div>
+      <label class="field"><span id="amountLabel">不含税金额</span><input id="amount" type="number" min="0" step="0.01" value="100" inputmode="decimal" aria-describedby="amountHint"><small id="amountHint">加税前的价格，不含增值税。</small></label>
+      <div class="field-label" style="margin-top:14px">增值税税率</div>
+      <div class="chips" id="rateChips"></div>
+      <label class="field rate-input"><span>自定义税率（%）</span><input id="rate" type="number" min="0" step="0.01" value="20" inputmode="decimal"></label>
+      <p class="vat-note" id="vatNote" hidden>增值税是对商品或服务征收的税。请使用适用于本次销售的税率；预设税率仅作起点，并非适用于所有情况。</p>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin:18px 0 7px"><div class="field-label" style="margin:0">发票明细 <span class="small">可选</span></div><button class="btn secondary" type="button" id="addItem">添加明细</button></div>
+      <p class="small" style="margin:0 0 12px">填写数量和单价，将发票拆分成明细。填写明细后，其合计将替代上方金额。清空明细列表，即可按上方金额计算。</p>
+      <div id="items"></div>
+      <p class="small" style="margin:10px 0 0">加增值税时填写不含税单价；扣除增值税时填写含税单价。每项明细单独计算后再汇总；显示的金额四舍五入到两位小数。</p>
+      <p id="status" class="notice" role="status" aria-live="polite"></p>
+    </div></article>
+    <article class="panel"><div class="panel-head"><h2>增值税汇总</h2></div><div class="panel-body">
+      <div class="stats results-hero"><div class="stat"><span>不含税金额</span><strong id="net">–</strong></div><div class="stat"><span>税额</span><strong id="vat">–</strong></div><div class="stat"><span>含税总额</span><strong id="gross">–</strong></div></div>
+      <div class="card" style="margin:0 0 14px"><div class="card-head">明细汇总 <span class="badge info" id="rateBadge">–</span></div><div class="card-body"><div class="table-scroll"><table class="data totals-table" id="totalsTable"><caption class="small" style="text-align:left;padding:0 0 9px">未填写发票明细时，下方合计按主金额计算。</caption><thead><tr><th scope="col">明细</th><th scope="col">数量</th><th scope="col">单价（EUR）</th><th scope="col">不含税金额</th><th scope="col">税额</th><th scope="col">含税总额</th></tr></thead><tbody id="breakdown"></tbody></table></div></div></div>
+      <button class="btn" type="button" id="copyBtn" disabled>复制结果</button>
+      <p class="disclaimer">仅供参考。请核实当地适用的规则，包括免税、舍入方式和发票要求。本工具不考虑跨境 B2B 交易、VAT 税号相关情形、反向征税及其他特殊处理。</p>
+    </div></article>
+  </section>
+  <section class="seo-section">
+    <h2>如何计算增值税</h2><p class="prose">知道不含税价格、需要含税总额时，选择“加增值税”。知道含税总额、需要分离税额时，选择“扣除增值税”。选择快捷税率或输入自定义税率。可选的发票明细允许按数量 × 单价计算，而不使用主金额。</p><div class="formula" id="formulas">不含税金额 = 数量 × 不含税单价
+税额 = 不含税金额 × 税率 / 100
+含税总额 = 不含税金额 + 税额 = 不含税金额 × (1 + 税率 / 100)<br>含税总额 = 数量 × 含税单价
+不含税金额 = 含税总额 / (1 + 税率 / 100)
+税额 = 含税总额 − 不含税金额</div>
+    <h2>示例表格</h2><p class="prose">按 21% 税率计算，100.00 欧元的净额对应 121.00 欧元的总额，其中税额为 21.00 欧元。反过来，121.00 欧元的含税总额对应 100.00 欧元的净额，税额仍为 21.00 欧元。两种模式描述的是同一张发票，并非重复加税。</p><div class="table-scroll"><table class="data example-table"><thead><tr><th scope="col">计算方式</th><th scope="col">不含税金额</th><th scope="col">税额</th><th scope="col">含税总额</th></tr></thead><tbody><tr><td>加增值税（不含税 → 含税）</td><td>€100.00</td><td>€21.00</td><td>€121.00</td></tr><tr><td>扣除增值税（含税 → 不含税）</td><td>€100.00</td><td>€21.00</td><td>€121.00</td></tr></tbody></table></div>
+    <h2>欧盟与非欧盟地区注意事项</h2><p class="prose">增值税规则和税率因国家而异，也可能因商品或服务而不同。优惠税率不会自动适用于每一项。本计算器不能判断交易是否应税，也不能确定价格在法律上是否不含税。它不是 VAT 税号校验工具，也不计算反向征税。</p>
+    <h2>隐私：仅限浏览器</h2><p class="prose">金额、税率和发票明细仅在此浏览器标签页中处理，不会发送到 Pratix.io，也不会存入计算器账户或数据库。刷新或关闭页面后，这些内容将被清除。常规网站分析可能记录页面访问，但不会记录你的计算输入。</p>
+    <h2>发票填写建议</h2><p class="prose">每项明细使用一致的税率，显示数量和计量单位，并注明价格是否含税。确认币种和两位小数的舍入方式与发票一致。汇总明细后检查总额。发票包含不同税率时，应分别计算每种税率，而不是使用平均税率。</p>
+  </section>
+  <section class="faq"><h2>增值税计算器常见问题</h2><div>
+      <details><summary>加增值税与扣除增值税有什么区别？</summary><p>加增值税是从不含税价格出发加上税款：100 欧元净额按 20% 计算，得到 120 欧元含税总额，其中税额为 20 欧元。扣除增值税是从含税总额中分离税款：120 欧元含税总额按 20% 计算，得到 100 欧元净额和 20 欧元税额。请选择与你现有金额相符的模式。</p></details>
+      <details><summary>可以使用优惠增值税税率吗？</summary><p>如果该税率适用于本次销售，就可以使用。请在自定义税率中输入优惠税率，快捷选项包括 5%、7% 和 10%。正确税率取决于国家和所售商品或服务。按语言预设的税率只是计算起点。</p></details>
+      <details><summary>100 欧元是含税还是不含税金额？</summary><p>取决于所选模式。“加增值税”模式下，主金额不含税，100 欧元按 21% 计算，含税总额为 121 欧元。“扣除增值税”模式下，主金额含税，100 欧元按 21% 计算，净额约为 82.64 欧元，税额约为 17.36 欧元。选择前请核对价目表。</p></details>
+      <details><summary>明细和舍入如何处理？</summary><p>填写明细后，计算器会汇总各项数量 × 单价，并对该基数应用所选税率。每项明细先单独计算，再汇总总额。扣除增值税时，税额以含税总额减去净额得出，避免显示总额之间出现一分钱的差异。两位小数舍入属于估算，不代表税务或发票合规结论。</p></details>
+      <details><summary>是否计算跨境企业销售的增值税？</summary><p>不计算。本工具不考虑跨境 B2B 交易、VAT 税号、反向征税、零税率出口及其他特殊情况。这些情形需要按国家核查，也可能需要不同的发票处理。本工具仅适合对含税或不含税价格进行简单估算。</p></details>
+  </div></section>
+  <div class="ad-slot" aria-label="预留的简洁广告位">预留的简洁广告位</div>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/">Pratix.io</a><p>由 Pratix.io 提供的免费浏览器工具。你的输入仅保留在当前标签页；常规网站分析可能记录页面访问。</p></div></footer>
+<script type="application/json" id="toolCopy">{"pageTitle":"增值税计算器：含税与不含税价格换算","metaDescription":"为不含税价格加上增值税，或从含税价格中扣除增值税。在浏览器中计算税额、净额与总额，并支持发票明细。","allTools":"所有 Pratix 工具","languageLabel":"语言","heroKicker":"免费价格与发票计算工具","heroTitle":"增值税计算器","heroDesc":"为不含税金额加上增值税，或从含税金额中扣除增值税。即时查看不含税金额、税额与总额，还可填写发票明细。","adLabel":"预留的简洁广告位","localNotice":"金额仅在此浏览器标签页中计算，不会上传到 Pratix.io。Pratix.io 使用常规网站分析来了解页面使用情况。","inputTitle":"输入金额","resetBtn":"重置","modeLabel":"增值税计算方式","addMode":"加增值税（不含税 → 含税）","removeMode":"扣除增值税（含税 → 不含税）","amountNet":"不含税金额","amountGross":"含税金额","amountHintAdd":"加税前的价格，不含增值税。","amountHintRemove":"包含税款的总额。","rateLabel":"增值税税率","customRate":"自定义税率（%）","vatNote":"增值税是对商品或服务征收的税。请使用适用于本次销售的税率；预设税率仅作起点，并非适用于所有情况。","itemsTitle":"发票明细","optional":"可选","addItem":"添加明细","itemsHint":"填写数量和单价，将发票拆分成明细。填写明细后，其合计将替代上方金额。清空明细列表，即可按上方金额计算。","priceHint":"加增值税时填写不含税单价；扣除增值税时填写含税单价。每项明细单独计算后再汇总；显示的金额四舍五入到两位小数。","resultsTitle":"增值税汇总","netLabel":"不含税金额","vatLabel":"税额","grossLabel":"含税总额","breakdownTitle":"明细汇总","breakdownHint":"未填写发票明细时，下方合计按主金额计算。","itemLabel":"明细","qtyLabel":"数量","unitLabel":"单价（EUR）","copyBtn":"复制结果","disclaimer":"仅供参考。请核实当地适用的规则，包括免税、舍入方式和发票要求。本工具不考虑跨境 B2B 交易、VAT 税号相关情形、反向征税及其他特殊处理。","howTitle":"如何计算增值税","howBody":"知道不含税价格、需要含税总额时，选择“加增值税”。知道含税总额、需要分离税额时，选择“扣除增值税”。选择快捷税率或输入自定义税率。可选的发票明细允许按数量 × 单价计算，而不使用主金额。","formulaAdd":"不含税金额 = 数量 × 不含税单价\n税额 = 不含税金额 × 税率 / 100\n含税总额 = 不含税金额 + 税额 = 不含税金额 × (1 + 税率 / 100)","formulaRemove":"含税总额 = 数量 × 含税单价\n不含税金额 = 含税总额 / (1 + 税率 / 100)\n税额 = 含税总额 − 不含税金额","exampleTitle":"示例表格","exampleType":"计算方式","exampleBody":"按 21% 税率计算，100.00 欧元的净额对应 121.00 欧元的总额，其中税额为 21.00 欧元。反过来，121.00 欧元的含税总额对应 100.00 欧元的净额，税额仍为 21.00 欧元。两种模式描述的是同一张发票，并非重复加税。","euTitle":"欧盟与非欧盟地区注意事项","euBody":"增值税规则和税率因国家而异，也可能因商品或服务而不同。优惠税率不会自动适用于每一项。本计算器不能判断交易是否应税，也不能确定价格在法律上是否不含税。它不是 VAT 税号校验工具，也不计算反向征税。","privacyTitle":"隐私：仅限浏览器","privacyBody":"金额、税率和发票明细仅在此浏览器标签页中处理，不会发送到 Pratix.io，也不会存入计算器账户或数据库。刷新或关闭页面后，这些内容将被清除。常规网站分析可能记录页面访问，但不会记录你的计算输入。","tipsTitle":"发票填写建议","tipsBody":"每项明细使用一致的税率，显示数量和计量单位，并注明价格是否含税。确认币种和两位小数的舍入方式与发票一致。汇总明细后检查总额。发票包含不同税率时，应分别计算每种税率，而不是使用平均税率。","faqTitle":"增值税计算器常见问题","footer":"由 Pratix.io 提供的免费浏览器工具。你的输入仅保留在当前标签页；常规网站分析可能记录页面访问。","invalidAmount":"请输入有效的非负金额或有效的发票明细。","invalidRate":"请输入有效的非负增值税税率。","invalidItem":"已填写的每项明细都需要正数数量和为非负数的单价。","noItems":"暂无发票明细，合计按主金额计算。","removeItem":"删除明细","copied":"结果已复制。","faqQ1":"加增值税与扣除增值税有什么区别？","faqQ2":"可以使用优惠增值税税率吗？","faqA3":"取决于所选模式。“加增值税”模式下，主金额不含税，100 欧元按 21% 计算，含税总额为 121 欧元。“扣除增值税”模式下，主金额含税，100 欧元按 21% 计算，净额约为 82.64 欧元，税额约为 17.36 欧元。选择前请核对价目表。","faqQ4":"明细和舍入如何处理？","faqQ5":"是否计算跨境企业销售的增值税？","faqA1":"加增值税是从不含税价格出发加上税款：100 欧元净额按 20% 计算，得到 120 欧元含税总额，其中税额为 20 欧元。扣除增值税是从含税总额中分离税款：120 欧元含税总额按 20% 计算，得到 100 欧元净额和 20 欧元税额。请选择与你现有金额相符的模式。","faqA2":"如果该税率适用于本次销售，就可以使用。请在自定义税率中输入优惠税率，快捷选项包括 5%、7% 和 10%。正确税率取决于国家和所售商品或服务。按语言预设的税率只是计算起点。","faqA4":"填写明细后，计算器会汇总各项数量 × 单价，并对该基数应用所选税率。每项明细先单独计算，再汇总总额。扣除增值税时，税额以含税总额减去净额得出，避免显示总额之间出现一分钱的差异。两位小数舍入属于估算，不代表税务或发票合规结论。","faqA5":"不计算。本工具不考虑跨境 B2B 交易、VAT 税号、反向征税、零税率出口及其他特殊情况。这些情形需要按国家核查，也可能需要不同的发票处理。本工具仅适合对含税或不含税价格进行简单估算。","faqQ3":"100 欧元是含税还是不含税金额？"}</script>
+<script>
+(()=>{
+  'use strict';
+  const T=JSON.parse(document.getElementById('toolCopy').textContent);
+  const LANG=document.documentElement.lang;
+  const DEFAULTS={tr:20,de:19,fr:21,es:21,it:22,pt:23,nl:21,sv:25,da:25,no:25,fi:25,zh:13,en:20};
+  const $=id=>document.getElementById(id);
+  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const fill=(text,n)=>String(text).replace('{n}',n);
+  const number=new Intl.NumberFormat(LANG,{maximumFractionDigits:4});
+  const money=new Intl.NumberFormat(LANG,{style:'currency',currency:'EUR',minimumFractionDigits:2,maximumFractionDigits:2});
+  const fmt=v=>money.format(v);
+  const say=(message,kind='')=>{$('status').textContent=message;$('status').className=`notice${kind?' '+kind:''}`};
+  let mode='add',items=[],result=null;
+
+  function rateValue(){
+    const rate=$('rate').value.trim();
+    if(!rate)throw new Error(T.invalidRate);
+    const value=Number(rate);
+    if(!Number.isFinite(value)||value<0)throw new Error(T.invalidRate);
+    return value;
+  }
+  function itemInput(row,field){return row.querySelector(`[data-field="${field}"]`)}
+  function readItems(){
+    const list=[];
+    for(const row of $('items').children){
+      const qtyInput=itemInput(row,'quantity'),priceInput=itemInput(row,'price');
+      if(!qtyInput.value.trim()&&!priceInput.value.trim())continue;
+      const quantity=Number(qtyInput.value),unit=Number(priceInput.value);
+      if(!Number.isFinite(quantity)||quantity<=0||!Number.isFinite(unit)||unit<0)throw new Error(T.invalidItem);
+      list.push({quantity,unit});
+    }
+    return list;
+  }
+  function calculate(base,rate){
+    const factor=1+rate/100,isAdd=mode==='add';
+    const net=isAdd?base:base/factor;
+    const gross=isAdd?base*factor:base;
+    return {net,vat:gross-net,gross};
+  }
+  function renderItems(){
+    $('items').innerHTML=items.map((item,index)=>`<div class="item-row" data-index="${index}"><label>${esc(T.QTY_LABEL)}<input type="number" min="0.0001" step="any" value="${esc(item.quantity)}" inputmode="decimal" data-field="quantity" aria-label="${esc(T.QTY_LABEL)} ${index+1}"></label><label>${esc(T.UNIT_LABEL)}<input type="number" min="0" step="0.01" value="${esc(item.price)}" inputmode="decimal" data-field="price" aria-label="${esc(T.UNIT_LABEL)} ${index+1}"></label><button class="btn ghost remove-item" type="button" data-remove="${index}" aria-label="${esc(T.REMOVE_ITEM)} ${index+1}">×</button></div>`).join('');
+  }
+  function renderTable(lines,rate){
+    const tbody=$('breakdown');
+    if(!lines.length){tbody.innerHTML=`<tr><td colspan="6" class="small">${esc(T.NO_ITEMS)}</td></tr>`;return}
+    tbody.innerHTML=lines.map((line,index)=>{const totals=calculate(line.quantity*line.unit,rate);return `<tr><td>${esc(T.ITEM_LABEL)} ${index+1}</td><td>${number.format(line.quantity)}</td><td>${fmt(line.unit)}</td><td>${fmt(totals.net)}</td><td>${fmt(totals.vat)}</td><td>${fmt(totals.gross)}</td></tr>`}).join('');
+  }
+  function render(){
+    try{
+      const rate=rateValue();
+      let amountInput=Number($('amount').value);
+      if(!$('amount').value.trim()||!Number.isFinite(amountInput)||amountInput<0)throw new Error(T.invalidAmount);
+      const lines=readItems();
+      if(lines.length)amountInput=lines.reduce((sum,line)=>sum+line.quantity*line.unit,0);
+      result=calculate(amountInput,rate);
+      result.rate=rate;result.mode=mode;result.items=lines;
+      for(const key of ['net','vat','gross'])$(key).textContent=fmt(result[key]);
+      $('rateBadge').textContent=`${number.format(rate)}%`;
+      renderTable(lines,rate);$('copyBtn').disabled=false;say('');
+    }catch(error){
+      result=null;for(const key of ['net','vat','gross'])$(key).textContent='–';
+      $('rateBadge').textContent='–';$('copyBtn').disabled=true;renderTable([],0);say(error.message,T.invalidAmount);
+    }
+  }
+  function setMode(next){
+    mode=next;$('modeAdd').setAttribute('aria-pressed',String(mode==='add'));$('modeRemove').setAttribute('aria-pressed',String(mode==='remove'));
+    $('amountLabel').textContent=mode==='add'?T.AMOUNT_NET:T.AMOUNT_GROSS;
+    $('amountHint').textContent=mode==='add'?T.AMOUNT_HINT_ADD:T.AMOUNT_HINT_REMOVE;render();
+  }
+  function syncChips(){
+    document.querySelectorAll('[data-rate]').forEach(button=>button.setAttribute('aria-pressed',String(Number(button.dataset.rate)===Number($('rate').value))));
+  }
+  async function copyText(text){try{await navigator.clipboard.writeText(text);return true}catch{const area=document.createElement('textarea');area.value=text;area.style.position='fixed';area.style.opacity='0';document.body.append(area);area.select();const ok=document.execCommand('copy');area.remove();return ok}}
+  function init(){
+    const defaultRate=DEFAULTS[LANG]||20;$('rate').value=String(defaultRate);
+    $('vatNote').hidden=LANG!=='tr';
+    $('rateChips').innerHTML=[20,21,22,24,19,7,10,5].map(rate=>`<button class="chip" type="button" data-rate="${rate}" aria-pressed="${rate===defaultRate}">${rate}%</button>`).join('');
+    $('rateChips').addEventListener('click',event=>{const button=event.target.closest('[data-rate]');if(!button)return;$('rate').value=button.dataset.rate;syncChips();render()});
+    $('modeAdd').addEventListener('click',()=>setMode('add'));$('modeRemove').addEventListener('click',()=>setMode('remove'));
+    $('amount').addEventListener('input',render);$('rate').addEventListener('input',()=>{syncChips();render()});
+    $('addItem').addEventListener('click',()=>{items.push({quantity:'1',price:$('amount').value||'0'});renderItems();render()});
+    $('items').addEventListener('input',render);
+    $('items').addEventListener('click',event=>{const button=event.target.closest('[data-remove]');if(!button)return;items.splice(Number(button.dataset.remove),1);renderItems();render()});
+    $('resetBtn').addEventListener('click',()=>{$('amount').value='100';$('rate').value=String(defaultRate);items=[];renderItems();setMode('add');say('')});
+    $('copyBtn').addEventListener('click',async()=>{
+      if(!result)return;
+      const text=[T.HERO_TITLE,`${T.MODE_LABEL}: ${result.mode==='add'?T.ADD_MODE:T.REMOVE_MODE}`,`${T.RATE_LABEL}: ${number.format(result.rate)}%`,`${T.NET_LABEL}: ${fmt(result.net)}`,`${T.VAT_LABEL}: ${fmt(result.vat)}`,`${T.GROSS_LABEL}: ${fmt(result.gross)}`,T.DISCLAIMER].join('\n');
+      if(await copyText(text))say(T.COPIED,'ok');
+    });
+    renderItems();setMode('add');
+  }
+  init();
+})();
+</script>
+<script type="application/json" id="localizedRoutes">{"en":"vat-calculator","tr":"kdv-hesaplama","de":"mwst-rechner","fr":"calculateur-tva","es":"calculadora-iva","it":"calcolatore-iva","nl":"btw-calculator","sv":"moms-kalkylator","da":"momsberegner","no":"mva-kalkulator","fi":"alv-laskuri","zh":"zengzhi-shui-jisuanqi","pt":"calculadora-iva"}</script>
+</body>
+</html>

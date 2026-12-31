@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="Pratix.io">
+  <title>Free Retirement Savings Calculator</title>
+  <meta name="description" content="Estimate your retirement fund, inflation-adjusted balance and monthly income. Explore savings scenarios with a 4% withdrawal rule, all in your browser.">
+  <link rel="canonical" href="https://www.pratix.io/en/retirement-savings-calculator">
+  <link rel="alternate" hreflang="en" href="https://www.pratix.io/en/retirement-savings-calculator">
+  <link rel="alternate" hreflang="tr" href="https://www.pratix.io/tr/emeklilik-tasarrufu-hesaplayici">
+  <link rel="alternate" hreflang="de" href="https://www.pratix.io/de/altersvorsorge-rechner">
+  <link rel="alternate" hreflang="fr" href="https://www.pratix.io/fr/calculateur-epargne-retraite">
+  <link rel="alternate" hreflang="es" href="https://www.pratix.io/es/calculadora-ahorro-jubilacion">
+  <link rel="alternate" hreflang="it" href="https://www.pratix.io/it/calcolatore-risparmio-pensione">
+  <link rel="alternate" hreflang="nl" href="https://www.pratix.io/nl/pensioenspaar-calculator">
+  <link rel="alternate" hreflang="sv" href="https://www.pratix.io/sv/pensionsspar-kalkylator">
+  <link rel="alternate" hreflang="da" href="https://www.pratix.io/da/pensionsopsparing-beregner">
+  <link rel="alternate" hreflang="no" href="https://www.pratix.io/no/pensjonssparing-kalkulator">
+  <link rel="alternate" hreflang="fi" href="https://www.pratix.io/fi/elakesaastolaskuri">
+  <link rel="alternate" hreflang="zh" href="https://www.pratix.io/zh/tuixiu-chuxu-jisuanqi">
+  <link rel="alternate" hreflang="pt" href="https://www.pratix.io/pt/calculadora-poupanca-reforma">
+  <link rel="alternate" hreflang="x-default" href="https://www.pratix.io/en/retirement-savings-calculator">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pratix.io">
+  <meta property="og:title" content="Free Retirement Savings Calculator">
+  <meta property="og:description" content="Estimate your retirement fund, inflation-adjusted balance and monthly income. Explore savings scenarios with a 4% withdrawal rule, all in your browser.">
+  <meta property="og:url" content="https://www.pratix.io/en/retirement-savings-calculator">
+  <meta property="og:locale" content="en">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Free Retirement Savings Calculator">
+  <meta name="twitter:description" content="Estimate your retirement fund, inflation-adjusted balance and monthly income. Explore savings scenarios with a 4% withdrawal rule, all in your browser.">
+  <script type="application/ld+json" data-seo-jsonld="true">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Retirement Savings Calculator","description":"Estimate your retirement fund, inflation-adjusted balance and monthly income. Explore savings scenarios with a 4% withdrawal rule, all in your browser.","url":"https://www.pratix.io/en/retirement-savings-calculator","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript. Requires HTML5.","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Pratix.io","url":"https://www.pratix.io/"}}</script>
+  <script type="application/ld+json" data-faq-jsonld="true">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What return should I enter?","acceptedAnswer":{"@type":"Answer","text":"There is no guaranteed return. For a long-term illustration, try a few rates above and below your own assumption. The tool compounds the annual return monthly, so 6% means approximately 0.5% a month before contributions. Historical market returns are not a forecast."}},{"@type":"Question","name":"Why is the inflation-adjusted balance lower?","acceptedAnswer":{"@type":"Answer","text":"Inflation reduces how much a future balance can buy. A dollar today and a dollar at retirement are not equivalent. We divide the projected fund by (1 + inflation)^years, so the today's-money figure uses current purchasing power. Actual inflation may vary."}},{"@type":"Question","name":"What does a 4% withdrawal rule mean?","acceptedAnswer":{"@type":"Answer","text":"A common illustration says you may withdraw 4% of the fund in the first retirement year. Here that annual amount is divided by 12. The rate is adjustable, but it is not a guarantee for every retirement length, investment mix or tax situation. Taxes, healthcare costs and state pensions are not modelled."}},{"@type":"Question","name":"How do you calculate monthly income?","acceptedAnswer":{"@type":"Answer","text":"Multiply the nominal fund at retirement by your annual withdrawal rate and divide by 12. For example, a $500,000 fund at 4% gives $20,000 a year, or approximately $1,667 a month before taxes. The today's-money income uses the same calculation on the inflation-adjusted fund."}},{"@type":"Question","name":"What happens if my retirement age equals my current age?","acceptedAnswer":{"@type":"Answer","text":"The tool shows your current savings, with no additional years of growth or monthly contributions. Monthly income uses your withdrawal rate on that starting balance. Enter an older retirement age to model contributions and growth, as long as both ages are within the supported range."}}]}</script>
+  <link rel="stylesheet" href="/tools/local-tools/pratix-tool-kit.css">
+  <style>
+    .field input[type="number"]{font-variant-numeric:tabular-nums}.summary{white-space:pre-wrap;word-break:break-word;font:12px/1.65 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#344054;margin:0}.chart{display:block;width:100%;height:auto;background:#fbfcfe}.legend{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 0;font-size:11px;color:#475467}.legend i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:5px}.interpretation{font-size:13px;color:#344054;background:#eff6ff;padding:12px;border-radius:11px;border:1px solid #dbe7ff;margin:14px 0}.disclaimer{font-size:11px;color:#667085;margin:12px 0 0}.disclaimer b{color:#475467}.result-box table th:nth-child(n+3),.result-box table td:nth-child(n+3){text-align:right;white-space:nowrap}.result-box summary{cursor:pointer;font-size:12px;font-weight:750;padding:10px 12px}.result-box details[open] summary{border-bottom:1px solid var(--line)}.result-box .table-wrap{overflow:auto;max-height:420px}.result-box table{margin:0}.stats strong{overflow-wrap:anywhere;font-size:16px}@media(max-width:560px){.legend{gap:8px}}
+  </style>
+</head>
+<body data-pratix-tool="retirement-savings-calculator">
+<header class="top"><div class="wrap topin"><a class="brand" href="/" aria-label="Pratix.io"><span class="brand-mark" aria-hidden="true">P</span><span>Pratix.io</span></a><nav class="nav"><a href="/">All Pratix tools</a><label for="siteLanguage">Language</label><select id="siteLanguage" aria-label="Language"><option value="en" selected>English (EN)</option><option value="tr">Türkçe (TR)</option><option value="de">Deutsch (DE)</option><option value="fr">Français (FR)</option><option value="es">Español (ES)</option><option value="it">Italiano (IT)</option><option value="nl">Nederlands (NL)</option><option value="sv">Svenska (SV)</option><option value="da">Dansk (DA)</option><option value="no">Norsk (NO)</option><option value="fi">Suomi (FI)</option><option value="zh">中文 (ZH)</option><option value="pt">Português (PT)</option></select></nav></div></header>
+<main class="wrap">
+  <section class="hero"><div class="kicker">Free retirement planning helper</div><h1>Retirement Savings Calculator</h1><p>See how your savings and monthly contributions could grow by retirement. Compare today&#39;s money with future purchasing power and estimate a sustainable monthly income.</p></section>
+  <div class="ad-slot" aria-label="Reserved space for a discreet ad">Reserved space for a discreet ad</div>
+  <p class="local-note">Your inputs are calculated in this browser tab and are not uploaded to Pratix.io. Pratix.io uses standard site analytics to understand page usage.</p>
+  <section class="workspace">
+    <article class="panel"><div class="panel-head"><h2>Your retirement plan</h2><div class="actions" style="margin:0"><button class="btn secondary" type="button" id="sampleBtn">Load sample</button><button class="btn ghost" type="button" id="resetBtn">Reset</button></div></div><div class="panel-body">
+      <div class="two">
+        <label class="field"><span for="currentAge">Current age</span><input id="currentAge" type="number" value="30" min="0" max="130" step="1" required inputmode="numeric"></label>
+        <label class="field"><span for="retirementAge">Retirement age</span><input id="retirementAge" type="number" value="65" min="0" max="130" step="1" required inputmode="numeric"></label>
+      </div>
+      <label class="field"><span for="currency">Currency</span><select id="currency"><option value="USD">USD — US Dollar</option><option value="EUR">EUR — Euro</option><option value="GBP">GBP — British Pound</option><option value="TRY">TRY — Turkish Lira</option><option value="CAD">CAD — Canadian Dollar</option><option value="AUD">AUD — Australian Dollar</option><option value="JPY">JPY — Japanese Yen</option><option value="CHF">CHF — Swiss Franc</option></select></label>
+      <label class="field"><span for="currentSavings">Current savings</span><input id="currentSavings" type="number" value="0" min="0" step="any" required inputmode="decimal"></label>
+      <label class="field"><span for="monthlyContribution">Monthly contribution</span><input id="monthlyContribution" type="number" value="300" min="0" step="any" required inputmode="decimal"></label>
+      <div class="two">
+        <label class="field"><span for="annualReturn">Expected annual return (%)</span><input id="annualReturn" type="number" value="6" min="-20" max="20" step="any" required inputmode="decimal"></label>
+        <label class="field"><span for="inflationRate">Inflation rate (%)</span><input id="inflationRate" type="number" value="2" min="-10" max="30" step="any" required inputmode="decimal"></label>
+      </div>
+      <label class="field"><span for="withdrawalRate">Annual withdrawal rate (%)</span><input id="withdrawalRate" type="number" value="4" min="0.1" max="20" step="any" required inputmode="decimal"><small>Adjust the 4% starting point to compare different spending rules.</small></label>
+      <p id="status" class="notice error" role="status" aria-live="polite"></p>
+      <p class="disclaimer"><b>Estimates only, not financial advice. Taxes and state pensions are not modelled.</b> Estimates only, not financial advice. Taxes and state pensions are not modelled.</p>
+    </div></article>
+    <article class="panel"><div class="panel-head"><h2>Your estimated retirement fund</h2><button class="btn" type="button" id="copyBtn" disabled>Copy summary</button></div><div class="panel-body">
+      <div class="stats">
+        <div class="stat"><span>Years to retirement</span><strong id="stYears">—</strong></div>
+        <div class="stat good"><span>Fund at retirement</span><strong id="stNominal">—</strong></div>
+        <div class="stat"><span>In today&#39;s money</span><strong id="stReal">—</strong></div>
+        <div class="stat"><span id="incomeLabel">Monthly income ({rate}% rule)</span><strong id="stIncome">—</strong></div>
+        <div class="stat"><span>Today&#39;s-money income</span><strong id="stRealIncome">—</strong></div>
+      </div>
+      <p class="small">Monthly income is shown for the first retirement year. Both balances use the same purchasing power basis: today&#39;s-money values have been adjusted for inflation.</p>
+      <p id="interpretation" class="interpretation" aria-live="polite"></p>
+      <h3 style="font-size:13px;margin:16px 0 8px">Balance growth</h3>
+      <p class="small">Hover over or tap a point on the blue line to see its age and values.</p>
+      <div id="chart" role="img"></div>
+      <div class="legend"><span><i style="background:#2563eb"></i>Fund at retirement</span><span><i style="background:#087443;border-top:2px dashed #087443"></i>In today&#39;s money</span></div>
+      <div class="result-box" style="margin-top:14px"><details id="yearDetails"><summary id="tableToggle">View year-by-year growth to age {age}</summary><div class="table-wrap"><table class="data"><thead><tr><th>Year</th><th>Age</th><th>Total contributions</th><th>Investment growth</th><th>End-of-year fund</th><th>End-of-year, today&#39;s money</th></tr></thead><tbody id="scheduleBody"></tbody></table></div></details></div>
+    </div></article>
+  </section>
+  <section class="seo-section"><h2>How retirement savings are calculated</h2><p class="prose">Start with your age and savings, add monthly contributions, and apply the expected return every month. Contributions are added at the end of each month. Compounding means that returns earn returns too. &quot;Fund at retirement&quot; is nominal future money. &quot;In today&#39;s money&quot; divides that balance by the compounded inflation factor, showing what it would buy at today&#39;s prices. Monthly income is the annual fund multiplied by your withdrawal rate, divided by 12. A 4% rule is a planning starting point, not a guarantee.</p><h2>Example retirement scenarios</h2><p class="prose">Assume $0 starting savings, retirement at 65, 6% annual return, 2% inflation and monthly compounding. These are hypothetical comparisons, not promises.</p>
+    <div class="result-box" style="max-height:none"><table class="data"><thead><tr><th>Starting age</th><th>Monthly contribution</th><th>Fund at 65</th><th>At 65, in today&#39;s money</th></tr></thead><tbody id="exampleBody"></tbody></table></div>
+    <h2>Privacy</h2><p class="prose">All calculations run in this browser tab. Your age, balances and contributions are not uploaded to Pratix.io or stored in an account or database. Refreshing or closing the page clears your inputs. Pratix.io uses standard site analytics to understand page usage.</p><h2>Making your retirement plan more resilient</h2><p class="prose">Start early: more years of compounding can help even small contributions grow. If your employer offers matching contributions, contribute at least enough to receive the full match. Keep investment fees low and choose a suitable mix of investments rather than chasing the highest headline return. Review your plan regularly and build an emergency fund before increasing contributions.</p></section>
+  <section class="faq"><h2>Retirement savings FAQ</h2><div>
+      <details><summary>What return should I enter?</summary><p>There is no guaranteed return. For a long-term illustration, try a few rates above and below your own assumption. The tool compounds the annual return monthly, so 6% means approximately 0.5% a month before contributions. Historical market returns are not a forecast.</p></details>
+      <details><summary>Why is the inflation-adjusted balance lower?</summary><p>Inflation reduces how much a future balance can buy. A dollar today and a dollar at retirement are not equivalent. We divide the projected fund by (1 + inflation)^years, so the today&#39;s-money figure uses current purchasing power. Actual inflation may vary.</p></details>
+      <details><summary>What does a 4% withdrawal rule mean?</summary><p>A common illustration says you may withdraw 4% of the fund in the first retirement year. Here that annual amount is divided by 12. The rate is adjustable, but it is not a guarantee for every retirement length, investment mix or tax situation. Taxes, healthcare costs and state pensions are not modelled.</p></details>
+      <details><summary>How do you calculate monthly income?</summary><p>Multiply the nominal fund at retirement by your annual withdrawal rate and divide by 12. For example, a $500,000 fund at 4% gives $20,000 a year, or approximately $1,667 a month before taxes. The today&#39;s-money income uses the same calculation on the inflation-adjusted fund.</p></details>
+      <details><summary>What happens if my retirement age equals my current age?</summary><p>The tool shows your current savings, with no additional years of growth or monthly contributions. Monthly income uses your withdrawal rate on that starting balance. Enter an older retirement age to model contributions and growth, as long as both ages are within the supported range.</p></details>
+  </div></section>
+  <div class="ad-slot" aria-label="Reserved space for a discreet ad">Reserved space for a discreet ad</div>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/">Pratix.io</a><p>Free browser tool by Pratix.io. Your inputs stay in this tab; standard site analytics may record page visits.</p></div></footer>
+<script type="application/json" id="toolCopy">{"pageTitle":"Free Retirement Savings Calculator","metaDescription":"Estimate your retirement fund, inflation-adjusted balance and monthly income. Explore savings scenarios with a 4% withdrawal rule, all in your browser.","allTools":"All Pratix tools","languageLabel":"Language","heroKicker":"Free retirement planning helper","heroTitle":"Retirement Savings Calculator","heroDesc":"See how your savings and monthly contributions could grow by retirement. Compare today's money with future purchasing power and estimate a sustainable monthly income.","adLabel":"Reserved space for a discreet ad","localNotice":"Your inputs are calculated in this browser tab and are not uploaded to Pratix.io. Pratix.io uses standard site analytics to understand page usage.","calculatorTitle":"Your retirement plan","sampleBtn":"Load sample","resetBtn":"Reset","currentAge":"Current age","retirementAge":"Retirement age","currencyLabel":"Currency","currentSavings":"Current savings","monthlyContribution":"Monthly contribution","annualReturn":"Expected annual return (%)","inflationRate":"Inflation rate (%)","withdrawalRate":"Annual withdrawal rate (%)","withdrawalHint":"Adjust the 4% starting point to compare different spending rules.","disclaimerLabel":"Estimates only, not financial advice. Taxes and state pensions are not modelled.","disclaimer":"Estimates only, not financial advice. Taxes and state pensions are not modelled.","resultsTitle":"Your estimated retirement fund","copyBtn":"Copy summary","yearsToRetirement":"Years to retirement","nominalBalance":"Fund at retirement","todayMoney":"In today's money","monthlyIncome":"Monthly income ({rate}% rule)","realMonthlyIncome":"Today's-money income","monthlyNote":"Monthly income is shown for the first retirement year. Both balances use the same purchasing power basis: today's-money values have been adjusted for inflation.","chartTitle":"Balance growth","chartHint":"Hover over or tap a point on the blue line to see its age and values.","tableToggle":"View year-by-year growth to age {age}","year":"Year","age":"Age","contributions":"Total contributions","growth":"Investment growth","endingNominal":"End-of-year fund","endingReal":"End-of-year, today's money","howTitle":"How retirement savings are calculated","howBody":"Start with your age and savings, add monthly contributions, and apply the expected return every month. Contributions are added at the end of each month. Compounding means that returns earn returns too. \"Fund at retirement\" is nominal future money. \"In today's money\" divides that balance by the compounded inflation factor, showing what it would buy at today's prices. Monthly income is the annual fund multiplied by your withdrawal rate, divided by 12. A 4% rule is a planning starting point, not a guarantee.","exampleTitle":"Example retirement scenarios","exampleIntro":"Assume $0 starting savings, retirement at 65, 6% annual return, 2% inflation and monthly compounding. These are hypothetical comparisons, not promises.","exampleColumnAge":"Starting age","exampleColumnMonthly":"Monthly contribution","exampleColumnNominal":"Fund at 65","exampleColumnToday":"At 65, in today's money","example1Age":"Age 30","example1Monthly":"$100/month","example2Age":"Age 40","example2Monthly":"$300/month","example3Age":"Age 50","example3Monthly":"$600/month","privacyTitle":"Privacy","privacyBody":"All calculations run in this browser tab. Your age, balances and contributions are not uploaded to Pratix.io or stored in an account or database. Refreshing or closing the page clears your inputs. Pratix.io uses standard site analytics to understand page usage.","tipsTitle":"Making your retirement plan more resilient","tipsBody":"Start early: more years of compounding can help even small contributions grow. If your employer offers matching contributions, contribute at least enough to receive the full match. Keep investment fees low and choose a suitable mix of investments rather than chasing the highest headline return. Review your plan regularly and build an emergency fund before increasing contributions.","faqTitle":"Retirement savings FAQ","footer":"Free browser tool by Pratix.io. Your inputs stay in this tab; standard site analytics may record page visits.","invalidNumber":"Enter a number within the allowed range.","retirementAgeInvalid":"Retirement age must be at or after your current age.","interpretation":"At {age}, you could have {nominal} in future money, or {today} in today's money. A {rate}% annual withdrawal rule suggests about {income} a month in future money, or {realIncome} a month in today's money.","copied":"Summary copied.","chartPoint":"Age {age}: {amount} in future money, or {today} in today's money.","faqQ1":"What return should I enter?","faqA1":"There is no guaranteed return. For a long-term illustration, try a few rates above and below your own assumption. The tool compounds the annual return monthly, so 6% means approximately 0.5% a month before contributions. Historical market returns are not a forecast.","faqQ2":"Why is the inflation-adjusted balance lower?","faqA2":"Inflation reduces how much a future balance can buy. A dollar today and a dollar at retirement are not equivalent. We divide the projected fund by (1 + inflation)^years, so the today's-money figure uses current purchasing power. Actual inflation may vary.","faqQ3":"What does a 4% withdrawal rule mean?","faqA3":"A common illustration says you may withdraw 4% of the fund in the first retirement year. Here that annual amount is divided by 12. The rate is adjustable, but it is not a guarantee for every retirement length, investment mix or tax situation. Taxes, healthcare costs and state pensions are not modelled.","faqQ4":"How do you calculate monthly income?","faqA4":"Multiply the nominal fund at retirement by your annual withdrawal rate and divide by 12. For example, a $500,000 fund at 4% gives $20,000 a year, or approximately $1,667 a month before taxes. The today's-money income uses the same calculation on the inflation-adjusted fund.","faqQ5":"What happens if my retirement age equals my current age?","faqA5":"The tool shows your current savings, with no additional years of growth or monthly contributions. Monthly income uses your withdrawal rate on that starting balance. Enter an older retirement age to model contributions and growth, as long as both ages are within the supported range.","summary":"Retirement savings estimate\nAge: {age}\nYears to retirement: {years}\nMonthly contribution: {contribution}\nExpected annual return: {returnRate}%\nInflation: {inflation}%\nFund at retirement: {nominal}\nToday's-money balance: {today}\nWithdrawal rate: {rate}% per year\nMonthly income: {income}\nMonthly income in today's money: {realIncome}\nCurrency: {currency}"}</script>
+<script>
+(()=>{
+  'use strict';
+  const T=JSON.parse(document.getElementById('toolCopy').textContent);
+  const $=id=>document.getElementById(id);
+  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const fields=['currentAge','retirementAge','currentSavings','monthlyContribution','annualReturn','inflationRate','withdrawalRate'];
+  const defaults={currentAge:30,retirementAge:65,currentSavings:0,monthlyContribution:300,annualReturn:6,inflationRate:2,withdrawalRate:4,currency:'USD'};
+  const numberFormat=new Intl.NumberFormat(document.documentElement.lang,{maximumFractionDigits:0});
+  const decimalFormat=new Intl.NumberFormat(document.documentElement.lang,{maximumFractionDigits:1});
+  const compactFormat=new Intl.NumberFormat(document.documentElement.lang,{notation:'compact',maximumFractionDigits:1});
+  let formatter;
+  try{formatter=new Intl.NumberFormat(document.documentElement.lang,{style:'currency',currency:defaults.currency,maximumFractionDigits:2})}catch{formatter=new Intl.NumberFormat('en',{style:'currency',currency:'USD'})}
+  const money=v=>esc(formatter.format(v));
+  const compact=v=>esc(compactFormat.format(v));
+  const whole=v=>esc(numberFormat.format(v));
+  const fill=(text,values)=>Object.entries(values).reduce((result,[key,value])=>result.replaceAll(`{${key}}`,String(value)),text);
+  const pt=(v,scale)=>`${(v*scale).toFixed(2)},${(240-v*scale).toFixed(2)}`;
+
+  function calculate(values){
+    const annual=values.annualReturn/100,inflation=values.inflationRate/100,monthlyRate=annual/12;
+    const months=Math.round((values.retirementAge-values.currentAge)*12);
+    const rows=[{month:0,age:values.currentAge,nominal:values.currentSavings,real:values.currentSavings,contributions:values.currentSavings,growth:0}];
+    let nominal=values.currentSavings,contributions=values.currentSavings;
+    for(let month=1;month<=months;month++){
+      nominal=nominal*(1+monthlyRate)+values.monthlyContribution;
+      contributions+=values.monthlyContribution;
+      if(month%12===0||month===months){
+        const elapsed=month/12;
+        rows.push({month,age:values.currentAge+elapsed,nominal,real:nominal/((1+inflation)**elapsed),contributions,growth:nominal-contributions});
+      }
+    }
+    const annualIncome=nominal*values.withdrawalRate/100;
+    const inflationFactor=(1+inflation)**(months/12);
+    return {months,rows,contributions,nominal,real:nominal/inflationFactor,annualIncome,income:annualIncome/12,realIncome:annualIncome/12/inflationFactor};
+  }
+
+  function readValues(){
+    const values={currency:$('currency').value};
+    for(const id of fields){
+      const raw=String($(id).value).trim(),value=Number(raw);
+      if(!raw||!Number.isFinite(value))return {error:T.invalidNumber};
+      values[id]=value;
+      $(id).setAttribute('aria-invalid','false');
+    }
+    const error=(id,message)=>{$(id).setAttribute('aria-invalid','true');return {error:message}};
+    if(values.currentAge<0||values.currentAge>130)return error('currentAge',T.invalidNumber);
+    if(values.retirementAge>130)return error('retirementAge',T.invalidNumber);
+    if(values.retirementAge<values.currentAge)return error('retirementAge',T.retirementAgeInvalid);
+    if(values.currentSavings<0||values.monthlyContribution<0)return error(values.currentSavings<0?'currentSavings':'monthlyContribution',T.invalidNumber);
+    if(values.currentSavings>1e12||values.monthlyContribution>1e12)return error('monthlyContribution',T.invalidNumber);
+    if(values.annualReturn<-20||values.annualReturn>20)return error('annualReturn',T.invalidNumber);
+    if(values.inflationRate<-10||values.inflationRate>30)return error('inflationRate',T.invalidNumber);
+    if(values.withdrawalRate<0.1||values.withdrawalRate>20)return error('withdrawalRate',T.invalidNumber);
+    return {values};
+  }
+
+  function chart(result,values){
+    const width=640,height=250,left=62,right=16,top=16,bottom=32;
+    const maximum=Math.max(...result.rows.map(row=>row.nominal),0);
+    const yMax=maximum>0?maximum:1;
+    const x=month=>left+(width-left-right)*(result.months?month/result.months:0);
+    const y=value=>top+(height-top-bottom)*(1-value/yMax);
+    const line=key=>result.rows.map(row=>`${x(row.month)},${y(row[key])}`).join(' ');
+    let marks='';
+    for(let i=0;i<=4;i++){
+      const value=yMax*(1-i/4),cy=y(value);
+      marks+=`<line x1="${left}" y1="${cy}" x2="${width-right}" y2="${cy}" stroke="#e5e7eb" stroke-width="1"/><text x="${left-8}" y="${cy+4}" text-anchor="end" font-size="10" fill="#667085">${compact(value)}</text>`;
+    }
+    const xTicks=result.months?[...new Set([0,Math.round(result.months/2),result.months])]:[0];
+    const axis=xTicks.map(month=>`<text x="${x(month)}" y="${height-9}" text-anchor="${month===0?'start':'middle'}" font-size="10" fill="#667085">${whole(values.currentAge+month/12)}</text>`).join('');
+    const points=result.rows.map(row=>`<circle cx="${x(row.month)}" cy="${y(row.nominal)}" r="2.5" fill="#2563eb"><title>${esc(fill(T.chartPoint,{age:whole(row.age),amount:formatter.format(row.nominal),today:formatter.format(row.real)}))}</title></circle>`).join('');
+    $('chart').innerHTML=`<svg class="chart" viewBox="0 0 ${width} ${height}" aria-label="${esc(T.chartTitle)}"><polyline points="${line('real')}" fill="none" stroke="#087443" stroke-width="2" stroke-dasharray="6 5"/><polyline points="${line('nominal')}" fill="none" stroke="#2563eb" stroke-width="3"/>${points}${marks}${axis}<line x1="${left}" y1="${top}" x2="${left}" y2="${height-bottom}" stroke="#98a2b3"/><line x1="${left}" y1="${height-bottom}" x2="${width-right}" y2="${height-bottom}" stroke="#98a2b3"/></svg>`;
+  }
+
+  function render(){
+    const parsed=readValues();
+    if(parsed.error){$('status').textContent=parsed.error;$('copyBtn').disabled=true;$('interpretation').textContent='';for(const id of ['stYears','stNominal','stReal','stIncome','stRealIncome'])$(id).textContent='—';$('chart').innerHTML='';$('scheduleBody').innerHTML='';$('tableToggle').textContent=T.tableToggle;return}
+    const values=parsed.values;
+    $('status').textContent='';
+    try{formatter=new Intl.NumberFormat(document.documentElement.lang,{style:'currency',currency:values.currency,maximumFractionDigits:2})}catch{formatter=new Intl.NumberFormat('en',{style:'currency',currency:'USD'})}
+    const result=calculate(values);
+    $('stYears').textContent=whole(result.months/12);
+    $('stNominal').textContent=money(result.nominal);
+    $('stReal').textContent=money(result.real);
+    $('stIncome').textContent=money(result.income);
+    $('stRealIncome').textContent=money(result.realIncome);
+    $('incomeLabel').textContent=fill(T.monthlyIncome,{rate:decimalFormat.format(values.withdrawalRate)});
+    $('interpretation').textContent=fill(T.interpretation,{age:whole(values.retirementAge),nominal:formatter.format(result.nominal),today:formatter.format(result.real),income:formatter.format(result.income),realIncome:formatter.format(result.realIncome),rate:decimalFormat.format(values.withdrawalRate)});
+    $('tableToggle').textContent=fill(T.tableToggle,{age:whole(values.retirementAge)});
+    $('scheduleBody').innerHTML=result.rows.map(row=>`<tr><td>${whole(2027+row.month/12)}</td><td>${whole(row.age)}</td><td>${money(row.contributions)}</td><td>${money(row.growth)}</td><td>${money(row.nominal)}</td><td>${money(row.real)}</td></tr>`).join('');
+    chart(result,values);
+    $('copyBtn').disabled=false;
+    $('copyBtn').onclick=async()=>{
+      const summary=fill(T.summary,{currency:values.currency,age:whole(values.retirementAge),years:whole(result.months/12),contribution:formatter.format(values.monthlyContribution),returnRate:decimalFormat.format(values.annualReturn),inflation:decimalFormat.format(values.inflationRate),nominal:formatter.format(result.nominal),today:formatter.format(result.real),rate:decimalFormat.format(values.withdrawalRate),income:formatter.format(result.income),realIncome:formatter.format(result.realIncome)});
+      if(await copyText(`${summary}\n\n${T.disclaimer}`))$('status').textContent=T.copied;
+    };
+  }
+
+  async function copyText(text){
+    try{await navigator.clipboard.writeText(text);return true}
+    catch{const area=document.createElement('textarea');area.value=text;area.style.position='fixed';area.style.opacity='0';document.body.append(area);area.select();const ok=document.execCommand('copy');area.remove();return ok}
+  }
+
+  function examples(){
+    $('exampleBody').innerHTML=[[T.example1Age,30,T.example1Monthly,100],[T.example2Age,40,T.example2Monthly,300],[T.example3Age,50,T.example3Monthly,600]].map(([age,current,monthly,amount])=>{
+      const result=calculate({currentAge:current,retirementAge:65,currentSavings:0,monthlyContribution:amount,annualReturn:6,inflationRate:2,withdrawalRate:4});
+      return `<tr><td>${esc(age)}</td><td>${esc(monthly)}</td><td>${money(result.nominal)}</td><td>${money(result.real)}</td></tr>`;
+    }).join('');
+  }
+
+  function init(){
+    for(const id of fields)$(id).addEventListener('input',render);
+    $('currency').addEventListener('change',render);
+    $('resetBtn').addEventListener('click',()=>{for(const [id,value] of Object.entries(defaults))$(id).value=value;render()});
+    $('sampleBtn').addEventListener('click',()=>{for(const [id,value] of Object.entries(defaults))$(id).value=value;render()});
+    examples();render();
+  }
+  init();
+})();
+</script>
+<script type="application/json" id="localizedRoutes">{"en":"retirement-savings-calculator","tr":"emeklilik-tasarrufu-hesaplayici","de":"altersvorsorge-rechner","fr":"calculateur-epargne-retraite","es":"calculadora-ahorro-jubilacion","it":"calcolatore-risparmio-pensione","nl":"pensioenspaar-calculator","sv":"pensionsspar-kalkylator","da":"pensionsopsparing-beregner","no":"pensjonssparing-kalkulator","fi":"elakesaastolaskuri","zh":"tuixiu-chuxu-jisuanqi","pt":"calculadora-poupanca-reforma"}</script>
+</body>
+</html>
