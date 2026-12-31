@@ -102,8 +102,8 @@
   const NUMBER_LOCALES={en:'en-US',tr:'tr-TR',de:'de-DE',fr:'fr-FR',es:'es-ES',it:'it-IT',nl:'nl-NL',sv:'sv-SE',da:'da-DK',no:'nb-NO',fi:'fi-FI',zh:'zh-CN',pt:'pt-PT'};
   const DEFAULT={currency:'USD',price:35000,down:5000,trade:3000,tax:7.5,fees:500,term:60,apr:6.5,extra:0};
   let scheduleView='full',scheduleRows=[],result=null;
-  const number=n=>Number(String(n).replace(',','.'));
-  function input(){return {currency:$('currency').value,price:number($('price').value),down:number($('down').value),trade:number($('trade').value),tax:number($('tax').value),fees:number($('fees').value),term:Number($('term').value),apr:number($('apr').value),extra:number($('extra').value)}}
+  const number=n=>{const v=Number(String(n??'').replace(',','.'));return Number.isFinite(v)?v:0};
+  function input(){return {currency:$('currency').value,price:number($('price').value),down:number($('down').value),trade:number($('trade').value),tax:number($('tax').value),fees:number($('fees').value),term:Number($('term').value)||60,apr:number($('apr').value),extra:number($('extra').value)}}
   function valid(a){return [a.price,a.down,a.trade,a.fees,a.term,a.apr,a.extra].every(Number.isFinite)&&a.price>=0&&a.price<=100000000&&a.down>=0&&a.down<=100000000&&a.trade>=0&&a.trade<=100000000&&a.fees>=0&&a.fees<=100000000&&a.tax>=0&&a.tax<=100&&a.apr>=0&&a.apr<=100&&a.extra>=0&&a.extra<=100000000&&[24,36,48,60,72,84].includes(a.term)}
   function money(n){if(!Number.isFinite(n))return '–';try{return new Intl.NumberFormat(NUMBER_LOCALES[LANG]||'en-US',{style:'currency',currency:$('currency').value,minimumFractionDigits:2,maximumFractionDigits:2}).format(n)}catch{return `${n.toFixed(2)} ${$('currency').value}`}}
   function percent(n){return new Intl.NumberFormat(NUMBER_LOCALES[LANG]||'en-US',{maximumFractionDigits:2}).format(n)}
