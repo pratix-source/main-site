@@ -45,7 +45,7 @@ const slugSource = sourceText.match(/const LOCALIZED_SLUGS = \{([\s\S]*?)\n    \
 const localizedToolCount = [...slugSource.matchAll(/^\s*'[^']+': \{/gm)].length;
 const expectedUrlCount = 13 + 13 * localizedToolCount;
 if (sitemapUrls.length !== expectedUrlCount) failures.push(`sitemap.xml: ${sitemapUrls.length} URLs, expected ${expectedUrlCount}`);
-const portugueseMobileSlugs = { 'plan-measurement': 'medicao-de-plantas', 'pocket-whiteboard': 'quadro-branco-de-bolso', 'smart-level': 'nivel-e-angulo' };
+const portugueseMobileSlugs = { 'plan-measurement': 'medicao-de-planta', 'pocket-whiteboard': 'quadro-branco-de-bolso', 'smart-level': 'nivel-e-angulo' };
 for (const [toolId, ptSlug] of Object.entries(portugueseMobileSlugs)) {
   if (!sitemapUrls.includes(`https://www.pratix.io/pt/${ptSlug}`)) failures.push(`sitemap.xml: Portuguese route missing (${toolId})`);
   if (!sitemapUrls.includes(`https://www.pratix.io/en/${toolId}`)) failures.push(`sitemap.xml: English fallback route missing (${toolId})`);

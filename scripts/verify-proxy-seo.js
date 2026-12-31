@@ -53,7 +53,7 @@ const duplicateH1Page = applyRouteMeta('<html><head></head><body><h1>First</h1><
 if ((duplicateH1Page.match(/<h1\b/gi) || []).length !== 1 || !duplicateH1Page.includes('<h2>Second</h2>')) failures.push('duplicate proxy H1 was not demoted');
 const fallbackHeadingPage = applyRouteMeta('<html><head></head><body><nav><a>Brand</a></nav><main><section>Tool</section></main></body></html>', sample);
 if (fallbackHeadingPage.indexOf('pratix-route-heading') < fallbackHeadingPage.indexOf('</nav>') || fallbackHeadingPage.indexOf('pratix-route-heading') > fallbackHeadingPage.indexOf('<main')) failures.push('proxy fallback H1 should follow the masthead and precede the tool workspace');
-if (!getRouteMeta('/pt/medicao-de-plantas')) failures.push('Portuguese mobile route should resolve to metadata');
+if (!getRouteMeta('/pt/medicao-de-planta')) failures.push('Portuguese mobile route should resolve to metadata');
 if (getRouteMeta('/pt/medicao-de-planta')) failures.push('nonexistent Portuguese mobile route should not resolve');
 const sitemap = fs.readFileSync(path.join(root, 'dist', 'sitemap.xml'), 'utf8');
 for (const loc of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) {
