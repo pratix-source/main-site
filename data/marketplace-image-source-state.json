@@ -1,54 +1,7 @@
 {
   "schema_version": 1,
-  "last_scanned_utc": "2026-12-15T22:13:44+00:00",
+  "last_scanned_utc": "2027-01-01T14:37:36+00:00",
   "sources": {
-    "https://developer.octopia-io.net/api-reference/product-management/": {
-      "url": "https://developer.octopia-io.net/api-reference/product-management/",
-      "profiles": [
-        "cdiscount-fr"
-      ],
-      "status": 200,
-      "final_url": "https://developer.octopia-io.net/api-reference/product-management/",
-      "content_type": "text/html",
-      "title": "Product management – Octopia API documentation",
-      "sha256": "236311a4769906c06472a107bba5d436e74cdd7de5c8ba23fb49ff2801f6c539",
-      "text_chars": 87011,
-      "readable": true,
-      "truncated": false,
-      "snippets": [
-        "— The incident that started on 30/11/2026 at 22:10 CET has been resolved.",
-        "HTTPS, 500 × 500 https://….jpeg",
-        "\"2022-01-14T07:35:19.0000000+00:00\" \"updatedAt\"",
-        "\"2021-03-28T08:32:30.0000000+00:00\" \"integratedProductId\"",
-        "\"2022-05-24T07:38:39.0000000+00:00\" \"submissionType\"",
-        "\"2021-03-28T08:32:30.125Z\" \"https://static.education.francetv.fr/media/img/hd/img.gif\"",
-        "\"2021-03-28T08:32:30.125Z\" \"category\"",
-        "\"2021-03-28T08:32:30.0000000+00:00\" } ] } ],",
-        "\"2021-03-28T08:32:30.125Z\" \"createdAt\"",
-        "\"2022-01-14T07:35:19.045Z\" \"expireAt\"",
-        "\"2022-01-14T07:35:19.045Z\" \"sellers\"",
-        "To be able to sell a product, all mandatory data must be filled in correctly ("
-      ],
-      "error": ""
-    },
-    "https://developer.alibaba.com/support/announcementDetail.htm?source=search&id=25721": {
-      "url": "https://developer.alibaba.com/support/announcementDetail.htm?source=search&id=25721",
-      "profiles": [
-        "taobao-cn"
-      ],
-      "status": 200,
-      "final_url": "https://developer.alibaba.com/support/announcementDetail.htm?source=search&id=25721",
-      "content_type": "text/html",
-      "title": "淘宝开放平台 - 支持中心",
-      "sha256": "17486224fac134418e18c10f26b0dacbd6fdb31d12c3bf055cd6df3adff864f2",
-      "text_chars": 1030,
-      "readable": true,
-      "truncated": false,
-      "snippets": [
-        "发布于: 2024-01-26 16:38:01 为降低卖家作图成本，帮助卖家提升详情主图展示效率，同时为了防止卖家因图片尺寸误上传而影响商品转化，商品发布端将在主图区域为卖家提供尺寸校验能力。"
-      ],
-      "error": ""
-    },
     "https://developers.trendyol.com/v2.0/docs/product-create-v2": {
       "url": "https://developers.trendyol.com/v2.0/docs/product-create-v2",
       "profiles": [
@@ -106,6 +59,53 @@
       ],
       "error": ""
     },
+    "https://developer.octopia-io.net/api-reference/product-management/": {
+      "url": "https://developer.octopia-io.net/api-reference/product-management/",
+      "profiles": [
+        "cdiscount-fr"
+      ],
+      "status": 200,
+      "final_url": "https://developer.octopia-io.net/api-reference/product-management/",
+      "content_type": "text/html",
+      "title": "Product management – Octopia API documentation",
+      "sha256": "66181200ecef5c898cfb8ee1eda12b4485bc22b27dd3155e9467c298d4a2030b",
+      "text_chars": 87744,
+      "readable": true,
+      "truncated": false,
+      "snippets": [
+        "HTTPS, 500 × 500 https://….jpeg",
+        "\"2022-01-14T07:35:19.0000000+00:00\" \"updatedAt\"",
+        "\"2021-03-28T08:32:30.0000000+00:00\" \"integratedProductId\"",
+        "\"2022-05-24T07:38:39.0000000+00:00\" \"submissionType\"",
+        "\"2021-03-28T08:32:30.125Z\" \"https://static.education.francetv.fr/media/img/hd/img.gif\"",
+        "\"2021-03-28T08:32:30.125Z\" \"category\"",
+        "\"2021-03-28T08:32:30.0000000+00:00\" } ] } ],",
+        "\"2021-03-28T08:32:30.125Z\" \"createdAt\"",
+        "\"2022-01-14T07:35:19.045Z\" \"expireAt\"",
+        "\"2022-01-14T07:35:19.045Z\" \"sellers\"",
+        "To be able to sell a product, all mandatory data must be filled in correctly (",
+        ": the most common type across categories. It is standalone and displayed individually on the websites, as in the example above. It does not belong to any product group and has no variation dimensions."
+      ],
+      "error": ""
+    },
+    "https://developer.alibaba.com/support/announcementDetail.htm?source=search&id=25721": {
+      "url": "https://developer.alibaba.com/support/announcementDetail.htm?source=search&id=25721",
+      "profiles": [
+        "taobao-cn"
+      ],
+      "status": 200,
+      "final_url": "https://developer.alibaba.com/support/announcementDetail.htm?source=search&id=25721",
+      "content_type": "text/html",
+      "title": "淘宝开放平台 - 支持中心",
+      "sha256": "17486224fac134418e18c10f26b0dacbd6fdb31d12c3bf055cd6df3adff864f2",
+      "text_chars": 1030,
+      "readable": true,
+      "truncated": false,
+      "snippets": [
+        "发布于: 2024-01-26 16:38:01 为降低卖家作图成本，帮助卖家提升详情主图展示效率，同时为了防止卖家因图片尺寸误上传而影响商品转化，商品发布端将在主图区域为卖家提供尺寸校验能力。"
+      ],
+      "error": ""
+    },
     "https://marketplacelearn.walmart.com/guides/Item%20setup/Item%20content,%20imagery,%20and%20media/Product-detail-page:-Image-guidelines-&-requirements": {
       "url": "https://marketplacelearn.walmart.com/guides/Item%20setup/Item%20content,%20imagery,%20and%20media/Product-detail-page:-Image-guidelines-&-requirements",
       "profiles": [
@@ -133,102 +133,6 @@
         "Images must not misrepresent a product, make unsubstantiated or unsafe claims, or fabricate reviews or endorsements.",
         "File Format: JPEG, JPG, PNG, BMP (GIF images aren't permitted)"
       ],
-      "error": ""
-    },
-    "https://developers.hepsiburada.com/tr/companies/hepsiburada?product=katalog-urun-entegrasyonu&guide=katalog-onemli-bilgiler&view=guide": {
-      "url": "https://developers.hepsiburada.com/tr/companies/hepsiburada?product=katalog-urun-entegrasyonu&guide=katalog-onemli-bilgiler&view=guide",
-      "profiles": [
-        "hepsiburada-tr"
-      ],
-      "status": null,
-      "final_url": "",
-      "content_type": "",
-      "title": "",
-      "sha256": "",
-      "text_chars": 0,
-      "readable": false,
-      "truncated": false,
-      "snippets": [],
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    "https://sellercentral-europe.amazon.com/": {
-      "url": "https://sellercentral-europe.amazon.com/",
-      "profiles": [
-        "amazon-pt"
-      ],
-      "status": 200,
-      "final_url": "https://sellercentral-europe.amazon.com/",
-      "content_type": "text/html",
-      "title": "Expand Your Business Across Europe — Amazon Seller Central",
-      "sha256": "09192c7e202d02ef17dcfe5e94ea7a0ee66e2eb4dfb9101db9865fd243dce412",
-      "text_chars": 7215,
-      "readable": true,
-      "truncated": false,
-      "snippets": [],
-      "error": ""
-    },
-    "https://open.aliexpress.com/doc/api.htm": {
-      "url": "https://open.aliexpress.com/doc/api.htm",
-      "profiles": [
-        "aliexpress-global"
-      ],
-      "status": 200,
-      "final_url": "https://open.aliexpress.com/doc/api.htm",
-      "content_type": "text/html",
-      "title": "API Reference - AliExpress Open Platform",
-      "sha256": "4d79fad9b6fa2a2f9cbc417ed35401436a8e3da058da87cd14db3979c2e580d4",
-      "text_chars": 51,
-      "readable": false,
-      "truncated": false,
-      "snippets": [],
-      "error": ""
-    },
-    "https://sellercentral.amazon.com/help/hub/reference/external/G1881": {
-      "url": "https://sellercentral.amazon.com/help/hub/reference/external/G1881",
-      "profiles": [
-        "amazon-us"
-      ],
-      "status": 200,
-      "final_url": "https://sellercentral.amazon.com/help/hub/reference/external/G1881",
-      "content_type": "text/html",
-      "title": "Amazon",
-      "sha256": "09192c7e202d02ef17dcfe5e94ea7a0ee66e2eb4dfb9101db9865fd243dce412",
-      "text_chars": 937,
-      "readable": true,
-      "truncated": false,
-      "snippets": [],
-      "error": ""
-    },
-    "https://magazadestek.n11.com/satis-surecleri/excel-ile-urun-yukleme-864": {
-      "url": "https://magazadestek.n11.com/satis-surecleri/excel-ile-urun-yukleme-864",
-      "profiles": [
-        "n11-tr"
-      ],
-      "status": null,
-      "final_url": "",
-      "content_type": "",
-      "title": "",
-      "sha256": "",
-      "text_chars": 0,
-      "readable": false,
-      "truncated": false,
-      "snippets": [],
-      "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    "https://sellercentral.amazon.co.uk/help/hub/reference/external/G200216080": {
-      "url": "https://sellercentral.amazon.co.uk/help/hub/reference/external/G200216080",
-      "profiles": [
-        "amazon-uk"
-      ],
-      "status": 200,
-      "final_url": "https://sellercentral.amazon.co.uk/help/hub/reference/external/G200216080",
-      "content_type": "text/html",
-      "title": "Amazon",
-      "sha256": "09192c7e202d02ef17dcfe5e94ea7a0ee66e2eb4dfb9101db9865fd243dce412",
-      "text_chars": 846,
-      "readable": true,
-      "truncated": false,
-      "snippets": [],
       "error": ""
     },
     "https://partnerplatform.bol.com/en/idp/rules-for-images": {
@@ -260,33 +164,65 @@
       ],
       "error": ""
     },
-    "https://sellercentral.amazon.de/help/hub/reference/external/G1881?mons_sel_locale=en_DE": {
-      "url": "https://sellercentral.amazon.de/help/hub/reference/external/G1881?mons_sel_locale=en_DE",
+    "https://open.aliexpress.com/doc/api.htm": {
+      "url": "https://open.aliexpress.com/doc/api.htm",
       "profiles": [
-        "amazon-de"
+        "aliexpress-global"
       ],
       "status": 200,
-      "final_url": "https://sellercentral.amazon.de/help/hub/reference/external/G1881?mons_sel_locale=en_DE",
+      "final_url": "https://open.aliexpress.com/doc/api.htm",
       "content_type": "text/html",
-      "title": "Amazon",
+      "title": "API Reference - AliExpress Open Platform",
+      "sha256": "4d79fad9b6fa2a2f9cbc417ed35401436a8e3da058da87cd14db3979c2e580d4",
+      "text_chars": 51,
+      "readable": false,
+      "truncated": false,
+      "snippets": [],
+      "error": ""
+    },
+    "https://sellercentral-europe.amazon.com/": {
+      "url": "https://sellercentral-europe.amazon.com/",
+      "profiles": [
+        "amazon-pt"
+      ],
+      "status": 200,
+      "final_url": "https://sellercentral-europe.amazon.com/",
+      "content_type": "text/html",
+      "title": "Expand Your Business Across Europe — Amazon Seller Central",
       "sha256": "09192c7e202d02ef17dcfe5e94ea7a0ee66e2eb4dfb9101db9865fd243dce412",
-      "text_chars": 794,
+      "text_chars": 7215,
       "readable": true,
       "truncated": false,
       "snippets": [],
       "error": ""
     },
-    "https://sellercentral.amazon.it/help/hub/reference/external/G1881?mons_sel_locale=en_IT": {
-      "url": "https://sellercentral.amazon.it/help/hub/reference/external/G1881?mons_sel_locale=en_IT",
+    "https://sellercentral.amazon.co.uk/help/hub/reference/external/G200216080": {
+      "url": "https://sellercentral.amazon.co.uk/help/hub/reference/external/G200216080",
       "profiles": [
-        "amazon-it"
+        "amazon-uk"
       ],
       "status": 200,
-      "final_url": "https://sellercentral.amazon.it/help/hub/reference/external/G1881?mons_sel_locale=en_IT",
+      "final_url": "https://sellercentral.amazon.co.uk/help/hub/reference/external/G200216080",
       "content_type": "text/html",
       "title": "Amazon",
       "sha256": "09192c7e202d02ef17dcfe5e94ea7a0ee66e2eb4dfb9101db9865fd243dce412",
-      "text_chars": 784,
+      "text_chars": 846,
+      "readable": true,
+      "truncated": false,
+      "snippets": [],
+      "error": ""
+    },
+    "https://sellercentral.amazon.com/help/hub/reference/external/G1881": {
+      "url": "https://sellercentral.amazon.com/help/hub/reference/external/G1881",
+      "profiles": [
+        "amazon-us"
+      ],
+      "status": 200,
+      "final_url": "https://sellercentral.amazon.com/help/hub/reference/external/G1881",
+      "content_type": "text/html",
+      "title": "Amazon",
+      "sha256": "09192c7e202d02ef17dcfe5e94ea7a0ee66e2eb4dfb9101db9865fd243dce412",
+      "text_chars": 937,
       "readable": true,
       "truncated": false,
       "snippets": [],
@@ -308,6 +244,38 @@
       "snippets": [],
       "error": ""
     },
+    "https://sellercentral.amazon.de/help/hub/reference/external/G1881?mons_sel_locale=en_DE": {
+      "url": "https://sellercentral.amazon.de/help/hub/reference/external/G1881?mons_sel_locale=en_DE",
+      "profiles": [
+        "amazon-de"
+      ],
+      "status": 200,
+      "final_url": "https://sellercentral.amazon.de/help/hub/reference/external/G1881?mons_sel_locale=en_DE",
+      "content_type": "text/html",
+      "title": "Amazon",
+      "sha256": "09192c7e202d02ef17dcfe5e94ea7a0ee66e2eb4dfb9101db9865fd243dce412",
+      "text_chars": 794,
+      "readable": true,
+      "truncated": false,
+      "snippets": [],
+      "error": ""
+    },
+    "https://developers.hepsiburada.com/tr/companies/hepsiburada?product=katalog-urun-entegrasyonu&guide=katalog-onemli-bilgiler&view=guide": {
+      "url": "https://developers.hepsiburada.com/tr/companies/hepsiburada?product=katalog-urun-entegrasyonu&guide=katalog-onemli-bilgiler&view=guide",
+      "profiles": [
+        "hepsiburada-tr"
+      ],
+      "status": null,
+      "final_url": "",
+      "content_type": "",
+      "title": "",
+      "sha256": "",
+      "text_chars": 0,
+      "readable": false,
+      "truncated": false,
+      "snippets": [],
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
     "https://sellercentral.amazon.fr/help/hub/reference/external/G1881?mons_sel_locale=en_FR": {
       "url": "https://sellercentral.amazon.fr/help/hub/reference/external/G1881?mons_sel_locale=en_FR",
       "profiles": [
@@ -319,6 +287,22 @@
       "title": "Amazon",
       "sha256": "09192c7e202d02ef17dcfe5e94ea7a0ee66e2eb4dfb9101db9865fd243dce412",
       "text_chars": 799,
+      "readable": true,
+      "truncated": false,
+      "snippets": [],
+      "error": ""
+    },
+    "https://sellercentral.amazon.it/help/hub/reference/external/G1881?mons_sel_locale=en_IT": {
+      "url": "https://sellercentral.amazon.it/help/hub/reference/external/G1881?mons_sel_locale=en_IT",
+      "profiles": [
+        "amazon-it"
+      ],
+      "status": 200,
+      "final_url": "https://sellercentral.amazon.it/help/hub/reference/external/G1881?mons_sel_locale=en_IT",
+      "content_type": "text/html",
+      "title": "Amazon",
+      "sha256": "09192c7e202d02ef17dcfe5e94ea7a0ee66e2eb4dfb9101db9865fd243dce412",
+      "text_chars": 784,
       "readable": true,
       "truncated": false,
       "snippets": [],
@@ -340,31 +324,6 @@
       "snippets": [],
       "error": ""
     },
-    "https://support.cdon.com/en/support/solutions/articles/206000131834-product-image-guidelines": {
-      "url": "https://support.cdon.com/en/support/solutions/articles/206000131834-product-image-guidelines",
-      "profiles": [
-        "cdon-nordics"
-      ],
-      "status": 200,
-      "final_url": "https://support.cdon.com/en/support/solutions/articles/206000131834-product-image-guidelines",
-      "content_type": "text/html",
-      "title": "Product Image Guidelines : Merchant Help Center - CDON",
-      "sha256": "4d79fad9b6fa2a2f9cbc417ed35401436a8e3da058da87cd14db3979c2e580d4",
-      "text_chars": 2605,
-      "readable": false,
-      "truncated": false,
-      "snippets": [
-        "Modified on Wed, 18 Nov at 10:56 AM Our objective is to provide high-quality products to our customers - not only in terms of functionality but also through visually appealing advertising. A key component of any product ad is the image, which is often the first impression a customer gets when clicking on a product. As we all know, first impressions matter, a",
-        "Minimum resolution: 600 x 600 pixels. Images below this resolution will be automatically rejected.",
-        "Background: All product images must have a white or transparent background.",
-        "Restrictions: Images must not contain watermarks, logos, URLs, borders, or any kind of text.",
-        "Supported formats: PNG and JPEG only. Product accuracy: The image must accurately represent the actual product being sold. Variations in color, pattern, or material are not permitted.",
-        "Product accuracy: The image must accurately represent the actual product being sold. Variations in color, pattern, or material are not permitted.",
-        "Bundled products: If multiple items are sold as a package, all items must be visible in the image. If a multi-pack of identical items is sold, the image should show a single unit.",
-        "Copyright compliance: As a merchant, you must either own the copyright to the images used or have explicit rights to use them for commercial purposes."
-      ],
-      "error": ""
-    },
     "https://www.ebay.com/sellercenter/listings/photo-tips": {
       "url": "https://www.ebay.com/sellercenter/listings/photo-tips",
       "profiles": [
@@ -373,7 +332,7 @@
       "status": 200,
       "final_url": "https://www.ebay.com/sellercenter/listings/photo-tips",
       "content_type": "text/html",
-      "title": "Take great photos | Seller Center Página inicial do eBay",
+      "title": "Take great photos | Seller Center eBay Home",
       "sha256": "ad52d053a9ee66ddcd3bab362bce2034a092c812ccfbaa2f7f32647b02734913",
       "text_chars": 3434,
       "readable": true,
@@ -394,21 +353,46 @@
       ],
       "error": ""
     },
-    "https://www.ebay.co.uk/help/selling/listings/adding-pictures-listings?id=4148": {
-      "url": "https://www.ebay.co.uk/help/selling/listings/adding-pictures-listings?id=4148",
+    "https://support.cdon.com/en/support/solutions/articles/206000131834-product-image-guidelines": {
+      "url": "https://support.cdon.com/en/support/solutions/articles/206000131834-product-image-guidelines",
       "profiles": [
-        "ebay-uk"
+        "cdon-nordics"
       ],
       "status": 200,
-      "final_url": "https://www.ebay.co.uk/splashui/captcha?ap=1&appName=orch&ru=https%3A%2F%2Fwww.ebay.co.uk%2Fhelp%2Fselling%2Flistings%2Fadding-pictures-listings%3Fid%3D4148&iid=364314c0-ab06-4938-9353-733eba873ff0&iim=aMTc3Ljb&iia=mlExNy4ySc&iiz=wGZMTQuNTE*eMX",
+      "final_url": "https://support.cdon.com/en/support/solutions/articles/206000131834-product-image-guidelines",
       "content_type": "text/html",
-      "title": "Security measure | eBay eBay Home",
+      "title": "Product Image Guidelines : Merchant Help Center - CDON",
       "sha256": "4d79fad9b6fa2a2f9cbc417ed35401436a8e3da058da87cd14db3979c2e580d4",
-      "text_chars": 506,
+      "text_chars": 2611,
+      "readable": false,
+      "truncated": false,
+      "snippets": [
+        "Modified on Wed, 18 Nov, 2026 at 10:56 AM Our objective is to provide high-quality products to our customers - not only in terms of functionality but also through visually appealing advertising. A key component of any product ad is the image, which is often the first impression a customer gets when clicking on a product. As we all know, first impressions mat",
+        "Minimum resolution: 600 x 600 pixels. Images below this resolution will be automatically rejected.",
+        "Background: All product images must have a white or transparent background.",
+        "Restrictions: Images must not contain watermarks, logos, URLs, borders, or any kind of text.",
+        "Supported formats: PNG and JPEG only. Product accuracy: The image must accurately represent the actual product being sold. Variations in color, pattern, or material are not permitted.",
+        "Product accuracy: The image must accurately represent the actual product being sold. Variations in color, pattern, or material are not permitted.",
+        "Bundled products: If multiple items are sold as a package, all items must be visible in the image. If a multi-pack of identical items is sold, the image should show a single unit.",
+        "Copyright compliance: As a merchant, you must either own the copyright to the images used or have explicit rights to use them for commercial purposes."
+      ],
+      "error": ""
+    },
+    "https://magazadestek.n11.com/satis-surecleri/excel-ile-urun-yukleme-864": {
+      "url": "https://magazadestek.n11.com/satis-surecleri/excel-ile-urun-yukleme-864",
+      "profiles": [
+        "n11-tr"
+      ],
+      "status": null,
+      "final_url": "",
+      "content_type": "",
+      "title": "",
+      "sha256": "",
+      "text_chars": 0,
       "readable": false,
       "truncated": false,
       "snippets": [],
-      "error": ""
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     "https://www.kauflandglobalmarketplace.com/en/seller-university/selling/product-data/product-data-guideline/": {
       "url": "https://www.kauflandglobalmarketplace.com/en/seller-university/selling/product-data/product-data-guideline/",
@@ -420,7 +404,7 @@
       "content_type": "text/html",
       "title": "Product Data Guidelines - Kaufland Global Marketplace",
       "sha256": "a40e40f299a05f67bab6474665bb5631d1877433f6aa4b9bddb9203f1dc76e8a",
-      "text_chars": 28850,
+      "text_chars": 28877,
       "readable": true,
       "truncated": false,
       "snippets": [
@@ -436,6 +420,35 @@
         "Maximum file size: 10 MB Supported image formats: .png, .jpg, .jpeg, .webp, .tiff, .gif",
         "Supported image formats: .png, .jpg, .jpeg, .webp, .tiff, .gif",
         "zoom function to take a closer look at a product. To do this, you will need to provide an image with a higher resolution than the standard size. Your products are also marketed through other marketing channels. Images are transferred to other services for this purpose. Many social media platforms also recommend a minimum image size of 1200 pixels by 1200 pix"
+      ],
+      "error": ""
+    },
+    "https://www.ebay.co.uk/help/selling/listings/adding-pictures-listings?id=4148": {
+      "url": "https://www.ebay.co.uk/help/selling/listings/adding-pictures-listings?id=4148",
+      "profiles": [
+        "ebay-uk"
+      ],
+      "status": 200,
+      "final_url": "https://www.ebay.co.uk/help/selling/listings/adding-pictures-listings?id=4148",
+      "content_type": "text/html",
+      "title": "Adding pictures to your listings | eBay eBay Home",
+      "sha256": "c85fdfd7003085a59c9a21f0adf311b77054a7e5897c9d640858c5336ca9f983",
+      "text_chars": 8905,
+      "readable": true,
+      "truncated": false,
+      "snippets": [
+        "Images should have a minimum resolution of 500 x 500 pixels but we recommend images that are about 1600 x 1600. Our photo uploader can take images up to 12MB in size",
+        "Generally, photos in a 1:1 or 16:9 aspect ratio look best in listings, search results and other placements",
+        "A larger picture, up to 400 x 400 pixels, when you hover over the item in search results. Otherwise, your picture is shown at the standard size of 96 pixels",
+        "Using the background enhancement tool eBay photo tips",
+        "When you list an item for sale on eBay, you have to include at least one picture. The first picture you add, called the main photo, appears next to your item’s title in search results. You can add up to 24 pictures.",
+        "Browse to find the photos you want (maximum 12MB each). To select more than one file, hold down the Ctrl key (Windows) or the Command key (Mac). You can rearrange the order once they’re uploaded.",
+        "Crop, rotate, edit the background, and adjust the brightness and contrast of the photo using the icons in the Edit photo screen, then select",
+        "Using the background enhancement tool When creating or editing your listing on the eBay website or the eBay app you can use the background enhancement tool to easily touch up your photos. Here's how:",
+        "When creating or editing your listing on the eBay website or the eBay app you can use the background enhancement tool to easily touch up your photos. Here's how:",
+        "Select the Background icon to automatically replace the background with a solid white colour.",
+        "Tap the Background icon. , to change the background to a solid white colour",
+        ", to change the background to a solid white colour Or, choose from the AI-Generated backgrounds,"
       ],
       "error": ""
     },
